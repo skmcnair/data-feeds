@@ -345,8 +345,10 @@
   "nutmeg": {
     "method": "webfetch",
     "name": "Nutmeg State Financial Credit Union",
-    "note": "No website on NCUA's record; find the official site through search",
-    "pages": []
+    "note": "Official site nutmegstatefcu.org (rates/savings-rates/ and /certificates/ found by search Nov 29, 2026); refuses curl (403); needs WebFetch",
+    "pages": [
+      "https://nutmegstatefcu.org/rates/savings-rates/"
+    ]
   },
   "ocean-state-cu": {
     "method": "curl",
