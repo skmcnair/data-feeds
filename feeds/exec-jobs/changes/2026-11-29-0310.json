@@ -1,0 +1,99 @@
+{
+  "feed": "exec-jobs",
+  "run": {
+    "started": "2026-11-29T02:43:05-05:00",
+    "finished": "2026-11-29T03:10:00-05:00",
+    "searches": 110,
+    "errors": [
+      "CUES job board not read: WebFetch permission request went unanswered (unattended run)",
+      "Careers boards that failed today (items not reported gone): 68671 WINGS [ultipro] 404, 68490 VYSTAR [careers_page] 400, 62745 ONPOINT COMMUNITY [icims] 404, 66703 WESCOM CENTRAL [workday] 422, 61315 ONEAZ [adp] 404, 18708 PARTNERS [jazzhr] 410, 68315 SEATTLE METROPOLITAN [rippling] 404, 68223 QUALSTAR [applicantpro] 404, 3850 N C P D [careers_page] 404, 24858 MAINSTREET [rippling] 404, 65722 FREEDOM NORTHWEST [careers_page] 404, 19448 U. T. [applicantpro] 404",
+      "Job-site lookups (65 credit unions): one current lead added (Landmark VP, IT Platforms on Built In); the rest were expired, gone, or on sites that refuse us (Teal, The Ladders, CareerBuilder, ZipRecruiter, career.com, CUES answer 403)",
+      "Left out: VyStar 'Branch Vice President' (Savannah, GA; Built In, posted Nov 25) - a single-branch manager role, not an executive opening",
+      "Mapped boards: 68415 Southland (iCIMS), 68301 First Commerce (ApplicantPro). First Tech's Jobvite board no longer lists jobs (kept blocked); Radiant's Paycor board read 0 jobs (kept on its careers page)",
+      "Logos still missing (sites refuse us, no usable alternative found): bfsfcu, columbia-cu, everwise, first-tech-fcu, logix-fcu, oregon-state-cu, wright-patt; members-choice-cu-tx and travis-cu show only anniversary marks; public-safety-cu-mo shows only icon marks",
+      "add_repo tool not available in this session; cloned with git directly"
+    ]
+  },
+  "reviewed": [],
+  "adds": [
+    {
+      "fields": {
+        "posted": "2026-10-21",
+        "organization": "Landmark Credit Union",
+        "title": "VP, IT Platforms",
+        "level": "EVP / SVP / VP",
+        "function": "Technology",
+        "status": "Open",
+        "work_mode": "On-site",
+        "job_location": "Brookfield, WI",
+        "job_url": "https://builtin.com/job/vp-it-platforms/11652705",
+        "size_band": "$5B+",
+        "city": "Brookfield",
+        "state": "WI",
+        "org_assets": 8198.6,
+        "org_members": 407110,
+        "assets_as_of": "Q3 2026",
+        "notes": "Landmark's own careers site (Dayforce) couldn't be read; seen on Built In."
+      },
+      "sources": [
+        {"label": "Built In", "url": "https://builtin.com/job/vp-it-platforms/11652705", "type": "aggregator"},
+        {"label": "NCUA", "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/66751", "type": "regulator"}
+      ],
+      "field_sources": {"org_assets": 1, "org_members": 1, "assets_as_of": 1, "size_band": 1, "city": 1, "state": 1}
+    }
+  ],
+  "updates": [
+    {
+      "id": "2026-11-10-navy-federal-credit-union-vp-member-research-and-analytics",
+      "set": {"status": "Closed", "closed": "2026-11-29"},
+      "note": "Posting came down from Navy Federal's careers board; no hire announced",
+      "sources": [
+        {"label": "Navy Federal careers (Oracle)", "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/job/33594", "type": "primary"}
+      ]
+    },
+    {
+      "id": "2026-10-19-penair-credit-union-vp-consumer-lending",
+      "set": {"status": "Closed", "closed": "2026-11-29"},
+      "note": "Posting came down from PenAir's careers board (ADP); no hire announced",
+      "sources": [
+        {"label": "PenAir careers (ADP)", "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7881090a-a7e4-433f-b3e0-2096f2168c42&ccId=19000101_000001&jobId=9201242770103_1&lang=en_US", "type": "primary"}
+      ]
+    },
+    {
+      "id": "undated-global-federal-credit-union-svp-special-credits",
+      "set": {"work_mode": "Hybrid", "job_location": "Anchorage, AK or Glendale, AZ"},
+      "note": "Also posted for Anchorage (req 2026-9094) beside Glendale; both say hybrid",
+      "sources": [
+        {"label": "Global careers (iCIMS), Glendale", "url": "https://careers-globalcu.icims.com/jobs/9095/senior-vice-president-special-credits/job", "type": "primary"},
+        {"label": "Global careers (iCIMS), Anchorage", "url": "https://careers-globalcu.icims.com/jobs/9094/senior-vice-president-special-credits/job", "type": "primary"}
+      ]
+    }
+  ],
+  "rechecked": [
+    "undated-state-employees-credit-union-vp-qa-engineering",
+    "undated-state-employees-credit-union-svp-identity-and-access-management",
+    "undated-schoolsfirst-federal-credit-union-vp-consumer-loan-operations",
+    "undated-schoolsfirst-federal-credit-union-vp-consumer-loan-originations",
+    "undated-mountain-america-federal-credit-union-vp-consumer-lending",
+    "undated-randolph-brooks-federal-credit-union-regional-vp-branch-operations",
+    "undated-united-nations-federal-credit-union-vp-investment-management",
+    "undated-logix-federal-credit-union-vp-it-governance-architecture-and-service-management",
+    "undated-logix-federal-credit-union-vp-real-estate-lending",
+    "undated-logix-federal-credit-union-vp-commercial-lending",
+    "undated-broadview-federal-credit-union-vp-payments-strategy",
+    "undated-broadview-federal-credit-union-vp-cyber-assurance-and-defense",
+    "undated-travis-credit-union-vp-assistant-general-counsel",
+    "undated-washington-state-employees-credit-union-vp-consumer-lending",
+    "undated-georgia-s-own-credit-union-vp-product-and-marketing",
+    "undated-achieva-credit-union-vp-enterprise-project-management",
+    "undated-park-federal-credit-union-vp-operations",
+    "undated-service-1st-federal-credit-union-vp-branch-market",
+    "undated-meridian-trust-federal-credit-union-vp-risk-and-compliance",
+    "undated-first-technology-federal-credit-union-svp-market-risk-management",
+    "undated-first-technology-federal-credit-union-vp-total-rewards",
+    "undated-first-technology-federal-credit-union-vp-information-security",
+    "2026-11-23-community-first-credit-union-of-florida-vp-integrated-marketing-strategy",
+    "2026-11-20-rev-federal-credit-union-regional-vp",
+    "2026-11-20-members-first-credit-union-vp-finance-i"
+  ]
+}
