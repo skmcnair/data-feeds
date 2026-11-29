@@ -830,7 +830,7 @@
       ],
       "added": "2026-11-24",
       "updated": "2026-11-24",
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "community-first-cu-fl"
       }
@@ -1263,7 +1263,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "rev-fcu"
       }
@@ -1328,7 +1328,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "members-first-cu-mi"
       }
@@ -3061,8 +3061,8 @@
         "title": "VP, Member Research & Analytics",
         "level": "EVP / SVP / VP",
         "function": "Technology",
-        "status": "Open",
-        "closed": null,
+        "status": "Closed",
+        "closed": "2026-11-29",
         "filled_by": null,
         "search_firm": null,
         "pay_range": null,
@@ -3103,17 +3103,37 @@
         "org_members": 1,
         "assets_as_of": 1,
         "posted": 0,
-        "job_location": 0
+        "job_location": 0,
+        "closed": 0
       },
       "history": [
         {
           "date": "2026-11-23",
           "note": "Added"
+        },
+        {
+          "date": "2026-11-29",
+          "note": "Posting came down from Navy Federal's careers board; no hire announced",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Closed"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-11-29"
+            }
+          ],
+          "sources": [
+            "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/job/33594"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-11-24",
+      "updated": "2026-11-29",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "navy-federal"
       }
@@ -5475,6 +5495,63 @@
       }
     },
     {
+      "id": "2026-10-21-landmark-credit-union-vp-it-platforms",
+      "fields": {
+        "posted": "2026-10-21",
+        "organization": "Landmark Credit Union",
+        "title": "VP, IT Platforms",
+        "level": "EVP / SVP / VP",
+        "function": "Technology",
+        "status": "Open",
+        "closed": null,
+        "filled_by": null,
+        "search_firm": null,
+        "pay_range": null,
+        "work_mode": "On-site",
+        "job_location": "Brookfield, WI",
+        "job_url": "https://builtin.com/job/vp-it-platforms/11652705",
+        "size_band": "$5B+",
+        "city": "Brookfield",
+        "state": "WI",
+        "org_assets": 8198.6,
+        "org_members": 407110,
+        "assets_as_of": "Q3 2026",
+        "notes": "Landmark's own careers site (Dayforce) couldn't be read; seen on Built In."
+      },
+      "sources": [
+        {
+          "label": "Built In",
+          "url": "https://builtin.com/job/vp-it-platforms/11652705",
+          "type": "aggregator"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/66751",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "size_band": 1,
+        "city": 1,
+        "state": 1
+      },
+      "history": [
+        {
+          "date": "2026-11-29",
+          "note": "Added"
+        }
+      ],
+      "added": "2026-11-29",
+      "updated": "2026-11-29",
+      "last_checked": "2026-11-29",
+      "org_slugs": {
+        "organization": "landmark-cu"
+      }
+    },
+    {
       "id": "2026-10-21-chevron-federal-credit-union-chief-experience-officer",
       "fields": {
         "posted": "2026-10-21",
@@ -5680,8 +5757,8 @@
         "title": "VP, Consumer Lending",
         "level": "EVP / SVP / VP",
         "function": "Lending",
-        "status": "Open",
-        "closed": null,
+        "status": "Closed",
+        "closed": "2026-11-29",
         "filled_by": null,
         "search_firm": null,
         "pay_range": null,
@@ -5722,17 +5799,37 @@
         "org_members": 1,
         "assets_as_of": 1,
         "posted": 0,
-        "job_location": 0
+        "job_location": 0,
+        "closed": 0
       },
       "history": [
         {
           "date": "2026-11-23",
           "note": "Added"
+        },
+        {
+          "date": "2026-11-29",
+          "note": "Posting came down from PenAir's careers board (ADP); no hire announced",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Closed"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-11-29"
+            }
+          ],
+          "sources": [
+            "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7881090a-a7e4-433f-b3e0-2096f2168c42&ccId=19000101_000001&jobId=9201242770103_1&lang=en_US"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-11-25",
+      "updated": "2026-11-29",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "penair"
       }
@@ -12922,7 +13019,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-23",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "secu-nc"
       }
@@ -12985,7 +13082,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-23",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "secu-nc"
       }
@@ -13048,7 +13145,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-23",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "schoolsfirst-fcu"
       }
@@ -13111,7 +13208,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-23",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "schoolsfirst-fcu"
       }
@@ -13175,7 +13272,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-23",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "mountain-america-cu"
       }
@@ -13239,7 +13336,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-23",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "rbfcu"
       }
@@ -13257,8 +13354,8 @@
         "filled_by": null,
         "search_firm": null,
         "pay_range": null,
-        "work_mode": null,
-        "job_location": null,
+        "work_mode": "Hybrid",
+        "job_location": "Anchorage, AK or Glendale, AZ",
         "job_url": "https://careers-globalcu.icims.com/jobs/9095/senior-vice-president-special-credits/job",
         "size_band": "$5B+",
         "city": "Anchorage",
@@ -13278,6 +13375,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/5913",
           "type": "regulator"
+        },
+        {
+          "label": "Global careers (iCIMS), Anchorage",
+          "url": "https://careers-globalcu.icims.com/jobs/9094/senior-vice-president-special-credits/job",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -13292,17 +13394,39 @@
         "state": 1,
         "org_assets": 1,
         "org_members": 1,
-        "assets_as_of": 1
+        "assets_as_of": 1,
+        "work_mode": 0,
+        "job_location": 0
       },
       "history": [
         {
           "date": "2026-11-23",
           "note": "Added"
+        },
+        {
+          "date": "2026-11-29",
+          "note": "Also posted for Anchorage (req 2026-9094) beside Glendale; both say hybrid",
+          "changes": [
+            {
+              "field": "work_mode",
+              "old": null,
+              "new": "Hybrid"
+            },
+            {
+              "field": "job_location",
+              "old": null,
+              "new": "Anchorage, AK or Glendale, AZ"
+            }
+          ],
+          "sources": [
+            "https://careers-globalcu.icims.com/jobs/9095/senior-vice-president-special-credits/job",
+            "https://careers-globalcu.icims.com/jobs/9094/senior-vice-president-special-credits/job"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-11-27",
+      "updated": "2026-11-29",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "global-fcu-ak"
       }
@@ -13365,7 +13489,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-23",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "unfcu"
       }
@@ -13429,7 +13553,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-23",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "logix-fcu"
       }
@@ -13493,7 +13617,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-23",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "logix-fcu"
       }
@@ -13557,7 +13681,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-23",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "logix-fcu"
       }
@@ -13621,7 +13745,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-23",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "broadview-fcu"
       }
@@ -13685,7 +13809,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-23",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "broadview-fcu"
       }
@@ -13836,7 +13960,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-23",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "travis-cu"
       }
@@ -13900,7 +14024,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-23",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "wsecu"
       }
@@ -13964,7 +14088,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-23",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "georgia-s-own"
       }
@@ -14027,7 +14151,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-23",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "achieva-cu"
       }
@@ -14090,7 +14214,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-23",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "park-community-cu"
       }
@@ -14153,7 +14277,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-23",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "service-1st-fcu"
       }
@@ -14216,7 +14340,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-23",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "meridian-trust-fcu"
       }
@@ -14282,7 +14406,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-23",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "first-tech-fcu"
       }
@@ -14349,7 +14473,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-23",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "first-tech-fcu"
       }
@@ -14416,7 +14540,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-23",
+      "last_checked": "2026-11-29",
       "org_slugs": {
         "organization": "first-tech-fcu"
       }
