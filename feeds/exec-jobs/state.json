@@ -1,102 +1,52 @@
 {
-  "last_review": "2026-11-29T03:10:00-05:00",
-  "last_review_file": "2026-11-29-0310.json",
+  "last_review": "2026-11-30T03:10:00-05:00",
+  "last_review_file": "2026-11-30-0310.json",
   "last_review_result": "partial",
   "last_review_errors": [
-    "CUES job board not read: WebFetch permission request went unanswered (unattended run)",
-    "Careers boards that failed today (items not reported gone): 68671 WINGS [ultipro] 404, 68490 VYSTAR [careers_page] 400, 62745 ONPOINT COMMUNITY [icims] 404, 66703 WESCOM CENTRAL [workday] 422, 61315 ONEAZ [adp] 404, 18708 PARTNERS [jazzhr] 410, 68315 SEATTLE METROPOLITAN [rippling] 404, 68223 QUALSTAR [applicantpro] 404, 3850 N C P D [careers_page] 404, 24858 MAINSTREET [rippling] 404, 65722 FREEDOM NORTHWEST [careers_page] 404, 19448 U. T. [applicantpro] 404",
-    "Job-site lookups (65 credit unions): one current lead added (Landmark VP, IT Platforms on Built In); the rest were expired, gone, or on sites that refuse us (Teal, The Ladders, CareerBuilder, ZipRecruiter, career.com, CUES answer 403)",
-    "Left out: VyStar 'Branch Vice President' (Savannah, GA; Built In, posted Nov 25) - a single-branch manager role, not an executive opening",
-    "Mapped boards: 68415 Southland (iCIMS), 68301 First Commerce (ApplicantPro). First Tech's Jobvite board no longer lists jobs (kept blocked); Radiant's Paycor board read 0 jobs (kept on its careers page)",
-    "Logos still missing (sites refuse us, no usable alternative found): bfsfcu, columbia-cu, everwise, first-tech-fcu, logix-fcu, oregon-state-cu, wright-patt; members-choice-cu-tx and travis-cu show only anniversary marks; public-safety-cu-mo shows only icon marks",
+    "CUES job board not read: WebFetch permission request went unanswered again (unattended run), so pages 0-3 were skipped",
+    "Careers boards still failing (items not reported gone): 64418 Veridian (bot check), 66703 Wescom (Workday 422), 3850 NCPD and 65722 Freedom Northwest (careers pages 404, no new board found)",
+    "Boards re-mapped: OneAZ to Greenhouse, UT FCU and Qualstar to new ApplicantPro boards (UT FCU board turned up VP, Director of Retail Operations), OnPoint to Dayforce (unsupported); VyStar marked blocked (ShieldSquare bot check); Ent/Wings (SmartRecruiters), Seattle CU and MainStreet (Rippling) and Partners (JazzHR) load jobs by script, so they move to job-site lookups",
+    "Job-site lookups (65 credit unions): no current leads; job-site copies were expired, undated, or on sites that refuse us (Teal, CareerBuilder, ZipRecruiter, TheLadders)",
+    "Cornerstone Resources: Credit Union Job Network still down (HTTP 521) and the Credit Union Connection copies of Civic Central CU CEO, United Labor CU CEO and Superior Choice CU COO now answer 404, so they were not added",
+    "Left out: Brewery CU 'Vice President of Finance' on the Wisconsin League board (posted Sep 14) - its description is for an Operations Manager who reports to the VP of Operations",
+    "Logos still missing (sites refuse us; no usable press-release or firm-page logo): bfsfcu, columbia-cu, everwise, first-tech-fcu (PR Newswire shows only a First Tech + DCU merger graphic), logix-fcu, oregon-state-cu, wright-patt; members-choice-cu-tx and travis-cu show only anniversary marks; public-safety-cu-mo shows only icon marks",
+    "Logo check: apple-fcu, msufcu and point-breeze-cu BLOCKED and sdfcu NO-SITE (no source from the last 12 months found); american-eagle confirmed by its Jan 26, 2026 release; hope-fcu and redwood-cu reviewed OK",
     "add_repo tool not available in this session; cloned with git directly"
   ],
   "last_review_report": {
     "added": [
       {
-        "id": "2026-10-21-landmark-credit-union-vp-it-platforms",
-        "summary": "Landmark Credit Union / VP, IT Platforms"
+        "id": "2026-09-11-ut-federal-credit-union-vp-director-of-retail-operations",
+        "summary": "UT Federal Credit Union / VP, Director of Retail Operations"
       }
     ],
-    "updated": [
-      {
-        "id": "2026-11-10-navy-federal-credit-union-vp-member-research-and-analytics",
-        "note": "Posting came down from Navy Federal's careers board; no hire announced",
-        "changes": [
-          {
-            "field": "status",
-            "old": "Open",
-            "new": "Closed"
-          },
-          {
-            "field": "closed",
-            "old": null,
-            "new": "2026-11-29"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-10-19-penair-credit-union-vp-consumer-lending",
-        "note": "Posting came down from PenAir's careers board (ADP); no hire announced",
-        "changes": [
-          {
-            "field": "status",
-            "old": "Open",
-            "new": "Closed"
-          },
-          {
-            "field": "closed",
-            "old": null,
-            "new": "2026-11-29"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "undated-global-federal-credit-union-svp-special-credits",
-        "note": "Also posted for Anchorage (req 2026-9094) beside Glendale; both say hybrid",
-        "changes": [
-          {
-            "field": "work_mode",
-            "old": null,
-            "new": "Hybrid"
-          },
-          {
-            "field": "job_location",
-            "old": null,
-            "new": "Anchorage, AK or Glendale, AZ"
-          }
-        ],
-        "kept": []
-      }
-    ],
+    "updated": [],
     "rechecked": [
-      "undated-state-employees-credit-union-vp-qa-engineering",
-      "undated-state-employees-credit-union-svp-identity-and-access-management",
-      "undated-schoolsfirst-federal-credit-union-vp-consumer-loan-operations",
-      "undated-schoolsfirst-federal-credit-union-vp-consumer-loan-originations",
-      "undated-mountain-america-federal-credit-union-vp-consumer-lending",
-      "undated-randolph-brooks-federal-credit-union-regional-vp-branch-operations",
-      "undated-united-nations-federal-credit-union-vp-investment-management",
-      "undated-logix-federal-credit-union-vp-it-governance-architecture-and-service-management",
-      "undated-logix-federal-credit-union-vp-real-estate-lending",
-      "undated-logix-federal-credit-union-vp-commercial-lending",
-      "undated-broadview-federal-credit-union-vp-payments-strategy",
-      "undated-broadview-federal-credit-union-vp-cyber-assurance-and-defense",
-      "undated-travis-credit-union-vp-assistant-general-counsel",
-      "undated-washington-state-employees-credit-union-vp-consumer-lending",
-      "undated-georgia-s-own-credit-union-vp-product-and-marketing",
-      "undated-achieva-credit-union-vp-enterprise-project-management",
-      "undated-park-federal-credit-union-vp-operations",
-      "undated-service-1st-federal-credit-union-vp-branch-market",
-      "undated-meridian-trust-federal-credit-union-vp-risk-and-compliance",
-      "undated-first-technology-federal-credit-union-svp-market-risk-management",
-      "undated-first-technology-federal-credit-union-vp-total-rewards",
-      "undated-first-technology-federal-credit-union-vp-information-security",
-      "2026-11-23-community-first-credit-union-of-florida-vp-integrated-marketing-strategy",
-      "2026-11-20-rev-federal-credit-union-regional-vp",
-      "2026-11-20-members-first-credit-union-vp-finance-i"
+      "2026-11-19-san-diego-county-credit-union-svp-regional-manager",
+      "2026-11-19-elements-financial-federal-credit-union-vp-legal-and-risk-management",
+      "2026-11-18-border-federal-credit-union-president-and-ceo",
+      "2026-11-17-randolph-brooks-federal-credit-union-vp-project-management-office",
+      "2026-11-17-langley-federal-credit-union-vp-performance-marketing",
+      "2026-11-17-keesler-federal-credit-union-vp-head-of-digital",
+      "2026-11-17-orange-county-s-federal-credit-union-vp-money-movement-and-payments",
+      "2026-11-16-navigant-credit-union-vp-internal-audit",
+      "2026-11-13-state-employees-credit-union-vp-identity-access-management",
+      "2026-11-13-jsc-federal-credit-union-vp-wealth-management",
+      "2026-11-13-allegacy-financial-federal-credit-union-vp-commercial-banking",
+      "2026-11-12-brewery-credit-union-vp-lending",
+      "2026-11-12-tower-federal-credit-union-vp-collections",
+      "2026-11-11-sandia-area-federal-credit-union-chief-information-officer",
+      "2026-11-11-chevron-federal-credit-union-svp-marketing",
+      "2026-11-09-georgia-s-own-credit-union-svp-senior-credit-officer",
+      "2026-11-08-charter-oak-federal-credit-union-vp-human-resources-operations",
+      "2026-11-07-blackhawk-community-credit-union-chief-financial-officer",
+      "2026-11-06-westconsin-credit-union-president-and-ceo",
+      "2026-11-04-redwood-credit-union-vp-financial-assistance-and-loan-servicing",
+      "2026-11-04-state-employees-credit-union-associate-evp-cyber-defense",
+      "2026-10-30-midcoast-federal-credit-union-vp-loan-operations",
+      "2026-10-29-metro-medical-credit-union-president",
+      "2026-10-28-peopleschoice-credit-union-chief-financial-officer",
+      "2026-10-28-fairwinds-credit-union-vp-commercial-credit-administration"
     ],
     "reviewed": 0,
     "rejected": []
