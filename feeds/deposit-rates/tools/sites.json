@@ -408,13 +408,11 @@
     ]
   },
   "santander": {
-    "method": "webfetch",
+    "method": "browser",
     "name": "Santander Bank",
-    "note": "Rendered CD page shows 4.25%/4.00% without term labels; rates may be ZIP-priced. Pages: /personal/savings/certificates-of-deposit/, /money-market-savings/, /savings/",
+    "note": "CD page renders the featured 11-Month (4.25%) and 18-Month (4.00%) CD APYs in the browser, no ZIP box (Nov 30, 2026). Money market (/personal/savings/money-market-savings/) and savings (/personal/savings/savings/) pages show no rates.",
     "pages": [
-      "https://www.santanderbank.com/personal/savings/certificates-of-deposit/",
-      "https://www.santanderbank.com/personal/savings/money-market-savings/",
-      "https://www.santanderbank.com/personal/savings/savings/"
+      "https://www.santanderbank.com/personal/savings/certificates-of-deposit/"
     ]
   },
   "self-help-fcu": {
@@ -443,7 +441,7 @@
   "td-bank": {
     "method": "webfetch",
     "name": "TD Bank",
-    "note": "Rates by ZIP; script page",
+    "note": "Rates by location; script page. Location picker (select #dropdownState) did not take Connecticut in the headless browser (Nov 30, 2026), so the CD calculator's rates are for an unset location; needs WebFetch or a working location step",
     "pages": [
       "https://www.td.com/us/en/personal-banking/certificates-of-deposit",
       "https://www.td.com/us/en/personal-banking/savings-accounts"
