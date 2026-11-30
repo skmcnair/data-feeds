@@ -1,0 +1,90 @@
+{
+  "feed": "leadership-moves",
+  "run": {
+    "started": "2026-11-30T00:18:00-05:00",
+    "finished": "2026-11-30T00:35:00-05:00",
+    "searches": 85,
+    "errors": [
+      "Added the missing retirement row for Karen Madry (Afena FCU): Afena's Oct 29 release says Misty Harrison's appointment 'follows the retirement of long-time Afena CEO Karen Madry'; NCUA now lists Harrison as CEO",
+      "Page reading (WebFetch) stopped partway through this unattended run (permission prompts went unanswered), so these weren't read: All One CU's release (Barbara Mahoney; Banker & Tradesman and WBJ headlines say she retires at the end of 2026, probably announced before Oct 20, not added), Penn State FCU's Rick Tabor (CFO David Restino succeeds him), Peach State's Marshall Boutwell and CU Daily's Afena story",
+      "Skipped as announced before Oct 20: Campus USA CU CEO retirement (CUInsight, early Oct); CoVantage, Earthmover, Worth CU (Fort Worth Community), Holy Rosary/HRCU, Neighbors FCU CEO news; Civic FCU COO/CLO (Aug 12); Addition Financial (Feb); United FCU's Grasley/Card and Atlantic FCU (spring 2026)",
+      "Out of scope: Samantha Beeler/John Bratsakis (The League), Keith Reed (Michigan Business Connection), Quinte (Canada), First Harvest CU award; waiting list: 6 items not about credit union moves (Stock Titan filings, Berkshire Eagle photo and holiday-closure items) and a CU Daily board-governance column",
+      "Re-checks: no changes. Plus CU's NCUA data is still Q2 2026 (Q3 file not yet published); Great Erie FCU's NCUA record still lists Robyn Young as CEO; no successor named yet for WESTconsin's Jim Wookey",
+      "CU Circle: no new posts since Nov 24; every post in the last 30 days was already handled",
+      "Weekly logo check: 47 current, 2 confirmed, 2 reviewed. Unresolved since Nov 23: First City CU and United FCU (sites refuse us; saved logos are undated copies), FORUM CU (2021 copy) and Whitefish CU (2024 copy). Tried Indiana Chamber, EIN Presswire, KPAX and CUInsight pages; nothing usable",
+      "CUInsight and CU Times refuse automated reading by curl; CU Times roundup bodies show no names"
+    ]
+  },
+  "reviewed": [
+    "f320ed9c3a73",
+    "882511ca7e3f",
+    "ef4378609307",
+    "ff0043111be0",
+    "52a0b35ee78c",
+    "02a97ff89561",
+    "9b0b192640b3"
+  ],
+  "adds": [
+    {
+      "fields": {
+        "announced": "2026-10-29",
+        "name": "Karen Madry",
+        "organization": "Afena Federal Credit Union",
+        "move": "Retiring",
+        "title": "President/CEO",
+        "level": "CEO",
+        "function": "Executive",
+        "status": "In effect",
+        "successor": "Misty Harrison",
+        "city": "Marion",
+        "state": "IN",
+        "org_assets": 93.5,
+        "org_members": 7840,
+        "assets_as_of": "Q3 2026",
+        "notes": "Inducted into the Indiana Credit Union Hall of Fame in Oct 2026."
+      },
+      "sources": [
+        {"label": "Afena FCU release", "url": "https://www.cuinsight.com/press-release/afena-federal-credit-union-announces-hiring-of-misty-harrison-as-new-ceo/", "type": "primary"},
+        {"label": "CUInsight (Hall of Fame)", "url": "https://www.cuinsight.com/?p=217623", "type": "trade_press"},
+        {"label": "NCUA", "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/12153", "type": "regulator"}
+      ],
+      "field_sources": {
+        "announced": 0,
+        "name": 0,
+        "organization": 0,
+        "move": 0,
+        "title": 1,
+        "level": 0,
+        "function": 0,
+        "status": 0,
+        "successor": 0,
+        "notes": 1,
+        "city": 2,
+        "state": 2,
+        "org_assets": 2,
+        "org_members": 2,
+        "assets_as_of": 2
+      }
+    }
+  ],
+  "updates": [],
+  "rechecked": [
+    "2026-11-19-tina-tracy-credit-union-one-promoted",
+    "2026-11-18-meghan-chenoweth-tba-credit-union-promoted",
+    "2026-11-18-karen-browne-tba-credit-union-retiring",
+    "2026-11-12-steve-pagenstecher-point-west-credit-union-promoted",
+    "2026-11-12-amy-nelson-point-west-credit-union-retiring",
+    "2026-11-11-bryan-price-indiana-university-credit-union-retiring",
+    "2026-11-11-andy-allard-indiana-university-credit-union-promoted",
+    "2026-11-06-jim-wookey-westconsin-credit-union-retiring",
+    "2026-11-02-alycia-nichols-tlc-community-credit-union-promoted",
+    "2026-11-02-jeff-brehmer-tlc-community-credit-union-retiring",
+    "2026-10-29-christine-monteiro-all-one-credit-union-hired",
+    "2026-10-26-walt-martin-peach-state-federal-credit-union-hired",
+    "2026-10-23-julie-willse-greater-iowa-credit-union-promoted",
+    "2026-10-23-scott-zahnle-greater-iowa-credit-union-retiring",
+    "2026-10-22-carol-schumacher-plus-credit-union-retiring",
+    "2026-10-21-michael-pierino-great-erie-federal-credit-union-promoted",
+    "2026-10-20-debbie-cook-sun-east-federal-credit-union-retiring"
+  ]
+}
