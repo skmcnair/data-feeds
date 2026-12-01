@@ -441,7 +441,7 @@
   "td-bank": {
     "method": "webfetch",
     "name": "TD Bank",
-    "note": "Rates by location; script page. Location picker (select #dropdownState) did not take Connecticut in the headless browser (Nov 30, 2026), so the CD calculator's rates are for an unset location; needs WebFetch or a working location step",
+    "note": "Rates by location; script page. Location picker (select #dropdownState) did not take Connecticut in the headless browser (Nov 30, 2026); Dec 1, 2026: selecting Connecticut and clicking 'Set my location' left the location cookie at the default (TX/Dallas) and the page never shows the chosen location, so rates can't be confirmed for CT; needs WebFetch or a working location step",
     "pages": [
       "https://www.td.com/us/en/personal-banking/certificates-of-deposit",
       "https://www.td.com/us/en/personal-banking/savings-accounts"
