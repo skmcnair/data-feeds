@@ -2102,20 +2102,10 @@
         "added": "2026-11-21",
         "checked": "2026-11-30",
         "previous": [],
-        "ignored": [],
-        "check_errors": 0,
-        "pending": {
-          "fingerprint": "1900390029220c082ec406d6eec46264388b98cbb4dae9cae961611061006100",
-          "aspect": 4.912,
-          "first_seen": "2026-11-23",
-          "file": "pending/hope-fcu.png"
-        },
-        "review": {
-          "reason": "a new logo has been on their site for a week",
-          "pending_file": "pending/hope-fcu.png",
-          "since": "2026-11-30",
-          "fingerprint": "1900390029220c082ec406d6eec46264388b98cbb4dae9cae961611061006100"
-        }
+        "ignored": [
+          "1900390029220c082ec406d6eec46264388b98cbb4dae9cae961611061006100"
+        ],
+        "check_errors": 0
       }
     },
     "nrs-community-development-fcu": {
@@ -2713,12 +2703,7 @@
         "checked": "2026-11-21",
         "previous": [],
         "ignored": [],
-        "check_errors": 2,
-        "review": {
-          "reason": "the logo's web address no longer works; find its new source",
-          "since": "2026-11-30",
-          "error": "HTTP Error 404: Not Found"
-        }
+        "check_errors": 2
       }
     },
     "ufcu": {
@@ -4796,12 +4781,7 @@
         "checked": "2026-11-23",
         "previous": [],
         "ignored": [],
-        "check_errors": 2,
-        "review": {
-          "reason": "the logo's web address no longer works; find its new source",
-          "since": "2026-11-30",
-          "error": "Remote end closed connection without response"
-        }
+        "check_errors": 2
       }
     },
     "capital-cu-wi": {
@@ -4824,12 +4804,7 @@
         "checked": "2026-11-23",
         "previous": [],
         "ignored": [],
-        "check_errors": 2,
-        "review": {
-          "reason": "the logo's web address no longer works; find its new source",
-          "since": "2026-11-30",
-          "error": "cannot identify image file '/tmp/tmpjz4w722z/source.com'"
-        }
+        "check_errors": 2
       }
     },
     "kh-cu": {
@@ -7354,20 +7329,10 @@
         "added": "2026-11-23",
         "checked": "2026-11-30",
         "previous": [],
-        "ignored": [],
-        "check_errors": 0,
-        "pending": {
-          "fingerprint": "841600161656961696569a1676167496769d16169a168cb69d36001288120012",
-          "aspect": 4.281,
-          "first_seen": "2026-11-23",
-          "file": "pending/wellby-financial.png"
-        },
-        "review": {
-          "reason": "a new logo has been on their site for a week",
-          "pending_file": "pending/wellby-financial.png",
-          "since": "2026-11-30",
-          "fingerprint": "841600161656961696569a1676167496769d16169a168cb69d36001288120012"
-        }
+        "ignored": [
+          "841600161656961696569a1676167496769d16169a168cb69d36001288120012"
+        ],
+        "check_errors": 0
       }
     },
     "elements-financial-fcu": {
@@ -7494,23 +7459,19 @@
       "website": "https://www.pacificservice.org",
       "state": "CA",
       "logo": {
-        "file": "pacific-service-cu-v1.png",
-        "version": 1,
+        "file": "pacific-service-cu-v2.png",
+        "version": 2,
         "style": "color",
-        "source_url": "https://www.pacificservice.org",
+        "source_url": "https://www.pacificservice.org/themes/custom/kinetic/logo.svg",
         "fingerprint": "d00090008000c81160006a336b3b49294ca3c023461846344630c72890008420",
         "aspect": 3.339,
         "pinned": false,
-        "added": "2026-11-23",
-        "checked": "2026-11-23",
-        "previous": [],
-        "ignored": [],
-        "check_errors": 2,
-        "review": {
-          "reason": "the logo's web address no longer works; find its new source",
-          "since": "2026-11-30",
-          "error": "cannot identify image file '/tmp/tmpren_e2yo/source.org'"
-        }
+        "added": "2026-12-01",
+        "checked": "2026-12-01",
+        "previous": [
+          "pacific-service-cu-v1.png"
+        ],
+        "ignored": []
       }
     },
     "atlantic-fcu-me": {
@@ -7697,12 +7658,7 @@
         "checked": "2026-11-23",
         "previous": [],
         "ignored": [],
-        "check_errors": 2,
-        "review": {
-          "reason": "the logo's web address no longer works; find its new source",
-          "since": "2026-11-30",
-          "error": "cannot identify image file '/tmp/tmpcyhm_d1v/source.com'"
-        }
+        "check_errors": 2
       }
     },
     "members-choice-cu-tx": {
@@ -8957,6 +8913,94 @@
         "previous": [],
         "ignored": [],
         "check_errors": 0
+      }
+    },
+    "safe-fcu": {
+      "name": "SAFE Federal Credit Union",
+      "added": "2026-12-01",
+      "short_name": "SAFE FCU",
+      "kind": "credit_union",
+      "charter": "9988",
+      "website": "https://www.safefed.org",
+      "state": "SC",
+      "logo": {
+        "file": "safe-fcu-v1.png",
+        "version": 1,
+        "style": "color",
+        "source_url": "https://www.safefed.org/sites/default/files/SAFE%20LOGO%20GOOD%20QUALITY.png",
+        "fingerprint": "b652c9aa49b969991da99caadca9669966896699975e2aa2251464145138d9ec",
+        "aspect": 1.128,
+        "pinned": false,
+        "added": "2026-12-01",
+        "checked": "2026-12-01",
+        "previous": [],
+        "ignored": []
+      }
+    },
+    "greenstate": {
+      "name": "GreenState Credit Union",
+      "added": "2026-12-01",
+      "short_name": "GreenState",
+      "kind": "credit_union",
+      "charter": "60269",
+      "website": "https://www.greenstate.org",
+      "state": "IA",
+      "logo": {
+        "file": "greenstate-v1.png",
+        "version": 1,
+        "style": "color",
+        "source_url": "https://creditunions.com/wp-content/uploads/sites/2/gravity_forms/3-6f74efad29f2dad537a1427a6bc02626/2023/02/GSBond.docx",
+        "fingerprint": "c830a000a836683286ea16f555154d3a69b5500056bc3434a534aa68c000c820",
+        "aspect": 3.783,
+        "pinned": false,
+        "added": "2026-12-01",
+        "checked": "2026-12-01",
+        "previous": [],
+        "ignored": []
+      }
+    },
+    "pfcu-mi": {
+      "name": "PFCU Credit Union",
+      "added": "2026-12-01",
+      "short_name": "PFCU",
+      "kind": "credit_union",
+      "charter": "68690",
+      "website": "https://www.pfcu4me.com",
+      "state": "MI",
+      "logo": {
+        "file": "pfcu-mi-v1.png",
+        "version": 1,
+        "style": "color",
+        "source_url": "https://www.pfcu4me.com/S3Assets/PFCU/images/logo-site-v2.png",
+        "fingerprint": "00002000a0002400e000d891d00064914cb5d9a5dca52da54db20c9207dc1716",
+        "aspect": 1.73,
+        "pinned": false,
+        "added": "2026-12-01",
+        "checked": "2026-12-01",
+        "previous": [],
+        "ignored": []
+      }
+    },
+    "americas-christian-cu": {
+      "name": "America's Christian Credit Union",
+      "added": "2026-12-01",
+      "short_name": "America's Christian CU",
+      "kind": "credit_union",
+      "charter": "68062",
+      "website": "https://www.americaschristiancu.com",
+      "state": "CA",
+      "logo": {
+        "file": "americas-christian-cu-v1.png",
+        "version": 1,
+        "style": "white",
+        "source_url": "https://americasccu.wpenginepowered.com/wp-content/uploads/2020/04/logo-2x.png",
+        "fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+        "aspect": 2.689,
+        "pinned": false,
+        "added": "2026-12-01",
+        "checked": "2026-12-01",
+        "previous": [],
+        "ignored": []
       }
     }
   }

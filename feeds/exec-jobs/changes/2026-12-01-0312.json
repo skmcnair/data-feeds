@@ -1,0 +1,294 @@
+{
+  "feed": "exec-jobs",
+  "run": {
+    "started": "2026-12-01T02:41:00-05:00",
+    "finished": "2026-12-01T03:12:00-05:00",
+    "searches": 102,
+    "errors": [
+      "CUES job board not read: the WebFetch permission request went unanswered (unattended run), so pages 0-1 were skipped",
+      "Careers boards still failing (items not reported gone): 66703 Wescom (Workday 422), 3850 NCPD and 65722 Freedom Northwest (careers pages 404)",
+      "Boards mapped: PFCU and Climb to Paylocity; Cinfed (Paycor) and Southwest Airlines FCU (HRMDirect) boards read 0 jobs, so they stay on their careers pages; Wright-Patt's SilkRoad board still reads 0 jobs",
+      "Job-site lookups (67 credit unions): 1 lead added (PFCU); America's Christian CU VP of Finance found on its careers page (the sweep's careers-page reader missed it); other job-site copies were expired, undated or on sites that refuse us",
+      "Cornerstone Resources: Credit Union Job Network copies (Civic Central CU CEO, United Labor CU CEO, Superior Choice CU COO, Irving City Employees FCU CEO) only on CareerBuilder, which refuses us; not added",
+      "Logos still missing (sites refuse us; no usable recent logo found): bfsfcu, columbia-cu, everwise, first-tech-fcu, logix-fcu, oregon-state-cu, wright-patt; members-choice-cu-tx and travis-cu show only anniversary marks; public-safety-cu-mo shows only icon marks",
+      "GreenState logo taken from its Feb 2023 release (site behind Cloudflare): verify_logos STALE-RISK until a source from the last 12 months confirms it",
+      "Logo reviews: exec-jobs orgs handled (hope-fcu and wellby-financial kept: tagline and Rockets sponsorship lockups; pacific-service-cu source moved to logo.svg; capital-cu-wi, superior-choice-cu, frontwave-cu, msufcu kept, same logo); 34 reviews for other feeds' organizations left to those feeds",
+      "add_repo tool not available in this session; cloned with git directly"
+    ]
+  },
+  "reviewed": [
+    "06edff8ee8fe",
+    "8ec0dcf836ed",
+    "93de81703d62",
+    "78893ea0439c",
+    "d36d890f017d",
+    "e06fff4b937c",
+    "563ddc70c1f4"
+  ],
+  "adds": [
+    {
+      "fields": {
+        "posted": "2026-11-30",
+        "organization": "SAFE Federal Credit Union",
+        "title": "Chief Financial Officer",
+        "level": "C-suite",
+        "function": "Finance",
+        "status": "Open",
+        "job_location": "Sumter, SC",
+        "job_url": "https://recruiting.ultipro.com/SAF1007SAFF/JobBoard/e4e10902-0329-452f-96b8-481b9077cc23/OpportunityDetail?opportunityId=6a9f76f6-2d21-48e6-9c87-74c45e7e4f59",
+        "size_band": "$1B-$5B",
+        "city": "Sumter",
+        "state": "SC",
+        "org_assets": 1982.7,
+        "org_members": 140126,
+        "assets_as_of": "Q3 2026"
+      },
+      "sources": [
+        {
+          "label": "SAFE FCU careers (UKG)",
+          "url": "https://recruiting.ultipro.com/SAF1007SAFF/JobBoard/e4e10902-0329-452f-96b8-481b9077cc23/OpportunityDetail?opportunityId=6a9f76f6-2d21-48e6-9c87-74c45e7e4f59",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/9988",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "size_band": 1,
+        "city": 1,
+        "state": 1
+      },
+      "org_slugs": {
+        "organization": "safe-fcu"
+      }
+    },
+    {
+      "fields": {
+        "posted": "2026-11-30",
+        "organization": "GreenState Credit Union",
+        "title": "VP, Technology Solutions",
+        "level": "EVP / SVP / VP",
+        "function": "Technology",
+        "status": "Open",
+        "pay_range": "$262K-$306K",
+        "job_location": "North Liberty, IA",
+        "job_url": "https://careers-greenstate.icims.com/jobs/5427/vp-technology-solutions/job",
+        "size_band": "$5B+",
+        "city": "North Liberty",
+        "state": "IA",
+        "org_assets": 11137.0,
+        "org_members": 364463,
+        "assets_as_of": "Q3 2026"
+      },
+      "sources": [
+        {
+          "label": "GreenState careers (iCIMS)",
+          "url": "https://careers-greenstate.icims.com/jobs/5427/vp-technology-solutions/job",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/60269",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "size_band": 1,
+        "city": 1,
+        "state": 1
+      },
+      "org_slugs": {
+        "organization": "greenstate"
+      }
+    },
+    {
+      "fields": {
+        "posted": "2026-11-20",
+        "organization": "PFCU Credit Union",
+        "title": "Chief Member Experience Officer",
+        "level": "C-suite",
+        "function": "Member Experience",
+        "status": "Open",
+        "job_location": "Portland, MI or Durand, MI",
+        "job_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4370629",
+        "notes": "Must work from the Portland, MI headquarters at least twice a week.",
+        "size_band": "$500M-$1B",
+        "city": "Portland",
+        "state": "MI",
+        "org_assets": 870.6,
+        "org_members": 57138,
+        "assets_as_of": "Q3 2026"
+      },
+      "sources": [
+        {
+          "label": "PFCU careers (Paylocity, Portland)",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4370629",
+          "type": "primary"
+        },
+        {
+          "label": "PFCU careers (Paylocity, Durand)",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4370624",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68690",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "org_assets": 2,
+        "org_members": 2,
+        "assets_as_of": 2,
+        "size_band": 2,
+        "city": 2,
+        "state": 2
+      },
+      "org_slugs": {
+        "organization": "pfcu-mi"
+      }
+    },
+    {
+      "fields": {
+        "organization": "America's Christian Credit Union",
+        "title": "VP, Finance",
+        "level": "EVP / SVP / VP",
+        "function": "Finance",
+        "status": "Open",
+        "pay_range": "$129K-$190K",
+        "job_location": "Glendora, CA",
+        "job_url": "https://www.americaschristiancu.com/careers/",
+        "size_band": "$500M-$1B",
+        "city": "Glendora",
+        "state": "CA",
+        "org_assets": 834.1,
+        "org_members": 156089,
+        "assets_as_of": "Q3 2026"
+      },
+      "sources": [
+        {
+          "label": "ACCU careers (current openings)",
+          "url": "https://www.americaschristiancu.com/careers/",
+          "type": "primary"
+        },
+        {
+          "label": "ACCU job description (PDF)",
+          "url": "https://resources.americaschristiancu.com/hubfs/ACCU%20Job%20Descriptions/VP%20Finance.pdf",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68062",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "org_assets": 2,
+        "org_members": 2,
+        "assets_as_of": 2,
+        "size_band": 2,
+        "city": 2,
+        "state": 2
+      },
+      "org_slugs": {
+        "organization": "americas-christian-cu"
+      }
+    }
+  ],
+  "updates": [
+    {
+      "id": "undated-rocky-mountain-credit-union-president-and-ceo",
+      "set": {
+        "status": "Closed",
+        "closed": "2026-12-01"
+      },
+      "note": "D. Hilton took the posting down (404); no new hire announced (Cyrus Malkin has been CEO since Jan 2025)",
+      "sources": [
+        {
+          "label": "D. Hilton posting",
+          "url": "https://www.dhilton.com/find-a-career/rocky-mountain-credit-union-president-chief-executive-officer",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-27-gulf-winds-credit-union-vp-enterprise-technology",
+      "set": {
+        "status": "Closed",
+        "closed": "2026-12-01"
+      },
+      "note": "Posting no longer on Gulf Winds' ADP careers board; no hire announced",
+      "sources": [
+        {
+          "label": "Gulf Winds careers (ADP)",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9946cffb-1c96-4eae-be59-9d7b15d53e25&ccId=19000101_000001&jobId=470925977_13&lang=en_US",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-08-21-heritage-federal-credit-union-chief-financial-officer",
+      "set": {
+        "status": "Closed",
+        "closed": "2026-12-01"
+      },
+      "note": "Paylocity posting no longer active; no hire announced",
+      "sources": [
+        {
+          "label": "Heritage careers (Paylocity)",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4442327",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "undated-randolph-brooks-federal-credit-union-regional-vp-branch-operations",
+      "set": {
+        "status": "Closed",
+        "closed": "2026-12-01"
+      },
+      "note": "Posting no longer on RBFCU's Workday careers board; no hire announced",
+      "sources": [
+        {
+          "label": "Randolph-Brooks careers (Workday)",
+          "url": "https://rbfcu.wd503.myworkdayjobs.com/RBFCUCareers/job/San-Antonio-Texas-Area/Regional-Vice-President---Branch-Operations---San-Antonio_015447-1",
+          "type": "primary"
+        }
+      ]
+    }
+  ],
+  "rechecked": [
+    "2026-10-13-arkansas-best-federal-credit-union-president-and-ceo",
+    "2026-10-09-point-breeze-credit-union-vp-deposit-growth-and-member-relationships-officer",
+    "2025-04-17-redwood-credit-union-svp-accounting-and-finance",
+    "2026-11-24-raiz-federal-credit-union-chief-financial-officer",
+    "2026-11-24-eglin-federal-credit-union-vp-risk-management",
+    "2026-11-24-maine-savings-federal-credit-union-vp-digital-banking-architect",
+    "2026-11-24-the-golden-1-credit-union-vp-enterprise-risk-officer",
+    "2026-11-24-security-service-federal-credit-union-svp-enterprise-project-management-office",
+    "2026-11-24-canvas-credit-union-vp-mortgage-operations-and-capital-markets",
+    "2026-11-24-altra-federal-credit-union-vp-internal-audit",
+    "2026-11-23-everwise-credit-union-vp-accounting",
+    "2026-11-21-first-technology-federal-credit-union-vp-analytics-coe-and-lob-enablement",
+    "2026-11-21-usalliance-federal-credit-union-vp-retail-network-and-membership-growth",
+    "2026-11-21-state-department-federal-credit-union-vp-human-resources",
+    "2026-11-20-first-technology-federal-credit-union-vp-consumer-lending-indirect-auto-lending",
+    "2026-11-16-columbia-community-credit-union-vp-treasurer",
+    "2026-11-11-vystar-credit-union-vp-social-and-creative-innovation",
+    "2026-11-07-vystar-credit-union-vp-it-network-and-communications",
+    "2026-11-05-everwise-credit-union-vp-information-security",
+    "2026-11-04-the-golden-1-credit-union-vp-enterprise-fraud",
+    "2026-11-04-georgia-s-own-credit-union-vp-digital",
+    "2026-11-03-the-golden-1-credit-union-svp-chief-credit-officer",
+    "2026-11-03-citadel-federal-credit-union-vp-product",
+    "2026-11-03-citadel-federal-credit-union-vp-infrastructure-and-cloud"
+  ]
+}
