@@ -2,16 +2,16 @@
   "feed": "deposit-rates",
   "title": "Local Deposit Rates",
   "result": "ok",
-  "last_build": "2026-12-01T04:16:22-05:00",
+  "last_build": "2026-12-01T05:04:44-05:00",
   "last_collect": "",
   "last_collect_result": "",
   "collect_errors": [],
-  "last_review": "2026-11-30T05:07:28-05:00",
+  "last_review": "2026-12-01T05:04:25-05:00",
   "last_review_result": "partial",
   "review_errors": [
     "WebFetch refused (permission request not answered): Coastal1 CU, American Eagle Financial CU and Beacon Bank & Trust could not be read today (31 rows left unchanged)",
-    "First loads limited (WebFetch not approved): Santander loaded from its CD page in the browser (2 featured CD rates; its savings and money market pages show no rates); TD Bank's location picker would not take Connecticut in the browser; searches for Polam FCU, Essex Bank, United Business & Industry FCU and MDC Employees CU rate pages found only aggregators; 21 institutions still have no rows",
-    "No logo for Beacon Bank & Trust or Coastal1 Credit Union (sites refuse requests; press-release search found only the parent Beacon Financial Corporation logo and an unrelated Coastal Credit Union)"
+    "First loads not possible (WebFetch not approved): 21 institutions still have no rows; TD Bank's 'Set my location' to Connecticut did not take in the browser (location stayed at the default), so its rates were not used",
+    "No logo for Beacon Bank & Trust or Coastal1 Credit Union (sites refuse requests)"
   ],
   "items": 503,
   "open_items": 503,
