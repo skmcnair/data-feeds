@@ -32,7 +32,7 @@
         "size_as_of": "Q3 2026",
         "state": "WA",
         "partner_state": "AZ",
-        "notes": "All-cash purchase: Peak acquires substantially all of Southwest Heritage Bank's assets and assumes substantially all of its liabilities. The bank's parent, Bancorp 34, Inc. (OTC: BCTF), puts the value at an estimated $20.67 to $22.18 per share ($159M to $171M in aggregate); the bank and Bancorp 34 dissolve after closing and distribute the remaining assets to stockholders. Boards of all three approved unanimously. Takes Peak (formed from the TwinStar and Northwest Community merger) into Arizona and New Mexico. Southwest Heritage President Paul Tees will lead commercial banking for the combined organization, and Peak plans to keep all bank employees. The bank's release counts seven full-service branches (Maricopa and Pima counties, AZ; Otero and Dona Ana counties, NM); FDIC lists nine offices, including one in Texas. Advisers: McQueen Financial Advisors and Luse Gorman (Peak); D.A. Davidson and Otteson Shapiro (Bancorp 34)."
+        "notes": "All-cash purchase: Peak acquires substantially all of Southwest Heritage Bank's assets and assumes substantially all of its liabilities. The bank's parent, Bancorp 34, Inc. (OTC: BCTF), puts the value at an estimated $20.67 to $22.18 per share ($159M to $171M in aggregate); the bank and Bancorp 34 dissolve after closing and distribute the remaining assets to stockholders. Boards of all three approved unanimously. Takes Peak (formed from the TwinStar and Northwest Community merger) into Arizona and New Mexico. Southwest Heritage President Paul Tees will lead commercial banking for the combined organization, and Peak plans to keep all bank employees. The bank's release counts seven full-service branches (Maricopa and Pima counties, AZ; Otero and Dona Ana counties, NM); FDIC lists nine offices, including one in Texas. Advisers: McQueen Financial Advisors and Luse Gorman (Peak); D.A. Davidson and Otteson Shapiro (Bancorp 34). Banking Dive and Tyfone count it as the 12th credit union purchase of a bank announced in 2026 (six since late September) and the largest so far this year, and the first purchase of an Arizona bank by a credit union since Avenir Financial FCU bought Mission Bank."
       },
       "sources": [
         {
@@ -64,6 +64,16 @@
           "label": "FDIC BankFind locations, Southwest Heritage Bank",
           "url": "https://api.fdic.gov/banks/locations?filters=CERT:29087",
           "type": "regulator"
+        },
+        {
+          "label": "Banking Dive: Washington state credit union to buy Arizona bank (Dec 1, 2026)",
+          "url": "https://www.bankingdive.com/news/washington-state-credit-union-to-buy-arizona-bank/876013/",
+          "type": "trade_press"
+        },
+        {
+          "label": "Tyfone: Peak Credit Union strikes biggest bank deal of 2026 (Nov 28, 2026)",
+          "url": "https://tyfone.com/news/breaking-news/peak-credit-union-strikes-biggest-bank-deal-of-2026/",
+          "type": "trade_press"
         }
       ],
       "field_sources": {
@@ -89,17 +99,33 @@
         "partner_state": 4,
         "partner_locations": 5,
         "combined_locations": 5,
-        "footprint": 5
+        "footprint": 5,
+        "notes": 6
       },
       "history": [
         {
           "date": "2026-11-28",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-02",
+          "note": "Notes: 12th CU purchase of a bank announced in 2026 and the year's largest (Banking Dive, Tyfone)",
+          "changes": [
+            {
+              "field": "notes",
+              "old": "All-cash purchase: Peak acquires substantially all of Southwest Heritage Bank's assets and assumes substantially all of its liabilities. The bank's parent, Bancorp 34, Inc. (OTC: BCTF), puts the value at an estimated $20.67 to $22.18 per share ($159M to $171M in aggregate); the bank and Bancorp 34 dissolve after closing and distribute the remaining assets to stockholders. Boards of all three approved unanimously. Takes Peak (formed from the TwinStar and Northwest Community merger) into Arizona and New Mexico. Southwest Heritage President Paul Tees will lead commercial banking for the combined organization, and Peak plans to keep all bank employees. The bank's release counts seven full-service branches (Maricopa and Pima counties, AZ; Otero and Dona Ana counties, NM); FDIC lists nine offices, including one in Texas. Advisers: McQueen Financial Advisors and Luse Gorman (Peak); D.A. Davidson and Otteson Shapiro (Bancorp 34).",
+              "new": "All-cash purchase: Peak acquires substantially all of Southwest Heritage Bank's assets and assumes substantially all of its liabilities. The bank's parent, Bancorp 34, Inc. (OTC: BCTF), puts the value at an estimated $20.67 to $22.18 per share ($159M to $171M in aggregate); the bank and Bancorp 34 dissolve after closing and distribute the remaining assets to stockholders. Boards of all three approved unanimously. Takes Peak (formed from the TwinStar and Northwest Community merger) into Arizona and New Mexico. Southwest Heritage President Paul Tees will lead commercial banking for the combined organization, and Peak plans to keep all bank employees. The bank's release counts seven full-service branches (Maricopa and Pima counties, AZ; Otero and Dona Ana counties, NM); FDIC lists nine offices, including one in Texas. Advisers: McQueen Financial Advisors and Luse Gorman (Peak); D.A. Davidson and Otteson Shapiro (Bancorp 34). Banking Dive and Tyfone count it as the 12th credit union purchase of a bank announced in 2026 (six since late September) and the largest so far this year, and the first purchase of an Arizona bank by a credit union since Avenir Financial FCU bought Mission Bank."
+            }
+          ],
+          "sources": [
+            "https://www.bankingdive.com/news/washington-state-credit-union-to-buy-arizona-bank/876013/",
+            "https://tyfone.com/news/breaking-news/peak-credit-union-strikes-biggest-bank-deal-of-2026/"
+          ]
         }
       ],
       "added": "2026-11-28",
-      "updated": "2026-11-28",
-      "last_checked": "2026-11-30",
+      "updated": "2026-12-02",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "acquirer": "peak-cu",
         "partner": "southwest-heritage-bank"
@@ -205,7 +231,7 @@
       ],
       "added": "2026-11-25",
       "updated": "2026-11-25",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "acquirer": "family-savings",
         "partner": "liberty-bank-al"
@@ -395,7 +421,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-27",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "acquirer": "dcfcu",
         "partner": "evermore-bank"
@@ -589,7 +615,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "acquirer": "sunmark",
         "partner": "directors-choice-cu"
@@ -805,7 +831,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-27",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "acquirer": "max-cu",
         "partner": "first-financial-bank"
@@ -1002,7 +1028,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "acquirer": "selco",
         "partner": "numerica"
@@ -1144,10 +1170,100 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "acquirer": "financial-plus",
         "partner": "monroe-community-cu"
+      }
+    },
+    {
+      "id": "2026-10-21-texas-associations-of-professionals-federal-credit-union-alamo-city-credit-unio",
+      "fields": {
+        "announced": "2026-10-21",
+        "acquirer": "Texas Associations of Professionals Federal Credit Union",
+        "partner": "Alamo City Credit Union",
+        "deal_type": "CU merger",
+        "status": "Announced",
+        "expected_close": "Not Disclosed",
+        "member_vote": null,
+        "completed": null,
+        "new_name": null,
+        "ceo": "Daniel Cruhm",
+        "acquirer_ceo": "Daniel Cruhm",
+        "partner_ceo": "Dennis Villanueva",
+        "acquirer_city": "San Antonio",
+        "partner_city": "San Antonio",
+        "acquirer_assets": 28.2,
+        "acquirer_members": 1301,
+        "acquirer_locations": 1,
+        "partner_assets": 8.6,
+        "partner_members": 936,
+        "partner_locations": 1,
+        "combined_assets": 36.8,
+        "combined_members": 2237,
+        "combined_locations": 2,
+        "footprint": "TX",
+        "announced_figures": null,
+        "next_steps": "Texas Credit Union Department approval of Alamo City CU's merger application",
+        "size_as_of": "Q3 2026",
+        "state": "TX",
+        "partner_state": "TX",
+        "notes": "Added Dec 2, 2026 (missed at announcement). First public record is the Texas Credit Union Department's newsletter No. 10-26 (Oct 21, 2026): Alamo City Credit Union (San Antonio, state-chartered) applied to merge with Texas Associations of Professionals FCU (TAP FCU, San Antonio), the surviving credit union; the application was to be published in the Oct 30, 2026 Texas Register. The department's Nov 18 newsletter does not list it as approved yet. No announcement from either credit union found, and Alamo City's member vote is not yet on NCUA's proposed-merger list. TAP's own About page (apparently not updated since 2024) still names Paula Grigsby as CEO; NCUA's current record names Daniel Cruhm."
+      },
+      "sources": [
+        {
+          "label": "Texas Credit Union Department newsletter No. 10-26 (Oct 21, 2026)",
+          "url": "https://cud.texas.gov/wp-content/uploads/2026/10/October_2026.pdf",
+          "type": "regulator"
+        },
+        {
+          "label": "NCUA record, TAP FCU (Sep 30, 2026 call report)",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/23184",
+          "type": "regulator"
+        },
+        {
+          "label": "NCUA record, Alamo City CU (Sep 30, 2026 call report)",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/61267",
+          "type": "regulator"
+        },
+        {
+          "label": "Texas Credit Union Department newsletter No. 11-26 (Nov 18, 2026)",
+          "url": "https://cud.texas.gov/wp-content/uploads/2026/11/November_2026.pdf",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "acquirer_assets": 1,
+        "acquirer_members": 1,
+        "acquirer_locations": 1,
+        "acquirer_city": 1,
+        "acquirer_ceo": 1,
+        "ceo": 1,
+        "state": 1,
+        "partner_assets": 2,
+        "partner_members": 2,
+        "partner_locations": 2,
+        "partner_city": 2,
+        "partner_ceo": 2,
+        "partner_state": 2,
+        "combined_assets": 1,
+        "combined_members": 1,
+        "combined_locations": 1,
+        "footprint": 1,
+        "size_as_of": 1
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "note": "Added"
+        }
+      ],
+      "added": "2026-12-02",
+      "updated": "2026-12-02",
+      "last_checked": "2026-12-02",
+      "org_slugs": {
+        "acquirer": "tap-fcu",
+        "partner": "alamo-city-cu"
       }
     },
     {
@@ -1325,7 +1441,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "acquirer": "penair",
         "partner": "fort-mcclellan-cu"
@@ -1768,7 +1884,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "acquirer": "communityamerica",
         "partner": "westreet-cu"
@@ -1907,7 +2023,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "acquirer": "msufcu",
         "partner": "ufcu"
@@ -2070,7 +2186,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "acquirer": "first-responders-cu",
         "partner": "lynn-firemen-s-fcu"
@@ -2155,7 +2271,7 @@
       ],
       "added": "2026-11-26",
       "updated": "2026-11-26",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "acquirer": "unity-financial-cu",
         "partner": "gha-fcu"
@@ -2391,7 +2507,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "acquirer": "on-tap",
         "partner": "sky-fcu"
@@ -2561,7 +2677,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "partner": "scott-cu",
         "acquirer": "consumers-cu"
@@ -2769,7 +2885,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-23",
-      "last_checked": "2026-12-01",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "acquirer": "firefighters-cu",
         "partner": "p-and-s-cu"
@@ -3202,7 +3318,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "acquirer": "streator-onized-cu",
         "partner": "anco-community-cu"
@@ -3537,7 +3653,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "acquirer": "sierra-central",
         "partner": "first-u-s"
@@ -4331,7 +4447,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "acquirer": "nutmeg",
         "partner": "new-haven-teachers-fcu"
@@ -4597,7 +4713,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "acquirer": "bcu",
         "partner": "healthcare-associates-cu"
@@ -4626,7 +4742,7 @@
         "size_as_of": "Q3 2026",
         "state": "TX",
         "partner_state": "TX",
-        "notes": "NCUA lists My CU as inactive; it filed a Sep 30, 2026 call report, so the merger took effect in Oct or Nov 2026.",
+        "notes": "NCUA lists My CU as inactive; it filed a Sep 30, 2026 call report, so the merger took effect in Oct or Nov 2026. The Texas Credit Union Department's Nov 18, 2026 newsletter lists the Texas Trust/My CU merger among applications approved since Oct 21, 2026.",
         "acquirer_city": "Arlington",
         "partner_city": "Haslet",
         "acquirer_ceo": "Jim Minge",
@@ -4665,6 +4781,11 @@
           "label": "Texas Credit Union Department newsletter, May 20, 2026",
           "url": "https://cud.texas.gov/wp-content/uploads/2026/05/Mayl_2026.pdf",
           "type": "regulator"
+        },
+        {
+          "label": "Texas Credit Union Department newsletter No. 11-26 (Nov 18, 2026)",
+          "url": "https://cud.texas.gov/wp-content/uploads/2026/11/November_2026.pdf",
+          "type": "regulator"
         }
       ],
       "field_sources": {
@@ -4693,7 +4814,8 @@
         "footprint": 3,
         "ceo": 2,
         "completed": 0,
-        "announced": 4
+        "announced": 4,
+        "notes": 6
       },
       "history": [
         {
@@ -4780,11 +4902,25 @@
             "https://www.sos.state.tx.us/texreg/archive/May292026/In%20Addition/In%20Addition.html",
             "https://cud.texas.gov/wp-content/uploads/2026/05/Mayl_2026.pdf"
           ]
+        },
+        {
+          "date": "2026-12-02",
+          "note": "Notes: Texas Credit Union Department approval (listed in its Nov 18, 2026 newsletter); exact effective date still not published",
+          "changes": [
+            {
+              "field": "notes",
+              "old": "NCUA lists My CU as inactive; it filed a Sep 30, 2026 call report, so the merger took effect in Oct or Nov 2026.",
+              "new": "NCUA lists My CU as inactive; it filed a Sep 30, 2026 call report, so the merger took effect in Oct or Nov 2026. The Texas Credit Union Department's Nov 18, 2026 newsletter lists the Texas Trust/My CU merger among applications approved since Oct 21, 2026."
+            }
+          ],
+          "sources": [
+            "https://cud.texas.gov/wp-content/uploads/2026/11/November_2026.pdf"
+          ]
         }
       ],
       "added": "2026-11-21",
-      "updated": "2026-11-22",
-      "last_checked": "2026-11-22",
+      "updated": "2026-12-02",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "acquirer": "texas-trust",
         "partner": "my-cu"
@@ -4978,7 +5114,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "acquirer": "loc-cu",
         "partner": "advantage-one"
@@ -5303,7 +5439,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "acquirer": "team-one",
         "partner": "case-cu"
@@ -5729,7 +5865,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "acquirer": "ascend",
         "partner": "lge"
@@ -6167,7 +6303,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "acquirer": "metro-cu",
         "partner": "members-plus-cu"
@@ -6849,7 +6985,7 @@
       ],
       "added": "2026-11-24",
       "updated": "2026-11-24",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "acquirer": "hanscom-fcu",
         "partner": "alden-cu"
@@ -8076,6 +8212,96 @@
       "org_slugs": {
         "acquirer": "tdecu",
         "partner": "smart-financial"
+      }
+    },
+    {
+      "id": "undated-arkansas-federal-credit-union-north-little-rock-educators-federal-credit-union",
+      "fields": {
+        "announced": null,
+        "acquirer": "Arkansas Federal Credit Union",
+        "partner": "North Little Rock Educators Federal Credit Union",
+        "deal_type": "CU merger",
+        "status": "Announced",
+        "expected_close": "Not Disclosed",
+        "member_vote": "2027-01-21",
+        "completed": null,
+        "new_name": null,
+        "ceo": "Rodney Showmar",
+        "acquirer_ceo": "Rodney Showmar",
+        "partner_ceo": "Macy Purtle",
+        "acquirer_city": "Little Rock",
+        "partner_city": "North Little Rock",
+        "acquirer_assets": 3283.9,
+        "acquirer_members": 187425,
+        "acquirer_locations": 26,
+        "partner_assets": 0.5,
+        "partner_members": 285,
+        "partner_locations": 1,
+        "combined_assets": 3284.4,
+        "combined_members": 187710,
+        "combined_locations": 27,
+        "footprint": "AR",
+        "announced_figures": null,
+        "next_steps": "North Little Rock Educators FCU member vote (Jan 21, 2027)",
+        "size_as_of": "Q3 2026",
+        "state": "AR",
+        "partner_state": "AR",
+        "notes": "On NCUA's proposed-merger list (member vote Jan 21, 2027; docket NCUA-2026-2377), added to the list by its Nov 30, 2026 update. No public announcement found yet. North Little Rock Educators FCU is a very small teachers' credit union (285 members) with no website of its own. Arkansas FCU absorbed United Arkansas FCU in December 2025."
+      },
+      "sources": [
+        {
+          "label": "NCUA proposed-merger list (updated Nov 30, 2026)",
+          "url": "https://ncua.gov/support-services/credit-union-merger-acquisition/comments-proposed-credit-union-mergers",
+          "type": "regulator"
+        },
+        {
+          "label": "NCUA record, Arkansas FCU (Sep 30, 2026 call report)",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/10920",
+          "type": "regulator"
+        },
+        {
+          "label": "NCUA record, North Little Rock Educators FCU (Sep 30, 2026 call report)",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24434",
+          "type": "regulator"
+        },
+        {
+          "label": "Arkansas FCU: United Arkansas FCU merger (Dec 10, 2025)",
+          "url": "https://www.afcu.org/learn/news-events/united-merger/",
+          "type": "primary"
+        }
+      ],
+      "field_sources": {
+        "acquirer_assets": 1,
+        "acquirer_members": 1,
+        "acquirer_locations": 1,
+        "acquirer_city": 1,
+        "acquirer_ceo": 1,
+        "ceo": 1,
+        "state": 1,
+        "partner_assets": 2,
+        "partner_members": 2,
+        "partner_locations": 2,
+        "partner_city": 2,
+        "partner_ceo": 2,
+        "partner_state": 2,
+        "combined_assets": 1,
+        "combined_members": 1,
+        "combined_locations": 1,
+        "footprint": 1,
+        "size_as_of": 1
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "note": "Added"
+        }
+      ],
+      "added": "2026-12-02",
+      "updated": "2026-12-02",
+      "last_checked": "2026-12-02",
+      "org_slugs": {
+        "acquirer": "arkansas-fcu",
+        "partner": "nlr-educators-fcu"
       }
     },
     {
@@ -11629,7 +11855,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-11-29",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "acquirer": "sjp-fcu",
         "partner": "dunlop-employees-fcu"
@@ -11838,7 +12064,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-29",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "acquirer": "kemba",
         "partner": "cincinnati-interagency-fcu"
@@ -12022,7 +12248,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-29",
+      "last_checked": "2026-12-02",
       "org_slugs": {
         "acquirer": "tech-cu",
         "partner": "great-horizons-fcu"

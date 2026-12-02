@@ -1,45 +1,79 @@
 {
-  "last_review": "2026-12-01T03:44:00-05:00",
-  "last_review_file": "2026-12-01-0344.json",
+  "last_review": "2026-12-02T04:03:00-05:00",
+  "last_review_file": "2026-12-02-0403.json",
   "last_review_result": "partial",
   "last_review_errors": [
-    "Vote results still not published for P&S CU (Nov 16; Firefighters CU merger set for Dec 1 if approved, P&S site still shows the pre-vote notice), WeStreet CU (Nov 20), OPEFCU (Nov 24), New Haven Teachers FCU (Nov 17), First Class Community CU (Nov 30), HOPE/NRS (Nov 8), SJP/Dunlop (Oct 28), Kemba/Cincinnati Interagency (Oct 13), Robins/Harris Employees and Port Washington/Great Neck (Oct 6); all merging CUs still Active at NCUA, all tracked banks still active at FDIC",
-    "Hartford Business Journal 'Expanding East Hartford credit union seeks 10th merger' (Nov 25) still not identified; America's First Network CU's new partner isn't public (CT DOB merger page shows no proposed activity; NCUA's proposed-merger list, last updated Nov 17, has no new rows)",
-    "Completed deals still without an exact legal date (My CU into Texas Trust, GCA into Access of Louisiana, Water's Edge into CenturyFirst, GAF Linden into Garden Savings): searched again, no source gives the day",
-    "Logos still missing for 19 small or merged organizations (sites now show the acquirer, show no usable logo, sit behind Cloudflare or don't exist)",
-    "Weekly logo check flags (34): 15 logos whose old source address stopped working were re-saved from the same picture in the live site header with a working address; 6 'new logo' flags were lockups with the acquirer or an anniversary badge (True Sky, ANB Fox Cities, Willamette Valley Bank, Bank of the Southwest, My CU, Solutions First), so the organizations' own marks were kept; 13 were kept as is because their source is an inline SVG or a PDF the weekly check can't read (Metro, Smart Financial, Launch, Fortera, Suncoast, OPEFCU, Piedmont Advantage, Gold Coast Bank) or the site refuses or drops the check's request (Numerica, Sunmark, Directors Choice, Dow Great Western, Gesa - pinned); these may be flagged again next week"
+    "Vote results still not published for P&S CU (Nov 16; Firefighters CU said the merger takes effect Dec 1 if approved, but neither site has posted a result and NCUA still lists P&S as active), WeStreet CU (Nov 20; WeStreet's merger page last changed Oct 2), New Haven Teachers FCU (Nov 17), SJP/Dunlop (Oct 28), Kemba/Cincinnati Interagency (Kemba's letter still says effective Nov 1; CIFCU still active at NCUA); every merging CU on the re-check list is still active at NCUA and every tracked bank is still active at FDIC",
+    "Nutmeg State FCU's merger page and Members Plus CU's merger page refused this server (403) and were not requested again; regulations.gov (NCUA-2026-2377 docket) and Hartford Business Journal's 'Expanding East Hartford credit union seeks 10th merger' could not be opened",
+    "Completed deals still without an exact legal date (My CU into Texas Trust, GCA into Access of Louisiana, Water's Edge into CenturyFirst, GAF Linden into Garden Savings): searched again; the Texas Credit Union Department's Nov 18 newsletter now lists Texas Trust/My CU as approved since Oct 21, still no day",
+    "Logos: 19 small or merged organizations still have none; of today's 4 new organizations, Arkansas FCU and Alamo City CU have logos, North Little Rock Educators FCU (285 members, only a page on the school district's site) has none anywhere public, and TAP FCU's website has an invalid security certificate, so its logo could not be read"
   ],
   "last_review_report": {
-    "added": [],
-    "updated": [],
-    "rechecked": [
-      "2025-11-18-boeing-employees-credit-union-safe-credit-union",
-      "undated-west-aircomm-federal-credit-union-southwest-communities-federal-credit-union",
-      "undated-hoosier-hills-credit-union-martin-county-co-op-credit-union",
-      "2026-10-19-dfcu-financial-credit-union-gulfside-bank",
-      "undated-firefighters-credit-union-p-and-s-credit-union",
-      "undated-f-and-a-federal-credit-union-ontario-public-employees-federal-credit-union",
-      "2026-09-25-gulf-winds-credit-union-peoples-exchange-bank",
-      "2026-08-25-gulf-winds-credit-union-madison-county-community-bank",
-      "2026-07-21-gesa-credit-union-willamette-valley-bank",
-      "2026-01-08-zeal-credit-union-the-miners-state-bank",
-      "undated-credit-union-1-gulf-coast-federal-credit-union",
-      "undated-credit-union-1-first-class-community-credit-union",
-      "undated-allegent-community-federal-credit-union-penn-hills-municipal-federal-credit-union",
-      "undated-bp-federal-credit-union-southern-star-credit-union",
-      "undated-sterling-federal-credit-union-fort-morgan-schools-federal-credit-union",
-      "undated-nuvision-federal-credit-union-dow-great-western-credit-union",
-      "undated-sharefax-credit-union-members-trust-federal-credit-union",
-      "undated-agriculture-federal-credit-union-natural-resource-conservation-service-federal-cre",
-      "undated-healthcare-systems-federal-credit-union-summit-hampton-roads-federal-credit-union",
-      "undated-cy-fair-federal-credit-union-baker-hughes-federal-credit-union",
-      "undated-norstar-federal-credit-union-healthcare-plus-federal-credit-union",
-      "undated-daniels-sheridan-federal-credit-union-fort-peck-community-federal-credit-union",
-      "undated-first-south-financial-federal-credit-union-delta-refining-co-emp-federal-credit-un",
-      "undated-kimberly-clark-credit-union-the-west-tennessee-credit-union",
-      "undated-hope-federal-credit-union-nrs-community-development-federal-credit-union"
+    "added": [
+      {
+        "id": "undated-arkansas-federal-credit-union-north-little-rock-educators-federal-credit-union",
+        "summary": "Arkansas Federal Credit Union / North Little Rock Educators Federal Credit Union"
+      },
+      {
+        "id": "2026-10-21-texas-associations-of-professionals-federal-credit-union-alamo-city-credit-unio",
+        "summary": "Texas Associations of Professionals Federal Credit Union / Alamo City Credit Union"
+      }
     ],
-    "reviewed": 17,
+    "updated": [
+      {
+        "id": "2026-11-27-peak-credit-union-southwest-heritage-bank",
+        "note": "Notes: 12th CU purchase of a bank announced in 2026 and the year's largest (Banking Dive, Tyfone)",
+        "changes": [
+          {
+            "field": "notes",
+            "old": "All-cash purchase: Peak acquires substantially all of Southwest Heritage Bank's assets and assumes substantially all of its liabilities. The bank's parent, Bancorp 34, Inc. (OTC: BCTF), puts the value at an estimated $20.67 to $22.18 per share ($159M to $171M in aggregate); the bank and Bancorp 34 dissolve after closing and distribute the remaining assets to stockholders. Boards of all three approved unanimously. Takes Peak (formed from the TwinStar and Northwest Community merger) into Arizona and New Mexico. Southwest Heritage President Paul Tees will lead commercial banking for the combined organization, and Peak plans to keep all bank employees. The bank's release counts seven full-service branches (Maricopa and Pima counties, AZ; Otero and Dona Ana counties, NM); FDIC lists nine offices, including one in Texas. Advisers: McQueen Financial Advisors and Luse Gorman (Peak); D.A. Davidson and Otteson Shapiro (Bancorp 34).",
+            "new": "All-cash purchase: Peak acquires substantially all of Southwest Heritage Bank's assets and assumes substantially all of its liabilities. The bank's parent, Bancorp 34, Inc. (OTC: BCTF), puts the value at an estimated $20.67 to $22.18 per share ($159M to $171M in aggregate); the bank and Bancorp 34 dissolve after closing and distribute the remaining assets to stockholders. Boards of all three approved unanimously. Takes Peak (formed from the TwinStar and Northwest Community merger) into Arizona and New Mexico. Southwest Heritage President Paul Tees will lead commercial banking for the combined organization, and Peak plans to keep all bank employees. The bank's release counts seven full-service branches (Maricopa and Pima counties, AZ; Otero and Dona Ana counties, NM); FDIC lists nine offices, including one in Texas. Advisers: McQueen Financial Advisors and Luse Gorman (Peak); D.A. Davidson and Otteson Shapiro (Bancorp 34). Banking Dive and Tyfone count it as the 12th credit union purchase of a bank announced in 2026 (six since late September) and the largest so far this year, and the first purchase of an Arizona bank by a credit union since Avenir Financial FCU bought Mission Bank."
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "undated-texas-trust-credit-union-my-credit-union",
+        "note": "Notes: Texas Credit Union Department approval (listed in its Nov 18, 2026 newsletter); exact effective date still not published",
+        "changes": [
+          {
+            "field": "notes",
+            "old": "NCUA lists My CU as inactive; it filed a Sep 30, 2026 call report, so the merger took effect in Oct or Nov 2026.",
+            "new": "NCUA lists My CU as inactive; it filed a Sep 30, 2026 call report, so the merger took effect in Oct or Nov 2026. The Texas Credit Union Department's Nov 18, 2026 newsletter lists the Texas Trust/My CU merger among applications approved since Oct 21, 2026."
+          }
+        ],
+        "kept": []
+      }
+    ],
+    "rechecked": [
+      "undated-sjp-federal-credit-union-dunlop-employees-federal-credit-union",
+      "undated-kemba-credit-union-cincinnati-interagency-federal-credit-union",
+      "undated-tech-credit-union-great-horizons-federal-credit-union",
+      "2026-11-24-family-savings-credit-union-liberty-bank",
+      "2026-11-17-dade-county-federal-credit-union-evermore-bank",
+      "2026-11-10-sunmark-credit-union-directors-choice-credit-union",
+      "2026-11-10-max-credit-union-first-financial-bank",
+      "2026-10-28-selco-community-credit-union-numerica-credit-union",
+      "2026-10-27-financial-plus-credit-union-monroe-community-credit-union",
+      "2026-10-21-penair-credit-union-fort-mcclellan-credit-union",
+      "undated-communityamerica-credit-union-westreet-credit-union",
+      "2026-10-13-michigan-state-university-federal-credit-union-university-federal-credit-union",
+      "2026-10-08-first-responders-credit-union-lynn-firemen-s-federal-credit-union",
+      "2026-10-05-unity-financial-credit-union-gha-federal-credit-union",
+      "2026-10-05-on-tap-credit-union-sky-federal-credit-union",
+      "2026-10-01-consumers-credit-union-scott-credit-union",
+      "undated-streator-onized-credit-union-anco-community-credit-union",
+      "2026-09-03-sierra-central-credit-union-first-u-s-community-credit-union",
+      "2026-06-15-nutmeg-state-financial-credit-union-new-haven-teachers-federal-credit-union",
+      "undated-baxter-credit-union-healthcare-associates-credit-union",
+      "2026-05-15-loc-credit-union-advantage-one-credit-union",
+      "2026-05-05-team-one-credit-union-case-credit-union",
+      "undated-ascend-federal-credit-union-lge-community-credit-union",
+      "2026-04-02-metro-credit-union-members-plus-credit-union",
+      "undated-firefighters-credit-union-p-and-s-credit-union",
+      "2026-02-05-hanscom-federal-credit-union-alden-credit-union"
+    ],
+    "reviewed": 27,
     "rejected": []
   },
   "last_collect": "2026-12-02T03:45:56-05:00",
