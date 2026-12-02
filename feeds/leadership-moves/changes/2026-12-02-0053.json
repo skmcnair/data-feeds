@@ -1,0 +1,115 @@
+{
+  "feed": "leadership-moves",
+  "run": {
+    "started": "2026-12-02T00:18:00-05:00",
+    "finished": "2026-12-02T00:53:00-05:00",
+    "searches": 67,
+    "errors": [
+      "The add_repo tool isn't offered in this session (3 tries); the repo was already reachable with push access, so it was cloned and pushed normally",
+      "FAIRWINDS: only CU Times' Dec 1 headline and summary are readable (paywalled) and no FAIRWINDS release turned up, so Jim Adamczyk's row rests on that story; no source says Larry Tobin is retiring, so he has no row of his own (named in Adamczyk's succeeds). Effective date not given",
+      "Waiting list: 29 items. New rows from 3 (Brittni Stout x2, Belco, FAIRWINDS); Ben Austin (CU Circle), Tim French and Meredith Innes were already tracked; the rest weren't U.S. credit union moves (Coinbax, Data Zoo, Colliers, Las Vegas REALTORS, Community Heart & Soul, REMSA, Regions Foundation, Ghana awards, board seat at Maine State CU, AmeriCU/Finalytics, equipifi, a CEO interview on crypto loans, league events)",
+      "Search sweep: nothing else new in the last 3 days. Skipped as announced before Oct 20 or long done: Day Air CU (Theobald, Oct 13), Family First CU interim CEO (Sept 25), Union Building Trades FCU (Dec 2025), Create CU VPs (June), Universal 1 CU (June), Royal CU (Sept 17), Acadia FCU (2024), Firstmark CU (2025)",
+      "Re-checks: no changes. Plus CU's NCUA data is still Q2 2026 (Q3 call report file still not published); Great Erie FCU's NCUA record still lists Robyn Young as CEO; no successor named yet for WESTconsin's Jim Wookey or Plus CU's Carol Schumacher",
+      "CU Circle: one post in the last 4 days (Ben Austin at LLCU, already tracked)",
+      "Page reading: CUInsight press-release pages and CU Today returned errors; the CU Connection page opened only after a search surfaced it",
+      "Logos: Belco added from its live header (CSS background imgs/logo.png on belco.org). find_logo.py and verify_logos.py both hang on belco.org: the CSS-logo regex in css_logos() never finishes on the theme stylesheet (css/main.css, 390 KB). Logo recorded with verify_logos.py --confirm against the live site today. FAIRWINDS and LLCU already had logos"
+    ]
+  },
+  "reviewed": ["7301017ad6a5", "2bfef5e58c32", "80af1b0b64d5", "455eec58a2c0", "5b73f6250ac1", "eff70700d1be", "023f95cbba38", "4fdd62ba0497", "738be7fa3000", "d03726abf758", "77a1a51c9bc1", "61152adf0d96", "af1547223940", "265f6891ba69", "9aaae48e41cb", "b5b51ae35fb3", "5c9ddd84d6ef", "98cbc84355c0", "1321595840de", "dde4f5e34099", "9900e8245e38", "30db4aa2077e", "06edff8ee8fe", "eb2bc0e878f0", "4144136fb2dd", "309f6ece32ee", "de39354d2afd", "52d650028346", "8da06a258b43"],
+  "adds": [
+    {
+      "fields": {
+        "announced": "2026-11-30",
+        "name": "Brittni Stout",
+        "organization": "Land of Lincoln Credit Union",
+        "move": "Promoted",
+        "title": "Senior Vice President/Chief Compliance Officer",
+        "level": "C-suite",
+        "function": "Risk & Compliance",
+        "status": "In effect",
+        "previous_title": "Vice President of Compliance",
+        "city": "Decatur",
+        "state": "IL",
+        "org_assets": 563.5,
+        "org_members": 36717,
+        "assets_as_of": "Q3 2026",
+        "notes": "15 years at LLCU, starting as a loan officer and quality control specialist; joins the senior leadership team."
+      },
+      "sources": [
+        {"label": "LLCU release (Effingham County Chamber)", "url": "https://effinghamcountychamber.com/community/llcu-promotes-brittni-stout-to-senior-vice-president-chief-compliance-officer-cco/", "type": "primary"},
+        {"label": "The Credit Union Connection", "url": "https://thecreditunionconnection.com/brittni-stout-moves-up-to-chief-compliance-officer-at-land-of-lincoln-credit-union/", "type": "trade_press"},
+        {"label": "NCUA", "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/63716", "type": "regulator"}
+      ],
+      "field_sources": {
+        "announced": 0, "name": 0, "organization": 0, "move": 0, "title": 0, "level": 0, "function": 0,
+        "status": 0, "previous_title": 0, "notes": 0,
+        "city": 2, "state": 2, "org_assets": 2, "org_members": 2, "assets_as_of": 2
+      },
+      "org_slugs": {"organization": "llcu"}
+    },
+    {
+      "fields": {
+        "announced": "2026-12-01",
+        "name": "Sharon Eiswert",
+        "organization": "Belco Community Credit Union",
+        "move": "Hired",
+        "title": "Vice President of Marketing",
+        "level": "VP",
+        "function": "Marketing",
+        "status": "In effect",
+        "city": "Harrisburg",
+        "state": "PA",
+        "org_assets": 969.9,
+        "org_members": 67521,
+        "assets_as_of": "Q3 2026",
+        "notes": "More than 20 years in marketing, analytics, research, brand strategy and product development, including senior marketing roles at PSECU and Ahold Delhaize."
+      },
+      "sources": [
+        {"label": "Finopotamus", "url": "https://www.finopotamus.com/post/belco-community-credit-union-names-sharon-eiswert-vice-president-of-markeing", "type": "trade_press"},
+        {"label": "Credit Union Daily", "url": "https://thecudaily.com/belco-community-cu-appoints-sharon-eiswert-as-vp-of-marketing/", "type": "trade_press"},
+        {"label": "Belco executive team page", "url": "https://belco.org/executive-team/", "type": "primary"},
+        {"label": "NCUA", "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68256", "type": "regulator"}
+      ],
+      "field_sources": {
+        "announced": 0, "name": 0, "organization": 0, "move": 0, "title": 0, "level": 0, "function": 0,
+        "status": 0, "notes": 0,
+        "city": 3, "state": 3, "org_assets": 3, "org_members": 3, "assets_as_of": 3
+      },
+      "org_slugs": {"organization": "belco"}
+    },
+    {
+      "fields": {
+        "announced": "2026-12-01",
+        "name": "Jim Adamczyk",
+        "organization": "FAIRWINDS Credit Union",
+        "move": "Promoted",
+        "title": "CEO",
+        "level": "CEO",
+        "function": "Executive",
+        "status": "Announced",
+        "previous_title": "Senior Executive Vice President/Chief Operating Officer",
+        "succeeds": "Larry Tobin",
+        "city": "Orlando",
+        "state": "FL",
+        "org_assets": 5376.9,
+        "org_members": 265086,
+        "assets_as_of": "Q3 2026",
+        "notes": "His FAIRWINDS career spans decades and began while he was a student at the University of Central Florida."
+      },
+      "sources": [
+        {"label": "CU Times", "url": "https://cutimes.com/2026/12/01/jim-adamczyk-to-succeed-larry-tobin-as-ceo-of-fairwinds-cu/", "type": "trade_press"},
+        {"label": "Heart of Florida United Way release (Sept 2026)", "url": "https://www.hfuw.org/wp-content/uploads/2026/09/Board-Member-27-press-release-1.pdf", "type": "trade_press"},
+        {"label": "NCUA", "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68417", "type": "regulator"}
+      ],
+      "field_sources": {
+        "announced": 0, "name": 0, "organization": 0, "move": 0, "title": 0, "level": 0, "function": 0,
+        "status": 0, "succeeds": 0, "notes": 0,
+        "previous_title": 1,
+        "city": 2, "state": 2, "org_assets": 2, "org_members": 2, "assets_as_of": 2
+      },
+      "org_slugs": {"organization": "fairwinds"}
+    }
+  ],
+  "updates": [],
+  "rechecked": ["2026-11-19-tina-tracy-credit-union-one-promoted", "2026-11-18-meghan-chenoweth-tba-credit-union-promoted", "2026-11-18-karen-browne-tba-credit-union-retiring", "2026-11-12-steve-pagenstecher-point-west-credit-union-promoted", "2026-11-12-amy-nelson-point-west-credit-union-retiring", "2026-11-11-bryan-price-indiana-university-credit-union-retiring", "2026-11-11-andy-allard-indiana-university-credit-union-promoted", "2026-11-06-jim-wookey-westconsin-credit-union-retiring", "2026-11-02-alycia-nichols-tlc-community-credit-union-promoted", "2026-11-02-jeff-brehmer-tlc-community-credit-union-retiring", "2026-10-29-christine-monteiro-all-one-credit-union-hired", "2026-10-26-walt-martin-peach-state-federal-credit-union-hired", "2026-10-23-julie-willse-greater-iowa-credit-union-promoted", "2026-10-23-scott-zahnle-greater-iowa-credit-union-retiring", "2026-10-22-carol-schumacher-plus-credit-union-retiring", "2026-10-21-michael-pierino-great-erie-federal-credit-union-promoted", "2026-10-20-debbie-cook-sun-east-federal-credit-union-retiring"]
+}
