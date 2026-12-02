@@ -1,0 +1,321 @@
+{
+ "feed": "exec-jobs",
+ "run": {
+  "started": "2026-12-02T02:41:00-05:00",
+  "finished": "2026-12-02T03:11:00-05:00",
+  "searches": 96,
+  "errors": [
+   "CUES job board not read: the WebFetch permission request went unanswered (unattended run), so pages 0-1 were skipped",
+   "Careers boards failing (items not reported gone): 19 Workday boards answered HTTP 429 (rate limit) on three tries about 30 minutes apart (incl. SECU NC, SchoolsFirst, BECU, RBFCU, PSECU, CEFCU, Virginia CU, Georgia's Own, Truliant, TDECU); 66703 Wescom (Workday 422); 64418 Veridian (bot check); 3850 NCPD and 65722 Freedom Northwest (careers pages 404)",
+   "Not re-checked today: Georgia's Own VP, Accounting (Workday 429); Golden 1 VP, Deposits and Loan Services (disabledperson copy now 404; job-site row stays open until 30 days without a current copy)",
+   "Job-site lookups (67 credit unions): 1 lead added (Golden 1 VP, Credit Risk & Analytics on Built In); others were already tracked, expired, undated, old postings re-indexed as new (Fort Bragg FCU VP Retail Services and Tinker FCU VP/Manager Records Management date from Jan 2026; Bellwether CU's VP IT was filled in Jul 2026; Mainstreet CU's SVP/CFO from Jul 2026 is not on its own Rippling board), or on sites that refuse us (Teal, Monster, Dice, Built In job pages)",
+   "Board leads out of scope: De Novo Bank CFO (Shanley; a bank), Navari COO (Zealyst; MCUL's CUSO), Keesler EverSouth Mortgage VP and ORNL 7 Mortgage President (subsidiaries), producer roles at California CU, Nusenda, Sharon & Crescent United and Freedom First",
+   "Logos added: feliciana-fcu, illinois-educators-cu (color version of the white header mark, marked reviewed), magnifi-financial, people-first-fcu",
+   "Logos still missing (sites refuse us; no usable recent logo found): bfsfcu, columbia-cu, everwise, first-tech-fcu, logix-fcu, oregon-state-cu, wright-patt; members-choice-cu-tx and travis-cu show only anniversary marks; public-safety-cu-mo shows only icon marks",
+   "Inbox: FAIRWINDS named Jim Adamczyk to succeed Larry Tobin (no search); the other two articles were out of scope",
+   "add_repo tool not available in this session (the repo was already in scope with push access); cloned with git directly"
+  ]
+ },
+ "reviewed": [
+  "40f684cd4f66",
+  "455eec58a2c0",
+  "9900e8245e38"
+ ],
+ "adds": [
+  {
+   "fields": {
+    "posted": "2026-12-01",
+    "organization": "Illinois Educators Credit Union",
+    "title": "President & CEO",
+    "level": "CEO",
+    "function": "Executive",
+    "status": "Open",
+    "search_firm": "DDJ Myers",
+    "pay_range": "$195K-$220K",
+    "job_location": "Springfield, IL",
+    "job_url": "https://ddjmyers.com/open-positions/president-chief-executive-officer",
+    "size_band": "Under $500M",
+    "city": "Springfield",
+    "state": "IL",
+    "org_assets": 110.5,
+    "org_members": 9940,
+    "assets_as_of": "Q3 2026"
+   },
+   "sources": [
+    {
+     "label": "DDJ Myers posting",
+     "url": "https://ddjmyers.com/open-positions/president-chief-executive-officer",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/65305",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   },
+   "org_slugs": {
+    "organization": "illinois-educators-cu"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-12-01",
+    "organization": "Feliciana Federal Credit Union",
+    "title": "President & CEO",
+    "level": "CEO",
+    "function": "Executive",
+    "status": "Open",
+    "search_firm": "Zealyst",
+    "job_location": "Baton Rouge, LA",
+    "job_url": "https://zealyst.app.loxo.co/job/NDU1NzgteWhrOXF2ZnRzd2JqeGg2YQ==",
+    "size_band": "Under $500M",
+    "city": "Zachary",
+    "state": "LA",
+    "org_assets": 22.8,
+    "org_members": 1737,
+    "assets_as_of": "Q3 2026",
+    "notes": "CEO Gigi Robertson retires in early 2027."
+   },
+   "sources": [
+    {
+     "label": "Zealyst posting",
+     "url": "https://zealyst.app.loxo.co/job/NDU1NzgteWhrOXF2ZnRzd2JqeGg2YQ==",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/13687",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   },
+   "org_slugs": {
+    "organization": "feliciana-fcu"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-12-01",
+    "organization": "Eglin Federal Credit Union",
+    "title": "VP, Branch Operations",
+    "level": "EVP / SVP / VP",
+    "function": "Retail",
+    "status": "Open",
+    "job_location": "Fort Walton Beach, FL",
+    "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3c2698ff-6da5-49e7-b80e-48a94f6d1385&ccId=9200981781889_2&jobId=9201267603070_9&lang=en_US",
+    "size_band": "$1B-$5B",
+    "city": "Fort Walton Beach",
+    "state": "FL",
+    "org_assets": 3106.6,
+    "org_members": 121569,
+    "assets_as_of": "Q3 2026"
+   },
+   "sources": [
+    {
+     "label": "Eglin FCU careers (ADP)",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3c2698ff-6da5-49e7-b80e-48a94f6d1385&ccId=9200981781889_2&jobId=9201267603070_9&lang=en_US",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/9788",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   },
+   "org_slugs": {
+    "organization": "eglin-fcu"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-12-01",
+    "organization": "Magnifi Financial Credit Union",
+    "title": "VP, SBA Lending",
+    "level": "EVP / SVP / VP",
+    "function": "Commercial",
+    "status": "Open",
+    "job_location": "Sartell, MN",
+    "job_url": "https://recruiting.ultipro.com/CEN1021/JobBoard/e6ea54e3-15e8-d04b-a5d4-eebcc138c2ed/OpportunityDetail?opportunityId=34d0150f-3cc5-4494-96a2-e5f193ea1885",
+    "size_band": "$1B-$5B",
+    "city": "Melrose",
+    "state": "MN",
+    "org_assets": 2806.5,
+    "org_members": 85603,
+    "assets_as_of": "Q3 2026",
+    "notes": "Open to Minnesota, Wisconsin or North Dakota residents only."
+   },
+   "sources": [
+    {
+     "label": "Magnifi Financial careers (UKG)",
+     "url": "https://recruiting.ultipro.com/CEN1021/JobBoard/e6ea54e3-15e8-d04b-a5d4-eebcc138c2ed/OpportunityDetail?opportunityId=34d0150f-3cc5-4494-96a2-e5f193ea1885",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68604",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   },
+   "org_slugs": {
+    "organization": "magnifi-financial"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-12-01",
+    "organization": "People First Federal Credit Union",
+    "title": "VP, Information Technology",
+    "level": "EVP / SVP / VP",
+    "function": "Technology",
+    "status": "Open",
+    "job_location": "Allentown, PA",
+    "job_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698750",
+    "size_band": "$1B-$5B",
+    "city": "Allentown",
+    "state": "PA",
+    "org_assets": 1042.1,
+    "org_members": 79019,
+    "assets_as_of": "Q3 2026"
+   },
+   "sources": [
+    {
+     "label": "People First FCU careers (Paylocity)",
+     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698750",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/6885",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   },
+   "org_slugs": {
+    "organization": "people-first-fcu"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-11-21",
+    "organization": "The Golden 1 Credit Union",
+    "title": "VP, Credit Risk & Analytics",
+    "level": "EVP / SVP / VP",
+    "function": "Risk & Compliance",
+    "status": "Open",
+    "work_mode": "On-site",
+    "job_location": "Sacramento, CA",
+    "job_url": "https://builtin.com/job/enterprise-reporting-and-analytics-vp-credit-risk-and-analytics/11929649",
+    "size_band": "$5B+",
+    "city": "Sacramento",
+    "state": "CA",
+    "org_assets": 22594.5,
+    "org_members": 1221208,
+    "assets_as_of": "Q3 2026",
+    "notes": "Golden 1's own careers site couldn't be read; seen on job sites."
+   },
+   "sources": [
+    {
+     "label": "Built In",
+     "url": "https://builtin.com/job/enterprise-reporting-and-analytics-vp-credit-risk-and-analytics/11929649",
+     "type": "aggregator"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/61650",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   },
+   "org_slugs": {
+    "organization": "golden-1"
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "undated-qside-federal-credit-union-vp-finance",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-02"
+   },
+   "note": "Zealyst took the posting down; no hire announced",
+   "sources": [
+    {
+     "label": "Zealyst posting (removed)",
+     "url": "https://zealyst.app.loxo.co/job/NDU1NzgtdjMwZmJlemZpMW03cGdqeA==",
+     "type": "primary"
+    }
+   ]
+  }
+ ],
+ "rechecked": [
+  "2026-11-03-citadel-federal-credit-union-vp-technology-strategy-and-engineering",
+  "2026-11-03-charter-oak-federal-credit-union-vp-loan-sales",
+  "2026-10-30-pacific-service-credit-union-vp-commercial-services",
+  "2026-10-29-mission-federal-credit-union-1st-vp-member-business-lending",
+  "2026-10-28-tinker-federal-credit-union-svp-mortgage-lending",
+  "2026-10-28-langley-federal-credit-union-vp-technology-strategy-and-architecture",
+  "2026-10-27-allegacy-financial-federal-credit-union-vp-digital-operations",
+  "2026-10-27-members-choice-credit-union-vp-mortgage-lending",
+  "2026-10-26-kh-credit-union-inc-president-and-ceo",
+  "2026-10-21-chevron-federal-credit-union-chief-experience-officer",
+  "2026-10-20-liberty-federal-credit-union-vp-consumer-lending",
+  "2026-10-19-champions-first-credit-union-vp-retail-operations",
+  "2026-10-19-atlantic-regional-federal-credit-union-vp-residential-lending",
+  "2026-10-16-gecu-federal-credit-union-chief-financial-officer",
+  "2026-10-15-public-safety-credit-union-chief-financial-officer",
+  "2026-09-23-advantage-one-credit-union-president-and-ceo",
+  "2026-09-08-texoma-educators-federal-credit-union-president-and-ceo",
+  "2026-09-08-heart-of-louisiana-federal-credit-union-vp-business-lending",
+  "2026-08-10-mocse-federal-credit-union-vp-it-and-business-transformation",
+  "2026-07-17-two-harbors-federal-credit-union-president-and-ceo",
+  "2026-06-22-members-choice-of-central-texas-federal-credit-union-vp-lending",
+  "2026-01-20-leading-edge-credit-union-vp-lending",
+  "undated-michigan-state-university-federal-credit-union-vp-finance-and-capital-markets"
+ ]
+}
