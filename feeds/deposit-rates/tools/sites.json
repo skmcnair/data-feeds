@@ -23,7 +23,7 @@
   "afn-cu": {
     "method": "webfetch",
     "name": "America's First Network Credit Union",
-    "note": "Site returned 503",
+    "note": "Site returned 503; Dec 2, 2026: search found no rate page on afncu.com",
     "pages": [
       "https://www.afncu.com/"
     ]
@@ -31,15 +31,16 @@
   "alero-financial": {
     "method": "webfetch",
     "name": "ALERO Financial Credit Union",
-    "note": "Site refused the request (406)",
+    "note": "Refuses curl (406). WebFetch is refused for URLs that only the checker printed; it works for URLs returned by a WebSearch in the same run (Dec 2, 2026).",
     "pages": [
-      "https://www.alerofinancial.org/"
+      "https://www.alerofinancial.org/about-us/rates",
+      "https://www.alerofinancial.org/savings/share-certificate"
     ]
   },
   "american-eagle": {
     "method": "webfetch",
     "name": "American Eagle Financial Credit Union",
-    "note": "Refuses curl; WebFetch works",
+    "note": "Refuses curl; WebFetch works; WebFetch is refused for URLs that only the checker printed; it works for URLs returned by a WebSearch in the same run (Dec 2, 2026).",
     "pages": [
       "https://www.americaneagle.org/rates/account-rates"
     ]
@@ -61,7 +62,7 @@
   "bank-of-america": {
     "method": "webfetch",
     "name": "Bank of America",
-    "note": "Bot check; rates by ZIP",
+    "note": "Bot check; rates by ZIP; Dec 2, 2026: WebFetch of /deposits/bank-account-interest-rates/ shows no rates until a ZIP is entered",
     "pages": [
       "https://www.bankofamerica.com/deposits/bank-account-interest-rates/?zip=06385"
     ]
@@ -76,7 +77,7 @@
   "beacon-bank": {
     "method": "webfetch",
     "name": "Beacon Bank & Trust",
-    "note": "Refuses curl; WebFetch works. Only Beacon One relationship rates found; look for a standard rate page",
+    "note": "Refuses curl; WebFetch works. Only Beacon One relationship rates found; look for a standard rate page; Dec 2, 2026: in-branch savings page (/personal/in-branch-banking/savings/personal-savings-accounts) shows no rates. WebFetch is refused for URLs that only the checker printed; it works for URLs returned by a WebSearch in the same run (Dec 2, 2026).",
     "pages": [
       "https://www.beaconbank.com/personal/beacon-one/savings"
     ]
@@ -118,7 +119,7 @@
   "citizens": {
     "method": "webfetch",
     "name": "Citizens Bank",
-    "note": "Bot check",
+    "note": "Bot check; Dec 2, 2026: WebFetch of /savings-and-cds/cds.aspx shows Rhode Island with unrendered APY placeholders",
     "pages": [
       "https://www.citizensbank.com/rates/"
     ]
@@ -126,7 +127,7 @@
   "coastal1-cu": {
     "method": "webfetch",
     "name": "Coastal1 Credit Union",
-    "note": "Refuses curl; WebFetch works",
+    "note": "Refuses curl; WebFetch works; WebFetch is refused for URLs that only the checker printed; it works for URLs returned by a WebSearch in the same run (Dec 2, 2026).",
     "pages": [
       "https://www.coastal1.org/rates/deposits/"
     ]
@@ -184,7 +185,7 @@
   "dime-bank": {
     "method": "webfetch",
     "name": "Dime Bank",
-    "note": "Refuses curl and WebFetch. Aggregators (MonitorBankRates Aug 28, 2026; BestCashCow 2025) are too old to use",
+    "note": "Refuses curl and WebFetch. Aggregators (MonitorBankRates Aug 28, 2026; BestCashCow 2025) are too old to use; Dec 2, 2026: search found no rate page on dime-bank.com",
     "pages": [
       "https://www.dime-bank.com/"
     ]
@@ -192,7 +193,7 @@
   "dutch-point-cu": {
     "method": "webfetch",
     "name": "Dutch Point Credit Union",
-    "note": "Refuses curl; WebFetch works but no rate page found yet. Aggregator data is from 2025",
+    "note": "Refuses curl; WebFetch works but no rate page found yet. Aggregator data is from 2025; Dec 2, 2026: search found no rate page; BestCashCow data is dated Sep 7, 2024",
     "pages": [
       "https://www.dutchpoint.org/"
     ]
@@ -216,7 +217,7 @@
   "essex-bank": {
     "method": "webfetch",
     "name": "Essex Bank",
-    "note": "Browser render shows no rates on essex.bank or essexsavings.com rate pages (Nov 25, 2026); essexsavings.com/?p=1493 (CD rates) and ?p=1486 (savings rates) from search now redirect to the essex.bank homepage with no rates (Nov 28, 2026); needs WebFetch",
+    "note": "Browser render shows no rates on essex.bank or essexsavings.com rate pages (Nov 25, 2026); essexsavings.com/?p=1493 (CD rates) and ?p=1486 (savings rates) from search now redirect to the essex.bank homepage with no rates (Nov 28, 2026); needs WebFetch; Dec 2, 2026: essexsavings.com/?p=1493 redirects to essex.bank/?p=1493 and WebFetch of that was refused",
     "pages": [
       "https://www.essex.bank/learn/current-rates"
     ]
@@ -298,7 +299,7 @@
   "manchester-municipal-fcu": {
     "method": "webfetch",
     "name": "Manchester Municipal Federal Credit Union",
-    "note": "Bot check",
+    "note": "Bot check; Dec 2, 2026: search found no rate page (mmfcu.org is Mid Minnesota FCU, a different credit union)",
     "pages": [
       "https://www.mmfcu.net/"
     ]
@@ -328,7 +329,7 @@
   "nbt-bank": {
     "method": "webfetch",
     "name": "NBT Bank",
-    "note": "Bot check",
+    "note": "Bot check; Dec 2, 2026: search found no rate page on nbtbank.com",
     "pages": [
       "https://www.nbtbank.com/"
     ]
@@ -345,7 +346,7 @@
   "nutmeg": {
     "method": "webfetch",
     "name": "Nutmeg State Financial Credit Union",
-    "note": "Official site nutmegstatefcu.org (rates/savings-rates/ and /certificates/ found by search Nov 29, 2026); refuses curl (403); needs WebFetch",
+    "note": "Official site nutmegstatefcu.org refuses curl (403). WebFetch is refused for URLs that only the checker printed; it works for URLs returned by a WebSearch in the same run (Dec 2, 2026). /rates/savings-rates/ carries savings, money market, HYSA and certificate rates; /certificates/ shows none",
     "pages": [
       "https://nutmegstatefcu.org/rates/savings-rates/"
     ]
@@ -418,9 +419,9 @@
   "self-help-fcu": {
     "method": "webfetch",
     "name": "Self-Help Federal Credit Union",
-    "note": "Bot check",
+    "note": "Bot check on curl. WebFetch is refused for URLs that only the checker printed; it works for URLs returned by a WebSearch in the same run (Dec 2, 2026). Rates page dated 'Rates Effective: 3/1/2025' (Dec 2, 2026)",
     "pages": [
-      "https://www.self-helpfcu.org/"
+      "https://self-helpfcu.org/rates"
     ]
   },
   "selfreliance-fcu": {
@@ -441,7 +442,7 @@
   "td-bank": {
     "method": "webfetch",
     "name": "TD Bank",
-    "note": "Rates by location; script page. Location picker (select #dropdownState) did not take Connecticut in the headless browser (Nov 30, 2026); Dec 1, 2026: selecting Connecticut and clicking 'Set my location' left the location cookie at the default (TX/Dallas) and the page never shows the chosen location, so rates can't be confirmed for CT; needs WebFetch or a working location step",
+    "note": "Rates by location; script page. Location picker (select #dropdownState) did not take Connecticut in the headless browser (Nov 30, 2026); Dec 1, 2026: selecting Connecticut and clicking 'Set my location' left the location cookie at the default (TX/Dallas) and the page never shows the chosen location, so rates can't be confirmed for CT; needs WebFetch or a working location step; Dec 2, 2026: WebFetch of the CD page shows no location and only an undated 1.00% Choice CD table",
     "pages": [
       "https://www.td.com/us/en/personal-banking/certificates-of-deposit",
       "https://www.td.com/us/en/personal-banking/savings-accounts"
@@ -478,7 +479,7 @@
   "ubi-fcu": {
     "method": "webfetch",
     "name": "United Business & Industry Federal Credit Union",
-    "note": "No website on NCUA's record; find it",
+    "note": "No website on NCUA's record; find it; Dec 2, 2026: no website found by search",
     "pages": []
   },
   "union-savings-bank": {

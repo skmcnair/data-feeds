@@ -1,0 +1,3434 @@
+{
+ "feed": "deposit-rates",
+ "run": {
+  "started": "2026-12-02T04:48:00-05:00",
+  "finished": "2026-12-02T05:17:00-05:00",
+  "searches": 27,
+  "errors": [
+   "WebFetch refused (permission request not answered): Coastal1 CU could not be read today (16 rows left unchanged)",
+   "First loads: Nutmeg, Self-Help FCU and Alero Financial added; 18 institutions still have no rows (Bank of America, Citizens, TD Bank, KeyBank and Chase show rates only for an entered ZIP/location; no own rate page found for Dime Bank, Dutch Point, AFN, NBT, Manchester Municipal, Enfield Community, Comtrust, UBI and others; Essex Bank WebFetch refused)",
+   "No logo for Self-Help FCU, Beacon Bank & Trust or Coastal1 Credit Union (sites refuse requests; no press-release logo found for Self-Help)"
+  ]
+ },
+ "reviewed": [],
+ "adds": [
+  {
+   "fields": {
+    "institution": "Nutmeg State Financial Credit Union",
+    "product": "Savings",
+    "offer": "Standard",
+    "status": "Current",
+    "product_name": "Regular Share",
+    "apy_1k": "0.05%",
+    "apy_10k": "0.05%",
+    "apy_25k": "0.05%",
+    "apy_100k": "0.05%",
+    "rates_as_of": "2026-11-05",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 6,
+    "counties": "Hartford",
+    "min_deposit": "$5",
+    "conditions": "$100 minimum balance to earn dividends",
+    "notes": "Rates Effective November 5, 2026 (page). Read with WebFetch (site refuses plain requests)."
+   },
+   "sources": [
+    {
+     "label": "Nutmeg State FCU rates",
+     "url": "https://nutmegstatefcu.org/rates/savings-rates/",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "Nutmeg State Financial Credit Union",
+    "product": "Savings",
+    "offer": "Special",
+    "status": "Current",
+    "product_name": "High-Yield Savings Account",
+    "apy_1k": "3.00%",
+    "apy_10k": "3.00%",
+    "apy_25k": "3.00%",
+    "apy_100k": "3.00%",
+    "rates_as_of": "2026-10-31",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 6,
+    "counties": "Hartford",
+    "conditions": "New money only (funds moved from an existing Nutmeg account do not qualify); 0.50% on amounts over $100,000. Jumbo High-Yield Savings pays 4.25% on $100,000+ (no dividends under $100,000; APY as of 11/2/2026)",
+    "notes": "HYSA APY accurate as of 10/31/26 (page). Read with WebFetch (site refuses plain requests)."
+   },
+   "sources": [
+    {
+     "label": "Nutmeg State FCU rates",
+     "url": "https://nutmegstatefcu.org/rates/savings-rates/",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "Nutmeg State Financial Credit Union",
+    "product": "Money market",
+    "offer": "Standard",
+    "status": "Current",
+    "product_name": "Money Market Account",
+    "apy_1k": "0.35%",
+    "apy_10k": "0.35%",
+    "apy_25k": "0.45%",
+    "apy_100k": "0.55%",
+    "rates_as_of": "2026-11-05",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 6,
+    "counties": "Hartford",
+    "min_deposit": "$0",
+    "conditions": "$1,000 minimum balance to earn",
+    "notes": "Rates Effective November 5, 2026 (page). Read with WebFetch (site refuses plain requests)."
+   },
+   "sources": [
+    {
+     "label": "Nutmeg State FCU rates",
+     "url": "https://nutmegstatefcu.org/rates/savings-rates/",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "Nutmeg State Financial Credit Union",
+    "product": "CD",
+    "offer": "Standard",
+    "status": "Current",
+    "product_name": "3 Month Share Certificate",
+    "apy_1k": "3.00%",
+    "apy_10k": "3.00%",
+    "apy_25k": "3.00%",
+    "apy_100k": "3.00%",
+    "rates_as_of": "2026-11-05",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 6,
+    "counties": "Hartford",
+    "term": "3 mo",
+    "term_months": 3,
+    "min_deposit": "$1,000",
+    "notes": "Rates Effective November 5, 2026 (page). Read with WebFetch (site refuses plain requests)."
+   },
+   "sources": [
+    {
+     "label": "Nutmeg State FCU rates",
+     "url": "https://nutmegstatefcu.org/rates/savings-rates/",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "Nutmeg State Financial Credit Union",
+    "product": "CD",
+    "offer": "Standard",
+    "status": "Current",
+    "product_name": "6 Month Share Certificate",
+    "apy_1k": "4.00%",
+    "apy_10k": "4.00%",
+    "apy_25k": "4.00%",
+    "apy_100k": "4.00%",
+    "rates_as_of": "2026-11-05",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 6,
+    "counties": "Hartford",
+    "term": "6 mo",
+    "term_months": 6,
+    "min_deposit": "$1,000",
+    "notes": "Rates Effective November 5, 2026 (page). Read with WebFetch (site refuses plain requests)."
+   },
+   "sources": [
+    {
+     "label": "Nutmeg State FCU rates",
+     "url": "https://nutmegstatefcu.org/rates/savings-rates/",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "Nutmeg State Financial Credit Union",
+    "product": "CD",
+    "offer": "Standard",
+    "status": "Current",
+    "product_name": "12 Month Share Certificate",
+    "apy_1k": "4.07%",
+    "apy_10k": "4.07%",
+    "apy_25k": "4.07%",
+    "apy_100k": "4.07%",
+    "rates_as_of": "2026-11-05",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 6,
+    "counties": "Hartford",
+    "term": "12 mo",
+    "term_months": 12,
+    "min_deposit": "$1,000",
+    "notes": "Rates Effective November 5, 2026 (page). Read with WebFetch (site refuses plain requests)."
+   },
+   "sources": [
+    {
+     "label": "Nutmeg State FCU rates",
+     "url": "https://nutmegstatefcu.org/rates/savings-rates/",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "Nutmeg State Financial Credit Union",
+    "product": "CD",
+    "offer": "Standard",
+    "status": "Current",
+    "product_name": "18 Month Share Certificate",
+    "apy_1k": "3.75%",
+    "apy_10k": "3.75%",
+    "apy_25k": "3.75%",
+    "apy_100k": "3.75%",
+    "rates_as_of": "2026-11-05",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 6,
+    "counties": "Hartford",
+    "term": "18 mo",
+    "term_months": 18,
+    "min_deposit": "$1,000",
+    "notes": "Rates Effective November 5, 2026 (page). Read with WebFetch (site refuses plain requests)."
+   },
+   "sources": [
+    {
+     "label": "Nutmeg State FCU rates",
+     "url": "https://nutmegstatefcu.org/rates/savings-rates/",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "Nutmeg State Financial Credit Union",
+    "product": "CD",
+    "offer": "Standard",
+    "status": "Current",
+    "product_name": "24 Month Share Certificate",
+    "apy_1k": "3.75%",
+    "apy_10k": "3.75%",
+    "apy_25k": "3.75%",
+    "apy_100k": "3.75%",
+    "rates_as_of": "2026-11-05",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 6,
+    "counties": "Hartford",
+    "term": "24 mo",
+    "term_months": 24,
+    "min_deposit": "$1,000",
+    "notes": "Rates Effective November 5, 2026 (page). Read with WebFetch (site refuses plain requests)."
+   },
+   "sources": [
+    {
+     "label": "Nutmeg State FCU rates",
+     "url": "https://nutmegstatefcu.org/rates/savings-rates/",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "Nutmeg State Financial Credit Union",
+    "product": "CD",
+    "offer": "Standard",
+    "status": "Current",
+    "product_name": "36 Month Share Certificate",
+    "apy_1k": "3.75%",
+    "apy_10k": "3.75%",
+    "apy_25k": "3.75%",
+    "apy_100k": "3.75%",
+    "rates_as_of": "2026-11-05",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 6,
+    "counties": "Hartford",
+    "term": "36 mo",
+    "term_months": 36,
+    "min_deposit": "$1,000",
+    "notes": "Rates Effective November 5, 2026 (page). Read with WebFetch (site refuses plain requests)."
+   },
+   "sources": [
+    {
+     "label": "Nutmeg State FCU rates",
+     "url": "https://nutmegstatefcu.org/rates/savings-rates/",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "Nutmeg State Financial Credit Union",
+    "product": "CD",
+    "offer": "Standard",
+    "status": "Current",
+    "product_name": "48 Month Share Certificate",
+    "apy_1k": "3.75%",
+    "apy_10k": "3.75%",
+    "apy_25k": "3.75%",
+    "apy_100k": "3.75%",
+    "rates_as_of": "2026-11-05",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 6,
+    "counties": "Hartford",
+    "term": "48 mo",
+    "term_months": 48,
+    "min_deposit": "$1,000",
+    "notes": "Rates Effective November 5, 2026 (page). Read with WebFetch (site refuses plain requests)."
+   },
+   "sources": [
+    {
+     "label": "Nutmeg State FCU rates",
+     "url": "https://nutmegstatefcu.org/rates/savings-rates/",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "Nutmeg State Financial Credit Union",
+    "product": "CD",
+    "offer": "Standard",
+    "status": "Current",
+    "product_name": "60 Month Share Certificate",
+    "apy_1k": "3.75%",
+    "apy_10k": "3.75%",
+    "apy_25k": "3.75%",
+    "apy_100k": "3.75%",
+    "rates_as_of": "2026-11-05",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 6,
+    "counties": "Hartford",
+    "term": "60 mo",
+    "term_months": 60,
+    "min_deposit": "$1,000",
+    "notes": "Rates Effective November 5, 2026 (page). Read with WebFetch (site refuses plain requests)."
+   },
+   "sources": [
+    {
+     "label": "Nutmeg State FCU rates",
+     "url": "https://nutmegstatefcu.org/rates/savings-rates/",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "Nutmeg State Financial Credit Union",
+    "product": "CD",
+    "offer": "Special",
+    "status": "Current",
+    "product_name": "4 Month Share Certificate (Promotional)",
+    "apy_1k": "3.75%",
+    "apy_10k": "3.75%",
+    "apy_25k": "3.75%",
+    "apy_100k": "3.75%",
+    "rates_as_of": "2026-11-05",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 6,
+    "counties": "Hartford",
+    "term": "4 mo",
+    "term_months": 4,
+    "min_deposit": "$1,000",
+    "conditions": "Promotional; $1,000 in new funds not already at Nutmeg; rolls to a 3-month certificate",
+    "notes": "Rates Effective November 5, 2026 (page). Read with WebFetch (site refuses plain requests)."
+   },
+   "sources": [
+    {
+     "label": "Nutmeg State FCU rates",
+     "url": "https://nutmegstatefcu.org/rates/savings-rates/",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "Nutmeg State Financial Credit Union",
+    "product": "CD",
+    "offer": "Special",
+    "status": "Current",
+    "product_name": "10 Month Share Certificate (Promotional)",
+    "apy_1k": "4.50%",
+    "apy_10k": "4.50%",
+    "apy_25k": "4.50%",
+    "apy_100k": "4.50%",
+    "rates_as_of": "2026-11-05",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 6,
+    "counties": "Hartford",
+    "term": "10 mo",
+    "term_months": 10,
+    "min_deposit": "$1,000",
+    "conditions": "Promotional; $1,000 minimum per member; can't be combined with other offers; rolls to a 12-month certificate",
+    "notes": "Rates Effective November 5, 2026 (page). Read with WebFetch (site refuses plain requests)."
+   },
+   "sources": [
+    {
+     "label": "Nutmeg State FCU rates",
+     "url": "https://nutmegstatefcu.org/rates/savings-rates/",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "Nutmeg State Financial Credit Union",
+    "product": "CD",
+    "offer": "Special",
+    "status": "Current",
+    "product_name": "14 Month Share Certificate (Promotional)",
+    "apy_1k": "4.60%",
+    "apy_10k": "4.60%",
+    "apy_25k": "4.60%",
+    "apy_100k": "4.60%",
+    "rates_as_of": "2026-11-05",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 6,
+    "counties": "Hartford",
+    "term": "14 mo",
+    "term_months": 14,
+    "min_deposit": "$1,000",
+    "conditions": "Promotional; $1,000 minimum per member; can't be combined with other offers; rolls to a 12-month certificate",
+    "notes": "Rates Effective November 5, 2026 (page). Read with WebFetch (site refuses plain requests)."
+   },
+   "sources": [
+    {
+     "label": "Nutmeg State FCU rates",
+     "url": "https://nutmegstatefcu.org/rates/savings-rates/",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "Self-Help Federal Credit Union",
+    "product": "Savings",
+    "offer": "Standard",
+    "status": "Current",
+    "product_name": "Savings",
+    "apy_1k": "0.30%",
+    "apy_10k": "0.30%",
+    "apy_25k": "0.30%",
+    "apy_100k": "0.30%",
+    "rates_as_of": "2025-03-01",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 4,
+    "counties": "Hartford, Windham",
+    "min_deposit": "$5",
+    "conditions": "$10 minimum to earn dividends",
+    "notes": "Page prints 'Rates Effective: 3/1/2025'. Read with WebFetch (site refuses plain requests)."
+   },
+   "sources": [
+    {
+     "label": "Self-Help FCU rates",
+     "url": "https://self-helpfcu.org/rates",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "Self-Help Federal Credit Union",
+    "product": "Money market",
+    "offer": "Standard",
+    "status": "Current",
+    "product_name": "Money Market",
+    "apy_1k": "2.10%",
+    "apy_10k": "2.10%",
+    "apy_25k": "2.10%",
+    "apy_100k": "2.10%",
+    "rates_as_of": "2025-03-01",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 4,
+    "counties": "Hartford, Windham",
+    "min_deposit": "$500",
+    "conditions": "$500 minimum to earn dividends",
+    "notes": "Page prints 'Rates Effective: 3/1/2025'. Read with WebFetch (site refuses plain requests)."
+   },
+   "sources": [
+    {
+     "label": "Self-Help FCU rates",
+     "url": "https://self-helpfcu.org/rates",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "Self-Help Federal Credit Union",
+    "product": "CD",
+    "offer": "Standard",
+    "status": "Current",
+    "product_name": "3 Month Share Certificate",
+    "apy_1k": "0.10%",
+    "apy_10k": "0.10%",
+    "apy_25k": "0.10%",
+    "apy_100k": "0.10%",
+    "rates_as_of": "2025-03-01",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 4,
+    "counties": "Hartford, Windham",
+    "term": "3 mo",
+    "term_months": 3,
+    "min_deposit": "$500",
+    "notes": "Page prints 'Rates Effective: 3/1/2025'. Read with WebFetch (site refuses plain requests)."
+   },
+   "sources": [
+    {
+     "label": "Self-Help FCU rates",
+     "url": "https://self-helpfcu.org/rates",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "Self-Help Federal Credit Union",
+    "product": "CD",
+    "offer": "Standard",
+    "status": "Current",
+    "product_name": "6 Month Share Certificate",
+    "apy_1k": "0.15%",
+    "apy_10k": "0.15%",
+    "apy_25k": "0.15%",
+    "apy_100k": "0.15%",
+    "rates_as_of": "2025-03-01",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 4,
+    "counties": "Hartford, Windham",
+    "term": "6 mo",
+    "term_months": 6,
+    "min_deposit": "$500",
+    "notes": "Page prints 'Rates Effective: 3/1/2025'. Read with WebFetch (site refuses plain requests)."
+   },
+   "sources": [
+    {
+     "label": "Self-Help FCU rates",
+     "url": "https://self-helpfcu.org/rates",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "Self-Help Federal Credit Union",
+    "product": "CD",
+    "offer": "Standard",
+    "status": "Current",
+    "product_name": "12 Month Share Certificate",
+    "apy_1k": "4.08%",
+    "apy_10k": "4.08%",
+    "apy_25k": "4.08%",
+    "apy_100k": "4.08%",
+    "rates_as_of": "2025-03-01",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 4,
+    "counties": "Hartford, Windham",
+    "term": "12 mo",
+    "term_months": 12,
+    "min_deposit": "$500",
+    "notes": "Page prints 'Rates Effective: 3/1/2025'. Read with WebFetch (site refuses plain requests)."
+   },
+   "sources": [
+    {
+     "label": "Self-Help FCU rates",
+     "url": "https://self-helpfcu.org/rates",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "Self-Help Federal Credit Union",
+    "product": "CD",
+    "offer": "Standard",
+    "status": "Current",
+    "product_name": "18 Month Share Certificate",
+    "apy_1k": "3.87%",
+    "apy_10k": "3.87%",
+    "apy_25k": "3.87%",
+    "apy_100k": "3.87%",
+    "rates_as_of": "2025-03-01",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 4,
+    "counties": "Hartford, Windham",
+    "term": "18 mo",
+    "term_months": 18,
+    "min_deposit": "$500",
+    "notes": "Page prints 'Rates Effective: 3/1/2025'. Read with WebFetch (site refuses plain requests)."
+   },
+   "sources": [
+    {
+     "label": "Self-Help FCU rates",
+     "url": "https://self-helpfcu.org/rates",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "Self-Help Federal Credit Union",
+    "product": "CD",
+    "offer": "Standard",
+    "status": "Current",
+    "product_name": "24 Month Share Certificate",
+    "apy_1k": "3.67%",
+    "apy_10k": "3.67%",
+    "apy_25k": "3.67%",
+    "apy_100k": "3.67%",
+    "rates_as_of": "2025-03-01",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 4,
+    "counties": "Hartford, Windham",
+    "term": "24 mo",
+    "term_months": 24,
+    "min_deposit": "$500",
+    "notes": "Page prints 'Rates Effective: 3/1/2025'. Read with WebFetch (site refuses plain requests)."
+   },
+   "sources": [
+    {
+     "label": "Self-Help FCU rates",
+     "url": "https://self-helpfcu.org/rates",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "Self-Help Federal Credit Union",
+    "product": "CD",
+    "offer": "Standard",
+    "status": "Current",
+    "product_name": "36 Month Share Certificate",
+    "apy_1k": "3.35%",
+    "apy_10k": "3.35%",
+    "apy_25k": "3.35%",
+    "apy_100k": "3.35%",
+    "rates_as_of": "2025-03-01",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 4,
+    "counties": "Hartford, Windham",
+    "term": "36 mo",
+    "term_months": 36,
+    "min_deposit": "$500",
+    "notes": "Page prints 'Rates Effective: 3/1/2025'. Read with WebFetch (site refuses plain requests)."
+   },
+   "sources": [
+    {
+     "label": "Self-Help FCU rates",
+     "url": "https://self-helpfcu.org/rates",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "Self-Help Federal Credit Union",
+    "product": "CD",
+    "offer": "Standard",
+    "status": "Current",
+    "product_name": "48 Month Share Certificate",
+    "apy_1k": "3.35%",
+    "apy_10k": "3.35%",
+    "apy_25k": "3.35%",
+    "apy_100k": "3.35%",
+    "rates_as_of": "2025-03-01",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 4,
+    "counties": "Hartford, Windham",
+    "term": "48 mo",
+    "term_months": 48,
+    "min_deposit": "$500",
+    "notes": "Page prints 'Rates Effective: 3/1/2025'. Read with WebFetch (site refuses plain requests)."
+   },
+   "sources": [
+    {
+     "label": "Self-Help FCU rates",
+     "url": "https://self-helpfcu.org/rates",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "Self-Help Federal Credit Union",
+    "product": "CD",
+    "offer": "Standard",
+    "status": "Current",
+    "product_name": "60 Month Share Certificate",
+    "apy_1k": "3.35%",
+    "apy_10k": "3.35%",
+    "apy_25k": "3.35%",
+    "apy_100k": "3.35%",
+    "rates_as_of": "2025-03-01",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 4,
+    "counties": "Hartford, Windham",
+    "term": "60 mo",
+    "term_months": 60,
+    "min_deposit": "$500",
+    "notes": "Page prints 'Rates Effective: 3/1/2025'. Read with WebFetch (site refuses plain requests)."
+   },
+   "sources": [
+    {
+     "label": "Self-Help FCU rates",
+     "url": "https://self-helpfcu.org/rates",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "ALERO Financial Credit Union",
+    "product": "Savings",
+    "offer": "Standard",
+    "status": "Current",
+    "product_name": "Elevate High Yield Savings",
+    "apy_1k": "3.81%",
+    "apy_10k": "3.81%",
+    "apy_25k": "3.81%",
+    "apy_100k": "3.81%",
+    "rates_as_of": "2026-12-01",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 1,
+    "counties": "Hartford",
+    "min_deposit": "$0",
+    "conditions": "No minimum and no stated requirements (product page); Prosperity High Yield Savings pays 3.56% at $100K+ and 3.75% at $250K+; Regular Share pays 0.05%",
+    "notes": "Rates effective 12/1/26 (page). Site refuses plain requests; read with WebFetch."
+   },
+   "sources": [
+    {
+     "label": "Alero Financial rates",
+     "url": "https://www.alerofinancial.org/about-us/rates",
+     "type": "primary"
+    },
+    {
+     "label": "Alero Elevate High Yield Savings",
+     "url": "https://www.alerofinancial.org/savings/elevate-high-yield-savings-account",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 2,
+    "counties": 2
+   }
+  },
+  {
+   "fields": {
+    "institution": "ALERO Financial Credit Union",
+    "product": "Money market",
+    "offer": "Standard",
+    "status": "Current",
+    "product_name": "Money Market Account",
+    "apy_1k": "0.70%",
+    "apy_10k": "0.90%",
+    "apy_25k": "1.01%",
+    "apy_100k": "1.51%",
+    "rates_as_of": "2026-12-01",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 1,
+    "counties": "Hartford",
+    "conditions": "0.80% at $2,500+; 2.02% at $250K+",
+    "notes": "Rates effective 12/1/26 (page). Site refuses plain requests; read with WebFetch."
+   },
+   "sources": [
+    {
+     "label": "Alero Financial rates",
+     "url": "https://www.alerofinancial.org/about-us/rates",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "ALERO Financial Credit Union",
+    "product": "CD",
+    "offer": "Standard",
+    "status": "Current",
+    "product_name": "6-Month Share Certificate",
+    "apy_1k": "3.25%",
+    "apy_10k": "3.30%",
+    "apy_25k": "3.30%",
+    "apy_100k": "3.30%",
+    "rates_as_of": "2026-12-01",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 1,
+    "counties": "Hartford",
+    "term": "6 mo",
+    "term_months": 6,
+    "min_deposit": "$1,000",
+    "conditions": "3.30% at $10,000+",
+    "notes": "Rates effective 12/1/26 (page). Site refuses plain requests; read with WebFetch."
+   },
+   "sources": [
+    {
+     "label": "Alero Financial rates",
+     "url": "https://www.alerofinancial.org/about-us/rates",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "ALERO Financial Credit Union",
+    "product": "CD",
+    "offer": "Standard",
+    "status": "Current",
+    "product_name": "12-Month Share Certificate",
+    "apy_1k": "3.51%",
+    "apy_10k": "3.56%",
+    "apy_25k": "3.56%",
+    "apy_100k": "3.56%",
+    "rates_as_of": "2026-12-01",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 1,
+    "counties": "Hartford",
+    "term": "12 mo",
+    "term_months": 12,
+    "min_deposit": "$1,000",
+    "conditions": "3.56% at $10,000+",
+    "notes": "Rates effective 12/1/26 (page). Site refuses plain requests; read with WebFetch."
+   },
+   "sources": [
+    {
+     "label": "Alero Financial rates",
+     "url": "https://www.alerofinancial.org/about-us/rates",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "ALERO Financial Credit Union",
+    "product": "CD",
+    "offer": "Standard",
+    "status": "Current",
+    "product_name": "24-Month Share Certificate",
+    "apy_1k": "3.46%",
+    "apy_10k": "3.52%",
+    "apy_25k": "3.52%",
+    "apy_100k": "3.52%",
+    "rates_as_of": "2026-12-01",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 1,
+    "counties": "Hartford",
+    "term": "24 mo",
+    "term_months": 24,
+    "min_deposit": "$1,000",
+    "conditions": "3.52% at $10,000+",
+    "notes": "Rates effective 12/1/26 (page). Site refuses plain requests; read with WebFetch."
+   },
+   "sources": [
+    {
+     "label": "Alero Financial rates",
+     "url": "https://www.alerofinancial.org/about-us/rates",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "ALERO Financial Credit Union",
+    "product": "CD",
+    "offer": "Standard",
+    "status": "Current",
+    "product_name": "36-Month Share Certificate",
+    "apy_1k": "3.52%",
+    "apy_10k": "3.57%",
+    "apy_25k": "3.57%",
+    "apy_100k": "3.57%",
+    "rates_as_of": "2026-12-01",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 1,
+    "counties": "Hartford",
+    "term": "36 mo",
+    "term_months": 36,
+    "min_deposit": "$1,000",
+    "conditions": "3.57% at $10,000+",
+    "notes": "Rates effective 12/1/26 (page). Site refuses plain requests; read with WebFetch."
+   },
+   "sources": [
+    {
+     "label": "Alero Financial rates",
+     "url": "https://www.alerofinancial.org/about-us/rates",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 1,
+    "counties": 1
+   }
+  },
+  {
+   "fields": {
+    "institution": "ALERO Financial Credit Union",
+    "product": "CD",
+    "offer": "Special",
+    "status": "Current",
+    "product_name": "18-Month Promotional Share Certificate",
+    "apy_1k": "4.27%",
+    "apy_10k": "4.27%",
+    "apy_25k": "4.27%",
+    "apy_100k": "4.27%",
+    "rates_as_of": "2026-12-01",
+    "inst_type": "Credit union",
+    "membership": "Open",
+    "local_branches": 1,
+    "counties": "Hartford",
+    "term": "18 mo",
+    "term_months": 18,
+    "min_deposit": "$500",
+    "conditions": "New money from another financial institution only; limited time (offer started Oct 1, 2026); renews at the 12-month rate",
+    "notes": "Rates effective 12/1/26 (page). Site refuses plain requests; read with WebFetch."
+   },
+   "sources": [
+    {
+     "label": "Alero Financial rates",
+     "url": "https://www.alerofinancial.org/about-us/rates",
+     "type": "primary"
+    },
+    {
+     "label": "Alero share certificate promotion",
+     "url": "https://www.alerofinancial.org/savings/share-certificate",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA branch file (Q2 2026)",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "local_branches": 2,
+    "counties": 2
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "2026-11-29-ascend-bank-savings-special-item",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ascend Bank deposit rates",
+     "url": "https://ascend.bank/personal/bank/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ascend-bank-savings-standard-item",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ascend Bank deposit rates",
+     "url": "https://ascend.bank/personal/bank/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ascend-bank-money-market-standard-item",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ascend Bank deposit rates",
+     "url": "https://ascend.bank/personal/bank/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ascend-bank-money-market-special-item",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ascend Bank deposit rates",
+     "url": "https://ascend.bank/personal/bank/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ascend-bank-cd-standard-3-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ascend Bank deposit rates",
+     "url": "https://ascend.bank/personal/bank/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ascend-bank-cd-standard-6-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ascend Bank deposit rates",
+     "url": "https://ascend.bank/personal/bank/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ascend-bank-cd-standard-12-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ascend Bank deposit rates",
+     "url": "https://ascend.bank/personal/bank/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ascend-bank-cd-standard-18-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ascend Bank deposit rates",
+     "url": "https://ascend.bank/personal/bank/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ascend-bank-cd-standard-24-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ascend Bank deposit rates",
+     "url": "https://ascend.bank/personal/bank/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ascend-bank-cd-standard-36-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ascend Bank deposit rates",
+     "url": "https://ascend.bank/personal/bank/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ascend-bank-cd-standard-48-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ascend Bank deposit rates",
+     "url": "https://ascend.bank/personal/bank/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ascend-bank-cd-standard-60-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ascend Bank deposit rates",
+     "url": "https://ascend.bank/personal/bank/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ascend-bank-cd-special-19-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ascend Bank deposit rates",
+     "url": "https://ascend.bank/personal/bank/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ascend-bank-cd-special-12-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ascend Bank deposit rates",
+     "url": "https://ascend.bank/personal/bank/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ascend-bank-cd-special-17-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ascend Bank deposit rates",
+     "url": "https://ascend.bank/personal/bank/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ascend-bank-cd-special-9-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ascend Bank deposit rates",
+     "url": "https://ascend.bank/personal/bank/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ascend-bank-cd-special-5-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ascend Bank deposit rates",
+     "url": "https://ascend.bank/personal/bank/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-20-banknewport-savings-standard-item",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-30 -> 2026-12-01 (page now prints 'The Annual Percentage Yield (APY) is accurate as of: December 1, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "BankNewport rates",
+     "url": "https://www.banknewport.com/rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-20-banknewport-money-market-standard-item",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-30 -> 2026-12-01 (page now prints 'The Annual Percentage Yield (APY) is accurate as of: December 1, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "BankNewport rates",
+     "url": "https://www.banknewport.com/rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-20-banknewport-money-market-special-item",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-30 -> 2026-12-01 (page now prints 'The Annual Percentage Yield (APY) is accurate as of: December 1, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "BankNewport rates",
+     "url": "https://www.banknewport.com/rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-20-banknewport-cd-standard-6-mo",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-30 -> 2026-12-01 (page now prints 'The Annual Percentage Yield (APY) is accurate as of: December 1, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "BankNewport rates",
+     "url": "https://www.banknewport.com/rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-20-banknewport-cd-standard-18-mo",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-30 -> 2026-12-01 (page now prints 'The Annual Percentage Yield (APY) is accurate as of: December 1, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "BankNewport rates",
+     "url": "https://www.banknewport.com/rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-20-banknewport-cd-standard-24-mo",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-30 -> 2026-12-01 (page now prints 'The Annual Percentage Yield (APY) is accurate as of: December 1, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "BankNewport rates",
+     "url": "https://www.banknewport.com/rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-20-banknewport-cd-special-12-mo",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-30 -> 2026-12-01 (page now prints 'The Annual Percentage Yield (APY) is accurate as of: December 1, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "BankNewport rates",
+     "url": "https://www.banknewport.com/rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-20-banknewport-cd-special-18-mo",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-30 -> 2026-12-01 (page now prints 'The Annual Percentage Yield (APY) is accurate as of: December 1, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "BankNewport rates",
+     "url": "https://www.banknewport.com/rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-20-banknewport-cd-special-24-mo",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-30 -> 2026-12-01 (page now prints 'The Annual Percentage Yield (APY) is accurate as of: December 1, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "BankNewport rates",
+     "url": "https://www.banknewport.com/rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-20-banknewport-cd-special-7-mo",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-30 -> 2026-12-01 (page now prints 'The Annual Percentage Yield (APY) is accurate as of: December 1, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "BankNewport rates",
+     "url": "https://www.banknewport.com/rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-22-charter-oak-federal-credit-union-savings-standard-item",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-30 -> 2026-12-01 (page now prints 'Rates Effective December 1st, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Charter Oak rates",
+     "url": "https://charteroak.org/personal-banking/savings-accounts/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-22-charter-oak-federal-credit-union-money-market-standard-item",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-30 -> 2026-12-01 (page now prints 'Rates Effective December 1st, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Charter Oak rates",
+     "url": "https://charteroak.org/personal-banking/money-markets/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-22-charter-oak-federal-credit-union-money-market-special-item",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-30 -> 2026-12-01 (page now prints 'Rates Effective December 1st, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Charter Oak rates",
+     "url": "https://charteroak.org/personal-banking/money-markets/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-22-charter-oak-federal-credit-union-cd-standard-3-mo",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-30 -> 2026-12-01 (page now prints 'Rates Effective December 1st, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Charter Oak rates",
+     "url": "https://charteroak.org/personal-banking/cd-share-certificates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-22-charter-oak-federal-credit-union-cd-standard-6-mo",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-30 -> 2026-12-01 (page now prints 'Rates Effective December 1st, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Charter Oak rates",
+     "url": "https://charteroak.org/personal-banking/cd-share-certificates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-22-charter-oak-federal-credit-union-cd-standard-12-mo",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-30 -> 2026-12-01 (page now prints 'Rates Effective December 1st, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Charter Oak rates",
+     "url": "https://charteroak.org/personal-banking/cd-share-certificates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-22-charter-oak-federal-credit-union-cd-standard-18-mo",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-30 -> 2026-12-01 (page now prints 'Rates Effective December 1st, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Charter Oak rates",
+     "url": "https://charteroak.org/personal-banking/cd-share-certificates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-22-charter-oak-federal-credit-union-cd-standard-24-mo",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-30 -> 2026-12-01 (page now prints 'Rates Effective December 1st, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Charter Oak rates",
+     "url": "https://charteroak.org/personal-banking/cd-share-certificates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-22-charter-oak-federal-credit-union-cd-standard-36-mo",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-30 -> 2026-12-01 (page now prints 'Rates Effective December 1st, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Charter Oak rates",
+     "url": "https://charteroak.org/personal-banking/cd-share-certificates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-22-charter-oak-federal-credit-union-cd-standard-48-mo",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-30 -> 2026-12-01 (page now prints 'Rates Effective December 1st, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Charter Oak rates",
+     "url": "https://charteroak.org/personal-banking/cd-share-certificates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-22-charter-oak-federal-credit-union-cd-standard-60-mo",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-30 -> 2026-12-01 (page now prints 'Rates Effective December 1st, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Charter Oak rates",
+     "url": "https://charteroak.org/personal-banking/cd-share-certificates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-22-charter-oak-federal-credit-union-cd-special-8-mo",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-30 -> 2026-12-01 (page now prints 'Rates Effective December 1st, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Charter Oak rates",
+     "url": "https://charteroak.org/personal-banking/cd-share-certificates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-22-charter-oak-federal-credit-union-cd-special-30-mo",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-30 -> 2026-12-01 (page now prints 'Rates Effective December 1st, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Charter Oak rates",
+     "url": "https://charteroak.org/personal-banking/cd-share-certificates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-navy-federal-credit-union-cd-standard-3-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of Dec 02, 2026 ET.'); rates unchanged",
+   "sources": [
+    {
+     "label": "Navy Federal rates",
+     "url": "https://www.navyfederal.org/rates.html",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-navy-federal-credit-union-cd-standard-12-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of Dec 02, 2026 ET.'); rates unchanged",
+   "sources": [
+    {
+     "label": "Navy Federal rates",
+     "url": "https://www.navyfederal.org/rates.html",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-navy-federal-credit-union-cd-standard-18-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of Dec 02, 2026 ET.'); rates unchanged",
+   "sources": [
+    {
+     "label": "Navy Federal rates",
+     "url": "https://www.navyfederal.org/rates.html",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-navy-federal-credit-union-cd-standard-24-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of Dec 02, 2026 ET.'); rates unchanged",
+   "sources": [
+    {
+     "label": "Navy Federal rates",
+     "url": "https://www.navyfederal.org/rates.html",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-navy-federal-credit-union-cd-standard-36-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of Dec 02, 2026 ET.'); rates unchanged",
+   "sources": [
+    {
+     "label": "Navy Federal rates",
+     "url": "https://www.navyfederal.org/rates.html",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-navy-federal-credit-union-cd-standard-60-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of Dec 02, 2026 ET.'); rates unchanged",
+   "sources": [
+    {
+     "label": "Navy Federal rates",
+     "url": "https://www.navyfederal.org/rates.html",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-navy-federal-credit-union-cd-special-12-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of Dec 02, 2026 ET.'); rates unchanged",
+   "sources": [
+    {
+     "label": "Navy Federal rates",
+     "url": "https://www.navyfederal.org/rates.html",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-navy-federal-credit-union-savings-standard-item",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of Dec 02, 2026 ET.'); rates unchanged",
+   "sources": [
+    {
+     "label": "Navy Federal rates",
+     "url": "https://www.navyfederal.org/rates.html",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-navy-federal-credit-union-money-market-standard-item",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of Dec 02, 2026 ET.'); rates unchanged",
+   "sources": [
+    {
+     "label": "Navy Federal rates",
+     "url": "https://www.navyfederal.org/rates.html",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-24-the-peoples-credit-union-savings-special-item",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Active as of 12.02.2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "The Peoples CU rates",
+     "url": "https://www.peoplescu.com/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-the-peoples-credit-union-savings-standard-item",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Active as of 12.02.2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "The Peoples CU rates",
+     "url": "https://www.peoplescu.com/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-the-peoples-credit-union-money-market-standard-item",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Active as of 12.02.2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "The Peoples CU rates",
+     "url": "https://www.peoplescu.com/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-the-peoples-credit-union-money-market-special-item",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Active as of 12.02.2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "The Peoples CU rates",
+     "url": "https://www.peoplescu.com/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-the-peoples-credit-union-cd-standard-3-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Active as of 12.02.2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "The Peoples CU rates",
+     "url": "https://www.peoplescu.com/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-the-peoples-credit-union-cd-standard-6-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Active as of 12.02.2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "The Peoples CU rates",
+     "url": "https://www.peoplescu.com/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-the-peoples-credit-union-cd-standard-12-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Active as of 12.02.2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "The Peoples CU rates",
+     "url": "https://www.peoplescu.com/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-the-peoples-credit-union-cd-standard-18-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Active as of 12.02.2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "The Peoples CU rates",
+     "url": "https://www.peoplescu.com/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-the-peoples-credit-union-cd-standard-24-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Active as of 12.02.2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "The Peoples CU rates",
+     "url": "https://www.peoplescu.com/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-the-peoples-credit-union-cd-standard-36-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Active as of 12.02.2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "The Peoples CU rates",
+     "url": "https://www.peoplescu.com/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-the-peoples-credit-union-cd-standard-48-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Active as of 12.02.2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "The Peoples CU rates",
+     "url": "https://www.peoplescu.com/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-the-peoples-credit-union-cd-standard-60-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Active as of 12.02.2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "The Peoples CU rates",
+     "url": "https://www.peoplescu.com/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-selfreliance-federal-credit-union-savings-standard-item",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates effective as of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Selfreliance rates",
+     "url": "https://www.selfreliance.com/join-about-us/all-rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-selfreliance-federal-credit-union-money-market-standard-item",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates effective as of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Selfreliance rates",
+     "url": "https://www.selfreliance.com/join-about-us/all-rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-selfreliance-federal-credit-union-cd-standard-6-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates effective as of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Selfreliance rates",
+     "url": "https://www.selfreliance.com/join-about-us/all-rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-selfreliance-federal-credit-union-cd-standard-12-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates effective as of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Selfreliance rates",
+     "url": "https://www.selfreliance.com/join-about-us/all-rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-selfreliance-federal-credit-union-cd-standard-24-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates effective as of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Selfreliance rates",
+     "url": "https://www.selfreliance.com/join-about-us/all-rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-selfreliance-federal-credit-union-cd-standard-36-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates effective as of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Selfreliance rates",
+     "url": "https://www.selfreliance.com/join-about-us/all-rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-selfreliance-federal-credit-union-cd-special-5-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates effective as of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Selfreliance rates",
+     "url": "https://www.selfreliance.com/join-about-us/all-rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-selfreliance-federal-credit-union-cd-special-13-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates effective as of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Selfreliance rates",
+     "url": "https://www.selfreliance.com/join-about-us/all-rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-the-torrington-savings-bank-savings-standard-item",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Effective Date: December 2, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Torrington Savings Bank rates",
+     "url": "https://www.torringtonsavings.bank/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-the-torrington-savings-bank-money-market-standard-item",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Effective Date: December 2, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Torrington Savings Bank rates",
+     "url": "https://www.torringtonsavings.bank/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-the-torrington-savings-bank-cd-standard-3-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Effective Date: December 2, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Torrington Savings Bank rates",
+     "url": "https://www.torringtonsavings.bank/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-the-torrington-savings-bank-cd-standard-6-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Effective Date: December 2, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Torrington Savings Bank rates",
+     "url": "https://www.torringtonsavings.bank/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-the-torrington-savings-bank-cd-standard-12-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Effective Date: December 2, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Torrington Savings Bank rates",
+     "url": "https://www.torringtonsavings.bank/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-the-torrington-savings-bank-cd-standard-18-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Effective Date: December 2, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Torrington Savings Bank rates",
+     "url": "https://www.torringtonsavings.bank/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-the-torrington-savings-bank-cd-standard-24-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Effective Date: December 2, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Torrington Savings Bank rates",
+     "url": "https://www.torringtonsavings.bank/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-the-torrington-savings-bank-cd-standard-36-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Effective Date: December 2, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Torrington Savings Bank rates",
+     "url": "https://www.torringtonsavings.bank/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-the-torrington-savings-bank-cd-standard-48-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Effective Date: December 2, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Torrington Savings Bank rates",
+     "url": "https://www.torringtonsavings.bank/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-the-torrington-savings-bank-cd-standard-60-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Effective Date: December 2, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Torrington Savings Bank rates",
+     "url": "https://www.torringtonsavings.bank/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-the-torrington-savings-bank-cd-special-7-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Effective Date: December 2, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Torrington Savings Bank rates",
+     "url": "https://www.torringtonsavings.bank/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-the-torrington-savings-bank-cd-special-11-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Effective Date: December 2, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Torrington Savings Bank rates",
+     "url": "https://www.torringtonsavings.bank/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-the-torrington-savings-bank-cd-special-15-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Effective Date: December 2, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Torrington Savings Bank rates",
+     "url": "https://www.torringtonsavings.bank/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-webster-bank-savings-standard-item",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Effective as of December 2, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Webster consumer deposit rates",
+     "url": "https://www.websterbank.com/security/protect-yourself/disclosure-fees/consumer-deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-webster-bank-money-market-standard-item",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Effective as of December 2, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Webster consumer deposit rates",
+     "url": "https://www.websterbank.com/security/protect-yourself/disclosure-fees/consumer-deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-webster-bank-cd-standard-3-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Effective as of December 2, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Webster consumer deposit rates",
+     "url": "https://www.websterbank.com/security/protect-yourself/disclosure-fees/consumer-deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-webster-bank-cd-standard-6-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Effective as of December 2, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Webster consumer deposit rates",
+     "url": "https://www.websterbank.com/security/protect-yourself/disclosure-fees/consumer-deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-webster-bank-cd-standard-12-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Effective as of December 2, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Webster consumer deposit rates",
+     "url": "https://www.websterbank.com/security/protect-yourself/disclosure-fees/consumer-deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-webster-bank-cd-standard-24-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Effective as of December 2, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Webster consumer deposit rates",
+     "url": "https://www.websterbank.com/security/protect-yourself/disclosure-fees/consumer-deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-webster-bank-cd-standard-36-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Effective as of December 2, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Webster consumer deposit rates",
+     "url": "https://www.websterbank.com/security/protect-yourself/disclosure-fees/consumer-deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-webster-bank-cd-standard-48-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Effective as of December 2, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Webster consumer deposit rates",
+     "url": "https://www.websterbank.com/security/protect-yourself/disclosure-fees/consumer-deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-webster-bank-cd-standard-60-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Effective as of December 2, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Webster consumer deposit rates",
+     "url": "https://www.websterbank.com/security/protect-yourself/disclosure-fees/consumer-deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-webster-bank-cd-special-11-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Effective as of December 2, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Webster consumer deposit rates",
+     "url": "https://www.websterbank.com/security/protect-yourself/disclosure-fees/consumer-deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-webster-bank-cd-special-18-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Effective as of December 2, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Webster consumer deposit rates",
+     "url": "https://www.websterbank.com/security/protect-yourself/disclosure-fees/consumer-deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-westerly-community-credit-union-savings-standard-item",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Annual Percentage Yield (APY) is effective as of 12/02/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Westerly Community CU deposit rates",
+     "url": "https://www.westerlyccu.com/resources/explore/rates/deposit-rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-westerly-community-credit-union-money-market-special-item",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Annual Percentage Yield (APY) is effective as of 12/02/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Westerly Community CU deposit rates",
+     "url": "https://www.westerlyccu.com/resources/explore/rates/deposit-rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-westerly-community-credit-union-cd-standard-3-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Annual Percentage Yield (APY) is effective as of 12/02/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Westerly Community CU deposit rates",
+     "url": "https://www.westerlyccu.com/resources/explore/rates/deposit-rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-westerly-community-credit-union-cd-standard-6-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Annual Percentage Yield (APY) is effective as of 12/02/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Westerly Community CU deposit rates",
+     "url": "https://www.westerlyccu.com/resources/explore/rates/deposit-rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-westerly-community-credit-union-cd-standard-12-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Annual Percentage Yield (APY) is effective as of 12/02/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Westerly Community CU deposit rates",
+     "url": "https://www.westerlyccu.com/resources/explore/rates/deposit-rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-westerly-community-credit-union-cd-standard-18-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Annual Percentage Yield (APY) is effective as of 12/02/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Westerly Community CU deposit rates",
+     "url": "https://www.westerlyccu.com/resources/explore/rates/deposit-rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-westerly-community-credit-union-cd-standard-24-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Annual Percentage Yield (APY) is effective as of 12/02/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Westerly Community CU deposit rates",
+     "url": "https://www.westerlyccu.com/resources/explore/rates/deposit-rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-westerly-community-credit-union-cd-standard-36-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Annual Percentage Yield (APY) is effective as of 12/02/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Westerly Community CU deposit rates",
+     "url": "https://www.westerlyccu.com/resources/explore/rates/deposit-rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-westerly-community-credit-union-cd-standard-48-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Annual Percentage Yield (APY) is effective as of 12/02/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Westerly Community CU deposit rates",
+     "url": "https://www.westerlyccu.com/resources/explore/rates/deposit-rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-westerly-community-credit-union-cd-standard-60-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Annual Percentage Yield (APY) is effective as of 12/02/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Westerly Community CU deposit rates",
+     "url": "https://www.westerlyccu.com/resources/explore/rates/deposit-rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-westerly-community-credit-union-cd-special-3-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Annual Percentage Yield (APY) is effective as of 12/02/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Westerly Community CU deposit rates",
+     "url": "https://www.westerlyccu.com/resources/explore/rates/deposit-rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-westerly-community-credit-union-cd-special-8-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Annual Percentage Yield (APY) is effective as of 12/02/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Westerly Community CU deposit rates",
+     "url": "https://www.westerlyccu.com/resources/explore/rates/deposit-rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-westerly-community-credit-union-cd-special-11-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Annual Percentage Yield (APY) is effective as of 12/02/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Westerly Community CU deposit rates",
+     "url": "https://www.westerlyccu.com/resources/explore/rates/deposit-rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-westerly-community-credit-union-cd-special-14-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Annual Percentage Yield (APY) is effective as of 12/02/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Westerly Community CU deposit rates",
+     "url": "https://www.westerlyccu.com/resources/explore/rates/deposit-rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-windsor-federal-bank-savings-standard-item",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'As of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Windsor Federal rates",
+     "url": "https://windsorfederal.com/resources/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-windsor-federal-bank-money-market-standard-item",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'As of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Windsor Federal rates",
+     "url": "https://windsorfederal.com/resources/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-windsor-federal-bank-money-market-special-item",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'As of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Windsor Federal rates",
+     "url": "https://windsorfederal.com/resources/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-windsor-federal-bank-cd-standard-3-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'As of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Windsor Federal rates",
+     "url": "https://windsorfederal.com/resources/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-windsor-federal-bank-cd-standard-6-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'As of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Windsor Federal rates",
+     "url": "https://windsorfederal.com/resources/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-windsor-federal-bank-cd-standard-12-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'As of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Windsor Federal rates",
+     "url": "https://windsorfederal.com/resources/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-windsor-federal-bank-cd-standard-18-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'As of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Windsor Federal rates",
+     "url": "https://windsorfederal.com/resources/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-windsor-federal-bank-cd-standard-24-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'As of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Windsor Federal rates",
+     "url": "https://windsorfederal.com/resources/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-windsor-federal-bank-cd-standard-36-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'As of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Windsor Federal rates",
+     "url": "https://windsorfederal.com/resources/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-windsor-federal-bank-cd-standard-48-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'As of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Windsor Federal rates",
+     "url": "https://windsorfederal.com/resources/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-windsor-federal-bank-cd-standard-60-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'As of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Windsor Federal rates",
+     "url": "https://windsorfederal.com/resources/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-windsor-federal-bank-cd-special-5-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'As of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Windsor Federal rates",
+     "url": "https://windsorfederal.com/resources/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-windsor-federal-bank-cd-special-11-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'As of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Windsor Federal rates",
+     "url": "https://windsorfederal.com/resources/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-windsor-federal-bank-cd-special-28-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'As of 12/2/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Windsor Federal rates",
+     "url": "https://windsorfederal.com/resources/rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-01-achieve-financial-credit-union-savings-standard-item",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-01 -> 2026-12-01 (page now prints 'Time Based Savings Rates Effective as of 12/1/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Achieve Financial CU deposit rates",
+     "url": "https://www.achievefinancialcu.com/Accounts/Deposit-Rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-01-achieve-financial-credit-union-money-market-standard-item",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-01 -> 2026-12-01 (page now prints 'Time Based Savings Rates Effective as of 12/1/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Achieve Financial CU deposit rates",
+     "url": "https://www.achievefinancialcu.com/Accounts/Deposit-Rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-01-achieve-financial-credit-union-cd-standard-6-mo",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-01 -> 2026-12-01 (page now prints 'Time Based Savings Rates Effective as of 12/1/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Achieve Financial CU deposit rates",
+     "url": "https://www.achievefinancialcu.com/Accounts/Deposit-Rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-01-achieve-financial-credit-union-cd-standard-12-mo",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-01 -> 2026-12-01 (page now prints 'Time Based Savings Rates Effective as of 12/1/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Achieve Financial CU deposit rates",
+     "url": "https://www.achievefinancialcu.com/Accounts/Deposit-Rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-01-achieve-financial-credit-union-cd-standard-18-mo",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-01 -> 2026-12-01 (page now prints 'Time Based Savings Rates Effective as of 12/1/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Achieve Financial CU deposit rates",
+     "url": "https://www.achievefinancialcu.com/Accounts/Deposit-Rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-01-achieve-financial-credit-union-cd-standard-24-mo",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-01 -> 2026-12-01 (page now prints 'Time Based Savings Rates Effective as of 12/1/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Achieve Financial CU deposit rates",
+     "url": "https://www.achievefinancialcu.com/Accounts/Deposit-Rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-01-achieve-financial-credit-union-cd-standard-36-mo",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-01 -> 2026-12-01 (page now prints 'Time Based Savings Rates Effective as of 12/1/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Achieve Financial CU deposit rates",
+     "url": "https://www.achievefinancialcu.com/Accounts/Deposit-Rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-01-achieve-financial-credit-union-cd-standard-48-mo",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-01 -> 2026-12-01 (page now prints 'Time Based Savings Rates Effective as of 12/1/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Achieve Financial CU deposit rates",
+     "url": "https://www.achievefinancialcu.com/Accounts/Deposit-Rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-01-achieve-financial-credit-union-cd-standard-60-mo",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-01 -> 2026-12-01 (page now prints 'Time Based Savings Rates Effective as of 12/1/2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Achieve Financial CU deposit rates",
+     "url": "https://www.achievefinancialcu.com/Accounts/Deposit-Rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ion-bank-savings-standard-item",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of Wednesday, December 02, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ion Bank deposit rates",
+     "url": "https://ionbank.com/rates/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ion-bank-money-market-standard-item",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of Wednesday, December 02, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ion Bank deposit rates",
+     "url": "https://ionbank.com/rates/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ion-bank-cd-standard-3-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of Wednesday, December 02, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ion Bank deposit rates",
+     "url": "https://ionbank.com/rates/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ion-bank-cd-standard-6-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of Wednesday, December 02, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ion Bank deposit rates",
+     "url": "https://ionbank.com/rates/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ion-bank-cd-standard-12-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of Wednesday, December 02, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ion Bank deposit rates",
+     "url": "https://ionbank.com/rates/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ion-bank-cd-standard-18-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of Wednesday, December 02, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ion Bank deposit rates",
+     "url": "https://ionbank.com/rates/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ion-bank-cd-standard-24-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of Wednesday, December 02, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ion Bank deposit rates",
+     "url": "https://ionbank.com/rates/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ion-bank-cd-standard-36-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of Wednesday, December 02, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ion Bank deposit rates",
+     "url": "https://ionbank.com/rates/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ion-bank-cd-standard-48-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of Wednesday, December 02, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ion Bank deposit rates",
+     "url": "https://ionbank.com/rates/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ion-bank-cd-standard-60-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of Wednesday, December 02, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ion Bank deposit rates",
+     "url": "https://ionbank.com/rates/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ion-bank-cd-special-10-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of Wednesday, December 02, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ion Bank deposit rates",
+     "url": "https://ionbank.com/rates/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ion-bank-cd-special-25-mo",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Rates as of Wednesday, December 02, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Ion Bank deposit rates",
+     "url": "https://ionbank.com/rates/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-ion-bank-savings-special-item",
+   "set": {
+    "apy_1k": "0.55%",
+    "apy_10k": "1.24%",
+    "apy_25k": "1.24%",
+    "apy_100k": "2.00%",
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "apy_1k 0.45% -> 0.55%, apy_10k 1.10% -> 1.24%, apy_25k 1.10% -> 1.24%, apy_100k 1.80% -> 2.00% (Ka-Ching! Savings tiers raised; page 'Rates as of Wednesday, December 02, 2026')",
+   "sources": [
+    {
+     "label": "Ion Bank deposit rates",
+     "url": "https://ionbank.com/rates/deposit-rates/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-polish-and-slavic-federal-credit-union-cd-standard-18-mo",
+   "set": {
+    "apy_1k": "4.25%",
+    "apy_10k": "4.25%",
+    "apy_25k": "4.25%",
+    "apy_100k": "4.25%",
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "apy_1k/10k/25k 2.50% -> 4.25%, apy_100k 3.00% -> 4.25% (18-month term share now 4.25% APY in all three balance tiers; no date printed for term shares, date read)",
+   "sources": [
+    {
+     "label": "PSFCU rates",
+     "url": "https://www.psfcu.com/about-us/terms-and-conditions/rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-polish-and-slavic-federal-credit-union-savings-standard-item",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Effective Date: Wednesday, December 2nd, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "PSFCU rates",
+     "url": "https://www.psfcu.com/about-us/terms-and-conditions/rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-polish-and-slavic-federal-credit-union-money-market-standard-item",
+   "set": {
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "rates_as_of 2026-12-01 -> 2026-12-02 (page now prints 'Effective Date: Wednesday, December 2nd, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "PSFCU rates",
+     "url": "https://www.psfcu.com/about-us/terms-and-conditions/rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-santander-bank-cd-special-11-mo",
+   "set": {
+    "apy_1k": "4.50%",
+    "apy_10k": "4.50%",
+    "apy_25k": "4.50%",
+    "apy_100k": "4.50%",
+    "rates_as_of": "2026-12-02"
+   },
+   "note": "apy 4.25% -> 4.50% on all tiers (featured 11-Month CD; page says APY is accurate as of today)",
+   "sources": [
+    {
+     "label": "Santander CD rates",
+     "url": "https://www.santanderbank.com/personal/savings/certificates-of-deposit/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2025-12-18-police-credit-union-of-connecticut-savings-standard-item",
+   "set": {
+    "apy_1k": "0.05%",
+    "apy_10k": "0.05%",
+    "apy_25k": "0.05%",
+    "apy_100k": "0.05%"
+   },
+   "note": "apy 0.15% -> 0.05% on all tiers (Share Savings now shows 0.05% APY; effective date still printed 12/18/2025)",
+   "sources": [
+    {
+     "label": "Police CU of CT rates",
+     "url": "https://pcuct.org/share-rates",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-union-savings-bank-money-market-standard-item",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-28 -> 2026-12-01 (page now prints 'Updated December 1, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Union Savings Bank rates",
+     "url": "https://www.unionsavings.com/personal-banking/money-market/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-union-savings-bank-savings-standard-item",
+   "set": {
+    "rates_as_of": "2026-12-01"
+   },
+   "note": "rates_as_of 2026-11-28 -> 2026-12-01 (page now prints 'Updated December 1, 2026'); rates unchanged",
+   "sources": [
+    {
+     "label": "Union Savings Bank rates",
+     "url": "https://www.unionsavings.com/savings-account-ct/",
+     "type": "primary"
+    }
+   ]
+  }
+ ],
+ "rechecked": [
+  "2026-06-03-american-eagle-financial-credit-union-savings-standard-item",
+  "2026-06-03-american-eagle-financial-credit-union-money-market-standard-item",
+  "2026-06-03-american-eagle-financial-credit-union-money-market-special-item",
+  "2026-06-03-american-eagle-financial-credit-union-cd-standard-3-mo",
+  "2026-06-03-american-eagle-financial-credit-union-cd-standard-6-mo",
+  "2026-06-03-american-eagle-financial-credit-union-cd-standard-12-mo",
+  "2026-06-03-american-eagle-financial-credit-union-cd-standard-18-mo",
+  "2026-06-03-american-eagle-financial-credit-union-cd-standard-24-mo",
+  "2026-06-03-american-eagle-financial-credit-union-cd-standard-36-mo",
+  "2026-06-03-american-eagle-financial-credit-union-cd-standard-48-mo",
+  "2026-06-03-american-eagle-financial-credit-union-cd-standard-60-mo",
+  "2026-02-06-beacon-bank-and-trust-savings-special-item",
+  "2026-02-06-beacon-bank-and-trust-money-market-special-item",
+  "2026-02-06-beacon-bank-and-trust-cd-special-6-mo",
+  "2026-02-06-beacon-bank-and-trust-cd-special-24-mo",
+  "2026-10-02-westfield-bank-cd-standard-3-mo",
+  "2026-10-02-westfield-bank-cd-standard-6-mo",
+  "2026-10-02-westfield-bank-cd-standard-12-mo",
+  "2026-10-02-westfield-bank-cd-standard-24-mo",
+  "2026-10-02-westfield-bank-cd-standard-36-mo",
+  "2026-10-02-westfield-bank-cd-standard-48-mo",
+  "2026-10-02-westfield-bank-cd-standard-60-mo",
+  "2026-10-02-westfield-bank-cd-special-9-mo",
+  "2026-10-02-westfield-bank-cd-special-13-mo",
+  "2026-09-01-finex-credit-union-savings-special-item",
+  "2026-07-13-the-washington-trust-company-savings-standard-item",
+  "2026-07-13-the-washington-trust-company-cd-standard-3-mo",
+  "2026-07-13-the-washington-trust-company-cd-standard-6-mo",
+  "2026-07-13-the-washington-trust-company-cd-standard-12-mo",
+  "2026-07-13-the-washington-trust-company-cd-standard-18-mo",
+  "2026-07-13-the-washington-trust-company-cd-standard-24-mo",
+  "2026-07-13-the-washington-trust-company-cd-standard-36-mo",
+  "2026-07-13-the-washington-trust-company-cd-standard-48-mo",
+  "2026-07-13-the-washington-trust-company-cd-standard-60-mo",
+  "2026-04-29-the-washington-trust-company-cd-special-13-mo",
+  "2026-04-01-the-washington-trust-company-cd-special-6-mo",
+  "2026-02-13-the-washington-trust-company-cd-special-9-mo",
+  "2026-11-18-thomaston-savings-bank-savings-standard-item",
+  "2026-11-18-thomaston-savings-bank-savings-special-item",
+  "2026-11-18-thomaston-savings-bank-cd-standard-3-mo",
+  "2026-11-18-thomaston-savings-bank-cd-standard-6-mo",
+  "2026-11-18-thomaston-savings-bank-cd-standard-12-mo",
+  "2026-11-18-thomaston-savings-bank-cd-standard-18-mo",
+  "2026-11-18-thomaston-savings-bank-cd-standard-24-mo",
+  "2026-11-18-thomaston-savings-bank-cd-standard-36-mo",
+  "2026-11-18-thomaston-savings-bank-cd-standard-48-mo",
+  "2026-11-18-thomaston-savings-bank-cd-standard-60-mo",
+  "2026-11-23-union-savings-bank-cd-special-5-mo",
+  "2026-11-23-union-savings-bank-cd-special-8-mo",
+  "2026-11-23-union-savings-bank-cd-special-13-mo",
+  "2026-11-23-union-savings-bank-cd-special-25-mo",
+  "2026-11-23-union-savings-bank-cd-special-54-mo",
+  "2026-11-23-connecticut-firefighters-federal-credit-union-cd-special-18-mo",
+  "2026-11-23-franklin-trust-federal-credit-union-savings-standard-item",
+  "2026-11-23-franklin-trust-federal-credit-union-money-market-standard-item",
+  "2026-11-23-franklin-trust-federal-credit-union-cd-standard-12-mo",
+  "2026-11-23-franklin-trust-federal-credit-union-cd-standard-18-mo",
+  "2026-11-23-franklin-trust-federal-credit-union-cd-standard-24-mo",
+  "2026-11-23-franklin-trust-federal-credit-union-cd-standard-36-mo",
+  "2026-11-23-franklin-trust-federal-credit-union-cd-standard-48-mo",
+  "2026-11-23-franklin-trust-federal-credit-union-cd-standard-60-mo",
+  "2026-11-23-union-savings-bank-cd-standard-3-mo",
+  "2026-11-23-union-savings-bank-cd-standard-6-mo",
+  "2026-11-23-union-savings-bank-cd-standard-12-mo",
+  "2026-11-23-union-savings-bank-cd-standard-18-mo",
+  "2026-11-23-union-savings-bank-cd-standard-24-mo",
+  "2026-11-23-union-savings-bank-cd-standard-36-mo",
+  "2026-11-23-union-savings-bank-cd-standard-48-mo",
+  "2026-11-23-union-savings-bank-cd-standard-60-mo",
+  "2026-11-23-union-savings-bank-cd-special-7-mo",
+  "2026-10-06-ellafi-federal-credit-union-cd-standard-3-mo",
+  "2026-10-06-ellafi-federal-credit-union-cd-standard-6-mo",
+  "2026-10-06-ellafi-federal-credit-union-cd-standard-12-mo",
+  "2026-10-06-ellafi-federal-credit-union-cd-standard-18-mo",
+  "2026-10-06-ellafi-federal-credit-union-cd-standard-24-mo",
+  "2026-10-06-ellafi-federal-credit-union-cd-standard-36-mo",
+  "2026-10-06-ellafi-federal-credit-union-cd-standard-48-mo",
+  "2026-10-06-ellafi-federal-credit-union-cd-standard-60-mo",
+  "2026-10-05-waypoint-federal-credit-union-money-market-standard-item",
+  "2026-10-05-waypoint-federal-credit-union-cd-standard-3-mo",
+  "2026-10-05-waypoint-federal-credit-union-cd-standard-6-mo",
+  "2026-10-05-waypoint-federal-credit-union-cd-standard-12-mo",
+  "2026-10-05-waypoint-federal-credit-union-cd-standard-24-mo",
+  "2026-10-05-waypoint-federal-credit-union-cd-standard-36-mo",
+  "2026-10-05-waypoint-federal-credit-union-cd-standard-48-mo",
+  "2026-10-05-waypoint-federal-credit-union-cd-standard-60-mo",
+  "2026-10-05-jewett-city-savings-bank-cd-standard-3-mo",
+  "2026-10-05-jewett-city-savings-bank-cd-standard-6-mo",
+  "2026-10-05-jewett-city-savings-bank-cd-standard-12-mo",
+  "2026-10-05-jewett-city-savings-bank-cd-standard-18-mo",
+  "2026-10-05-jewett-city-savings-bank-cd-standard-24-mo",
+  "2026-10-05-jewett-city-savings-bank-cd-standard-36-mo",
+  "2026-10-05-jewett-city-savings-bank-cd-standard-48-mo",
+  "2026-10-05-jewett-city-savings-bank-cd-standard-60-mo",
+  "2026-10-05-jewett-city-savings-bank-cd-special-7-mo",
+  "2026-10-05-jewett-city-savings-bank-cd-special-11-mo",
+  "2026-10-05-jewett-city-savings-bank-cd-special-18-mo",
+  "2026-10-05-jewett-city-savings-bank-savings-standard-item",
+  "2026-10-05-jewett-city-savings-bank-money-market-standard-item",
+  "2026-10-01-waypoint-federal-credit-union-savings-standard-item",
+  "2026-10-01-waypoint-federal-credit-union-savings-special-item",
+  "2026-10-01-police-credit-union-of-connecticut-cd-standard-6-mo",
+  "2026-10-01-police-credit-union-of-connecticut-cd-standard-12-mo",
+  "2026-10-01-police-credit-union-of-connecticut-cd-standard-24-mo",
+  "2026-10-01-police-credit-union-of-connecticut-cd-standard-36-mo",
+  "2026-10-01-police-credit-union-of-connecticut-cd-standard-48-mo",
+  "2026-10-01-police-credit-union-of-connecticut-cd-standard-60-mo",
+  "2026-10-01-community-healthcare-credit-union-savings-standard-item",
+  "2026-10-01-community-healthcare-credit-union-cd-standard-6-mo",
+  "2026-10-01-community-healthcare-credit-union-cd-standard-12-mo",
+  "2026-10-01-connecticut-labor-department-federal-credit-union-savings-standard-item",
+  "2026-10-01-connecticut-labor-department-federal-credit-union-cd-standard-6-mo"
+ ]
+}
