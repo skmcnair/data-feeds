@@ -1,23 +1,30 @@
 {
-  "last_review": "2026-12-01T00:40:00-05:00",
-  "last_review_file": "2026-12-01-0040.json",
+  "last_review": "2026-12-02T00:53:00-05:00",
+  "last_review_file": "2026-12-02-0053.json",
   "last_review_result": "partial",
   "last_review_errors": [
-    "The add_repo tool isn't offered in this session; the repo was already attached and cloned and pushed normally",
-    "Waiting list: 15 items, none a credit union move (Sunmark/Directors Choice merger story, NY CU Association roundtable, North 65 Chamber award, NCUA testimony, and non-credit-union items from Stock Titan, azcentral, Go Local Prov, VISTA.Today, Union Leader, Wisevoter, Journal Gazette, WCTV)",
-    "Resolved from Nov 30: Penn State FCU's Rick Tabor isn't retiring - he moved from CFO to CEO on Jan 1, 2026 (Cheryl Barr retired), so David Restino's row is right as it is and no Tabor row is needed",
-    "Skipped as announced before Oct 20: Rhode Island CU (Suvall/Zeppa, June), UnitedOne CU (Rooney/Sonnemann, Feb), Midcoast FCU (Carter/Gervais, March), Holy Rosary CU (Selhorst, Aug), Guardian CU, CES CU, Forrit CU, Mid American CU, Treasury Department FCU, Police CU of CT, Charter Oak (Knell, Nov 2025), NorthCountry FCU and Metro CU (Oct 5), Hudson Valley CU (Sept 29), AmeriCU (May/Oct 7), Cornerstone Community Financial (Aug 4), UT FCU (Sept 8), University CU/TwinStar (2025)",
-    "Not confirmed: a Mainebiz headline about a Bucksport, Maine credit union leader retiring in 2027 - the page wouldn't open and no other source gave the name, credit union or date",
+    "The add_repo tool isn't offered in this session (3 tries); the repo was already reachable with push access, so it was cloned and pushed normally",
+    "FAIRWINDS: only CU Times' Dec 1 headline and summary are readable (paywalled) and no FAIRWINDS release turned up, so Jim Adamczyk's row rests on that story; no source says Larry Tobin is retiring, so he has no row of his own (named in Adamczyk's succeeds). Effective date not given",
+    "Waiting list: 29 items. New rows from 3 (Brittni Stout x2, Belco, FAIRWINDS); Ben Austin (CU Circle), Tim French and Meredith Innes were already tracked; the rest weren't U.S. credit union moves (Coinbax, Data Zoo, Colliers, Las Vegas REALTORS, Community Heart & Soul, REMSA, Regions Foundation, Ghana awards, board seat at Maine State CU, AmeriCU/Finalytics, equipifi, a CEO interview on crypto loans, league events)",
+    "Search sweep: nothing else new in the last 3 days. Skipped as announced before Oct 20 or long done: Day Air CU (Theobald, Oct 13), Family First CU interim CEO (Sept 25), Union Building Trades FCU (Dec 2025), Create CU VPs (June), Universal 1 CU (June), Royal CU (Sept 17), Acadia FCU (2024), Firstmark CU (2025)",
     "Re-checks: no changes. Plus CU's NCUA data is still Q2 2026 (Q3 call report file still not published); Great Erie FCU's NCUA record still lists Robyn Young as CEO; no successor named yet for WESTconsin's Jim Wookey or Plus CU's Carol Schumacher",
-    "CU Circle: no new posts since Nov 24",
-    "Logo reviews: Navy Federal, Fremont FCU and Unitus logos are unchanged on their sites (kept). Their logos are inline SVG in the page header, so the weekly check can't re-read them from the homepage address and will flag them again; the other 41 flagged logos belong to the mergers and exec-jobs feeds and were left for those reviews",
-    "Page reading: CU Today, Mainebiz, PA Business Central, Banker & Tradesman and AllTrust pages returned errors; the CU Connection people page, CU Daily and CUInsight feeds and CUbroadcast archives weren't read (permission prompts unanswered in this unattended run). The collector still covers CU Connection and CU Daily"
+    "CU Circle: one post in the last 4 days (Ben Austin at LLCU, already tracked)",
+    "Page reading: CUInsight press-release pages and CU Today returned errors; the CU Connection page opened only after a search surfaced it",
+    "Logos: Belco added from its live header (CSS background imgs/logo.png on belco.org). find_logo.py and verify_logos.py both hang on belco.org: the CSS-logo regex in css_logos() never finishes on the theme stylesheet (css/main.css, 390 KB). Logo recorded with verify_logos.py --confirm against the live site today. FAIRWINDS and LLCU already had logos"
   ],
   "last_review_report": {
     "added": [
       {
-        "id": "2026-11-30-tim-french-land-of-lincoln-credit-union-promoted",
-        "summary": "Tim French / Land of Lincoln Credit Union / Promoted"
+        "id": "2026-11-30-brittni-stout-land-of-lincoln-credit-union-promoted",
+        "summary": "Brittni Stout / Land of Lincoln Credit Union / Promoted"
+      },
+      {
+        "id": "2026-12-01-sharon-eiswert-belco-community-credit-union-hired",
+        "summary": "Sharon Eiswert / Belco Community Credit Union / Hired"
+      },
+      {
+        "id": "2026-12-01-jim-adamczyk-fairwinds-credit-union-promoted",
+        "summary": "Jim Adamczyk / FAIRWINDS Credit Union / Promoted"
       }
     ],
     "updated": [],
@@ -40,7 +47,7 @@
       "2026-10-21-michael-pierino-great-erie-federal-credit-union-promoted",
       "2026-10-20-debbie-cook-sun-east-federal-credit-union-retiring"
     ],
-    "reviewed": 15,
+    "reviewed": 29,
     "rejected": []
   },
   "last_collect": "2026-12-02T00:24:12-05:00",
