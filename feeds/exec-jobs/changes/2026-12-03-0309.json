@@ -1,0 +1,379 @@
+{
+ "feed": "exec-jobs",
+ "run": {
+  "started": "2026-12-03T02:42:54-05:00",
+  "finished": "2026-12-03T03:09:00-05:00",
+  "searches": 110,
+  "errors": [
+   "CUES job board not read: the WebFetch permission request went unanswered (unattended run), so pages 0-1 were skipped",
+   "Careers boards failing (items not reported gone): 19 Workday boards answered HTTP 429 on two tries about an hour apart (SECU NC, SchoolsFirst, BECU, RBFCU, PSECU, Broadview, Redstone, CEFCU, Virginia CU, Service CU, Truliant, WSECU, TDECU, Georgia's Own, Connexus, GTE, APGFCU, JSC, LGE); 66703 Wescom (Workday 422); 3850 NCPD and 65722 Freedom Northwest (careers pages 404); CUInsight job board 403. Five Paylocity boards that reset the connection read fine on the retry",
+   "Not re-checked today: Georgia's Own VP, Accounting (Workday 429); Bellco VP, Commercial Underwriting (Dayforce page unreadable, no job-site copy found); VyStar VP, Consumer Lending Product Innovation and VP, Commercial Credit (no current copy found; Built In pages refuse us); Arrowhead VP, Associate General Counsel (CareerBuilder 403, Jobera copy marked closed); Oregon State CU VP, Corporate Finance (only Teal copies, which we can't open). Job-site rows stay open until 30 days without a current copy",
+   "Job-site lookups (67 credit unions): 1 lead added (Mission Fed VP, Operations on Vaia Talents). Rejected: Adventure CU VP of Accounting (Built In shows it removed Jun 23, 2026), CommonWealth Central CU CFO (Sep 2025 posting, expired), Rio Grande CU VP of Consumer Lending (not on its own ADP board, mapped today), Tinker FCU VP/Manager Records Management (Jan 2026 posting re-indexed), Adventure CU VP of Branch Experience (JobTarget copy gone, no date). Undated job-site titles not added: PenFed SVP Artificial Intelligence, Golden 1 VP Member Service Contact Center, First Tech SVP Chief Information & Security Officer",
+   "Board leads out of scope: De Novo Bank CFO (Shanley; a bank), Navari COO (Zealyst; MCUL's CUSO), Keesler EverSouth Mortgage VP and ORNL 7 Mortgage President (subsidiaries), producer roles at California CU, Nusenda, Sharon & Crescent United and Freedom First, Meridian Trust VP Branch Leader (single-branch manager role, $89K-$112K)",
+   "Cornerstone Resources listings (Civic Central CU CEO, United Labor CU CEO, Superior Choice CU COO) still can't be confirmed: CareerBuilder copies 403",
+   "Careers board mapped: 62573 Rio Grande CU (ADP, 3 jobs, none VP and up)",
+   "Logos added: together-cu, dort-financial, public-safety-cu-mo (full Greater KC Public Safety CU logo from the live site's og:image)",
+   "Logos still missing: bfsfcu, columbia-cu, everwise, first-tech-fcu, logix-fcu, oregon-state-cu, wright-patt (sites refuse us; press-release pages gave only promo or partner lockups); members-choice-cu-tx and travis-cu show only anniversary marks",
+   "Inbox: Santa Cruz Community CU CEO search added; Belco Community CU named a VP of Marketing (not a tracked opening); FAIRWINDS named its successor (no search); Holy Angels is a Louisiana residential facility, not a credit union; JAFCU, Kaufman and AI-encryption stories out of scope",
+   "add_repo tool not available in this session (the repo was already in scope with push access); cloned with git directly"
+  ]
+ },
+ "reviewed": [
+  "28f356bc8234",
+  "0897e90aa1cf",
+  "3982d43d94da",
+  "ccb6c625f305",
+  "986f237a351e",
+  "46d57a333e00",
+  "4ad415863885"
+ ],
+ "adds": [
+  {
+   "fields": {
+    "posted": "2026-12-01",
+    "organization": "Santa Cruz Community Credit Union",
+    "title": "President & CEO",
+    "level": "CEO",
+    "function": "Executive",
+    "status": "Open",
+    "job_url": "https://lookout.co/santa-cruz-county-business-driscolls-sues-over-berry-patents-santa-cruz-community-credit-union-ceo-to-step-down/story",
+    "size_band": "Under $500M",
+    "city": "Santa Cruz",
+    "state": "CA",
+    "org_assets": 173.5,
+    "org_members": 14902,
+    "assets_as_of": "Q3 2026",
+    "notes": "CEO Beth Carr retires early in 2027; a credit-union consulting firm is running the search."
+   },
+   "sources": [
+    {
+     "label": "Lookout Santa Cruz",
+     "url": "https://lookout.co/santa-cruz-county-business-driscolls-sues-over-berry-patents-santa-cruz-community-credit-union-ceo-to-step-down/story",
+     "type": "trade_press"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/64029",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   },
+   "org_slugs": {
+    "organization": "santa-cruz-community-cu"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-12-02",
+    "organization": "Dort Financial Credit Union",
+    "title": "VP, Information Systems",
+    "level": "EVP / SVP / VP",
+    "function": "Technology",
+    "status": "Open",
+    "job_location": "Grand Blanc, MI",
+    "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=198ce707-480d-4d5a-a725-704475ff4220&ccId=19000101_000001&jobId=9205249396202_182&lang=en_US",
+    "size_band": "$1B-$5B",
+    "city": "Grand Blanc",
+    "state": "MI",
+    "org_assets": 2478.1,
+    "org_members": 125256,
+    "assets_as_of": "Q3 2026"
+   },
+   "sources": [
+    {
+     "label": "Dort Financial careers (ADP)",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=198ce707-480d-4d5a-a725-704475ff4220&ccId=19000101_000001&jobId=9205249396202_182&lang=en_US",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68708",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   },
+   "org_slugs": {
+    "organization": "dort-financial"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-12-02",
+    "organization": "Mission Federal Credit Union",
+    "title": "VP, Operations",
+    "level": "EVP / SVP / VP",
+    "function": "Operations",
+    "status": "Open",
+    "pay_range": "$160K-$200K",
+    "work_mode": "Hybrid",
+    "job_location": "San Diego, CA",
+    "job_url": "https://talents.vaia.com/companies/mission-fed-credit-union/branch-support-vp-operations-37218207/",
+    "size_band": "$5B+",
+    "city": "San Diego",
+    "state": "CA",
+    "org_assets": 7483.4,
+    "org_members": 336490,
+    "assets_as_of": "Q3 2026",
+    "notes": "Branch Support department; Mission Fed's own careers site couldn't be read, seen on job sites."
+   },
+   "sources": [
+    {
+     "label": "Vaia Talents",
+     "url": "https://talents.vaia.com/companies/mission-fed-credit-union/branch-support-vp-operations-37218207/",
+     "type": "aggregator"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/14384",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   },
+   "org_slugs": {
+    "organization": "mission-fed"
+   }
+  },
+  {
+   "fields": {
+    "organization": "Together Credit Union",
+    "title": "VP, Branch Operations",
+    "level": "EVP / SVP / VP",
+    "function": "Retail",
+    "status": "Open",
+    "work_mode": "Hybrid",
+    "job_location": "St. Louis, MO",
+    "job_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c683620a4f01838a64e3cc1048&id=8a7883a8a1f5f44e01a237e5943b1e1b&source=&lang=en",
+    "size_band": "$1B-$5B",
+    "city": "Saint Louis",
+    "state": "MO",
+    "org_assets": 2732.6,
+    "org_members": 149386,
+    "assets_as_of": "Q3 2026"
+   },
+   "sources": [
+    {
+     "label": "Together CU careers (Paycor)",
+     "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c683620a4f01838a64e3cc1048&id=8a7883a8a1f5f44e01a237e5943b1e1b&source=&lang=en",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/62715",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   },
+   "org_slugs": {
+    "organization": "together-cu"
+   }
+  },
+  {
+   "fields": {
+    "organization": "Park Federal Credit Union",
+    "title": "VP, Retail Banking",
+    "level": "EVP / SVP / VP",
+    "function": "Retail",
+    "status": "Open",
+    "job_location": "Louisville, KY",
+    "job_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08c3cac02018c44f13f7202b0&id=8a7887a8a1f5f44e01a237eceeea7716&source=&lang=en",
+    "size_band": "$1B-$5B",
+    "city": "Louisville",
+    "state": "KY",
+    "org_assets": 1453.2,
+    "org_members": 82626,
+    "assets_as_of": "Q3 2026"
+   },
+   "sources": [
+    {
+     "label": "Park Community CU careers (Paycor)",
+     "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08c3cac02018c44f13f7202b0&id=8a7887a8a1f5f44e01a237eceeea7716&source=&lang=en",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24931",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   },
+   "org_slugs": {
+    "organization": "park-community-cu"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-07-08",
+    "organization": "Gulf Winds Credit Union",
+    "title": "VP, Commercial",
+    "level": "EVP / SVP / VP",
+    "function": "Commercial",
+    "status": "Open",
+    "pay_range": "$120K-$150K",
+    "job_location": "Pensacola, FL",
+    "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9946cffb-1c96-4eae-be59-9d7b15d53e25&ccId=19000101_000001&jobId=288361087_1&lang=en_US",
+    "size_band": "$1B-$5B",
+    "city": "Pensacola",
+    "state": "FL",
+    "org_assets": 1374.8,
+    "org_members": 75037,
+    "assets_as_of": "Q3 2026"
+   },
+   "sources": [
+    {
+     "label": "Gulf Winds careers (ADP)",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9946cffb-1c96-4eae-be59-9d7b15d53e25&ccId=19000101_000001&jobId=288361087_1&lang=en_US",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68694",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   },
+   "org_slugs": {
+    "organization": "gulf-winds"
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "2026-11-19-san-diego-county-credit-union-svp-regional-manager",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-03"
+   },
+   "note": "Posting no longer on San Diego County CU's ADP careers board; no hire announced",
+   "sources": [
+    {
+     "label": "SDCCU careers (ADP), removed",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=60a418a2-e4cc-44a9-b837-cdd877de6dd0&ccId=19000101_000001&jobId=9202528073223_300&lang=en_US",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-08-charter-oak-federal-credit-union-vp-human-resources-operations",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-03"
+   },
+   "note": "Posting no longer on Charter Oak's ADP careers board; no hire announced",
+   "sources": [
+    {
+     "label": "Charter Oak careers (ADP), removed",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2ad93dc8-c852-4d8d-9448-a31d9d9e4fc7&ccId=19000101_000001&jobId=9207439915976_19&lang=en_US",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-20-liberty-federal-credit-union-vp-consumer-lending",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-03"
+   },
+   "note": "Posting no longer on Liberty FCU's ADP careers board; no hire announced",
+   "sources": [
+    {
+     "label": "Liberty FCU careers (ADP), removed",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=11609411-c701-42ea-9d7e-101b41241efa&ccId=507800823_4926&jobId=9201238453348_1&lang=en_US",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-19-atlantic-regional-federal-credit-union-vp-residential-lending",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-03"
+   },
+   "note": "Posting no longer on Atlantic Regional's Paylocity careers board; no hire announced",
+   "sources": [
+    {
+     "label": "Atlantic Regional careers (Paylocity), removed",
+     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4596001",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-09-01-selfreliance-federal-credit-union-vp-member-experience",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-03"
+   },
+   "note": "Posting no longer on Selfreliance's Paylocity careers board; no hire announced",
+   "sources": [
+    {
+     "label": "Selfreliance careers (Paylocity), removed",
+     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4470688",
+     "type": "primary"
+    }
+   ]
+  }
+ ],
+ "rechecked": [
+  "2026-11-25-family-trust-federal-credit-union-vp-business-services",
+  "2026-11-24-family-trust-federal-credit-union-chief-people-officer",
+  "2026-10-15-bronco-federal-credit-union-chief-financial-officer",
+  "2026-10-13-hope-federal-credit-union-svp-regional-manager",
+  "2026-10-13-superior-choice-credit-union-vp-commercial-lending",
+  "2026-10-09-great-plains-federal-credit-union-chief-financial-officer",
+  "2026-10-08-lafayette-federal-credit-union-svp-servicing-administration",
+  "2026-10-06-spectra-federal-credit-union-chief-member-experience-officer",
+  "2026-10-06-credit-union-of-southern-california-vp-digital-banking",
+  "2026-10-05-capital-credit-union-vp-facilities",
+  "2026-10-05-gulf-winds-credit-union-svp-chief-people-officer",
+  "2026-10-02-uncle-credit-union-vp-retail-growth",
+  "2026-11-23-hanscom-federal-credit-union-chief-banking-officer-maryland-market",
+  "2026-11-20-jeanne-d-arc-credit-union-chief-lending-officer",
+  "2026-09-30-rockland-federal-credit-union-vp-residential-loan-operations",
+  "2026-10-22-americu-credit-union-chief-people-officer",
+  "undated-the-golden-1-credit-union-vp-deposits-and-loan-services",
+  "undated-bank-fund-staff-federal-credit-union-vp-emerging-technologies",
+  "undated-everwise-credit-union-vp-performance-operations"
+ ]
+}
