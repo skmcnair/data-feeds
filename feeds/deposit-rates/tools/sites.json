@@ -102,7 +102,7 @@
   "chase": {
     "method": "webfetch",
     "name": "Chase",
-    "note": "Rates by ZIP; bank-cd page links 'Explore all relationship rates' and standard rates",
+    "note": "Rates by ZIP; bank-cd page links 'Explore all relationship rates' and standard rates; Dec 3, 2026: WebFetch of /digital/disclosures-and-interest-rates-personal refused (permission request not answered)",
     "pages": [
       "https://www.chase.com/personal/savings/bank-cd",
       "https://www.chase.com/digital/disclosures-and-interest-rates-personal"
@@ -185,7 +185,7 @@
   "dime-bank": {
     "method": "webfetch",
     "name": "Dime Bank",
-    "note": "Refuses curl and WebFetch. Aggregators (MonitorBankRates Aug 28, 2026; BestCashCow 2025) are too old to use; Dec 2, 2026: search found no rate page on dime-bank.com",
+    "note": "Refuses curl and WebFetch. Aggregators (MonitorBankRates Aug 28, 2026; BestCashCow 2025) are too old to use; Dec 2, 2026: search found no rate page on dime-bank.com; Dec 3, 2026: search again found no rate page (thedimebank.com is The Dime Bank of Pennsylvania, a different bank)",
     "pages": [
       "https://www.dime-bank.com/"
     ]
@@ -217,7 +217,7 @@
   "essex-bank": {
     "method": "webfetch",
     "name": "Essex Bank",
-    "note": "Browser render shows no rates on essex.bank or essexsavings.com rate pages (Nov 25, 2026); essexsavings.com/?p=1493 (CD rates) and ?p=1486 (savings rates) from search now redirect to the essex.bank homepage with no rates (Nov 28, 2026); needs WebFetch; Dec 2, 2026: essexsavings.com/?p=1493 redirects to essex.bank/?p=1493 and WebFetch of that was refused",
+    "note": "Browser render shows no rates on essex.bank or essexsavings.com rate pages (Nov 25, 2026); essexsavings.com/?p=1493 (CD rates) and ?p=1486 (savings rates) from search now redirect to the essex.bank homepage with no rates (Nov 28, 2026); needs WebFetch; Dec 2, 2026: essexsavings.com/?p=1493 redirects to essex.bank/?p=1493 and WebFetch of that was refused; Dec 3, 2026: search still returns only essexsavings.com/?p=1493, which redirects to essex.bank/?p=1493 (not retried)",
     "pages": [
       "https://www.essex.bank/learn/current-rates"
     ]
