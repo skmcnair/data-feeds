@@ -1,33 +1,69 @@
 {
-  "last_review": "2026-12-02T00:53:00-05:00",
-  "last_review_file": "2026-12-02-0053.json",
+  "last_review": "2026-12-03T00:34:00-05:00",
+  "last_review_file": "2026-12-03-0034.json",
   "last_review_result": "partial",
   "last_review_errors": [
     "The add_repo tool isn't offered in this session (3 tries); the repo was already reachable with push access, so it was cloned and pushed normally",
-    "FAIRWINDS: only CU Times' Dec 1 headline and summary are readable (paywalled) and no FAIRWINDS release turned up, so Jim Adamczyk's row rests on that story; no source says Larry Tobin is retiring, so he has no row of his own (named in Adamczyk's succeeds). Effective date not given",
-    "Waiting list: 29 items. New rows from 3 (Brittni Stout x2, Belco, FAIRWINDS); Ben Austin (CU Circle), Tim French and Meredith Innes were already tracked; the rest weren't U.S. credit union moves (Coinbax, Data Zoo, Colliers, Las Vegas REALTORS, Community Heart & Soul, REMSA, Regions Foundation, Ghana awards, board seat at Maine State CU, AmeriCU/Finalytics, equipifi, a CEO interview on crypto loans, league events)",
-    "Search sweep: nothing else new in the last 3 days. Skipped as announced before Oct 20 or long done: Day Air CU (Theobald, Oct 13), Family First CU interim CEO (Sept 25), Union Building Trades FCU (Dec 2025), Create CU VPs (June), Universal 1 CU (June), Royal CU (Sept 17), Acadia FCU (2024), Firstmark CU (2025)",
-    "Re-checks: no changes. Plus CU's NCUA data is still Q2 2026 (Q3 call report file still not published); Great Erie FCU's NCUA record still lists Robyn Young as CEO; no successor named yet for WESTconsin's Jim Wookey or Plus CU's Carol Schumacher",
-    "CU Circle: one post in the last 4 days (Ben Austin at LLCU, already tracked)",
-    "Page reading: CUInsight press-release pages and CU Today returned errors; the CU Connection page opened only after a search surfaced it",
-    "Logos: Belco added from its live header (CSS background imgs/logo.png on belco.org). find_logo.py and verify_logos.py both hang on belco.org: the CSS-logo regex in css_logos() never finishes on the theme stylesheet (css/main.css, 390 KB). Logo recorded with verify_logos.py --confirm against the live site today. FAIRWINDS and LLCU already had logos"
+    "Waiting list: 34 items. New rows from Rize CU (Brian Hamilton), FAIRWINDS (Larry Tobin retiring, plus an update to Jim Adamczyk) and Santa Cruz Community CU (Beth Carr retiring). Belco (Eiswert, incl. its CU Circle post) and LLCU (Stout, French) were already tracked. AmFirst's Alan Walker (VP, Head of Construction & Facilities) skipped: AmFirst announced it Oct 7, before the Oct 20 start. Holy Angels is a Shreveport nonprofit, not a credit union. The rest weren't U.S. credit union moves (Ferguson Road Initiative, Fiserv suit, JAFCU case, DCUC/FedNow, Standley Systems, rare-earth and mining firms, PCAOB, Advia grant, church festival, Chartway award, Utah Power mural, AmeriCU/Finalytics, Kaufman judgment, ICBA list, charity)",
+    "Two moves couldn't be identified, so they have no row: Y-12 FCU's new Director of digital banking (CUInsight, Dec 2; CUInsight refuses automated reading and no other source names the person) and GTE Financial's new Jacksonville/Northeast Florida leader (Jacksonville Daily Record refused; the Business Journals story shows only its headline)",
+    "Search sweep: Hudson Valley FCU's Dec 2 release added 3 rows - Jill Fromowitz (VP) plus Priscilla Goodall and Sheila Viera, whose titles are 'Assistant Vice President, Branch Manager': included as AVP rows because AVP is in scope; say if AVP branch managers should be treated as branch managers (out). Nothing else new in the last 3 days",
+    "Rize CU's own release is on CUInsight (Dec 1, 'Rize Credit Union lands industry powerhouse Brian Hamilton as CMXO') but CUInsight refuses automated reading, so the row cites Credit Union Daily",
+    "Beth Carr: Lookout Santa Cruz only (no SCCCU release found); it says she retires 'early next year', so effective is 2027",
+    "Re-checks: only FAIRWINDS changed. Plus CU's NCUA data is still Q2 2026 (Q3 call report file still not published); Great Erie FCU's and Sun East FCU's NCUA records still list Robyn Young and Debbie Cook; no successor named yet for WESTconsin's Jim Wookey or Plus CU's Carol Schumacher",
+    "CU Circle: 2 posts in the last 4 days (Sharon Eiswert at Belco, Ben Austin at LLCU), both already tracked",
+    "Logos: Santa Cruz Community CU from its live header. hvcu.org is behind a bot check, so HVCU's logo came from the Capital Region Chamber's copy (uploaded May 2025) and was confirmed against the chamber's Dec 2, 2026 HVCU release page. Rize CU already had a logo (verify: current)"
   ],
   "last_review_report": {
     "added": [
       {
-        "id": "2026-11-30-brittni-stout-land-of-lincoln-credit-union-promoted",
-        "summary": "Brittni Stout / Land of Lincoln Credit Union / Promoted"
+        "id": "2026-12-01-brian-hamilton-rize-federal-credit-union-hired",
+        "summary": "Brian Hamilton / Rize Federal Credit Union / Hired"
       },
       {
-        "id": "2026-12-01-sharon-eiswert-belco-community-credit-union-hired",
-        "summary": "Sharon Eiswert / Belco Community Credit Union / Hired"
+        "id": "2026-12-01-larry-tobin-fairwinds-credit-union-retiring",
+        "summary": "Larry Tobin / FAIRWINDS Credit Union / Retiring"
       },
       {
-        "id": "2026-12-01-jim-adamczyk-fairwinds-credit-union-promoted",
-        "summary": "Jim Adamczyk / FAIRWINDS Credit Union / Promoted"
+        "id": "2026-12-02-beth-carr-santa-cruz-community-credit-union-retiring",
+        "summary": "Beth Carr / Santa Cruz Community Credit Union / Retiring"
+      },
+      {
+        "id": "2026-12-02-jill-fromowitz-hudson-valley-federal-credit-union-promoted",
+        "summary": "Jill Fromowitz / Hudson Valley Federal Credit Union / Promoted"
+      },
+      {
+        "id": "2026-12-02-priscilla-goodall-hudson-valley-federal-credit-union-promoted",
+        "summary": "Priscilla Goodall / Hudson Valley Federal Credit Union / Promoted"
+      },
+      {
+        "id": "2026-12-02-sheila-viera-hudson-valley-federal-credit-union-hired",
+        "summary": "Sheila Viera / Hudson Valley Federal Credit Union / Hired"
       }
     ],
-    "updated": [],
+    "updated": [
+      {
+        "id": "2026-12-01-jim-adamczyk-fairwinds-credit-union-promoted",
+        "note": "Credit Union Daily: becomes President and CEO in January 2027 as Larry Tobin retires at the end of 2026",
+        "changes": [
+          {
+            "field": "title",
+            "old": "CEO",
+            "new": "President & CEO"
+          },
+          {
+            "field": "effective",
+            "old": null,
+            "new": "Jan 2027"
+          },
+          {
+            "field": "notes",
+            "old": "His FAIRWINDS career spans decades and began while he was a student at the University of Central Florida.",
+            "new": "Joined FAIRWINDS as an intern in 2003 while at the University of Central Florida and has held leadership roles across the credit union."
+          }
+        ],
+        "kept": []
+      }
+    ],
     "rechecked": [
       "2026-11-19-tina-tracy-credit-union-one-promoted",
       "2026-11-18-meghan-chenoweth-tba-credit-union-promoted",
@@ -47,7 +83,7 @@
       "2026-10-21-michael-pierino-great-erie-federal-credit-union-promoted",
       "2026-10-20-debbie-cook-sun-east-federal-credit-union-retiring"
     ],
-    "reviewed": 29,
+    "reviewed": 34,
     "rejected": []
   },
   "last_collect": "2026-12-03T00:30:46-05:00",
