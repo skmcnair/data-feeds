@@ -1,156 +1,51 @@
 {
-  "last_review": "2026-12-03T03:09:00-05:00",
-  "last_review_file": "2026-12-03-0309.json",
+  "last_review": "2026-12-04T03:06:00-05:00",
+  "last_review_file": "2026-12-04-0306.json",
   "last_review_result": "partial",
   "last_review_errors": [
-    "CUES job board not read: the WebFetch permission request went unanswered (unattended run), so pages 0-1 were skipped",
-    "Careers boards failing (items not reported gone): 19 Workday boards answered HTTP 429 on two tries about an hour apart (SECU NC, SchoolsFirst, BECU, RBFCU, PSECU, Broadview, Redstone, CEFCU, Virginia CU, Service CU, Truliant, WSECU, TDECU, Georgia's Own, Connexus, GTE, APGFCU, JSC, LGE); 66703 Wescom (Workday 422); 3850 NCPD and 65722 Freedom Northwest (careers pages 404); CUInsight job board 403. Five Paylocity boards that reset the connection read fine on the retry",
-    "Not re-checked today: Georgia's Own VP, Accounting (Workday 429); Bellco VP, Commercial Underwriting (Dayforce page unreadable, no job-site copy found); VyStar VP, Consumer Lending Product Innovation and VP, Commercial Credit (no current copy found; Built In pages refuse us); Arrowhead VP, Associate General Counsel (CareerBuilder 403, Jobera copy marked closed); Oregon State CU VP, Corporate Finance (only Teal copies, which we can't open). Job-site rows stay open until 30 days without a current copy",
-    "Job-site lookups (67 credit unions): 1 lead added (Mission Fed VP, Operations on Vaia Talents). Rejected: Adventure CU VP of Accounting (Built In shows it removed Jun 23, 2026), CommonWealth Central CU CFO (Sep 2025 posting, expired), Rio Grande CU VP of Consumer Lending (not on its own ADP board, mapped today), Tinker FCU VP/Manager Records Management (Jan 2026 posting re-indexed), Adventure CU VP of Branch Experience (JobTarget copy gone, no date). Undated job-site titles not added: PenFed SVP Artificial Intelligence, Golden 1 VP Member Service Contact Center, First Tech SVP Chief Information & Security Officer",
-    "Board leads out of scope: De Novo Bank CFO (Shanley; a bank), Navari COO (Zealyst; MCUL's CUSO), Keesler EverSouth Mortgage VP and ORNL 7 Mortgage President (subsidiaries), producer roles at California CU, Nusenda, Sharon & Crescent United and Freedom First, Meridian Trust VP Branch Leader (single-branch manager role, $89K-$112K)",
-    "Cornerstone Resources listings (Civic Central CU CEO, United Labor CU CEO, Superior Choice CU COO) still can't be confirmed: CareerBuilder copies 403",
-    "Careers board mapped: 62573 Rio Grande CU (ADP, 3 jobs, none VP and up)",
-    "Logos added: together-cu, dort-financial, public-safety-cu-mo (full Greater KC Public Safety CU logo from the live site's og:image)",
-    "Logos still missing: bfsfcu, columbia-cu, everwise, first-tech-fcu, logix-fcu, oregon-state-cu, wright-patt (sites refuse us; press-release pages gave only promo or partner lockups); members-choice-cu-tx and travis-cu show only anniversary marks",
-    "Inbox: Santa Cruz Community CU CEO search added; Belco Community CU named a VP of Marketing (not a tracked opening); FAIRWINDS named its successor (no search); Holy Angels is a Louisiana residential facility, not a credit union; JAFCU, Kaufman and AI-encryption stories out of scope",
+    "CUES job board not read: the WebFetch permission request went unanswered again (unattended run), so pages 0-1 were skipped; CUES detail pages that showed up in search results were read",
+    "Careers boards failing (items not reported gone): 18 Workday boards answered HTTP 429 on two tries (SECU NC, BECU, RBFCU, PSECU, Broadview, Redstone, CEFCU, Virginia CU, Service CU, Truliant, WSECU, TDECU, Georgia's Own, Connexus, GTE, APGFCU, JSC, LGE); 66703 Wescom (Workday 422, then 429); 64418 Veridian (bot check); 3850 NCPD and 65722 Freedom Northwest (careers pages 404); CUInsight job board 403",
+    "Not re-checked today: Georgia's Own VP, Accounting (Workday 429); VyStar VP, Consumer Lending Product Innovation and VP, Commercial Credit (no current copy found; Built In pages refuse us); Arrowhead VP, Associate General Counsel and Oregon State CU VP, Corporate Finance (only undated job-site copies); SECU (MD) VP, Corporate Counsel (Built In only); Jeanne D'Arc VP, Commercial Lending & Business Banking (CCUA page 403, no other copy); Ascentra Chief Technology & Innovation Officer (CUES unreadable, Paycom board unsupported; CUES deadline Dec 31). Job-site rows stay open until 30 days without a current copy",
+    "Job-site lookups (67 credit unions): no current, dated VP-and-up posting found. Not added (undated or gone): First Tech VP Indirect & Fintech Partner Lending and VP Wholesale Mortgage Lending, Stanford FCU VP Information Security, Apple FCU VP of Internal Audit, SECU (MD) VP BSA & Corporate Compliance, Empower FCU Chief Financial Officer ('30+ days ago' on a job site; its own Dayforce portal couldn't be read), Everwise VP IT Infrastructure + Operations; PenFed SVP Enterprise Risk Office and SVP Artificial Intelligence pages now 404 on PenFed's own site; Paylocity postings for Bank-Fund Staff, Advia, Arizona Financial and Premier America no longer active; Tech CU's iCIMS board no longer lists its VP jobs",
+    "Careers boards mapped: 68383 Tech CU (iCIMS, 11 jobs), 68271 Peak CU (Greenhouse, 17 jobs), 68565 Elevations (Greenhouse, 23 jobs), none VP and up. 66328 Wright-Patt: its SilkRoad board is public but the generic reader found 0 jobs, left unmapped with a note",
+    "Board leads out of scope: De Novo Bank CFO (Shanley; a bank), Navari COO (Zealyst; MCUL's CUSO), Keesler EverSouth Mortgage VP and ORNL 7 Mortgage President (subsidiaries), producer roles at California CU, Nusenda, Sharon & Crescent United and Freedom First, Meridian Trust VP Branch Leader (single-branch manager role); NH Business Finance Authority CFO on Smith & Wilkinson (not a credit union)",
+    "Logos added: purdue-federal, firefighters-first (both from the live site header)",
+    "Logos still missing: bfsfcu, columbia-cu, everwise, first-tech-fcu, logix-fcu, oregon-state-cu, wright-patt (sites refuse us; Wright-Patt's SilkRoad careers page only has a 40px white icon); members-choice-cu-tx and travis-cu show only anniversary marks",
+    "Inbox: CU Times career-moves story is paywalled (USALLIANCE's Nov 24 VP hires don't match its tracked VP, Retail Network & Membership Growth opening); TAPCO-Canopy merger and an appeals-court judgment are out of scope; Santa Cruz Community CU CEO search already tracked",
     "add_repo tool not available in this session (the repo was already in scope with push access); cloned with git directly"
   ],
   "last_review_report": {
     "added": [
       {
-        "id": "2026-12-01-santa-cruz-community-credit-union-president-and-ceo",
-        "summary": "Santa Cruz Community Credit Union / President & CEO"
+        "id": "2026-12-03-purdue-federal-credit-union-chief-technology-officer",
+        "summary": "Purdue Federal Credit Union / Chief Technology Officer"
       },
       {
-        "id": "2026-12-02-dort-financial-credit-union-vp-information-systems",
-        "summary": "Dort Financial Credit Union / VP, Information Systems"
-      },
-      {
-        "id": "2026-12-02-mission-federal-credit-union-vp-operations",
-        "summary": "Mission Federal Credit Union / VP, Operations"
-      },
-      {
-        "id": "undated-together-credit-union-vp-branch-operations",
-        "summary": "Together Credit Union / VP, Branch Operations"
-      },
-      {
-        "id": "undated-park-federal-credit-union-vp-retail-banking",
-        "summary": "Park Federal Credit Union / VP, Retail Banking"
-      },
-      {
-        "id": "2026-07-08-gulf-winds-credit-union-vp-commercial",
-        "summary": "Gulf Winds Credit Union / VP, Commercial"
+        "id": "2026-12-03-firefighters-first-federal-credit-union-vp-growth",
+        "summary": "Firefighters First Federal Credit Union / VP, Growth"
       }
     ],
-    "updated": [
-      {
-        "id": "2026-11-19-san-diego-county-credit-union-svp-regional-manager",
-        "note": "Posting no longer on San Diego County CU's ADP careers board; no hire announced",
-        "changes": [
-          {
-            "field": "status",
-            "old": "Open",
-            "new": "Closed"
-          },
-          {
-            "field": "closed",
-            "old": null,
-            "new": "2026-12-03"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-08-charter-oak-federal-credit-union-vp-human-resources-operations",
-        "note": "Posting no longer on Charter Oak's ADP careers board; no hire announced",
-        "changes": [
-          {
-            "field": "status",
-            "old": "Open",
-            "new": "Closed"
-          },
-          {
-            "field": "closed",
-            "old": null,
-            "new": "2026-12-03"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-10-20-liberty-federal-credit-union-vp-consumer-lending",
-        "note": "Posting no longer on Liberty FCU's ADP careers board; no hire announced",
-        "changes": [
-          {
-            "field": "status",
-            "old": "Open",
-            "new": "Closed"
-          },
-          {
-            "field": "closed",
-            "old": null,
-            "new": "2026-12-03"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-10-19-atlantic-regional-federal-credit-union-vp-residential-lending",
-        "note": "Posting no longer on Atlantic Regional's Paylocity careers board; no hire announced",
-        "changes": [
-          {
-            "field": "status",
-            "old": "Open",
-            "new": "Closed"
-          },
-          {
-            "field": "closed",
-            "old": null,
-            "new": "2026-12-03"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-09-01-selfreliance-federal-credit-union-vp-member-experience",
-        "note": "Posting no longer on Selfreliance's Paylocity careers board; no hire announced",
-        "changes": [
-          {
-            "field": "status",
-            "old": "Open",
-            "new": "Closed"
-          },
-          {
-            "field": "closed",
-            "old": null,
-            "new": "2026-12-03"
-          }
-        ],
-        "kept": []
-      }
-    ],
+    "updated": [],
     "rechecked": [
-      "2026-11-25-family-trust-federal-credit-union-vp-business-services",
-      "2026-11-24-family-trust-federal-credit-union-chief-people-officer",
-      "2026-10-15-bronco-federal-credit-union-chief-financial-officer",
-      "2026-10-13-hope-federal-credit-union-svp-regional-manager",
-      "2026-10-13-superior-choice-credit-union-vp-commercial-lending",
-      "2026-10-09-great-plains-federal-credit-union-chief-financial-officer",
-      "2026-10-08-lafayette-federal-credit-union-svp-servicing-administration",
-      "2026-10-06-spectra-federal-credit-union-chief-member-experience-officer",
-      "2026-10-06-credit-union-of-southern-california-vp-digital-banking",
-      "2026-10-05-capital-credit-union-vp-facilities",
-      "2026-10-05-gulf-winds-credit-union-svp-chief-people-officer",
-      "2026-10-02-uncle-credit-union-vp-retail-growth",
-      "2026-11-23-hanscom-federal-credit-union-chief-banking-officer-maryland-market",
-      "2026-11-20-jeanne-d-arc-credit-union-chief-lending-officer",
-      "2026-09-30-rockland-federal-credit-union-vp-residential-loan-operations",
-      "2026-10-22-americu-credit-union-chief-people-officer",
-      "undated-the-golden-1-credit-union-vp-deposits-and-loan-services",
-      "undated-bank-fund-staff-federal-credit-union-vp-emerging-technologies",
-      "undated-everwise-credit-union-vp-performance-operations"
+      "2026-09-30-apple-federal-credit-union-svp-people-development",
+      "2026-09-30-kinetic-federal-credit-union-vp-chief-strategy-and-marketing-officer",
+      "2026-09-30-intrepid-credit-union-vp-member-growth-and-retail-services",
+      "2026-09-30-orsa-credit-union-vp-storytelling",
+      "2026-09-29-san-francisco-fire-credit-union-chief-people-officer",
+      "2026-09-29-community-credit-union-of-florida-chief-information-officer",
+      "2026-09-29-north-star-community-credit-union-chief-operating-officer",
+      "2026-09-29-seaboard-federal-credit-union-president-and-ceo",
+      "2026-08-26-langley-federal-credit-union-vp-accounting-and-corporate-controller",
+      "undated-caltech-employees-federal-credit-union-vp-operations",
+      "2026-11-26-pentagon-federal-credit-union-svp-chief-accounting-officer",
+      "2026-11-16-pentagon-federal-credit-union-vp-intelligent-banking-platform",
+      "2026-11-16-pentagon-federal-credit-union-vp-deposit-products",
+      "2026-08-07-salal-credit-union-svp-chief-financial-officer",
+      "2026-09-09-reliant-community-federal-credit-union-president-and-ceo",
+      "2026-08-12-ardent-federal-credit-union-president-and-ceo",
+      "2026-11-19-bellco-credit-union-vp-commercial-underwriting-closing-and-portfolio-servicing"
     ],
-    "reviewed": 7,
+    "reviewed": 4,
     "rejected": []
   },
   "last_collect": "2026-12-04T02:43:05-05:00",
