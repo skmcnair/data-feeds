@@ -100,12 +100,11 @@
     ]
   },
   "chase": {
-    "method": "webfetch",
+    "method": "pdf",
     "name": "Chase",
-    "note": "Rates by ZIP; bank-cd page links 'Explore all relationship rates' and standard rates; Dec 3, 2026: WebFetch of /digital/disclosures-and-interest-rates-personal refused (permission request not answered)",
+    "note": "Connecticut consumer rate sheet PDF (the 'Rate Sheet' link on /digital/disclosures-and-interest-rates-personal after entering ZIP 06385, found Dec 4, 2026); readable with curl",
     "pages": [
-      "https://www.chase.com/personal/savings/bank-cd",
-      "https://www.chase.com/digital/disclosures-and-interest-rates-personal"
+      "https://www.chase.com/content/dam/chase-ux/ratesheets/pdfs/rdct1.pdf"
     ]
   },
   "chelsea-groton": {
