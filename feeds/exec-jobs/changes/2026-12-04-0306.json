@@ -1,0 +1,93 @@
+{
+  "feed": "exec-jobs",
+  "run": {
+    "started": "2026-12-04T02:43:31-05:00",
+    "finished": "2026-12-04T03:06:00-05:00",
+    "searches": 106,
+    "errors": [
+      "CUES job board not read: the WebFetch permission request went unanswered again (unattended run), so pages 0-1 were skipped; CUES detail pages that showed up in search results were read",
+      "Careers boards failing (items not reported gone): 18 Workday boards answered HTTP 429 on two tries (SECU NC, BECU, RBFCU, PSECU, Broadview, Redstone, CEFCU, Virginia CU, Service CU, Truliant, WSECU, TDECU, Georgia's Own, Connexus, GTE, APGFCU, JSC, LGE); 66703 Wescom (Workday 422, then 429); 64418 Veridian (bot check); 3850 NCPD and 65722 Freedom Northwest (careers pages 404); CUInsight job board 403",
+      "Not re-checked today: Georgia's Own VP, Accounting (Workday 429); VyStar VP, Consumer Lending Product Innovation and VP, Commercial Credit (no current copy found; Built In pages refuse us); Arrowhead VP, Associate General Counsel and Oregon State CU VP, Corporate Finance (only undated job-site copies); SECU (MD) VP, Corporate Counsel (Built In only); Jeanne D'Arc VP, Commercial Lending & Business Banking (CCUA page 403, no other copy); Ascentra Chief Technology & Innovation Officer (CUES unreadable, Paycom board unsupported; CUES deadline Dec 31). Job-site rows stay open until 30 days without a current copy",
+      "Job-site lookups (67 credit unions): no current, dated VP-and-up posting found. Not added (undated or gone): First Tech VP Indirect & Fintech Partner Lending and VP Wholesale Mortgage Lending, Stanford FCU VP Information Security, Apple FCU VP of Internal Audit, SECU (MD) VP BSA & Corporate Compliance, Empower FCU Chief Financial Officer ('30+ days ago' on a job site; its own Dayforce portal couldn't be read), Everwise VP IT Infrastructure + Operations; PenFed SVP Enterprise Risk Office and SVP Artificial Intelligence pages now 404 on PenFed's own site; Paylocity postings for Bank-Fund Staff, Advia, Arizona Financial and Premier America no longer active; Tech CU's iCIMS board no longer lists its VP jobs",
+      "Careers boards mapped: 68383 Tech CU (iCIMS, 11 jobs), 68271 Peak CU (Greenhouse, 17 jobs), 68565 Elevations (Greenhouse, 23 jobs), none VP and up. 66328 Wright-Patt: its SilkRoad board is public but the generic reader found 0 jobs, left unmapped with a note",
+      "Board leads out of scope: De Novo Bank CFO (Shanley; a bank), Navari COO (Zealyst; MCUL's CUSO), Keesler EverSouth Mortgage VP and ORNL 7 Mortgage President (subsidiaries), producer roles at California CU, Nusenda, Sharon & Crescent United and Freedom First, Meridian Trust VP Branch Leader (single-branch manager role); NH Business Finance Authority CFO on Smith & Wilkinson (not a credit union)",
+      "Logos added: purdue-federal, firefighters-first (both from the live site header)",
+      "Logos still missing: bfsfcu, columbia-cu, everwise, first-tech-fcu, logix-fcu, oregon-state-cu, wright-patt (sites refuse us; Wright-Patt's SilkRoad careers page only has a 40px white icon); members-choice-cu-tx and travis-cu show only anniversary marks",
+      "Inbox: CU Times career-moves story is paywalled (USALLIANCE's Nov 24 VP hires don't match its tracked VP, Retail Network & Membership Growth opening); TAPCO-Canopy merger and an appeals-court judgment are out of scope; Santa Cruz Community CU CEO search already tracked",
+      "add_repo tool not available in this session (the repo was already in scope with push access); cloned with git directly"
+    ]
+  },
+  "reviewed": ["d3a934fd04ef", "351d775c86d8", "5c40cc5414c5", "59fac3329cef"],
+  "adds": [
+    {
+      "fields": {
+        "posted": "2026-12-03",
+        "organization": "Purdue Federal Credit Union",
+        "title": "Chief Technology Officer",
+        "level": "C-suite",
+        "function": "Technology",
+        "status": "Open",
+        "search_firm": "DDJ Myers",
+        "job_location": "West Lafayette, IN",
+        "job_url": "https://ddjmyers.com/open-positions/chief-technology-officer-purduefcu",
+        "size_band": "$1B-$5B",
+        "city": "West Lafayette",
+        "state": "IN",
+        "org_assets": 2170.3,
+        "org_members": 114416,
+        "assets_as_of": "Q3 2026"
+      },
+      "sources": [
+        {"label": "DDJ Myers posting", "url": "https://ddjmyers.com/open-positions/chief-technology-officer-purduefcu", "type": "primary"},
+        {"label": "NCUA", "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/19307", "type": "regulator"}
+      ],
+      "field_sources": {"org_assets": 1, "org_members": 1, "assets_as_of": 1, "size_band": 1, "city": 1, "state": 1}
+    },
+    {
+      "fields": {
+        "posted": "2026-12-03",
+        "organization": "Firefighters First Federal Credit Union",
+        "title": "VP, Growth",
+        "level": "EVP / SVP / VP",
+        "function": "Retail",
+        "status": "Open",
+        "pay_range": "$178K-$198K",
+        "work_mode": "Remote",
+        "job_location": "Remote (AZ, ID, TN, TX or UT)",
+        "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=041319ce-7907-435e-808d-9b109919d702&ccId=19000101_000001&jobId=9201261468610_177&lang=en_US",
+        "size_band": "$1B-$5B",
+        "city": "Pasadena",
+        "state": "CA",
+        "org_assets": 2557.5,
+        "org_members": 80280,
+        "assets_as_of": "Q3 2026",
+        "notes": "Leads the regional offices, virtual branch, consumer lending and real estate teams."
+      },
+      "sources": [
+        {"label": "Firefighters First careers (ADP)", "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=041319ce-7907-435e-808d-9b109919d702&ccId=19000101_000001&jobId=9201261468610_177&lang=en_US", "type": "primary"},
+        {"label": "NCUA", "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24877", "type": "regulator"}
+      ],
+      "field_sources": {"org_assets": 1, "org_members": 1, "assets_as_of": 1, "size_band": 1, "city": 1, "state": 1}
+    }
+  ],
+  "updates": [],
+  "rechecked": [
+    "2026-09-30-apple-federal-credit-union-svp-people-development",
+    "2026-09-30-kinetic-federal-credit-union-vp-chief-strategy-and-marketing-officer",
+    "2026-09-30-intrepid-credit-union-vp-member-growth-and-retail-services",
+    "2026-09-30-orsa-credit-union-vp-storytelling",
+    "2026-09-29-san-francisco-fire-credit-union-chief-people-officer",
+    "2026-09-29-community-credit-union-of-florida-chief-information-officer",
+    "2026-09-29-north-star-community-credit-union-chief-operating-officer",
+    "2026-09-29-seaboard-federal-credit-union-president-and-ceo",
+    "2026-08-26-langley-federal-credit-union-vp-accounting-and-corporate-controller",
+    "undated-caltech-employees-federal-credit-union-vp-operations",
+    "2026-11-26-pentagon-federal-credit-union-svp-chief-accounting-officer",
+    "2026-11-16-pentagon-federal-credit-union-vp-intelligent-banking-platform",
+    "2026-11-16-pentagon-federal-credit-union-vp-deposit-products",
+    "2026-08-07-salal-credit-union-svp-chief-financial-officer",
+    "2026-09-09-reliant-community-federal-credit-union-president-and-ceo",
+    "2026-08-12-ardent-federal-credit-union-president-and-ceo",
+    "2026-11-19-bellco-credit-union-vp-commercial-underwriting-closing-and-portfolio-servicing"
+  ]
+}
