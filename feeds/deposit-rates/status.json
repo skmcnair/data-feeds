@@ -2,21 +2,21 @@
   "feed": "deposit-rates",
   "title": "Local Deposit Rates",
   "result": "ok",
-  "last_build": "2026-12-04T04:52:28-05:00",
+  "last_build": "2026-12-04T05:00:41-05:00",
   "last_collect": "",
   "last_collect_result": "",
   "collect_errors": [],
-  "last_review": "2026-12-03T05:06:01-05:00",
+  "last_review": "2026-12-04T05:00:04-05:00",
   "last_review_result": "partial",
   "review_errors": [
-    "Chase WebFetch refused (permission request not answered); Essex Bank's search URL redirects to essex.bank, which WebFetch refused before; no own rate page found for Dime Bank. 18 institutions still have no rows.",
-    "No logo for Beacon Bank & Trust, Coastal1 Credit Union or Self-Help FCU: all three sites return 403 to plain requests; the only press-release logo found for Beacon is the holding company's (Beacon Financial Corporation), so it was not used."
+    "17 institutions still have no rows (Chase loaded today from its Connecticut rate sheet PDF). Not retried today: Bank of America, Citizens and Comtrust (bot checks), TD Bank and KeyBank (location step fails), Essex Bank (search still returns only essexsavings.com/?p=1493, which redirects), Dime Bank, Dutch Point, Polam and NBT (searches found no own rate page).",
+    "No logo for Beacon Bank & Trust, Coastal1 Credit Union or Self-Help FCU: all three sites still return 403; Beacon Bank's PR Newswire release carries only the holding company's (Beacon Financial Corporation) logo, so it was not used."
   ],
-  "items": 534,
-  "open_items": 534,
+  "items": 546,
+  "open_items": 546,
   "pending_inbox": 0,
   "organizations_needed": 0,
-  "logos_missing": 3,
+  "logos_missing": 4,
   "warnings": [],
   "errors": [],
   "trial": true
