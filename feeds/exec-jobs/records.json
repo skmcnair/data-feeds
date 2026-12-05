@@ -1,6 +1,120 @@
 {
   "records": [
     {
+      "id": "2026-12-04-del-norte-credit-union-vp-treasury",
+      "fields": {
+        "posted": "2026-12-04",
+        "organization": "Del Norte Credit Union",
+        "title": "VP, Treasury",
+        "level": "EVP / SVP / VP",
+        "function": "Finance",
+        "status": "Open",
+        "closed": null,
+        "filled_by": null,
+        "search_firm": null,
+        "pay_range": "$98K-$123K",
+        "work_mode": "Hybrid",
+        "job_location": "Santa Fe, NM",
+        "job_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713398",
+        "size_band": "$1B-$5B",
+        "city": "Santa Fe",
+        "state": "NM",
+        "org_assets": 1555.5,
+        "org_members": 69125,
+        "assets_as_of": "Q3 2026",
+        "notes": null
+      },
+      "sources": [
+        {
+          "label": "Del Norte careers (Paylocity)",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713398",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/64759",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "size_band": 1,
+        "city": 1,
+        "state": 1
+      },
+      "history": [
+        {
+          "date": "2026-12-05",
+          "note": "Added"
+        }
+      ],
+      "added": "2026-12-05",
+      "updated": "2026-12-05",
+      "last_checked": "2026-12-05",
+      "org_slugs": {
+        "organization": "del-norte-cu"
+      }
+    },
+    {
+      "id": "2026-12-03-1st-community-credit-union-president-and-ceo",
+      "fields": {
+        "posted": "2026-12-03",
+        "organization": "1st Community Credit Union",
+        "title": "President & CEO",
+        "level": "CEO",
+        "function": "Executive",
+        "status": "Open",
+        "closed": null,
+        "filled_by": null,
+        "search_firm": "Cornerstone Resources",
+        "pay_range": null,
+        "work_mode": null,
+        "job_location": "Sparta, WI",
+        "job_url": "https://thecreditunionconnection.com/job/1st-community-credit-union-president-ceo-cornerstone/",
+        "size_band": "Under $500M",
+        "city": "Sparta",
+        "state": "WI",
+        "org_assets": 287.0,
+        "org_members": 15781,
+        "assets_as_of": "Q3 2026",
+        "notes": null
+      },
+      "sources": [
+        {
+          "label": "The Credit Union Connection job board (Cornerstone Resources posting)",
+          "url": "https://thecreditunionconnection.com/job/1st-community-credit-union-president-ceo-cornerstone/",
+          "type": "aggregator"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/67012",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "size_band": 1,
+        "city": 1,
+        "state": 1
+      },
+      "history": [
+        {
+          "date": "2026-12-05",
+          "note": "Added"
+        }
+      ],
+      "added": "2026-12-05",
+      "updated": "2026-12-05",
+      "last_checked": "2026-12-05",
+      "org_slugs": {
+        "organization": "1st-community-cu"
+      }
+    },
+    {
       "id": "2026-12-03-purdue-federal-credit-union-chief-technology-officer",
       "fields": {
         "posted": "2026-12-03",
@@ -65,8 +179,8 @@
         "title": "VP, Growth",
         "level": "EVP / SVP / VP",
         "function": "Retail",
-        "status": "Open",
-        "closed": null,
+        "status": "Closed",
+        "closed": "2026-12-05",
         "filled_by": null,
         "search_firm": null,
         "pay_range": "$178K-$198K",
@@ -99,17 +213,38 @@
         "assets_as_of": 1,
         "size_band": 1,
         "city": 1,
-        "state": 1
+        "state": 1,
+        "status": 0,
+        "closed": 0
       },
       "history": [
         {
           "date": "2026-12-04",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-05",
+          "note": "Posting no longer on Firefighters First's ADP careers board (confirmed on a second read); no hire announced",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Closed"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-12-05"
+            }
+          ],
+          "sources": [
+            "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=041319ce-7907-435e-808d-9b109919d702&ccId=19000101_000001&jobId=9201261468610_177&lang=en_US"
+          ]
         }
       ],
       "added": "2026-12-04",
-      "updated": "2026-12-04",
-      "last_checked": "2026-12-04",
+      "updated": "2026-12-05",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "firefighters-first"
       }
@@ -407,8 +542,8 @@
         "title": "VP, Branch Operations",
         "level": "EVP / SVP / VP",
         "function": "Retail",
-        "status": "Open",
-        "closed": null,
+        "status": "Closed",
+        "closed": "2026-12-05",
         "filled_by": null,
         "search_firm": null,
         "pay_range": null,
@@ -441,17 +576,38 @@
         "assets_as_of": 1,
         "size_band": 1,
         "city": 1,
-        "state": 1
+        "state": 1,
+        "status": 0,
+        "closed": 0
       },
       "history": [
         {
           "date": "2026-12-02",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-05",
+          "note": "Posting no longer on Eglin's ADP careers board; no hire announced",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Closed"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-12-05"
+            }
+          ],
+          "sources": [
+            "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3c2698ff-6da5-49e7-b80e-48a94f6d1385&ccId=9200981781889_2&jobId=9201267603070_9&lang=en_US"
+          ]
         }
       ],
       "added": "2026-12-02",
-      "updated": "2026-12-02",
-      "last_checked": "2026-12-02",
+      "updated": "2026-12-05",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "eglin-fcu"
       }
@@ -1628,7 +1784,7 @@
       ],
       "added": "2026-11-25",
       "updated": "2026-11-25",
-      "last_checked": "2026-12-01",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "first-tech-fcu"
       }
@@ -2576,8 +2732,8 @@
         "title": "VP, Performance Marketing",
         "level": "EVP / SVP / VP",
         "function": "Marketing",
-        "status": "Open",
-        "closed": null,
+        "status": "Closed",
+        "closed": "2026-12-05",
         "filled_by": null,
         "search_firm": null,
         "pay_range": null,
@@ -2618,17 +2774,37 @@
         "org_members": 1,
         "assets_as_of": 1,
         "posted": 0,
-        "job_location": 0
+        "job_location": 0,
+        "closed": 0
       },
       "history": [
         {
           "date": "2026-11-23",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-05",
+          "note": "Posting no longer on Langley's UKG careers board; no hire announced",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Closed"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-12-05"
+            }
+          ],
+          "sources": [
+            "https://recruiting.ultipro.com/LAN1016LNG/JobBoard/12f70bc9-bbe9-4f42-a296-04a65ee6be60/OpportunityDetail?opportunityId=7f0f3b0d-f8f1-4bb2-a7c8-47e0d08c1095"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-11-30",
+      "updated": "2026-12-05",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "langley-fcu"
       }
@@ -2710,17 +2886,17 @@
         "closed": null,
         "filled_by": null,
         "search_firm": null,
-        "pay_range": null,
+        "pay_range": "$161K-$215K",
         "work_mode": null,
         "job_location": "Santa Ana, CA",
-        "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0e384b78-7d58-4f1c-939b-a42c67ee25be&ccId=19000101_000001&jobId=9200943223338_30&lang=en_US",
+        "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0e384b78-7d58-4f1c-939b-a42c67ee25be&ccId=19000101_000001&jobId=9200950922181_3&lang=en_US",
         "size_band": "$1B-$5B",
         "city": "Santa Ana",
         "state": "CA",
         "org_assets": 3159.4,
         "org_members": 146470,
         "assets_as_of": "Q3 2026",
-        "notes": null
+        "notes": "Re-posted Dec 4, 2026."
       },
       "sources": [
         {
@@ -2732,6 +2908,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24981",
           "type": "regulator"
+        },
+        {
+          "label": "Orange County's careers (ADP), Dec 4 posting",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0e384b78-7d58-4f1c-939b-a42c67ee25be&ccId=19000101_000001&jobId=9200950922181_3&lang=en_US",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -2740,7 +2921,7 @@
         "level": 0,
         "function": 0,
         "status": 0,
-        "job_url": 0,
+        "job_url": 2,
         "size_band": 1,
         "city": 1,
         "state": 1,
@@ -2748,17 +2929,43 @@
         "org_members": 1,
         "assets_as_of": 1,
         "posted": 0,
-        "job_location": 0
+        "job_location": 0,
+        "pay_range": 2,
+        "notes": 2
       },
       "history": [
         {
           "date": "2026-11-23",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-05",
+          "note": "Re-posted Dec 4 as a new ADP posting (the Nov 17 one came down); pay now listed at $161K-$215K",
+          "changes": [
+            {
+              "field": "job_url",
+              "old": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0e384b78-7d58-4f1c-939b-a42c67ee25be&ccId=19000101_000001&jobId=9200943223338_30&lang=en_US",
+              "new": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0e384b78-7d58-4f1c-939b-a42c67ee25be&ccId=19000101_000001&jobId=9200950922181_3&lang=en_US"
+            },
+            {
+              "field": "pay_range",
+              "old": null,
+              "new": "$161K-$215K"
+            },
+            {
+              "field": "notes",
+              "old": null,
+              "new": "Re-posted Dec 4, 2026."
+            }
+          ],
+          "sources": [
+            "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0e384b78-7d58-4f1c-939b-a42c67ee25be&ccId=19000101_000001&jobId=9200950922181_3&lang=en_US"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-11-30",
+      "updated": "2026-12-05",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "orange-countys-cu"
       }
@@ -3189,7 +3396,7 @@
       ],
       "added": "2026-11-24",
       "updated": "2026-11-24",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "vystar"
       }
@@ -3871,7 +4078,7 @@
       ],
       "added": "2026-11-24",
       "updated": "2026-11-24",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "vystar"
       }
@@ -4830,7 +5037,7 @@
       ],
       "added": "2026-11-27",
       "updated": "2026-11-27",
-      "last_checked": "2026-11-27",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "sf-fire-cu"
       }
@@ -5817,8 +6024,8 @@
         "title": "VP, Technology Strategy & Architecture",
         "level": "EVP / SVP / VP",
         "function": "Technology",
-        "status": "Open",
-        "closed": null,
+        "status": "Closed",
+        "closed": "2026-12-05",
         "filled_by": null,
         "search_firm": null,
         "pay_range": null,
@@ -5859,17 +6066,37 @@
         "org_members": 1,
         "assets_as_of": 1,
         "posted": 0,
-        "job_location": 0
+        "job_location": 0,
+        "closed": 0
       },
       "history": [
         {
           "date": "2026-11-23",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-05",
+          "note": "Posting no longer on Langley's UKG careers board; no hire announced",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Closed"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-12-05"
+            }
+          ],
+          "sources": [
+            "https://recruiting.ultipro.com/LAN1016LNG/JobBoard/12f70bc9-bbe9-4f42-a296-04a65ee6be60/OpportunityDetail?opportunityId=decf16b8-3767-4b01-b194-b3c76049f845"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-02",
+      "updated": "2026-12-05",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "langley-fcu"
       }
@@ -7427,8 +7654,8 @@
         "title": "SVP, Servicing Administration",
         "level": "EVP / SVP / VP",
         "function": "Lending",
-        "status": "Open",
-        "closed": null,
+        "status": "Closed",
+        "closed": "2026-12-05",
         "filled_by": null,
         "search_firm": null,
         "pay_range": null,
@@ -7468,17 +7695,37 @@
         "org_assets": 1,
         "org_members": 1,
         "assets_as_of": 1,
-        "posted": 0
+        "posted": 0,
+        "closed": 0
       },
       "history": [
         {
           "date": "2026-11-23",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-05",
+          "note": "Paylocity posting no longer active; no hire announced",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Closed"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-12-05"
+            }
+          ],
+          "sources": [
+            "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4116760"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-03",
+      "updated": "2026-12-05",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "lafayette-fcu"
       }
@@ -7535,7 +7782,7 @@
       ],
       "added": "2026-11-27",
       "updated": "2026-11-27",
-      "last_checked": "2026-11-27",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "sf-fire-cu"
       }
@@ -8683,7 +8930,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-27",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "keesler-fcu"
       }
@@ -8748,7 +8995,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-27",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "first-community-cu-tx"
       }
@@ -8812,7 +9059,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-27",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "winnebago-community-cu"
       }
@@ -8876,7 +9123,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-27",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "cu-of-colorado"
       }
@@ -9030,7 +9277,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-27",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "pioneer-fcu-id"
       }
@@ -9095,7 +9342,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-27",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "zeal"
       }
@@ -9191,7 +9438,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-27",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "greylock-fcu"
       }
@@ -9501,7 +9748,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-27",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "enrichment-fcu"
       }
@@ -9566,7 +9813,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-27",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "tower-fcu"
       }
@@ -9687,7 +9934,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-27",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "first-choice-cu-fl"
       }
@@ -9923,7 +10170,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-27",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "first-source-fcu"
       }
@@ -9987,7 +10234,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-27",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "chevron-fcu"
       }
@@ -10268,6 +10515,63 @@
       "last_checked": "2026-12-03",
       "org_slugs": {
         "organization": "selfreliance-fcu"
+      }
+    },
+    {
+      "id": "2026-08-27-empeople-credit-union-evp",
+      "fields": {
+        "posted": "2026-08-27",
+        "organization": "Empeople Credit Union",
+        "title": "EVP",
+        "level": "EVP / SVP / VP",
+        "function": "Operations",
+        "status": "Open",
+        "closed": null,
+        "filled_by": null,
+        "search_firm": null,
+        "pay_range": null,
+        "work_mode": "Hybrid",
+        "job_location": "Moline, IL",
+        "job_url": "https://careers-empeople.icims.com/jobs/1105/executive-vice-president/job",
+        "size_band": "$1B-$5B",
+        "city": "Moline",
+        "state": "IL",
+        "org_assets": 2278.6,
+        "org_members": 73402,
+        "assets_as_of": "Q3 2026",
+        "notes": "Structured as the successor role to the President/CEO ahead of a planned CEO transition."
+      },
+      "sources": [
+        {
+          "label": "Empeople careers (iCIMS)",
+          "url": "https://careers-empeople.icims.com/jobs/1105/executive-vice-president/job",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68598",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "size_band": 1,
+        "city": 1,
+        "state": 1
+      },
+      "history": [
+        {
+          "date": "2026-12-05",
+          "note": "Added"
+        }
+      ],
+      "added": "2026-12-05",
+      "updated": "2026-12-05",
+      "last_checked": "2026-12-05",
+      "org_slugs": {
+        "organization": "empeople"
       }
     },
     {
@@ -12207,6 +12511,63 @@
       }
     },
     {
+      "id": "undated-civic-central-credit-union-president-and-ceo",
+      "fields": {
+        "posted": null,
+        "organization": "Civic Central Credit Union",
+        "title": "President & CEO",
+        "level": "CEO",
+        "function": "Executive",
+        "status": "Open",
+        "closed": null,
+        "filled_by": null,
+        "search_firm": "Cornerstone Resources",
+        "pay_range": null,
+        "work_mode": null,
+        "job_location": "Jefferson City, MO",
+        "job_url": "https://www.careerbuilder.com/job-details/ceo-civic-central-cu-cornerstone-resources-jefferson-city-mo-jefferson-city-mo--c89eb26d-eba7-43c0-a53e-53c840f58709",
+        "size_band": "Under $500M",
+        "city": "Jefferson City",
+        "state": "MO",
+        "org_assets": 105.1,
+        "org_members": 4827,
+        "assets_as_of": "Q3 2026",
+        "notes": null
+      },
+      "sources": [
+        {
+          "label": "CareerBuilder (Cornerstone Resources posting)",
+          "url": "https://www.careerbuilder.com/job-details/ceo-civic-central-cu-cornerstone-resources-jefferson-city-mo-jefferson-city-mo--c89eb26d-eba7-43c0-a53e-53c840f58709",
+          "type": "aggregator"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/62598",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "size_band": 1,
+        "city": 1,
+        "state": 1
+      },
+      "history": [
+        {
+          "date": "2026-12-05",
+          "note": "Added"
+        }
+      ],
+      "added": "2026-12-05",
+      "updated": "2026-12-05",
+      "last_checked": "2026-12-05",
+      "org_slugs": {
+        "organization": "civic-central-cu"
+      }
+    },
+    {
       "id": "undated-together-credit-union-vp-branch-operations",
       "fields": {
         "posted": null,
@@ -12802,7 +13163,7 @@
       ],
       "added": "2026-11-25",
       "updated": "2026-11-25",
-      "last_checked": "2026-11-25",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "arrowhead-cu"
       }
