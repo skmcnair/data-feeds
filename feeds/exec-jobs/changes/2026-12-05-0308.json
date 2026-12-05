@@ -1,0 +1,195 @@
+{
+  "feed": "exec-jobs",
+  "run": {
+    "started": "2026-12-05T02:43:05-05:00",
+    "finished": "2026-12-05T03:08:00-05:00",
+    "searches": 108,
+    "errors": [
+      "CUES job board not read: the WebFetch permission request went unanswered again (unattended run), so pages 0-1 and the CUES detail pages for Ascentra and Charter Oak were skipped; CUES detail pages that showed up in search results were read (Capital CU SVP Operations, InTouch SVP/Chief Growth Officer and Reliant President/CEO: deadlines passed, first already tracked)",
+      "Careers boards failing (items not reported gone): 18 Workday boards answered HTTP 429/403 on the full sweep and again on a retry 25 minutes later (SECU NC, SchoolsFirst, BECU, RBFCU, Broadview, Redstone, CEFCU, Virginia CU, Service CU, Wescom, WSECU, TDECU, Georgia's Own, Connexus, GTE, APGFCU, JSC, LGE); Truliant Workday 403; 3850 NCPD and 65722 Freedom Northwest careers pages 404; CUInsight job board 403; Cornerstone's executive-opportunities page 406",
+      "Not re-checked today: Georgia's Own VP, Accounting (Workday 429); Oregon State CU VP, Corporate Finance (only undated Teal copies); SECU (MD) VP, Corporate Counsel (Built In shows Sep 4-Oct 4); Jeanne D'Arc VP, Commercial Lending & Business Banking (CCUA 403, no other copy); Ascentra Chief Technology & Innovation Officer (CUES unreadable, Paycom unsupported; deadline Dec 31); First Tech VP, Payment Operations and VP, Data Governance (job sites refuse us); Charter Oak SVP, Chief Technology Officer (CUES deadline is today and Charter Oak's own ADP board does not list it: close next run unless a page still shows it)",
+      "Job-site rows with no current copy found today (kept open until 30 days without one): Mission Fed VP, Operations (Vaia 404), VyStar VP, Social & Creative Innovation and VP, IT Network & Communications (Built In 404), Golden 1 VP, Credit Risk & Analytics (Built In open through Nov 27) and VP, Deposits & Loan Services (404), Landmark VP, IT Platforms (Built In open through Nov 20), Everwise VP, Accounting and VP, Information Security, Columbia CU VP Treasurer (Teal refuses us)",
+      "Job-site lookups (67 credit unions): one new current posting (Empeople Executive Vice President, on its own iCIMS board). Not added: Black Hills FCU Chief Lending Officer (an undated Teal snippet names Black Hills; the readable copies are a confidential Angott Search Group posting '30+ days ago' on CareerBuilder and a confidential Vaia copy from May 2026); United Labor CU CEO and Superior Choice CU COO (Cornerstone, CareerBuilder '30+ days ago' and the Credit Union Connection copies are gone; try the Credit Union Job Network Monday); First Tech, Golden 1, Suncoast, Alliant, Security Service, Summit, HVCU, DFCU, Tinker, Everwise and Apple VP leads were undated, stale, gone or unreadable",
+      "Careers board mapped: 68598 Empeople (iCIMS, careers-empeople.icims.com, 4 jobs, 1 VP-and-up); its plain careers page had never shown the EVP job",
+      "Board leads out of scope: De Novo Bank CFO (Shanley; a bank), Navari COO (Zealyst; MCUL's CUSO), Keesler EverSouth Mortgage VP and ORNL 7 Mortgage President (subsidiaries), producer roles at California CU, Nusenda and Freedom First, Meridian Trust VP Branch Leader (single-branch manager role)",
+      "Logos added: 1st-community-cu, del-norte-cu, empeople, civic-central-cu (all from the live site header; verify_logos: current)",
+      "Logos still missing: bfsfcu, columbia-cu, everwise, first-tech-fcu, logix-fcu, oregon-state-cu, wright-patt (sites refuse us, remembered until late Dec); members-choice-cu-tx (85th-anniversary mark only) and travis-cu (75th-anniversary marks and a star app icon only)",
+      "Inbox: Larry Tobin (FAIRWINDS) and Rhode Island CU retirements have named successors; Naven FCU's first CEO (Jay Fee) fills a search that was never tracked; Melrose judgment, Fed hiring data, Inclusiv-Hope mortgages, Korea Teachers' CU and jobless claims are out of scope; the Credit Union Connection 'President / CEO' item is 1st Community CU's search, added",
+      "add_repo tool not available in this session (the repo was already in scope with push access); cloned with git directly"
+    ]
+  },
+  "reviewed": ["16350e94756d", "84d942871901", "f2d360c16765", "cfd5b4c6b31c", "c9b7c97b4c75", "5711dc576e61", "2ee38ba71255", "a7f9fbdb290e"],
+  "adds": [
+    {
+      "fields": {
+        "posted": "2026-12-03",
+        "organization": "1st Community Credit Union",
+        "title": "President & CEO",
+        "level": "CEO",
+        "function": "Executive",
+        "status": "Open",
+        "search_firm": "Cornerstone Resources",
+        "job_location": "Sparta, WI",
+        "job_url": "https://thecreditunionconnection.com/job/1st-community-credit-union-president-ceo-cornerstone/",
+        "size_band": "Under $500M",
+        "city": "Sparta",
+        "state": "WI",
+        "org_assets": 287.0,
+        "org_members": 15781,
+        "assets_as_of": "Q3 2026"
+      },
+      "sources": [
+        {"label": "The Credit Union Connection job board (Cornerstone Resources posting)", "url": "https://thecreditunionconnection.com/job/1st-community-credit-union-president-ceo-cornerstone/", "type": "aggregator"},
+        {"label": "NCUA", "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/67012", "type": "regulator"}
+      ],
+      "field_sources": {"org_assets": 1, "org_members": 1, "assets_as_of": 1, "size_band": 1, "city": 1, "state": 1}
+    },
+    {
+      "fields": {
+        "organization": "Civic Central Credit Union",
+        "title": "President & CEO",
+        "level": "CEO",
+        "function": "Executive",
+        "status": "Open",
+        "search_firm": "Cornerstone Resources",
+        "job_location": "Jefferson City, MO",
+        "job_url": "https://www.careerbuilder.com/job-details/ceo-civic-central-cu-cornerstone-resources-jefferson-city-mo-jefferson-city-mo--c89eb26d-eba7-43c0-a53e-53c840f58709",
+        "size_band": "Under $500M",
+        "city": "Jefferson City",
+        "state": "MO",
+        "org_assets": 105.1,
+        "org_members": 4827,
+        "assets_as_of": "Q3 2026"
+      },
+      "sources": [
+        {"label": "CareerBuilder (Cornerstone Resources posting)", "url": "https://www.careerbuilder.com/job-details/ceo-civic-central-cu-cornerstone-resources-jefferson-city-mo-jefferson-city-mo--c89eb26d-eba7-43c0-a53e-53c840f58709", "type": "aggregator"},
+        {"label": "NCUA", "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/62598", "type": "regulator"}
+      ],
+      "field_sources": {"org_assets": 1, "org_members": 1, "assets_as_of": 1, "size_band": 1, "city": 1, "state": 1}
+    },
+    {
+      "fields": {
+        "posted": "2026-08-27",
+        "organization": "Empeople Credit Union",
+        "title": "Executive Vice President",
+        "level": "EVP / SVP / VP",
+        "function": "Operations",
+        "status": "Open",
+        "work_mode": "Hybrid",
+        "job_location": "Moline, IL",
+        "job_url": "https://careers-empeople.icims.com/jobs/1105/executive-vice-president/job",
+        "size_band": "$1B-$5B",
+        "city": "Moline",
+        "state": "IL",
+        "org_assets": 2278.6,
+        "org_members": 73402,
+        "assets_as_of": "Q3 2026",
+        "notes": "Structured as the successor role to the President/CEO ahead of a planned CEO transition."
+      },
+      "sources": [
+        {"label": "Empeople careers (iCIMS)", "url": "https://careers-empeople.icims.com/jobs/1105/executive-vice-president/job", "type": "primary"},
+        {"label": "NCUA", "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68598", "type": "regulator"}
+      ],
+      "field_sources": {"org_assets": 1, "org_members": 1, "assets_as_of": 1, "size_band": 1, "city": 1, "state": 1}
+    },
+    {
+      "fields": {
+        "posted": "2026-12-04",
+        "organization": "Del Norte Credit Union",
+        "title": "VP, Treasury",
+        "level": "EVP / SVP / VP",
+        "function": "Finance",
+        "status": "Open",
+        "pay_range": "$98K-$123K",
+        "work_mode": "Hybrid",
+        "job_location": "Santa Fe, NM",
+        "job_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713398",
+        "size_band": "$1B-$5B",
+        "city": "Santa Fe",
+        "state": "NM",
+        "org_assets": 1555.5,
+        "org_members": 69125,
+        "assets_as_of": "Q3 2026"
+      },
+      "sources": [
+        {"label": "Del Norte careers (Paylocity)", "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713398", "type": "primary"},
+        {"label": "NCUA", "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/64759", "type": "regulator"}
+      ],
+      "field_sources": {"org_assets": 1, "org_members": 1, "assets_as_of": 1, "size_band": 1, "city": 1, "state": 1}
+    }
+  ],
+  "updates": [
+    {
+      "id": "2026-11-17-orange-county-s-federal-credit-union-vp-money-movement-and-payments",
+      "set": {
+        "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0e384b78-7d58-4f1c-939b-a42c67ee25be&ccId=19000101_000001&jobId=9200950922181_3&lang=en_US",
+        "pay_range": "$161K-$215K",
+        "notes": "Re-posted Dec 4, 2026."
+      },
+      "note": "Re-posted Dec 4 as a new ADP posting (the Nov 17 one came down); pay now listed at $161K-$215K",
+      "sources": [
+        {"label": "Orange County's careers (ADP), Dec 4 posting", "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0e384b78-7d58-4f1c-939b-a42c67ee25be&ccId=19000101_000001&jobId=9200950922181_3&lang=en_US", "type": "primary"}
+      ]
+    },
+    {
+      "id": "2026-12-03-firefighters-first-federal-credit-union-vp-growth",
+      "set": {"status": "Closed", "closed": "2026-12-05"},
+      "note": "Posting no longer on Firefighters First's ADP careers board (confirmed on a second read); no hire announced",
+      "sources": [
+        {"label": "Firefighters First careers (ADP), removed", "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=041319ce-7907-435e-808d-9b109919d702&ccId=19000101_000001&jobId=9201261468610_177&lang=en_US", "type": "primary"}
+      ]
+    },
+    {
+      "id": "2026-12-01-eglin-federal-credit-union-vp-branch-operations",
+      "set": {"status": "Closed", "closed": "2026-12-05"},
+      "note": "Posting no longer on Eglin's ADP careers board; no hire announced",
+      "sources": [
+        {"label": "Eglin careers (ADP), removed", "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3c2698ff-6da5-49e7-b80e-48a94f6d1385&ccId=9200981781889_2&jobId=9201267603070_9&lang=en_US", "type": "primary"}
+      ]
+    },
+    {
+      "id": "2026-11-17-langley-federal-credit-union-vp-performance-marketing",
+      "set": {"status": "Closed", "closed": "2026-12-05"},
+      "note": "Posting no longer on Langley's UKG careers board; no hire announced",
+      "sources": [
+        {"label": "Langley careers (UKG), removed", "url": "https://recruiting.ultipro.com/LAN1016LNG/JobBoard/12f70bc9-bbe9-4f42-a296-04a65ee6be60/OpportunityDetail?opportunityId=7f0f3b0d-f8f1-4bb2-a7c8-47e0d08c1095", "type": "primary"}
+      ]
+    },
+    {
+      "id": "2026-10-28-langley-federal-credit-union-vp-technology-strategy-and-architecture",
+      "set": {"status": "Closed", "closed": "2026-12-05"},
+      "note": "Posting no longer on Langley's UKG careers board; no hire announced",
+      "sources": [
+        {"label": "Langley careers (UKG), removed", "url": "https://recruiting.ultipro.com/LAN1016LNG/JobBoard/12f70bc9-bbe9-4f42-a296-04a65ee6be60/OpportunityDetail?opportunityId=decf16b8-3767-4b01-b194-b3c76049f845", "type": "primary"}
+      ]
+    },
+    {
+      "id": "2026-10-08-lafayette-federal-credit-union-svp-servicing-administration",
+      "set": {"status": "Closed", "closed": "2026-12-05"},
+      "note": "Paylocity posting no longer active; no hire announced",
+      "sources": [
+        {"label": "Lafayette careers (Paylocity), removed", "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4116760", "type": "primary"}
+      ]
+    }
+  ],
+  "rechecked": [
+    "2026-11-03-san-francisco-fire-credit-union-vp-sales-and-marketing",
+    "2026-10-06-san-francisco-fire-credit-union-vp-operations",
+    "2026-09-21-keesler-federal-credit-union-vp-corporate-training",
+    "2026-09-18-first-community-credit-union-vp-product-management",
+    "2026-09-17-credit-union-of-colorado-chief-lending-officer",
+    "2026-09-16-pioneer-federal-credit-union-ceo",
+    "2026-09-16-zeal-credit-union-vp-lending",
+    "2026-09-14-greylock-federal-credit-union-vp-real-estate-lending",
+    "2026-09-11-enrichment-federal-credit-union-chief-risk-officer",
+    "2026-09-10-tower-federal-credit-union-vp-consumer-lending",
+    "2026-09-09-first-choice-credit-union-chief-operations-officer",
+    "2026-09-07-first-source-federal-credit-union-chief-lending-officer",
+    "2026-09-03-chevron-federal-credit-union-vp-accounting",
+    "2026-09-17-winnebago-community-credit-union-vp-finance",
+    "2026-11-13-vystar-credit-union-vp-consumer-lending-product-innovation-and-credit-analytics",
+    "2026-11-10-vystar-credit-union-vp-commercial-credit",
+    "undated-arrowhead-federal-credit-union-vp-associate-general-counsel",
+    "2026-11-21-first-technology-federal-credit-union-vp-analytics-coe-and-lob-enablement"
+  ]
+}
