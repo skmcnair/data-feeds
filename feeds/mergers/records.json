@@ -1737,7 +1737,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-27",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "acquirer": "dfcu-financial",
         "partner": "gulfside-bank"
@@ -3032,7 +3032,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-23",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "acquirer": "firefighters-cu",
         "partner": "p-and-s-cu"
@@ -3231,7 +3231,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-23",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "acquirer": "f-and-a-fcu",
         "partner": "ontario-public-employees-fcu"
@@ -3682,7 +3682,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-27",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "acquirer": "gulf-winds",
         "partner": "peoples-exchange-bank"
@@ -4009,7 +4009,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-27",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "acquirer": "gulf-winds",
         "partner": "madison-county-community-bank"
@@ -4145,6 +4145,209 @@
       "org_slugs": {
         "acquirer": "america-first",
         "partner": "greater-nevada"
+      }
+    },
+    {
+      "id": "undated-bp-federal-credit-union-southern-star-credit-union",
+      "fields": {
+        "announced": "2026-08-19",
+        "acquirer": "BP Federal Credit Union",
+        "partner": "Southern Star Credit Union",
+        "deal_type": "CU merger",
+        "status": "Approved",
+        "expected_close": "Not Disclosed",
+        "member_vote": "2027-01-16",
+        "completed": null,
+        "new_name": null,
+        "ceo": "Robert Corolla",
+        "acquirer_assets": 124.8,
+        "acquirer_members": 6222,
+        "acquirer_locations": 5,
+        "partner_assets": 17.3,
+        "partner_members": 2686,
+        "partner_locations": 1,
+        "combined_assets": 142.1,
+        "size_as_of": "Q3 2026",
+        "state": "TX",
+        "partner_state": "TX",
+        "notes": "First public record: the Texas Credit Union Department's newsletter No. 08-26 (Aug 19, 2026) lists Southern Star CU's application to merge with BP FCU, the surviving credit union. Southern Star's letter to members (posted on its site in November 2026) says the Texas Credit Union Department and NCUA have reviewed and approved the merger, and sets a special member meeting for Jan 16, 2027 at 10 am at Southern Star's Houston office; members vote by mailed ballot. Southern Star accounts move to BP FCU's system (both use the same core processor); most account numbers stay the same.",
+        "acquirer_city": "Houston",
+        "partner_city": "Houston",
+        "acquirer_ceo": "Robert Corolla",
+        "partner_ceo": "Debbie Callihan",
+        "combined_members": 8908,
+        "combined_locations": 6,
+        "footprint": "TX",
+        "next_steps": "Southern Star member vote at a Jan 16, 2027 special meeting"
+      },
+      "sources": [
+        {
+          "label": "NCUA proposed-merger list",
+          "url": "https://ncua.gov/support-services/credit-union-merger-acquisition/comments-proposed-credit-union-mergers",
+          "type": "regulator"
+        },
+        {
+          "label": "NCUA record, BP FCU (Sep 30, 2026 call report)",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24445",
+          "type": "regulator"
+        },
+        {
+          "label": "NCUA record, Southern Star CU (Sep 30, 2026 call report)",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/67660",
+          "type": "regulator"
+        },
+        {
+          "label": "NCUA call report data (branch file), Jun 30, 2026",
+          "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+          "type": "regulator"
+        },
+        {
+          "label": "Southern Star CU letter to members (Nov 2026)",
+          "url": "https://www.southernstarcu.org/s/Remediated-Southern-Star-and-BP-Federal-Credit-Union-Merger-Announcement-1.pdf",
+          "type": "primary"
+        },
+        {
+          "label": "Texas Credit Union Department newsletter 08-26 (Aug 19, 2026)",
+          "url": "https://cud.texas.gov/wp-content/uploads/2026/08/August_2026.pdf",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "status": 4,
+        "expected_close": 0,
+        "acquirer": 0,
+        "partner": 0,
+        "deal_type": 0,
+        "member_vote": 0,
+        "partner_members": 2,
+        "acquirer_assets": 1,
+        "acquirer_members": 1,
+        "acquirer_locations": 1,
+        "partner_assets": 2,
+        "combined_assets": 1,
+        "size_as_of": 1,
+        "partner_locations": 2,
+        "state": 1,
+        "partner_state": 2,
+        "acquirer_city": 1,
+        "partner_city": 2,
+        "acquirer_ceo": 1,
+        "partner_ceo": 4,
+        "combined_members": 1,
+        "combined_locations": 3,
+        "footprint": 3,
+        "ceo": 1,
+        "announced": 5,
+        "next_steps": 4,
+        "notes": 4
+      },
+      "history": [
+        {
+          "date": "2026-11-21",
+          "note": "Added"
+        },
+        {
+          "date": "2026-11-21",
+          "note": "Added HQ cities, CEOs, combined members and locations, footprint",
+          "changes": [
+            {
+              "field": "acquirer_city",
+              "old": null,
+              "new": "Houston"
+            },
+            {
+              "field": "partner_city",
+              "old": null,
+              "new": "Houston"
+            },
+            {
+              "field": "acquirer_ceo",
+              "old": null,
+              "new": "Robert Corolla"
+            },
+            {
+              "field": "partner_ceo",
+              "old": null,
+              "new": "Debra Callihan"
+            },
+            {
+              "field": "combined_members",
+              "old": null,
+              "new": 8908
+            },
+            {
+              "field": "combined_locations",
+              "old": null,
+              "new": 6
+            },
+            {
+              "field": "footprint",
+              "old": null,
+              "new": "TX"
+            }
+          ],
+          "sources": [
+            "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24445",
+            "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/67660",
+            "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip"
+          ]
+        },
+        {
+          "date": "2026-11-21",
+          "note": "Continuing CEO set",
+          "changes": [
+            {
+              "field": "ceo",
+              "old": null,
+              "new": "Robert Corolla"
+            }
+          ],
+          "sources": [
+            "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24445"
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "note": "Southern Star's member letter says the Texas CUD and NCUA approved the merger; vote Jan 16, 2027. First public record: Texas CUD newsletter, Aug 19, 2026",
+          "changes": [
+            {
+              "field": "announced",
+              "old": null,
+              "new": "2026-08-19"
+            },
+            {
+              "field": "status",
+              "old": "Announced",
+              "new": "Approved"
+            },
+            {
+              "field": "partner_ceo",
+              "old": "Debra Callihan",
+              "new": "Debbie Callihan"
+            },
+            {
+              "field": "next_steps",
+              "old": null,
+              "new": "Southern Star member vote at a Jan 16, 2027 special meeting"
+            },
+            {
+              "field": "notes",
+              "old": "On NCUA's proposed-merger list. No public announcement found yet.",
+              "new": "First public record: the Texas Credit Union Department's newsletter No. 08-26 (Aug 19, 2026) lists Southern Star CU's application to merge with BP FCU, the surviving credit union. Southern Star's letter to members (posted on its site in November 2026) says the Texas Credit Union Department and NCUA have reviewed and approved the merger, and sets a special member meeting for Jan 16, 2027 at 10 am at Southern Star's Houston office; members vote by mailed ballot. Southern Star accounts move to BP FCU's system (both use the same core processor); most account numbers stay the same."
+            }
+          ],
+          "sources": [
+            "https://www.southernstarcu.org/s/Remediated-Southern-Star-and-BP-Federal-Credit-Union-Merger-Announcement-1.pdf",
+            "https://cud.texas.gov/wp-content/uploads/2026/08/August_2026.pdf"
+          ]
+        }
+      ],
+      "added": "2026-11-21",
+      "updated": "2026-12-05",
+      "last_checked": "2026-12-05",
+      "org_slugs": {
+        "acquirer": "bp-fcu",
+        "partner": "southern-star-cu"
       }
     },
     {
@@ -4353,7 +4556,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-27",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "acquirer": "gesa",
         "partner": "willamette-valley-bank"
@@ -4594,7 +4797,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "acquirer": "nutmeg",
         "partner": "new-haven-teachers-fcu"
@@ -4860,7 +5063,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "acquirer": "bcu",
         "partner": "healthcare-associates-cu"
@@ -7132,7 +7335,7 @@
       ],
       "added": "2026-11-24",
       "updated": "2026-11-24",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "acquirer": "hanscom-fcu",
         "partner": "alden-cu"
@@ -7360,7 +7563,7 @@
         "size_as_of": "Q3 2026",
         "state": "MI",
         "partner_state": "MI",
-        "notes": "First CU purchase of a bank announced in 2026. Adds five Upper Peninsula branches.",
+        "notes": "First CU purchase of a bank announced in 2026. Adds five Upper Peninsula branches. Michigan DIFS's credit union activity report (month ending Oct 31, 2026) lists the purchase and assumption as tentatively approved on Jun 18, 2026, with no director's order or effective date yet. Zeal's Jan 8 release expected the deal to close by the end of Q4 2026.",
         "acquirer_city": "Livonia",
         "partner_city": "Iron River",
         "acquirer_ceo": "Julie Kreinbring",
@@ -7368,7 +7571,7 @@
         "combined_locations": 24,
         "footprint": "MI",
         "announced_figures": "$1.1B+ in assets, 22 branches",
-        "next_steps": "Regulatory approval and MSB Bankshares stockholder approval"
+        "next_steps": "Final regulatory approvals (Michigan DIFS tentatively approved Jun 18, 2026) and MSB Bankshares stockholder approval"
       },
       "sources": [
         {
@@ -7415,6 +7618,11 @@
           "label": "FDIC BankFind financials, The Miners State Bank (Sep 30, 2026)",
           "url": "https://api.fdic.gov/banks/financials?filters=CERT:10928%20AND%20REPDTE:20260930&fields=CERT,REPDTE,ASSET",
           "type": "regulator"
+        },
+        {
+          "label": "Michigan DIFS 2026 Credit Union Activity Report (Oct 31, 2026)",
+          "url": "https://www.michigan.gov/difs/-/media/Project/Websites/difs/OCU/Activity_Report/2026_Credit_Union_Activity_Report.pdf?rev=57cf2d19e7e14cbdab7ff4fee079b9b6&hash=B4C33F1928036F8335A35300DDA507BD",
+          "type": "regulator"
         }
       ],
       "field_sources": {
@@ -7441,7 +7649,8 @@
         "combined_locations": 5,
         "footprint": 5,
         "announced_figures": 7,
-        "next_steps": 7
+        "next_steps": 9,
+        "notes": 9
       },
       "history": [
         {
@@ -7526,11 +7735,30 @@
             "https://api.fdic.gov/banks/financials?filters=CERT:10928%20AND%20REPDTE:20260930&fields=CERT,REPDTE,ASSET",
             "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/62426"
           ]
+        },
+        {
+          "date": "2026-12-05",
+          "note": "Michigan DIFS tentatively approved the purchase Jun 18, 2026; final approval not yet listed",
+          "changes": [
+            {
+              "field": "next_steps",
+              "old": "Regulatory approval and MSB Bankshares stockholder approval",
+              "new": "Final regulatory approvals (Michigan DIFS tentatively approved Jun 18, 2026) and MSB Bankshares stockholder approval"
+            },
+            {
+              "field": "notes",
+              "old": "First CU purchase of a bank announced in 2026. Adds five Upper Peninsula branches.",
+              "new": "First CU purchase of a bank announced in 2026. Adds five Upper Peninsula branches. Michigan DIFS's credit union activity report (month ending Oct 31, 2026) lists the purchase and assumption as tentatively approved on Jun 18, 2026, with no director's order or effective date yet. Zeal's Jan 8 release expected the deal to close by the end of Q4 2026."
+            }
+          ],
+          "sources": [
+            "https://www.michigan.gov/difs/-/media/Project/Websites/difs/OCU/Activity_Report/2026_Credit_Union_Activity_Report.pdf?rev=57cf2d19e7e14cbdab7ff4fee079b9b6&hash=B4C33F1928036F8335A35300DDA507BD"
+          ]
         }
       ],
       "added": "2026-11-21",
-      "updated": "2026-11-27",
-      "last_checked": "2026-12-03",
+      "updated": "2026-12-05",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "acquirer": "zeal",
         "partner": "miners-state-bank"
@@ -8413,7 +8641,7 @@
         "size_as_of": "Q3 2026",
         "state": "MA",
         "partner_state": "NH",
-        "notes": "On NCUA's proposed-merger list (member vote Feb 26, 2027; docket NCUA-2026-2412), added to the list by its Dec 2, 2026 update. No public announcement found yet. NGM Employees FCU (Keene, NH; 1,108 members) is an employee credit union; GFA already has three New Hampshire locations, which take the combined footprint to four in each state."
+        "notes": "On NCUA's proposed-merger list (member vote Feb 26, 2027; docket NCUA-2026-2412), added to the list by its Dec 2, 2026 update. No merger announcement found yet. NGM's website (notice posted Nov 18, 2026) says that because its building is no longer available, NGM serves members from GFA's Keene office at 346 Winchester Street from Dec 1, 2026, with no changes to accounts; the notice does not mention the merger. NGM Employees FCU (Keene, NH; 1,108 members) is an employee credit union; GFA already has three New Hampshire locations, which take the combined footprint to four in each state."
       },
       "sources": [
         {
@@ -8435,21 +8663,41 @@
           "label": "CUInsight: GFA FCU names new CFO (Oct 21, 2026; CEO Mark Hettinger)",
           "url": "https://www.cuinsight.com/?p=217384",
           "type": "trade_press"
+        },
+        {
+          "label": "NGM Employees FCU website notice (Nov 18, 2026)",
+          "url": "https://www.ngmcu.com/",
+          "type": "primary"
         }
       ],
       "field_sources": {
         "acquirer_ceo": 3,
-        "ceo": 3
+        "ceo": 3,
+        "notes": 4
       },
       "history": [
         {
           "date": "2026-12-03",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-05",
+          "note": "NGM moved its member service into GFA's Keene office on Dec 1, 2026",
+          "changes": [
+            {
+              "field": "notes",
+              "old": "On NCUA's proposed-merger list (member vote Feb 26, 2027; docket NCUA-2026-2412), added to the list by its Dec 2, 2026 update. No public announcement found yet. NGM Employees FCU (Keene, NH; 1,108 members) is an employee credit union; GFA already has three New Hampshire locations, which take the combined footprint to four in each state.",
+              "new": "On NCUA's proposed-merger list (member vote Feb 26, 2027; docket NCUA-2026-2412), added to the list by its Dec 2, 2026 update. No merger announcement found yet. NGM's website (notice posted Nov 18, 2026) says that because its building is no longer available, NGM serves members from GFA's Keene office at 346 Winchester Street from Dec 1, 2026, with no changes to accounts; the notice does not mention the merger. NGM Employees FCU (Keene, NH; 1,108 members) is an employee credit union; GFA already has three New Hampshire locations, which take the combined footprint to four in each state."
+            }
+          ],
+          "sources": [
+            "https://www.ngmcu.com/"
+          ]
         }
       ],
       "added": "2026-12-03",
-      "updated": "2026-12-03",
-      "last_checked": "2026-12-03",
+      "updated": "2026-12-05",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "acquirer": "gfa-fcu",
         "partner": "ngm-employees-fcu"
@@ -8515,7 +8763,7 @@
       ],
       "added": "2026-12-03",
       "updated": "2026-12-03",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "acquirer": "cornerstone-community-fcu",
         "partner": "alliance-niagara-fcu"
@@ -8581,7 +8829,7 @@
       ],
       "added": "2026-12-03",
       "updated": "2026-12-03",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "acquirer": "cu1",
         "partner": "on-the-grid-financial-fcu"
@@ -8647,7 +8895,7 @@
       ],
       "added": "2026-12-03",
       "updated": "2026-12-03",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "acquirer": "united-community-cu",
         "partner": "quincy-postal-employees-cu"
@@ -8737,7 +8985,7 @@
       ],
       "added": "2026-12-02",
       "updated": "2026-12-02",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "acquirer": "arkansas-fcu",
         "partner": "nlr-educators-fcu"
@@ -9338,7 +9586,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "acquirer": "west-aircomm-fcu",
         "partner": "southwest-communities-fcu"
@@ -9549,7 +9797,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-23",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "acquirer": "cu1",
         "partner": "gulf-coast-fcu"
@@ -9562,7 +9810,7 @@
         "acquirer": "Credit Union 1",
         "partner": "First Class Community Credit Union",
         "deal_type": "CU merger",
-        "status": "Announced",
+        "status": "Members approved",
         "expected_close": "Q4 2026",
         "member_vote": "2026-11-30",
         "completed": null,
@@ -9578,7 +9826,7 @@
         "size_as_of": "Q3 2026",
         "state": "IL",
         "partner_state": "IA",
-        "notes": "A first member meeting was set for Jul 23, 2026 (proposed legal date Oct 31); NCUA now lists a member vote on Nov 30, 2026. CU1's merger page (checked Nov 23, 2026) sets the special meeting for Nov 30, 2026 at 5:00 pm, with a proposed legal merger date of Dec 31, 2026 and a system conversion on May 31, 2027.",
+        "notes": "A first member meeting was set for Jul 23, 2026 (proposed legal date Oct 31); NCUA then listed a member vote on Nov 30, 2026. First Class members approved the merger at the Nov 30, 2026 special meeting (CU1 merger page; First Class's merger page, updated Dec 1, says members voted to approve); no tally published. The legal merger date is Dec 31, 2026, and CU1's page now sets the core system conversion for Sep 30, 2027 (earlier May 31, 2027).",
         "acquirer_city": "Lombard",
         "partner_city": "West Des Moines",
         "acquirer_ceo": "Todd Gunderson",
@@ -9586,7 +9834,7 @@
         "combined_members": 192817,
         "combined_locations": 47,
         "footprint": "IL, IN, MI, MN, GA, IA, FL, ND, NV, WI",
-        "next_steps": "First Class member vote at a Nov 30, 2026 special meeting"
+        "next_steps": "Legal merger Dec 31, 2026"
       },
       "sources": [
         {
@@ -9618,13 +9866,18 @@
           "label": "CU1 merger page (First Class Community)",
           "url": "https://www.creditunion1.org/about/mergers/first-class-community/",
           "type": "primary"
+        },
+        {
+          "label": "First Class Community CU merger page (updated Dec 1, 2026)",
+          "url": "https://gofirstclass.org/merger/",
+          "type": "primary"
         }
       ],
       "field_sources": {
         "acquirer": 0,
         "partner": 0,
         "deal_type": 0,
-        "status": 0,
+        "status": 5,
         "expected_close": 5,
         "member_vote": 1,
         "partner_members": 3,
@@ -9751,11 +10004,36 @@
           "sources": [
             "https://www.creditunion1.org/about/mergers/first-class-community/"
           ]
+        },
+        {
+          "date": "2026-12-05",
+          "note": "First Class members approved the merger Nov 30; legal merger Dec 31, 2026; system conversion moved to Sep 30, 2027",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Announced",
+              "new": "Members approved"
+            },
+            {
+              "field": "next_steps",
+              "old": "First Class member vote at a Nov 30, 2026 special meeting",
+              "new": "Legal merger Dec 31, 2026"
+            },
+            {
+              "field": "notes",
+              "old": "A first member meeting was set for Jul 23, 2026 (proposed legal date Oct 31); NCUA now lists a member vote on Nov 30, 2026. CU1's merger page (checked Nov 23, 2026) sets the special meeting for Nov 30, 2026 at 5:00 pm, with a proposed legal merger date of Dec 31, 2026 and a system conversion on May 31, 2027.",
+              "new": "A first member meeting was set for Jul 23, 2026 (proposed legal date Oct 31); NCUA then listed a member vote on Nov 30, 2026. First Class members approved the merger at the Nov 30, 2026 special meeting (CU1 merger page; First Class's merger page, updated Dec 1, says members voted to approve); no tally published. The legal merger date is Dec 31, 2026, and CU1's page now sets the core system conversion for Sep 30, 2027 (earlier May 31, 2027)."
+            }
+          ],
+          "sources": [
+            "https://www.creditunion1.org/about/mergers/first-class-community/",
+            "https://gofirstclass.org/merger/"
+          ]
         }
       ],
       "added": "2026-11-21",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-03",
+      "updated": "2026-12-05",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "acquirer": "cu1",
         "partner": "first-class-community-cu"
@@ -10134,164 +10412,10 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "acquirer": "allegent",
         "partner": "penn-hills-municipal-fcu"
-      }
-    },
-    {
-      "id": "undated-bp-federal-credit-union-southern-star-credit-union",
-      "fields": {
-        "announced": null,
-        "acquirer": "BP Federal Credit Union",
-        "partner": "Southern Star Credit Union",
-        "deal_type": "CU merger",
-        "status": "Announced",
-        "expected_close": "Not Disclosed",
-        "member_vote": "2027-01-16",
-        "completed": null,
-        "new_name": null,
-        "ceo": "Robert Corolla",
-        "acquirer_assets": 124.8,
-        "acquirer_members": 6222,
-        "acquirer_locations": 5,
-        "partner_assets": 17.3,
-        "partner_members": 2686,
-        "partner_locations": 1,
-        "combined_assets": 142.1,
-        "size_as_of": "Q3 2026",
-        "state": "TX",
-        "partner_state": "TX",
-        "notes": "On NCUA's proposed-merger list. No public announcement found yet.",
-        "acquirer_city": "Houston",
-        "partner_city": "Houston",
-        "acquirer_ceo": "Robert Corolla",
-        "partner_ceo": "Debra Callihan",
-        "combined_members": 8908,
-        "combined_locations": 6,
-        "footprint": "TX"
-      },
-      "sources": [
-        {
-          "label": "NCUA proposed-merger list",
-          "url": "https://ncua.gov/support-services/credit-union-merger-acquisition/comments-proposed-credit-union-mergers",
-          "type": "regulator"
-        },
-        {
-          "label": "NCUA record, BP FCU (Sep 30, 2026 call report)",
-          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24445",
-          "type": "regulator"
-        },
-        {
-          "label": "NCUA record, Southern Star CU (Sep 30, 2026 call report)",
-          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/67660",
-          "type": "regulator"
-        },
-        {
-          "label": "NCUA call report data (branch file), Jun 30, 2026",
-          "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
-          "type": "regulator"
-        }
-      ],
-      "field_sources": {
-        "status": 0,
-        "expected_close": 0,
-        "acquirer": 0,
-        "partner": 0,
-        "deal_type": 0,
-        "member_vote": 0,
-        "partner_members": 2,
-        "acquirer_assets": 1,
-        "acquirer_members": 1,
-        "acquirer_locations": 1,
-        "partner_assets": 2,
-        "combined_assets": 1,
-        "size_as_of": 1,
-        "partner_locations": 2,
-        "state": 1,
-        "partner_state": 2,
-        "acquirer_city": 1,
-        "partner_city": 2,
-        "acquirer_ceo": 1,
-        "partner_ceo": 2,
-        "combined_members": 1,
-        "combined_locations": 3,
-        "footprint": 3,
-        "ceo": 1
-      },
-      "history": [
-        {
-          "date": "2026-11-21",
-          "note": "Added"
-        },
-        {
-          "date": "2026-11-21",
-          "note": "Added HQ cities, CEOs, combined members and locations, footprint",
-          "changes": [
-            {
-              "field": "acquirer_city",
-              "old": null,
-              "new": "Houston"
-            },
-            {
-              "field": "partner_city",
-              "old": null,
-              "new": "Houston"
-            },
-            {
-              "field": "acquirer_ceo",
-              "old": null,
-              "new": "Robert Corolla"
-            },
-            {
-              "field": "partner_ceo",
-              "old": null,
-              "new": "Debra Callihan"
-            },
-            {
-              "field": "combined_members",
-              "old": null,
-              "new": 8908
-            },
-            {
-              "field": "combined_locations",
-              "old": null,
-              "new": 6
-            },
-            {
-              "field": "footprint",
-              "old": null,
-              "new": "TX"
-            }
-          ],
-          "sources": [
-            "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24445",
-            "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/67660",
-            "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip"
-          ]
-        },
-        {
-          "date": "2026-11-21",
-          "note": "Continuing CEO set",
-          "changes": [
-            {
-              "field": "ceo",
-              "old": null,
-              "new": "Robert Corolla"
-            }
-          ],
-          "sources": [
-            "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24445"
-          ]
-        }
-      ],
-      "added": "2026-11-21",
-      "updated": "2026-11-21",
-      "last_checked": "2026-12-03",
-      "org_slugs": {
-        "acquirer": "bp-fcu",
-        "partner": "southern-star-cu"
       }
     },
     {
@@ -10440,7 +10564,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "acquirer": "sterling-fcu",
         "partner": "fort-morgan-schools-fcu"
@@ -10619,7 +10743,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "acquirer": "nuvision",
         "partner": "dow-great-western-cu"
@@ -10773,7 +10897,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "acquirer": "sharefax",
         "partner": "members-trust-fcu"
@@ -10927,7 +11051,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "acquirer": "agriculture-fcu",
         "partner": "nrcs-fcu"
@@ -11081,7 +11205,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "acquirer": "healthcare-systems-fcu",
         "partner": "summit-hampton-roads-fcu"
@@ -12294,7 +12418,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "acquirer": "sjp-fcu",
         "partner": "dunlop-employees-fcu"
@@ -12307,10 +12431,10 @@
         "acquirer": "Kemba Credit Union",
         "partner": "Cincinnati Interagency Federal Credit Union",
         "deal_type": "CU merger",
-        "status": "Announced",
-        "expected_close": "Q4 2026",
+        "status": "Completed",
+        "expected_close": "Completed",
         "member_vote": "2026-10-13",
-        "completed": null,
+        "completed": "2026-11-01",
         "new_name": null,
         "ceo": "Daniel Sutton",
         "acquirer_assets": 1753.2,
@@ -12323,7 +12447,7 @@
         "size_as_of": "Q3 2026",
         "state": "OH",
         "partner_state": "OH",
-        "notes": "On NCUA's proposed-merger list; member vote was set for Oct 13, 2026 (special meeting). cifcu.org now redirects to Kemba's CIFCU page, where a letter from Kemba CEO Dan Sutton says CIFCU will officially merge with Kemba effective Nov 1, 2026. The vote result and completion are not yet confirmed by a release or news; NCUA still lists CIFCU as active.",
+        "notes": "On NCUA's proposed-merger list; the member vote was set for Oct 13, 2026 (special meeting). Credit Union Times (Nov 9, 2026) reports that Cincinnati Interagency FCU's merger with Kemba became effective Nov 1, 2026, the date given in Kemba CEO Dan Sutton's letter on Kemba's CIFCU page (cifcu.org redirects there); CIFCU members received a portion of its net worth before the merger closed. NCUA still lists CIFCU as active (its record lags completions). Sizes frozen at the Sep 30, 2026 call reports.",
         "acquirer_city": "West Chester",
         "partner_city": "Cincinnati",
         "acquirer_ceo": "Daniel Sutton",
@@ -12362,11 +12486,16 @@
           "label": "Kemba CIFCU merger page",
           "url": "https://www.kemba.com/cifcu",
           "type": "primary"
+        },
+        {
+          "label": "Credit Union Times, Nov 9, 2026",
+          "url": "https://cutimes.com/2026/11/09/members-receive-portion-of-ohio-credit-unions-net-worth-before-merger-closes/",
+          "type": "trade_press"
         }
       ],
       "field_sources": {
-        "status": 0,
-        "expected_close": 5,
+        "status": 6,
+        "expected_close": 6,
         "acquirer": 0,
         "partner": 0,
         "deal_type": 0,
@@ -12388,8 +12517,9 @@
         "combined_members": 1,
         "combined_locations": 3,
         "footprint": 3,
-        "notes": 5,
-        "ceo": 1
+        "notes": 6,
+        "ceo": 1,
+        "completed": 6
       },
       "history": [
         {
@@ -12499,11 +12629,41 @@
           "sources": [
             "https://www.kemba.com/cifcu"
           ]
+        },
+        {
+          "date": "2026-12-05",
+          "note": "Credit Union Times reports the merger became effective Nov 1, 2026",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Announced",
+              "new": "Completed"
+            },
+            {
+              "field": "completed",
+              "old": null,
+              "new": "2026-11-01"
+            },
+            {
+              "field": "expected_close",
+              "old": "Q4 2026",
+              "new": "Completed"
+            },
+            {
+              "field": "notes",
+              "old": "On NCUA's proposed-merger list; member vote was set for Oct 13, 2026 (special meeting). cifcu.org now redirects to Kemba's CIFCU page, where a letter from Kemba CEO Dan Sutton says CIFCU will officially merge with Kemba effective Nov 1, 2026. The vote result and completion are not yet confirmed by a release or news; NCUA still lists CIFCU as active.",
+              "new": "On NCUA's proposed-merger list; the member vote was set for Oct 13, 2026 (special meeting). Credit Union Times (Nov 9, 2026) reports that Cincinnati Interagency FCU's merger with Kemba became effective Nov 1, 2026, the date given in Kemba CEO Dan Sutton's letter on Kemba's CIFCU page (cifcu.org redirects there); CIFCU members received a portion of its net worth before the merger closed. NCUA still lists CIFCU as active (its record lags completions). Sizes frozen at the Sep 30, 2026 call reports."
+            }
+          ],
+          "sources": [
+            "https://cutimes.com/2026/11/09/members-receive-portion-of-ohio-credit-unions-net-worth-before-merger-closes/",
+            "https://www.kemba.com/cifcu"
+          ]
         }
       ],
       "added": "2026-11-21",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-02",
+      "updated": "2026-12-05",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "acquirer": "kemba",
         "partner": "cincinnati-interagency-fcu"
@@ -12687,7 +12847,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-23",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "acquirer": "tech-cu",
         "partner": "great-horizons-fcu"
