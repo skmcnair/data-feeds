@@ -141,7 +141,7 @@
   "comtrust-fcu": {
     "method": "webfetch",
     "name": "Comtrust Federal Credit Union",
-    "note": "Bot check",
+    "note": "Bot check; Dec 5, 2026: search found no own rate page",
     "pages": [
       "https://www.comtrustfcu.com/"
     ]
@@ -192,7 +192,7 @@
   "dutch-point-cu": {
     "method": "webfetch",
     "name": "Dutch Point Credit Union",
-    "note": "Refuses curl; WebFetch works but no rate page found yet. Aggregator data is from 2025; Dec 2, 2026: search found no rate page; BestCashCow data is dated Sep 7, 2024",
+    "note": "Refuses curl; WebFetch works but no rate page found yet. Aggregator data is from 2025; Dec 2, 2026: search found no rate page; BestCashCow data is dated Sep 7, 2024; Dec 5, 2026: search again found no rate page",
     "pages": [
       "https://www.dutchpoint.org/"
     ]
@@ -208,7 +208,7 @@
   "enfield-community-fcu": {
     "method": "webfetch",
     "name": "Enfield Community Federal Credit Union",
-    "note": "Bot check",
+    "note": "Bot check; Dec 5, 2026: search found no own rate page; BestCashCow rates are dated Apr 17, 2025 (too old)",
     "pages": [
       "https://www.enfieldcommunityfcu.org/"
     ]
@@ -328,7 +328,7 @@
   "nbt-bank": {
     "method": "webfetch",
     "name": "NBT Bank",
-    "note": "Bot check; Dec 2, 2026: search found no rate page on nbtbank.com",
+    "note": "Bot check; Dec 2, 2026: search found no rate page on nbtbank.com; Dec 5, 2026: DepositAccounts' NBT page shows savings/MM but no dates and no CDs (not used)",
     "pages": [
       "https://www.nbtbank.com/"
     ]
@@ -374,7 +374,7 @@
   "polam-fcu": {
     "method": "webfetch",
     "name": "Polam Federal Credit Union",
-    "note": "Deposit rates are not on /rates (loans); /personal/savings and /personal/cds show none when rendered",
+    "note": "Deposit rates are not on /rates (loans); /personal/savings and /personal/cds show none when rendered; Dec 5, 2026: search found no own rate page; BestCashCow's polam-21502 page is a California institution",
     "pages": [
       "https://polamfcu.com/rates/"
     ]
@@ -418,7 +418,7 @@
   "self-help-fcu": {
     "method": "webfetch",
     "name": "Self-Help Federal Credit Union",
-    "note": "Bot check on curl. WebFetch is refused for URLs that only the checker printed; it works for URLs returned by a WebSearch in the same run (Dec 2, 2026). Rates page dated 'Rates Effective: 3/1/2025' (Dec 2, 2026)",
+    "note": "Bot check on curl. WebFetch is refused for URLs that only the checker printed; it works for URLs returned by a WebSearch in the same run (Dec 2, 2026). Rates page dated 'Rates Effective: 3/1/2025' (Dec 2, 2026); Dec 5, 2026: WebFetch of self-helpfcu.org/rates and www.self-helpfcu.org/rates (from search) both print 'Rates effective as of May 1, 2026'",
     "pages": [
       "https://self-helpfcu.org/rates"
     ]
