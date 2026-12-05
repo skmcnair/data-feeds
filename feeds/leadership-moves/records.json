@@ -10,7 +10,7 @@
         "title": "President & CEO",
         "level": "CEO",
         "function": "Executive",
-        "status": "Announced",
+        "status": "In effect",
         "effective": null,
         "previous_title": "SVP, Consumer & Commercial Banking",
         "previous_org": "Teachers Federal Credit Union",
@@ -43,7 +43,7 @@
         "title": 0,
         "level": 0,
         "function": 0,
-        "status": 0,
+        "status": 1,
         "previous_title": 0,
         "previous_org": 0,
         "notes": 0,
@@ -57,11 +57,26 @@
         {
           "date": "2026-12-04",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-05",
+          "note": "Now in the role: NCUA's record lists him as CEO and the release says he is president and CEO",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Announced",
+              "new": "In effect"
+            }
+          ],
+          "sources": [
+            "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24982",
+            "https://www.prnewswire.com/news-releases/naven-federal-credit-union-names-jay-fee-president-and-ceo-302956396.html"
+          ]
         }
       ],
       "added": "2026-12-04",
-      "updated": "2026-12-04",
-      "last_checked": "2026-12-04",
+      "updated": "2026-12-05",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "naven-fcu"
       }
@@ -126,7 +141,7 @@
       ],
       "added": "2026-12-03",
       "updated": "2026-12-03",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "santa-cruz-community-cu"
       }
@@ -324,6 +339,75 @@
       }
     },
     {
+      "id": "2026-12-01-tyra-nelson-gte-federal-credit-union-hired",
+      "fields": {
+        "announced": "2026-12-01",
+        "name": "Tyra Nelson",
+        "organization": "GTE Federal Credit Union",
+        "move": "Hired",
+        "title": "AVP & Market Manager, Jacksonville",
+        "level": "AVP",
+        "function": "Retail",
+        "status": "In effect",
+        "effective": null,
+        "previous_title": null,
+        "previous_org": null,
+        "succeeds": null,
+        "successor": null,
+        "city": "Tampa",
+        "state": "FL",
+        "org_assets": 3075.2,
+        "org_members": 232676,
+        "assets_as_of": "Q3 2026",
+        "notes": "A 19-year Jacksonville banker, hired as GTE expands into Northeast Florida in 2027."
+      },
+      "sources": [
+        {
+          "label": "Florida Trend (from the Jacksonville Daily Record)",
+          "url": "https://www.floridatrend.com/news/2026/12/02/wednesdays-afternoon-update/",
+          "type": "trade_press"
+        },
+        {
+          "label": "Jacksonville Daily Record",
+          "url": "https://www.jaxdailyrecord.com/news/2026/dec/01/gte-financial-recruits-veteran-jacksonville-banker/",
+          "type": "trade_press"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/196",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "announced": 0,
+        "name": 0,
+        "organization": 0,
+        "move": 1,
+        "title": 0,
+        "level": 0,
+        "function": 0,
+        "status": 0,
+        "notes": 0,
+        "city": 2,
+        "state": 2,
+        "org_assets": 2,
+        "org_members": 2,
+        "assets_as_of": 2
+      },
+      "history": [
+        {
+          "date": "2026-12-05",
+          "note": "Added"
+        }
+      ],
+      "added": "2026-12-05",
+      "updated": "2026-12-05",
+      "last_checked": "2026-12-05",
+      "org_slugs": {
+        "organization": "gte-financial"
+      }
+    },
+    {
       "id": "2026-12-01-brian-hamilton-rize-federal-credit-union-hired",
       "fields": {
         "announced": "2026-12-01",
@@ -455,7 +539,7 @@
       ],
       "added": "2026-12-03",
       "updated": "2026-12-03",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "fairwinds"
       }
@@ -630,9 +714,144 @@
       ],
       "added": "2026-12-02",
       "updated": "2026-12-03",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "fairwinds"
+      }
+    },
+    {
+      "id": "2026-11-30-mark-cough-worth-credit-union-hired",
+      "fields": {
+        "announced": "2026-11-30",
+        "name": "Mark Cough",
+        "organization": "Worth Credit Union",
+        "move": "Hired",
+        "title": "SVP, Chief Financial Officer",
+        "level": "C-suite",
+        "function": "Finance",
+        "status": "In effect",
+        "effective": "2026-11-30",
+        "previous_title": "Chief Financial Officer",
+        "previous_org": "Truity Credit Union",
+        "succeeds": null,
+        "successor": null,
+        "city": "Bedford",
+        "state": "TX",
+        "org_assets": 1282.7,
+        "org_members": 71793,
+        "assets_as_of": "Q3 2026",
+        "notes": null
+      },
+      "sources": [
+        {
+          "label": "Worth CU release (CreditUnions.com)",
+          "url": "https://creditunions.com/press_releases/worth-credit-union-names-mark-cough-chief-financial-officer/",
+          "type": "primary"
+        },
+        {
+          "label": "The Org",
+          "url": "https://theorg.com/org/truity-credit-union/org-chart/cude-mark-cough",
+          "type": "aggregator"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68471",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "announced": 0,
+        "name": 0,
+        "organization": 0,
+        "move": 0,
+        "title": 0,
+        "level": 0,
+        "function": 0,
+        "status": 0,
+        "effective": 0,
+        "previous_title": 1,
+        "previous_org": 1,
+        "city": 2,
+        "state": 2,
+        "org_assets": 2,
+        "org_members": 2,
+        "assets_as_of": 2
+      },
+      "history": [
+        {
+          "date": "2026-12-05",
+          "note": "Added"
+        }
+      ],
+      "added": "2026-12-05",
+      "updated": "2026-12-05",
+      "last_checked": "2026-12-05",
+      "org_slugs": {
+        "organization": "worth-cu"
+      }
+    },
+    {
+      "id": "2026-11-30-mechelle-callen-financial-center-first-credit-union-hired",
+      "fields": {
+        "announced": "2026-11-30",
+        "name": "MeChelle Callen",
+        "organization": "Financial Center First Credit Union",
+        "move": "Hired",
+        "title": "VP, People & Culture",
+        "level": "VP",
+        "function": "People",
+        "status": "In effect",
+        "effective": null,
+        "previous_title": null,
+        "previous_org": null,
+        "succeeds": null,
+        "successor": null,
+        "city": "Indianapolis",
+        "state": "IN",
+        "org_assets": 978.3,
+        "org_members": 53009,
+        "assets_as_of": "Q3 2026",
+        "notes": "Spent seven years as VP of organizational development at FORUM CU and was chief talent and culture officer at United Way of Central Indiana; most recently ran a people-strategy consulting practice."
+      },
+      "sources": [
+        {
+          "label": "Financial Center First CU release (CUInsight)",
+          "url": "https://www.cuinsight.com/?p=220092",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68658",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "announced": 0,
+        "name": 0,
+        "organization": 0,
+        "move": 0,
+        "title": 0,
+        "level": 0,
+        "function": 0,
+        "status": 0,
+        "notes": 0,
+        "city": 1,
+        "state": 1,
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1
+      },
+      "history": [
+        {
+          "date": "2026-12-05",
+          "note": "Added"
+        }
+      ],
+      "added": "2026-12-05",
+      "updated": "2026-12-05",
+      "last_checked": "2026-12-05",
+      "org_slugs": {
+        "organization": "financial-center"
       }
     },
     {
@@ -1634,7 +1853,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "credit-union-one"
       }
@@ -2159,7 +2378,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "tba-cu"
       }
@@ -2238,7 +2457,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "tba-cu"
       }
@@ -2788,7 +3007,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "point-west-cu"
       }
@@ -2868,7 +3087,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "point-west-cu"
       }
@@ -3017,7 +3236,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "iucu"
       }
@@ -3103,7 +3322,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "iucu"
       }
@@ -4107,7 +4326,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "westconsin-cu"
       }
@@ -4337,7 +4556,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "tlc"
       }
@@ -4421,7 +4640,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "tlc"
       }
@@ -4864,7 +5083,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "all-one"
       }
@@ -6194,7 +6413,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "peach-state-fcu"
       }
@@ -6345,7 +6564,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "greater-iowa-cu"
       }
@@ -6430,7 +6649,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "greater-iowa-cu"
       }
@@ -6652,7 +6871,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "plus-cu"
       }
@@ -6783,7 +7002,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "great-erie-fcu"
       }
@@ -7088,7 +7307,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "sun-east-fcu"
       }
