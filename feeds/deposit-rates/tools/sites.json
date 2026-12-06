@@ -141,7 +141,7 @@
   "comtrust-fcu": {
     "method": "webfetch",
     "name": "Comtrust Federal Credit Union",
-    "note": "Bot check; Dec 5, 2026: search found no own rate page",
+    "note": "Bot check; Dec 5, 2026: search found no own rate page; Dec 6, 2026: comfedcu.org (in search results) is Communication FCU (OK/KS), a different credit union",
     "pages": [
       "https://www.comtrustfcu.com/"
     ]
@@ -184,7 +184,7 @@
   "dime-bank": {
     "method": "webfetch",
     "name": "Dime Bank",
-    "note": "Refuses curl and WebFetch. Aggregators (MonitorBankRates Aug 28, 2026; BestCashCow 2025) are too old to use; Dec 2, 2026: search found no rate page on dime-bank.com; Dec 3, 2026: search again found no rate page (thedimebank.com is The Dime Bank of Pennsylvania, a different bank)",
+    "note": "Refuses curl and WebFetch. Aggregators (MonitorBankRates Aug 28, 2026; BestCashCow 2025) are too old to use; Dec 2, 2026: search found no rate page on dime-bank.com; Dec 3, 2026: search again found no rate page (thedimebank.com is The Dime Bank of Pennsylvania, a different bank); Dec 6, 2026: search found dime-bank.bank/rates/cd-rates, which also returns a bot check to curl and WebFetch; DepositAccounts' Dime Bank page shows no dates (not used)",
     "pages": [
       "https://www.dime-bank.com/"
     ]
