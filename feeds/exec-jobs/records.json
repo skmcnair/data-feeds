@@ -892,7 +892,7 @@
       ],
       "added": "2026-11-27",
       "updated": "2026-11-27",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-06",
       "org_slugs": {
         "organization": "penfed"
       }
@@ -3022,7 +3022,7 @@
       ],
       "added": "2026-11-27",
       "updated": "2026-11-27",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-06",
       "org_slugs": {
         "organization": "penfed"
       }
@@ -3396,7 +3396,7 @@
       ],
       "added": "2026-11-24",
       "updated": "2026-11-24",
-      "last_checked": "2026-12-05",
+      "last_checked": "2026-12-06",
       "org_slugs": {
         "organization": "vystar"
       }
@@ -4078,7 +4078,7 @@
       ],
       "added": "2026-11-24",
       "updated": "2026-11-24",
-      "last_checked": "2026-12-05",
+      "last_checked": "2026-12-06",
       "org_slugs": {
         "organization": "vystar"
       }
@@ -5512,8 +5512,8 @@
         "title": "SVP, Chief Technology Officer",
         "level": "C-suite",
         "function": "Technology",
-        "status": "Open",
-        "closed": null,
+        "status": "Closed",
+        "closed": "2026-12-06",
         "filled_by": null,
         "search_firm": null,
         "pay_range": null,
@@ -5549,7 +5549,7 @@
         "title": 0,
         "level": 0,
         "function": 0,
-        "status": 0,
+        "status": 1,
         "job_url": 0,
         "size_band": 2,
         "city": 2,
@@ -5558,17 +5558,37 @@
         "org_members": 2,
         "assets_as_of": 2,
         "posted": 0,
-        "notes": 0
+        "notes": 0,
+        "closed": 1
       },
       "history": [
         {
           "date": "2026-11-23",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-06",
+          "note": "CUES application deadline (Dec 5) passed and Charter Oak's own careers page and ADP board don't list it; no hire announced",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Closed"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-12-06"
+            }
+          ],
+          "sources": [
+            "https://charteroak.org/resources/careers/"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-11-27",
+      "updated": "2026-12-06",
+      "last_checked": "2026-12-06",
       "org_slugs": {
         "organization": "charter-oak-fcu"
       }
@@ -8117,6 +8137,106 @@
       }
     },
     {
+      "id": "undated-jeanne-d-arc-credit-union-vp-commercial-lending-and-business-banking",
+      "fields": {
+        "posted": "2026-10-02",
+        "organization": "Jeanne D'Arc Credit Union",
+        "title": "VP, Commercial Lending & Business Banking",
+        "level": "EVP / SVP / VP",
+        "function": "Commercial",
+        "status": "Open",
+        "closed": null,
+        "filled_by": null,
+        "search_firm": null,
+        "pay_range": "$210K-$255K",
+        "work_mode": null,
+        "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=671327a3-c126-45e8-9df7-29f95cb464b7&ccId=19000101_000001&jobId=606518113_1&lang=en_US",
+        "size_band": "$1B-$5B",
+        "city": "Lowell",
+        "state": "MA",
+        "org_assets": 2199.4,
+        "org_members": 103174,
+        "assets_as_of": "Q3 2026",
+        "notes": null,
+        "job_location": "Lowell, MA"
+      },
+      "sources": [
+        {
+          "label": "League job board",
+          "url": "https://www.ccua.org/vice-president-commercial-lending-and-business-banking",
+          "type": "aggregator"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/67352",
+          "type": "regulator"
+        },
+        {
+          "label": "Jeanne D'Arc careers (ADP)",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=671327a3-c126-45e8-9df7-29f95cb464b7&ccId=19000101_000001&jobId=606518113_1&lang=en_US",
+          "type": "primary"
+        }
+      ],
+      "field_sources": {
+        "organization": 0,
+        "title": 0,
+        "level": 0,
+        "function": 0,
+        "status": 0,
+        "job_url": 2,
+        "size_band": 1,
+        "city": 1,
+        "state": 1,
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "posted": 2,
+        "pay_range": 2,
+        "job_location": 2
+      },
+      "history": [
+        {
+          "date": "2026-11-23",
+          "note": "Added"
+        },
+        {
+          "date": "2026-12-06",
+          "note": "Found on Jeanne D'Arc's own ADP careers board (posted Oct 2, 2026; pay $210K-$255K)",
+          "changes": [
+            {
+              "field": "posted",
+              "old": null,
+              "new": "2026-10-02"
+            },
+            {
+              "field": "pay_range",
+              "old": null,
+              "new": "$210K-$255K"
+            },
+            {
+              "field": "job_location",
+              "old": null,
+              "new": "Lowell, MA"
+            },
+            {
+              "field": "job_url",
+              "old": "https://www.ccua.org/vice-president-commercial-lending-and-business-banking",
+              "new": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=671327a3-c126-45e8-9df7-29f95cb464b7&ccId=19000101_000001&jobId=606518113_1&lang=en_US"
+            }
+          ],
+          "sources": [
+            "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=671327a3-c126-45e8-9df7-29f95cb464b7&ccId=19000101_000001&jobId=606518113_1&lang=en_US"
+          ]
+        }
+      ],
+      "added": "2026-11-23",
+      "updated": "2026-12-06",
+      "last_checked": "2026-12-06",
+      "org_slugs": {
+        "organization": "jeanne-d-arc-cu"
+      }
+    },
+    {
       "id": "2026-09-30-rockland-federal-credit-union-vp-residential-loan-operations",
       "fields": {
         "posted": "2026-09-30",
@@ -8783,9 +8903,9 @@
         "title": "VP, Lending",
         "level": "EVP / SVP / VP",
         "function": "Lending",
-        "status": "Closed",
-        "closed": "2026-11-26",
-        "filled_by": null,
+        "status": "Filled",
+        "closed": "2026-12-04",
+        "filled_by": "Eric Sloan",
         "search_firm": "DDJ Myers",
         "pay_range": null,
         "work_mode": "Hybrid",
@@ -8818,6 +8938,16 @@
           "label": "DDJ Myers open positions",
           "url": "https://ddjmyers.com/open-positions",
           "type": "primary"
+        },
+        {
+          "label": "Credit Union Daily",
+          "url": "https://thecudaily.com/eric-sloan-announced-as-vp-of-lending-by-fedchoice-fcu/",
+          "type": "trade_press"
+        },
+        {
+          "label": "CUInsight",
+          "url": "https://www.cuinsight.com/?p=220468",
+          "type": "trade_press"
         }
       ],
       "field_sources": {
@@ -8825,7 +8955,7 @@
         "title": 0,
         "level": 0,
         "function": 0,
-        "status": 3,
+        "status": 4,
         "job_url": 0,
         "size_band": 2,
         "city": 2,
@@ -8836,7 +8966,8 @@
         "search_firm": 0,
         "posted": 0,
         "work_mode": 0,
-        "closed": 3
+        "closed": 5,
+        "filled_by": 4
       },
       "history": [
         {
@@ -8861,11 +8992,36 @@
           "sources": [
             "https://ddjmyers.com/open-positions"
           ]
+        },
+        {
+          "date": "2026-12-06",
+          "note": "DDJ Myers placed Eric Sloan as VP of Lending (announced Dec 4)",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Closed",
+              "new": "Filled"
+            },
+            {
+              "field": "closed",
+              "old": "2026-11-26",
+              "new": "2026-12-04"
+            },
+            {
+              "field": "filled_by",
+              "old": null,
+              "new": "Eric Sloan"
+            }
+          ],
+          "sources": [
+            "https://thecudaily.com/eric-sloan-announced-as-vp-of-lending-by-fedchoice-fcu/",
+            "https://www.cuinsight.com/?p=220468"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-11-26",
-      "last_checked": "2026-11-26",
+      "updated": "2026-12-06",
+      "last_checked": "2026-12-06",
       "org_slugs": {
         "organization": "fedchoice-fcu"
       }
@@ -9947,8 +10103,8 @@
         "title": "VP, Accounting",
         "level": "EVP / SVP / VP",
         "function": "Finance",
-        "status": "Open",
-        "closed": null,
+        "status": "Closed",
+        "closed": "2026-12-06",
         "filled_by": null,
         "search_firm": "Cornerstone Resources",
         "pay_range": null,
@@ -9981,17 +10137,38 @@
         "assets_as_of": 1,
         "size_band": 1,
         "city": 1,
-        "state": 1
+        "state": 1,
+        "status": 0,
+        "closed": 0
       },
       "history": [
         {
           "date": "2026-11-28",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-06",
+          "note": "Cornerstone's posting on the Credit Union Connection came down; no hire announced",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Closed"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-12-06"
+            }
+          ],
+          "sources": [
+            "https://thecreditunionconnection.com/job/vice-president-of-accounting/"
+          ]
         }
       ],
       "added": "2026-11-28",
-      "updated": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "updated": "2026-12-06",
+      "last_checked": "2026-12-06",
       "org_slugs": {
         "organization": "allsouth"
       }
@@ -10299,7 +10476,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-27",
+      "last_checked": "2026-12-06",
       "org_slugs": {
         "organization": "town-and-country-cu-nd"
       }
@@ -10364,7 +10541,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-27",
+      "last_checked": "2026-12-06",
       "org_slugs": {
         "organization": "cu-socal"
       }
@@ -10428,7 +10605,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-27",
+      "last_checked": "2026-12-06",
       "org_slugs": {
         "organization": "lafayette-fcu"
       }
@@ -10769,7 +10946,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-27",
+      "last_checked": "2026-12-06",
       "org_slugs": {
         "organization": "desert-financial-cu"
       }
@@ -10826,7 +11003,7 @@
       ],
       "added": "2026-11-28",
       "updated": "2026-11-28",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-06",
       "org_slugs": {
         "organization": "rize-cu"
       }
@@ -10952,7 +11129,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-27",
+      "last_checked": "2026-12-06",
       "org_slugs": {
         "organization": "levo-cu"
       }
@@ -11135,7 +11312,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-27",
+      "last_checked": "2026-12-06",
       "org_slugs": {
         "organization": "frontwave-cu"
       }
@@ -11288,7 +11465,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-27",
+      "last_checked": "2026-12-06",
       "org_slugs": {
         "organization": "lafayette-fcu"
       }
@@ -11353,7 +11530,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-27",
+      "last_checked": "2026-12-06",
       "org_slugs": {
         "organization": "credit-human"
       }
@@ -11596,7 +11773,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-06",
       "org_slugs": {
         "organization": "heritage-financial-fcu-ny"
       }
@@ -11665,7 +11842,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-06",
       "org_slugs": {
         "organization": "valley-first-cu-ca"
       }
@@ -11870,7 +12047,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-06",
       "org_slugs": {
         "organization": "oswego-county-fcu"
       }
@@ -11934,7 +12111,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-06",
       "org_slugs": {
         "organization": "alabama-cu"
       }
@@ -12066,7 +12243,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-06",
       "org_slugs": {
         "organization": "arapahoe-cu"
       }
@@ -12131,7 +12308,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-28",
+      "last_checked": "2026-12-06",
       "org_slugs": {
         "organization": "noble-cu"
       }
@@ -13303,7 +13480,7 @@
       ],
       "added": "2026-11-24",
       "updated": "2026-11-27",
-      "last_checked": "2026-11-27",
+      "last_checked": "2026-12-06",
       "org_slugs": {
         "organization": "coast-central"
       }
@@ -14380,68 +14557,6 @@
       "last_checked": "2026-12-02",
       "org_slugs": {
         "organization": "qside-fcu"
-      }
-    },
-    {
-      "id": "undated-jeanne-d-arc-credit-union-vp-commercial-lending-and-business-banking",
-      "fields": {
-        "posted": null,
-        "organization": "Jeanne D'Arc Credit Union",
-        "title": "VP, Commercial Lending & Business Banking",
-        "level": "EVP / SVP / VP",
-        "function": "Commercial",
-        "status": "Open",
-        "closed": null,
-        "filled_by": null,
-        "search_firm": null,
-        "pay_range": null,
-        "work_mode": null,
-        "job_url": "https://www.ccua.org/vice-president-commercial-lending-and-business-banking",
-        "size_band": "$1B-$5B",
-        "city": "Lowell",
-        "state": "MA",
-        "org_assets": 2199.4,
-        "org_members": 103174,
-        "assets_as_of": "Q3 2026",
-        "notes": null
-      },
-      "sources": [
-        {
-          "label": "League job board",
-          "url": "https://www.ccua.org/vice-president-commercial-lending-and-business-banking",
-          "type": "aggregator"
-        },
-        {
-          "label": "NCUA",
-          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/67352",
-          "type": "regulator"
-        }
-      ],
-      "field_sources": {
-        "organization": 0,
-        "title": 0,
-        "level": 0,
-        "function": 0,
-        "status": 0,
-        "job_url": 0,
-        "size_band": 1,
-        "city": 1,
-        "state": 1,
-        "org_assets": 1,
-        "org_members": 1,
-        "assets_as_of": 1
-      },
-      "history": [
-        {
-          "date": "2026-11-23",
-          "note": "Added"
-        }
-      ],
-      "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-11-26",
-      "org_slugs": {
-        "organization": "jeanne-d-arc-cu"
       }
     },
     {
