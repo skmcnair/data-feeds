@@ -1,0 +1,121 @@
+{
+  "feed": "exec-jobs",
+  "run": {
+    "started": "2026-12-06T02:43:00-05:00",
+    "finished": "2026-12-06T03:03:00-05:00",
+    "searches": 111,
+    "errors": [
+      "CUES job board not read: the WebFetch permission request went unanswered (unattended run), so pages 0-1 and CUES detail pages were skipped; scripts get 403 there",
+      "Careers boards failing (items not reported gone): 18 Workday boards answered HTTP 429 on the full sweep and again on a retry (SECU NC, SchoolsFirst, BECU, RBFCU, Broadview, Redstone, CEFCU, Virginia CU, Service CU, Truliant, WSECU, TDECU, Georgia's Own, Connexus, GTE, APGFCU, JSC, LGE); Wescom Workday 429 then 422; 3850 NCPD and 65722 Freedom Northwest careers pages 404; CUInsight job board 403",
+      "Not re-checked today: Georgia's Own VP, Accounting (Workday 429); Oregon State CU VP, Corporate Finance (only Teal copies, which refuse us; career.com 403, Mediabistro copy gone); SECU (MD) VP, Corporate Counsel (Built In copies show Sep 4-Oct 4; SECU's own ClearCompany board can't be read); Ascentra Chief Technology & Innovation Officer (CUES unreadable, Paycom unsupported; deadline Dec 31); First Tech VP, Payment Operations and VP, Data Governance (job sites refuse us)",
+      "Job-site rows with no current copy found today (kept open until 30 days without one): Mission Fed VP, Operations (Vaia 404), VyStar VP, Social & Creative Innovation and VP, IT Network & Communications (Built In 404), Golden 1 VP, Credit Risk & Analytics (Built In open through Nov 27) and VP, Deposits & Loan Services (404), Landmark VP, IT Platforms (Built In open through Nov 20), Everwise VP, Accounting (404), VP, Information Security and VP, Performance + Operations, MSUFCU VP, Finance & Capital Markets, Tinker SVP, Mortgage Lending, Canvas VP, Mortgage Operations & Capital Markets, BFSFCU VP, Emerging Technologies (Teal-only rows: Teal refuses us)",
+      "Job-site lookups (67 credit unions): no new current postings. Current copies confirmed for PenFed SVP, Chief Accounting Officer and VP, Intelligent Banking Platform (LinkedIn) and VyStar VP, Consumer Lending, Product Innovation & Credit Analytics and VP, Commercial Credit (Built In). Undated or unreadable leads not added: First Tech VP, EPMO Portfolio Management; Security Service VP, AI Strategy & Solutions; Everwise VP, Banking Platforms; SecurityPlus VP Member Experience; Tinker CFO; Lake Michigan Chief Lending Officer; Landmark VP, Analytics & AI (Teal, CareerBuilder, ZipRecruiter and Ladders refuse us)",
+      "Careers board mapped: 67352 Jeanne D'Arc (ADP, 13 jobs, 1 VP-and-up), which confirmed the tracked VP, Commercial Lending & Business Banking",
+      "Board leads out of scope: De Novo Bank CFO (Shanley; a bank), Navari COO (Zealyst; MCUL's CUSO), Keesler EverSouth Mortgage VP and ORNL 7 Mortgage President (subsidiaries), producer roles at California CU, Nusenda and Freedom First, Meridian Trust VP Branch Leader (single-branch manager role)",
+      "Lead not added: CAMPUS USA CU CEO Jerry Benton's retirement (CUInsight, about Oct 2026); the release couldn't be read and no source shows a search",
+      "Logos added: travis-cu (standard star mark from Travis's Oct 19, 2026 release) and members-choice-cu-tx (standard mark, white, from its annual report); live headers show only anniversary marks, so verify_logos marked both reviewed",
+      "Logos still missing: bfsfcu, columbia-cu, everwise, first-tech-fcu, logix-fcu, oregon-state-cu, wright-patt (sites refuse us, remembered until late Dec)",
+      "add_repo tool not available in this session (the repo was already in scope with push access); cloned with git directly"
+    ]
+  },
+  "reviewed": [
+    "a76f79e5a061",
+    "2937a9897674"
+  ],
+  "adds": [],
+  "updates": [
+    {
+      "id": "2026-09-22-fedchoice-federal-credit-union-vp-lending",
+      "set": {
+        "status": "Filled",
+        "closed": "2026-12-04",
+        "filled_by": "Eric Sloan"
+      },
+      "note": "DDJ Myers placed Eric Sloan as VP of Lending (announced Dec 4)",
+      "sources": [
+        {
+          "label": "Credit Union Daily",
+          "url": "https://thecudaily.com/eric-sloan-announced-as-vp-of-lending-by-fedchoice-fcu/",
+          "type": "trade_press"
+        },
+        {
+          "label": "CUInsight",
+          "url": "https://www.cuinsight.com/?p=220468",
+          "type": "trade_press"
+        }
+      ],
+      "field_sources": {
+        "closed": 1
+      }
+    },
+    {
+      "id": "2026-10-30-charter-oak-federal-credit-union-svp-chief-technology-officer",
+      "set": {
+        "status": "Closed",
+        "closed": "2026-12-06"
+      },
+      "note": "CUES application deadline (Dec 5) passed and Charter Oak's own careers page and ADP board don't list it; no hire announced",
+      "sources": [
+        {
+          "label": "Charter Oak careers",
+          "url": "https://charteroak.org/resources/careers/",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-09-08-allsouth-federal-credit-union-vp-accounting",
+      "set": {
+        "status": "Closed",
+        "closed": "2026-12-06"
+      },
+      "note": "Cornerstone's posting on the Credit Union Connection came down; no hire announced",
+      "sources": [
+        {
+          "label": "The Credit Union Connection (posting removed)",
+          "url": "https://thecreditunionconnection.com/job/vice-president-of-accounting/",
+          "type": "aggregator"
+        }
+      ]
+    },
+    {
+      "id": "undated-jeanne-d-arc-credit-union-vp-commercial-lending-and-business-banking",
+      "set": {
+        "posted": "2026-10-02",
+        "pay_range": "$210K-$255K",
+        "job_location": "Lowell, MA",
+        "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=671327a3-c126-45e8-9df7-29f95cb464b7&ccId=19000101_000001&jobId=606518113_1&lang=en_US"
+      },
+      "note": "Found on Jeanne D'Arc's own ADP careers board (posted Oct 2, 2026; pay $210K-$255K)",
+      "sources": [
+        {
+          "label": "Jeanne D'Arc careers (ADP)",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=671327a3-c126-45e8-9df7-29f95cb464b7&ccId=19000101_000001&jobId=606518113_1&lang=en_US",
+          "type": "primary"
+        }
+      ]
+    }
+  ],
+  "rechecked": [
+    "2026-09-03-town-and-country-credit-union-vp-commercial-lending",
+    "2026-09-02-credit-union-of-southern-california-vp-consumer-lending",
+    "2026-09-01-lafayette-federal-credit-union-principal-vp-of-consumer-lending",
+    "2026-08-18-desert-financial-credit-union-vp-member-experience",
+    "2026-08-12-levo-federal-credit-union-svp-member-services",
+    "2026-08-07-frontwave-credit-union-vp-consumer-lending",
+    "2026-08-04-lafayette-federal-credit-union-regional-vp-branch-operations",
+    "2026-07-24-credit-human-federal-credit-union-vp-mortgage-operations",
+    "undated-coast-central-credit-union-svp-chief-human-resources-officer",
+    "2026-08-12-rize-federal-credit-union-chief-member-experience-officer",
+    "2026-07-01-heritage-financial-federal-credit-union-vp-risk-management",
+    "2026-06-30-valley-first-federal-credit-union-vp-member-experience",
+    "2026-06-09-oswego-county-federal-credit-union-president-and-ceo",
+    "2026-05-18-alabama-credit-union-chief-financial-officer",
+    "2026-05-04-arapahoe-credit-union-president-and-ceo",
+    "2026-04-28-noble-federal-credit-union-chief-financial-officer",
+    "2026-11-26-pentagon-federal-credit-union-svp-chief-accounting-officer",
+    "2026-11-16-pentagon-federal-credit-union-vp-intelligent-banking-platform",
+    "2026-11-13-vystar-credit-union-vp-consumer-lending-product-innovation-and-credit-analytics",
+    "2026-11-10-vystar-credit-union-vp-commercial-credit"
+  ]
+}
