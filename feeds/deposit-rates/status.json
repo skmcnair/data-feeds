@@ -2,15 +2,15 @@
   "feed": "deposit-rates",
   "title": "Local Deposit Rates",
   "result": "ok",
-  "last_build": "2026-12-07T04:28:07-05:00",
+  "last_build": "2026-12-07T04:58:28-05:00",
   "last_collect": "",
   "last_collect_result": "",
   "collect_errors": [],
-  "last_review": "2026-12-06T04:58:49-05:00",
+  "last_review": "2026-12-07T04:58:04-05:00",
   "last_review_result": "partial",
   "review_errors": [
-    "17 institutions still have no rows. Tried again today without success: Dime Bank (dime-bank.com and the new dime-bank.bank rate page both return a bot check to curl and WebFetch; DepositAccounts' Dime Bank page shows rates but no dates, so not used), Essex Bank (search still returns only essexsavings.com/?p=1493), Dutch Point, Enfield Community, Polam and Comtrust (no own rate page found; comfedcu.org is Communication FCU in Oklahoma, a different credit union), NBT (no own rate page) and KeyBank (WebFetch of the tiered CD page shows no rates or location). Not retried: Bank of America, Citizens (bot checks), TD Bank (location step fails), Manchester Municipal, AFN, CT Postal, Kief, MDC Employees and UBI.",
-    "No logo for Beacon Bank & Trust, Coastal1 Credit Union or Self-Help FCU: all three sites still return 403. Beacon's PR Newswire releases carry only the Beacon Financial Corporation (holding company) logo and signage photos, not the bank's own logo, so none was used; no Coastal1 or Self-Help FCU release with a logo was found."
+    "17 institutions still have no rows. Tried again today without success: Bank of America (cd-accounts page shows only APY ranges, no ZIP/location), TD Bank (Choice CD page has blank promotional APYs and no location), KeyBank (tiered CD page shows no APYs), Citizens (APYs still unrendered placeholders), Dime Bank (no own rate page; aggregators undated), Essex Bank, Dutch Point, NBT, Enfield Community and Manchester Municipal (no own rate page found). Not retried: AFN, Comtrust, CT Postal, Kief, MDC Employees, Polam and UBI.",
+    "No logo for Beacon Bank & Trust, Coastal1 Credit Union or Self-Help FCU: all three sites still return 403 to curl (self-help.org too); no press release or other source with the institution's own logo was found."
   ],
   "items": 546,
   "open_items": 546,
