@@ -1563,14 +1563,15 @@
         "size_as_of": "Q3 2026",
         "state": "MI",
         "partner_state": "FL",
-        "notes": "Gulfside branches to be rebranded DFCU, with integration in the second half of 2027.",
+        "notes": "Gulfside branches to be rebranded DFCU, with integration in the second half of 2027. Both boards approved the deal unanimously; Gulfside CEO Dennis Murphy becomes DFCU's Sarasota/Manatee area president after closing.",
         "acquirer_city": "Dearborn",
         "partner_city": "Sarasota",
         "acquirer_ceo": "Ryan Goldberg",
         "combined_locations": 41,
         "footprint": "MI, FL",
         "partner_ceo": "Dennis Murphy",
-        "announced_figures": "DFCU at $8B in assets; no combined figures released"
+        "announced_figures": "DFCU at $8B in assets; no combined figures released",
+        "next_steps": "Regulatory approval"
       },
       "sources": [
         {
@@ -1632,7 +1633,9 @@
         "combined_locations": 4,
         "footprint": 4,
         "partner_ceo": 0,
-        "announced_figures": 0
+        "announced_figures": 0,
+        "next_steps": 5,
+        "notes": 5
       },
       "history": [
         {
@@ -1733,11 +1736,30 @@
             "https://api.fdic.gov/banks/financials?filters=CERT:59140%20AND%20REPDTE:20260930&fields=CERT,REPDTE,ASSET",
             "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/61844"
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "note": "Still needs regulatory approval; Gulfside CEO to become area president",
+          "changes": [
+            {
+              "field": "next_steps",
+              "old": null,
+              "new": "Regulatory approval"
+            },
+            {
+              "field": "notes",
+              "old": "Gulfside branches to be rebranded DFCU, with integration in the second half of 2027.",
+              "new": "Gulfside branches to be rebranded DFCU, with integration in the second half of 2027. Both boards approved the deal unanimously; Gulfside CEO Dennis Murphy becomes DFCU's Sarasota/Manatee area president after closing."
+            }
+          ],
+          "sources": [
+            "https://www.businessobserverfl.com/news/2026/oct/27/sarasota-bank-purchase/"
+          ]
         }
       ],
       "added": "2026-11-21",
-      "updated": "2026-11-27",
-      "last_checked": "2026-12-05",
+      "updated": "2026-12-07",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "dfcu-financial",
         "partner": "gulfside-bank"
@@ -2853,7 +2875,7 @@
         "size_as_of": "Q3 2026",
         "state": "UT",
         "partner_state": "UT",
-        "notes": "Firefighters CU announced the merger on Oct 1, 2026. The Utah Department of Financial Institutions and NCUA have approved it; P&S members began voting Oct 1 (NCUA lists the vote for Nov 16, 2026), and if they approve, the merger takes effect Dec 1, 2026. Firefighters CU members don't vote. The P&S branch keeps the P&S name while operations are combined, which is expected to take up to a year.",
+        "notes": "Firefighters CU announced the merger on Oct 1, 2026. The Utah Department of Financial Institutions and NCUA have approved it; P&S members began voting Oct 1 (NCUA lists the vote for Nov 16, 2026), and if they approve, the merger takes effect Dec 1, 2026. Firefighters CU members don't vote. P&S will operate as P&S Credit Union, a division of Firefighters Credit Union, while operations are combined, which is expected to take up to a year. P&S CEO Tammy Morgan retires on the merger's effective date.",
         "acquirer_city": "Draper",
         "partner_city": "Salt Lake City",
         "acquirer_ceo": "Thomas Gourdin",
@@ -2893,6 +2915,16 @@
           "label": "Firefighters CU merger FAQs",
           "url": "https://www.firefighterscu.com/about/news/merger-faqs",
           "type": "primary"
+        },
+        {
+          "label": "P&S Credit Union homepage",
+          "url": "https://pandscu.org/",
+          "type": "primary"
+        },
+        {
+          "label": "Credit Union Daily (Oct 28, 2026)",
+          "url": "https://thecudaily.com/more-management-payouts-a-cu-seeking-hope-a-board-worried-about-a-lost-legacy-more-cu-mergers-a-cu-daily-series/",
+          "type": "trade_press"
         }
       ],
       "field_sources": {
@@ -2922,7 +2954,7 @@
         "ceo": 1,
         "announced": 4,
         "next_steps": 4,
-        "notes": 4
+        "notes": 6
       },
       "history": [
         {
@@ -3028,11 +3060,26 @@
             "https://www.firefighterscu.com/about/news/firefighters-cu--ps-cu-to-merge",
             "https://www.firefighterscu.com/about/news/merger-faqs"
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "note": "P&S to operate as a division of Firefighters CU; P&S CEO retires at the merger",
+          "changes": [
+            {
+              "field": "notes",
+              "old": "Firefighters CU announced the merger on Oct 1, 2026. The Utah Department of Financial Institutions and NCUA have approved it; P&S members began voting Oct 1 (NCUA lists the vote for Nov 16, 2026), and if they approve, the merger takes effect Dec 1, 2026. Firefighters CU members don't vote. The P&S branch keeps the P&S name while operations are combined, which is expected to take up to a year.",
+              "new": "Firefighters CU announced the merger on Oct 1, 2026. The Utah Department of Financial Institutions and NCUA have approved it; P&S members began voting Oct 1 (NCUA lists the vote for Nov 16, 2026), and if they approve, the merger takes effect Dec 1, 2026. Firefighters CU members don't vote. P&S will operate as P&S Credit Union, a division of Firefighters Credit Union, while operations are combined, which is expected to take up to a year. P&S CEO Tammy Morgan retires on the merger's effective date."
+            }
+          ],
+          "sources": [
+            "https://pandscu.org/",
+            "https://thecudaily.com/more-management-payouts-a-cu-seeking-hope-a-board-worried-about-a-lost-legacy-more-cu-mergers-a-cu-daily-series/"
+          ]
         }
       ],
       "added": "2026-11-21",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-05",
+      "updated": "2026-12-07",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "firefighters-cu",
         "partner": "p-and-s-cu"
@@ -3231,7 +3278,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-23",
-      "last_checked": "2026-12-05",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "f-and-a-fcu",
         "partner": "ontario-public-employees-fcu"
@@ -3682,7 +3729,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-27",
-      "last_checked": "2026-12-05",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "gulf-winds",
         "partner": "peoples-exchange-bank"
@@ -3716,11 +3763,11 @@
         "combined_locations": 24,
         "footprint": "CA",
         "announced_figures": "$2B+ in assets, 114,000+ members, 23 branches",
-        "next_steps": "A First U.S. member vote, expected in Q1 2027",
+        "next_steps": "A merger application to regulators (Q4 2026), then a First U.S. member vote expected in Q1 2027",
         "size_as_of": "Q3 2026",
         "state": "CA",
         "partner_state": "CA",
-        "notes": "Sierra Central's merger page anticipates legal day one in Q2 2027. First U.S. CEO Shonna Shearson leads the combined CU; Sierra Central CEO Ron Sweeney retires at completion."
+        "notes": "Sierra Central's merger page anticipates legal day one in Q2 2027. The combined CU keeps the Sierra Central Credit Union name; after the legal merger, First U.S. branches will be labeled First U.S. Community Credit Union, a division of Sierra Central, until the system conversion. First U.S. CEO Shonna Shearson leads the combined CU; Sierra Central CEO Ron Sweeney retires at completion."
       },
       "sources": [
         {
@@ -3742,6 +3789,11 @@
           "label": "NCUA call report data (branch file), Jun 30, 2026",
           "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
           "type": "regulator"
+        },
+        {
+          "label": "First U.S. merger page",
+          "url": "https://firstus.org/merger",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -3753,7 +3805,7 @@
         "expected_close": 0,
         "ceo": 0,
         "announced_figures": 0,
-        "next_steps": 0,
+        "next_steps": 4,
         "acquirer_assets": 1,
         "acquirer_members": 1,
         "combined_assets": 1,
@@ -3770,7 +3822,8 @@
         "combined_locations": 1,
         "footprint": 3,
         "acquirer_ceo": 1,
-        "partner_ceo": 2
+        "partner_ceo": 2,
+        "notes": 4
       },
       "history": [
         {
@@ -3796,14 +3849,120 @@
             "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68053",
             "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68474"
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "note": "Merger application to regulators due in Q4 2026; combined CU keeps the Sierra Central name",
+          "changes": [
+            {
+              "field": "next_steps",
+              "old": "A First U.S. member vote, expected in Q1 2027",
+              "new": "A merger application to regulators (Q4 2026), then a First U.S. member vote expected in Q1 2027"
+            },
+            {
+              "field": "notes",
+              "old": "Sierra Central's merger page anticipates legal day one in Q2 2027. First U.S. CEO Shonna Shearson leads the combined CU; Sierra Central CEO Ron Sweeney retires at completion.",
+              "new": "Sierra Central's merger page anticipates legal day one in Q2 2027. The combined CU keeps the Sierra Central Credit Union name; after the legal merger, First U.S. branches will be labeled First U.S. Community Credit Union, a division of Sierra Central, until the system conversion. First U.S. CEO Shonna Shearson leads the combined CU; Sierra Central CEO Ron Sweeney retires at completion."
+            }
+          ],
+          "sources": [
+            "https://firstus.org/merger"
+          ]
         }
       ],
       "added": "2026-11-21",
-      "updated": "2026-11-21",
-      "last_checked": "2026-12-04",
+      "updated": "2026-12-07",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "sierra-central",
         "partner": "first-u-s"
+      }
+    },
+    {
+      "id": "2026-09-01-communityamerica-credit-union-wedevelopment-federal-credit-union",
+      "fields": {
+        "announced": "2026-09-01",
+        "acquirer": "CommunityAmerica Credit Union",
+        "partner": "WeDevelopment Federal Credit Union",
+        "deal_type": "CU merger",
+        "status": "Completed",
+        "expected_close": "Completed",
+        "member_vote": null,
+        "completed": "2026-09-01",
+        "new_name": null,
+        "ceo": "Lisa Ginter",
+        "acquirer_ceo": "Lisa Ginter",
+        "partner_ceo": null,
+        "acquirer_city": "Lenexa",
+        "partner_city": "Kansas City",
+        "acquirer_assets": 9019.6,
+        "acquirer_members": 594689,
+        "acquirer_locations": 77,
+        "partner_assets": 2.4,
+        "partner_members": 1015,
+        "partner_locations": 1,
+        "combined_assets": 9022.0,
+        "combined_members": 595704,
+        "combined_locations": 78,
+        "footprint": "MO, CA, KS, AR, TX, KY, MI, AL, IN, WV, TN, MS, NV, NC",
+        "announced_figures": null,
+        "next_steps": null,
+        "size_as_of": "Q2 2026",
+        "state": "KS",
+        "partner_state": "MO",
+        "notes": "Added 2026-12-07 (missed at announcement). NCUA placed WeDevelopment into conservatorship on July 10, 2026 and announced on Sep 1, 2026 that it merged into CommunityAmerica effective that day, after concluding the merger was in its members' best interest. No earlier announcement or member vote found. WeDevelopment's CEO is not named in any source found."
+      },
+      "sources": [
+        {
+          "label": "NCUA press release (Sep 1, 2026)",
+          "url": "https://ncua.gov/newsroom/press-release/2026/wedevelopment-federal-credit-union-merges-communityamerica-federal-credit-union",
+          "type": "regulator"
+        },
+        {
+          "label": "BankRegReports: credit union mergers (Federal Reserve NIC data)",
+          "url": "https://www.bankregreports.com/events/mergers/credit-unions/",
+          "type": "aggregator"
+        },
+        {
+          "label": "NCUA call report data, Jun 30, 2026",
+          "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+          "type": "regulator"
+        },
+        {
+          "label": "NCUA record, CommunityAmerica",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/15732",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "acquirer_assets": 2,
+        "acquirer_members": 2,
+        "acquirer_locations": 2,
+        "partner_assets": 2,
+        "partner_members": 2,
+        "partner_locations": 2,
+        "combined_assets": 2,
+        "combined_members": 2,
+        "combined_locations": 2,
+        "footprint": 2,
+        "size_as_of": 2,
+        "acquirer_city": 2,
+        "partner_city": 2,
+        "acquirer_ceo": 3,
+        "ceo": 3
+      },
+      "history": [
+        {
+          "date": "2026-12-07",
+          "note": "Added"
+        }
+      ],
+      "added": "2026-12-07",
+      "updated": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "org_slugs": {
+        "acquirer": "communityamerica",
+        "partner": "wedevelopment-fcu"
       }
     },
     {
@@ -4009,7 +4168,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-27",
-      "last_checked": "2026-12-05",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "gulf-winds",
         "partner": "madison-county-community-bank"
@@ -4344,7 +4503,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-05",
-      "last_checked": "2026-12-05",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "bp-fcu",
         "partner": "southern-star-cu"
@@ -4556,7 +4715,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-27",
-      "last_checked": "2026-12-05",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "gesa",
         "partner": "willamette-valley-bank"
@@ -4797,7 +4956,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-05",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "nutmeg",
         "partner": "new-haven-teachers-fcu"
@@ -5063,7 +5222,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-05",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "bcu",
         "partner": "healthcare-associates-cu"
@@ -5092,7 +5251,7 @@
         "size_as_of": "Q3 2026",
         "state": "TX",
         "partner_state": "TX",
-        "notes": "NCUA lists My CU as inactive; it filed a Sep 30, 2026 call report, so the merger took effect in Oct or Nov 2026. The Texas Credit Union Department's Nov 18, 2026 newsletter lists the Texas Trust/My CU merger among applications approved since Oct 21, 2026.",
+        "notes": "NCUA lists My CU as inactive; it filed a Sep 30, 2026 call report. Federal Reserve NIC data (via BankRegReports) gives Oct 1, 2026 as the merger date, but the Texas Credit Union Department's Nov 18, 2026 newsletter lists the Texas Trust/My CU merger among applications approved since Oct 21, 2026, so the day is left as Q4 2026 until a primary source confirms it.",
         "acquirer_city": "Arlington",
         "partner_city": "Haslet",
         "acquirer_ceo": "Jim Minge",
@@ -5136,6 +5295,11 @@
           "label": "Texas Credit Union Department newsletter No. 11-26 (Nov 18, 2026)",
           "url": "https://cud.texas.gov/wp-content/uploads/2026/11/November_2026.pdf",
           "type": "regulator"
+        },
+        {
+          "label": "BankRegReports: credit union mergers (Federal Reserve NIC data)",
+          "url": "https://www.bankregreports.com/events/mergers/credit-unions/",
+          "type": "aggregator"
         }
       ],
       "field_sources": {
@@ -5165,7 +5329,7 @@
         "ceo": 2,
         "completed": 0,
         "announced": 4,
-        "notes": 6
+        "notes": 7
       },
       "history": [
         {
@@ -5266,11 +5430,25 @@
           "sources": [
             "https://cud.texas.gov/wp-content/uploads/2026/11/November_2026.pdf"
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "note": "Fed NIC data gives Oct 1, 2026; conflicts with Texas approval timing, so the day is not set",
+          "changes": [
+            {
+              "field": "notes",
+              "old": "NCUA lists My CU as inactive; it filed a Sep 30, 2026 call report, so the merger took effect in Oct or Nov 2026. The Texas Credit Union Department's Nov 18, 2026 newsletter lists the Texas Trust/My CU merger among applications approved since Oct 21, 2026.",
+              "new": "NCUA lists My CU as inactive; it filed a Sep 30, 2026 call report. Federal Reserve NIC data (via BankRegReports) gives Oct 1, 2026 as the merger date, but the Texas Credit Union Department's Nov 18, 2026 newsletter lists the Texas Trust/My CU merger among applications approved since Oct 21, 2026, so the day is left as Q4 2026 until a primary source confirms it."
+            }
+          ],
+          "sources": [
+            "https://www.bankregreports.com/events/mergers/credit-unions/"
+          ]
         }
       ],
       "added": "2026-11-21",
-      "updated": "2026-12-02",
-      "last_checked": "2026-12-02",
+      "updated": "2026-12-07",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "texas-trust",
         "partner": "my-cu"
@@ -5464,7 +5642,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "loc-cu",
         "partner": "advantage-one"
@@ -5789,7 +5967,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "team-one",
         "partner": "case-cu"
@@ -6215,7 +6393,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "ascend",
         "partner": "lge"
@@ -6653,7 +6831,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "metro-cu",
         "partner": "members-plus-cu"
@@ -7271,11 +7449,11 @@
         "combined_locations": 17,
         "footprint": "MA, VA",
         "announced_figures": "Approximately 128,000 members, roughly $2.3 billion in assets and 25 branches across Massachusetts, Maryland and Virginia",
-        "next_steps": "Mass. Division of Banks approval (listed as pending in its Oct 30, 2026 report), an Alden member vote at a special meeting, and resolution of MSIC's challenge",
+        "next_steps": "An Alden member vote at a special meeting, any remaining approvals, and resolution of MSIC's lawsuit",
         "size_as_of": "Q3 2026",
         "state": "MA",
         "partner_state": "MA",
-        "notes": "Added Nov 24, 2026 (missed at announcement). Announced Feb 5, 2026: Alden merges into Hanscom FCU, which keeps its name, federal charter and main office; Hanscom CEO Peter Rice leads the combined CU and Alden CEO Adam Corcoran becomes regional president. The release anticipated completion in Q4 2026, subject to regulatory approval. Alden's members have excess deposit insurance from the Massachusetts Credit Union Share Insurance Corporation (MSIC), which Hanscom doesn't carry. MSIC's board voted Sep 10, 2026 to deny the merger; Division of Banks Commissioner Mary Gallagher called that vote void, and in November MSIC sued the Division in Suffolk Superior Court to confirm its authority over mergers (Banker & Tradesman, Nov 23, 2026). No member vote date has been published."
+        "notes": "Added Nov 24, 2026 (missed at announcement). Announced Feb 5, 2026: Alden merges into Hanscom FCU, which keeps its name, federal charter and main office; Hanscom CEO Peter Rice leads the combined CU and Alden CEO Adam Corcoran becomes regional president. The release anticipated completion in Q4 2026, subject to regulatory approval. Alden's members have excess deposit insurance from the Massachusetts Credit Union Share Insurance Corporation (MSIC), which Hanscom doesn't carry. MSIC's board voted Sep 10, 2026 to deny the merger; in November MSIC sued the Division of Banks and Commissioner Mary Gallagher in Suffolk Superior Court to block the deal after the Division approved it (Banker & Tradesman, Nov 23 and Dec 6, 2026). The suit is at an early stage; Rice says he welcomes it. No member vote date has been published."
       },
       "sources": [
         {
@@ -7307,6 +7485,11 @@
           "label": "Alden CU merger notice",
           "url": "https://www.aldencu.com/alerts/important-notice-proposed-merger-of-alden-credit-union-and-hanscom-federal-credit-union/",
           "type": "primary"
+        },
+        {
+          "label": "Banker & Tradesman (Dec 6, 2026)",
+          "url": "https://bankerandtradesman.com/insurers-merger-suit-could-cool-credit-union-ma/",
+          "type": "trade_press"
         }
       ],
       "field_sources": {
@@ -7325,17 +7508,38 @@
         "combined_locations": 1,
         "footprint": 1,
         "size_as_of": 1,
-        "next_steps": 4
+        "next_steps": 6,
+        "notes": 6
       },
       "history": [
         {
           "date": "2026-11-24",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-07",
+          "note": "Banker & Tradesman reports the Mass. Division of Banks approved the merger; MSIC's suit seeks to block it",
+          "changes": [
+            {
+              "field": "next_steps",
+              "old": "Mass. Division of Banks approval (listed as pending in its Oct 30, 2026 report), an Alden member vote at a special meeting, and resolution of MSIC's challenge",
+              "new": "An Alden member vote at a special meeting, any remaining approvals, and resolution of MSIC's lawsuit"
+            },
+            {
+              "field": "notes",
+              "old": "Added Nov 24, 2026 (missed at announcement). Announced Feb 5, 2026: Alden merges into Hanscom FCU, which keeps its name, federal charter and main office; Hanscom CEO Peter Rice leads the combined CU and Alden CEO Adam Corcoran becomes regional president. The release anticipated completion in Q4 2026, subject to regulatory approval. Alden's members have excess deposit insurance from the Massachusetts Credit Union Share Insurance Corporation (MSIC), which Hanscom doesn't carry. MSIC's board voted Sep 10, 2026 to deny the merger; Division of Banks Commissioner Mary Gallagher called that vote void, and in November MSIC sued the Division in Suffolk Superior Court to confirm its authority over mergers (Banker & Tradesman, Nov 23, 2026). No member vote date has been published.",
+              "new": "Added Nov 24, 2026 (missed at announcement). Announced Feb 5, 2026: Alden merges into Hanscom FCU, which keeps its name, federal charter and main office; Hanscom CEO Peter Rice leads the combined CU and Alden CEO Adam Corcoran becomes regional president. The release anticipated completion in Q4 2026, subject to regulatory approval. Alden's members have excess deposit insurance from the Massachusetts Credit Union Share Insurance Corporation (MSIC), which Hanscom doesn't carry. MSIC's board voted Sep 10, 2026 to deny the merger; in November MSIC sued the Division of Banks and Commissioner Mary Gallagher in Suffolk Superior Court to block the deal after the Division approved it (Banker & Tradesman, Nov 23 and Dec 6, 2026). The suit is at an early stage; Rice says he welcomes it. No member vote date has been published."
+            }
+          ],
+          "sources": [
+            "https://bankerandtradesman.com/insurers-merger-suit-could-cool-credit-union-ma/",
+            "https://bankerandtradesman.com/lawsuit-looks-to-stop-hanscom-federal-credit-union-merger/"
+          ]
         }
       ],
       "added": "2026-11-24",
-      "updated": "2026-11-24",
-      "last_checked": "2026-12-05",
+      "updated": "2026-12-07",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "hanscom-fcu",
         "partner": "alden-cu"
@@ -7758,10 +7962,96 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-05",
-      "last_checked": "2026-12-05",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "zeal",
         "partner": "miners-state-bank"
+      }
+    },
+    {
+      "id": "2025-11-21-saint-lawrence-federal-credit-union-the-citizens-national-bank-of-hammond",
+      "fields": {
+        "announced": "2025-11-21",
+        "acquirer": "Saint Lawrence Federal Credit Union",
+        "partner": "The Citizens National Bank of Hammond",
+        "deal_type": "Bank purchase",
+        "status": "Approved",
+        "expected_close": "Q4 2026",
+        "member_vote": null,
+        "completed": null,
+        "new_name": null,
+        "ceo": "Amber Taylor",
+        "acquirer_ceo": "Amber Taylor",
+        "partner_ceo": null,
+        "acquirer_city": "Ogdensburg",
+        "partner_city": "Hammond",
+        "acquirer_assets": 271.7,
+        "acquirer_members": 13502,
+        "acquirer_locations": 6,
+        "partner_assets": 24.4,
+        "partner_members": null,
+        "partner_locations": 2,
+        "combined_assets": 296.1,
+        "combined_members": null,
+        "combined_locations": 8,
+        "footprint": "NY",
+        "announced_figures": null,
+        "next_steps": "Closing, scheduled for Nov 1, 2026 (not yet confirmed)",
+        "size_as_of": "Q3 2026",
+        "state": "NY",
+        "partner_state": "NY",
+        "notes": "Added 2026-12-07 (missed at announcement). St. Lawrence FCU agreed to acquire substantially all the assets and assume substantially all the liabilities of The Citizens National Bank of Hammond (North Country Now, Nov 21, 2025). St. Lawrence's acquisition page lists the approvals: bank shareholders Feb 2, 2026 (6,911 to 0), FDIC May 14, NCUA Jun 25 and OCC Jun 29, 2026, and gives Nov 1, 2026 as the closing date; former bank customers use the Hammond and Morristown offices until the core conversion. No completion announcement found yet, and FDIC still lists the bank as active. Some local reports described the deal as a purchase of the bank's two branches."
+      },
+      "sources": [
+        {
+          "label": "St. Lawrence FCU acquisition page",
+          "url": "https://www.stlawrfcu.com/acquisition-info",
+          "type": "primary"
+        },
+        {
+          "label": "North Country Now (Nov 21, 2025)",
+          "url": "https://www.northcountrynow.com/stories/hammond-bank-purchase-underway-pending-shareholder-approval,338563",
+          "type": "trade_press"
+        },
+        {
+          "label": "NCUA record, Saint Lawrence FCU (Sep 30, 2026 call report)",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/9871",
+          "type": "regulator"
+        },
+        {
+          "label": "FDIC BankFind, The Citizens National Bank of Hammond (Sep 30, 2026)",
+          "url": "https://api.fdic.gov/banks/institutions?filters=CERT:14820",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "announced": 1,
+        "acquirer_assets": 2,
+        "acquirer_members": 2,
+        "acquirer_locations": 2,
+        "acquirer_city": 2,
+        "acquirer_ceo": 2,
+        "ceo": 2,
+        "size_as_of": 2,
+        "footprint": 2,
+        "combined_assets": 2,
+        "combined_locations": 2,
+        "partner_assets": 3,
+        "partner_locations": 3,
+        "partner_city": 3
+      },
+      "history": [
+        {
+          "date": "2026-12-07",
+          "note": "Added"
+        }
+      ],
+      "added": "2026-12-07",
+      "updated": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "org_slugs": {
+        "acquirer": "st-lawrence-fcu",
+        "partner": "citizens-national-bank-of-hammond"
       }
     },
     {
@@ -8039,7 +8329,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-04",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "becu",
         "partner": "safe-cu"
@@ -8610,6 +8900,628 @@
       }
     },
     {
+      "id": "undated-communityamerica-credit-union-four-points-federal-credit-union",
+      "fields": {
+        "announced": null,
+        "acquirer": "CommunityAmerica Credit Union",
+        "partner": "Four Points Federal Credit Union",
+        "deal_type": "CU merger",
+        "status": "Completed",
+        "expected_close": "Completed",
+        "member_vote": null,
+        "completed": "2026-09-01",
+        "new_name": null,
+        "ceo": "Lisa Ginter",
+        "acquirer_ceo": "Lisa Ginter",
+        "partner_ceo": "Chris Dawe",
+        "acquirer_city": "Lenexa",
+        "partner_city": "Omaha",
+        "acquirer_assets": 9019.6,
+        "acquirer_members": 594689,
+        "acquirer_locations": 77,
+        "partner_assets": 165.5,
+        "partner_members": 8757,
+        "partner_locations": 2,
+        "combined_assets": 9185.1,
+        "combined_members": 603446,
+        "combined_locations": 79,
+        "footprint": "MO, CA, KS, AR, TX, KY, MI, AL, NE, IN, WV, TN, MS, NV, NC",
+        "announced_figures": null,
+        "next_steps": null,
+        "size_as_of": "Q2 2026",
+        "state": "KS",
+        "partner_state": "NE",
+        "notes": "Added 2026-12-07 (missed at announcement). Federal Reserve NIC data (via BankRegReports) gives Sep 1, 2026 as the merger date, and NCUA now lists Four Points as inactive. CommunityAmerica's Four Points page says all Four Points accounts were fully transitioned to CommunityAmerica as of Dec 2, 2026. No announcement date or member vote date found."
+      },
+      "sources": [
+        {
+          "label": "CommunityAmerica: Four Points members page",
+          "url": "https://www.communityamerica.com/more/four-points",
+          "type": "primary"
+        },
+        {
+          "label": "BankRegReports: credit union mergers (Federal Reserve NIC data)",
+          "url": "https://www.bankregreports.com/events/mergers/credit-unions/",
+          "type": "aggregator"
+        },
+        {
+          "label": "NCUA call report data, Jun 30, 2026",
+          "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+          "type": "regulator"
+        },
+        {
+          "label": "NCUA record, Four Points FCU (inactive)",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24753",
+          "type": "regulator"
+        },
+        {
+          "label": "NCUA record, CommunityAmerica",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/15732",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "completed": 1,
+        "acquirer_assets": 2,
+        "acquirer_members": 2,
+        "acquirer_locations": 2,
+        "partner_assets": 2,
+        "partner_members": 2,
+        "partner_locations": 2,
+        "combined_assets": 2,
+        "combined_members": 2,
+        "combined_locations": 2,
+        "footprint": 2,
+        "size_as_of": 2,
+        "status": 3,
+        "partner_ceo": 3,
+        "partner_city": 3,
+        "acquirer_ceo": 4,
+        "ceo": 4,
+        "acquirer_city": 4
+      },
+      "history": [
+        {
+          "date": "2026-12-07",
+          "note": "Added"
+        }
+      ],
+      "added": "2026-12-07",
+      "updated": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "org_slugs": {
+        "acquirer": "communityamerica",
+        "partner": "four-points-fcu"
+      }
+    },
+    {
+      "id": "undated-municipal-credit-union-medical-employees-of-staten-island-federal-credit-union",
+      "fields": {
+        "announced": null,
+        "acquirer": "Municipal Credit Union",
+        "partner": "Medical Employees of Staten Island Federal Credit Union",
+        "deal_type": "CU merger",
+        "status": "Completed",
+        "expected_close": "Completed",
+        "member_vote": null,
+        "completed": "2026-09-25",
+        "new_name": null,
+        "ceo": "Kyle Markland",
+        "acquirer_ceo": "Kyle Markland",
+        "partner_ceo": "Susan Ortolano",
+        "acquirer_city": "New York",
+        "partner_city": "Staten Island",
+        "acquirer_assets": 5178.2,
+        "acquirer_members": 651236,
+        "acquirer_locations": 15,
+        "partner_assets": 2.5,
+        "partner_members": 725,
+        "partner_locations": 1,
+        "combined_assets": 5180.7,
+        "combined_members": 651961,
+        "combined_locations": 16,
+        "footprint": "NY",
+        "announced_figures": null,
+        "next_steps": null,
+        "size_as_of": "Q2 2026",
+        "state": "NY",
+        "partner_state": "NY",
+        "notes": "Added 2026-12-07 (missed at announcement). NY DFS's Oct 2, 2026 weekly bulletin records the merger of Medical Employees of Staten Island FCU into Municipal Credit Union, under the Municipal Credit Union name, as of 11:59 PM Sep 25, 2026 (plan of merger dated Sep 30, 2025); Federal Reserve NIC data gives Sep 26. NCUA lists the merging CU as inactive. No public announcement found."
+      },
+      "sources": [
+        {
+          "label": "NY DFS Weekly Bulletin (Oct 2, 2026)",
+          "url": "https://www.dfs.ny.gov/reports-and-publications/weekly-bulletins/wb20261002",
+          "type": "regulator"
+        },
+        {
+          "label": "BankRegReports: credit union mergers (Federal Reserve NIC data)",
+          "url": "https://www.bankregreports.com/events/mergers/credit-unions/",
+          "type": "aggregator"
+        },
+        {
+          "label": "NCUA call report data, Jun 30, 2026",
+          "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+          "type": "regulator"
+        },
+        {
+          "label": "NCUA record, Municipal CU",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/60153",
+          "type": "regulator"
+        },
+        {
+          "label": "NCUA record, Medical Employees of Staten Island FCU (inactive)",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/12546",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "acquirer_assets": 2,
+        "acquirer_members": 2,
+        "acquirer_locations": 2,
+        "partner_assets": 2,
+        "partner_members": 2,
+        "partner_locations": 2,
+        "combined_assets": 2,
+        "combined_members": 2,
+        "combined_locations": 2,
+        "footprint": 2,
+        "size_as_of": 2,
+        "acquirer_ceo": 3,
+        "ceo": 3,
+        "acquirer_city": 3,
+        "partner_ceo": 4,
+        "partner_city": 4
+      },
+      "history": [
+        {
+          "date": "2026-12-07",
+          "note": "Added"
+        }
+      ],
+      "added": "2026-12-07",
+      "updated": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "org_slugs": {
+        "acquirer": "mcu",
+        "partner": "medical-employees-of-staten-island-fcu"
+      }
+    },
+    {
+      "id": "undated-navy-federal-credit-union-coast-guard-employees-credit-union",
+      "fields": {
+        "announced": null,
+        "acquirer": "Navy Federal Credit Union",
+        "partner": "Coast Guard Employees Credit Union",
+        "deal_type": "CU merger",
+        "status": "Completed",
+        "expected_close": "Completed",
+        "member_vote": null,
+        "completed": "2026-09-18",
+        "new_name": null,
+        "ceo": null,
+        "acquirer_ceo": null,
+        "partner_ceo": "Cyntrella Brewer",
+        "acquirer_city": "Vienna",
+        "partner_city": "New Orleans",
+        "acquirer_assets": 204364.3,
+        "acquirer_members": 15517448,
+        "acquirer_locations": 386,
+        "partner_assets": 3.7,
+        "partner_members": 568,
+        "partner_locations": 1,
+        "combined_assets": 204368.0,
+        "combined_members": 15518016,
+        "combined_locations": 387,
+        "footprint": "VA, CA, TX, FL, GA, MD, NC, WA, AZ, SC, CO, IL, MS, HI, KS, TN, NV, NY, PA, KY, DC, OH, OK, CT, LA, AL, NM, MO, NJ, NE, MI, RI, GU",
+        "announced_figures": null,
+        "next_steps": null,
+        "size_as_of": "Q2 2026",
+        "state": "VA",
+        "partner_state": "LA",
+        "notes": "Added 2026-12-07 (missed at announcement). Federal Reserve NIC data (via BankRegReports) gives Sep 18, 2026 as the merger date, NCUA lists Coast Guard Employees CU as inactive, and the merging CU's website now redirects to Navy Federal. No announcement or member vote date found. Navy Federal's CEO is left blank until confirmed on its own site (NCUA's record names Dietrich Kuhlmann). Navy Federal's locations include 24 overseas branches not counted in the footprint."
+      },
+      "sources": [
+        {
+          "label": "BankRegReports: credit union mergers (Federal Reserve NIC data)",
+          "url": "https://www.bankregreports.com/events/mergers/credit-unions/",
+          "type": "aggregator"
+        },
+        {
+          "label": "NCUA record, Coast Guard Employees CU (inactive)",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/62258",
+          "type": "regulator"
+        },
+        {
+          "label": "NCUA call report data, Jun 30, 2026",
+          "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+          "type": "regulator"
+        },
+        {
+          "label": "NCUA record, Navy Federal",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/5536",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "acquirer_assets": 2,
+        "acquirer_members": 2,
+        "acquirer_locations": 2,
+        "partner_assets": 2,
+        "partner_members": 2,
+        "partner_locations": 2,
+        "combined_assets": 2,
+        "combined_members": 2,
+        "combined_locations": 2,
+        "footprint": 2,
+        "size_as_of": 2,
+        "acquirer_city": 3,
+        "status": 1,
+        "partner_ceo": 1,
+        "partner_city": 1
+      },
+      "history": [
+        {
+          "date": "2026-12-07",
+          "note": "Added"
+        }
+      ],
+      "added": "2026-12-07",
+      "updated": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "org_slugs": {
+        "acquirer": "navy-federal",
+        "partner": "coast-guard-employees-cu"
+      }
+    },
+    {
+      "id": "undated-la-capitol-federal-credit-union-louisiana-central-credit-union",
+      "fields": {
+        "announced": null,
+        "acquirer": "La Capitol Federal Credit Union",
+        "partner": "Louisiana Central Credit Union",
+        "deal_type": "CU merger",
+        "status": "Completed",
+        "expected_close": "Completed",
+        "member_vote": null,
+        "completed": "2026-09-30",
+        "new_name": null,
+        "ceo": "Michael Hooper",
+        "acquirer_ceo": "Michael Hooper",
+        "partner_ceo": "Mary Schroeder",
+        "acquirer_city": "Baton Rouge",
+        "partner_city": "Harahan",
+        "acquirer_assets": 798.4,
+        "acquirer_members": 51535,
+        "acquirer_locations": 15,
+        "partner_assets": 9.1,
+        "partner_members": 1797,
+        "partner_locations": 1,
+        "combined_assets": 807.5,
+        "combined_members": 53332,
+        "combined_locations": 16,
+        "footprint": "LA",
+        "announced_figures": null,
+        "next_steps": null,
+        "size_as_of": "Q2 2026",
+        "state": "LA",
+        "partner_state": "LA",
+        "notes": "Added 2026-12-07 (missed at announcement). Federal Reserve NIC data (via BankRegReports) gives Sep 30, 2026 as the merger date, and NCUA lists Louisiana Central as inactive. La Capitol has a Louisiana Central merger guide on its site. No announcement or member vote date found."
+      },
+      "sources": [
+        {
+          "label": "BankRegReports: credit union mergers (Federal Reserve NIC data)",
+          "url": "https://www.bankregreports.com/events/mergers/credit-unions/",
+          "type": "aggregator"
+        },
+        {
+          "label": "NCUA record, Louisiana Central CU (inactive)",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/61724",
+          "type": "regulator"
+        },
+        {
+          "label": "NCUA call report data, Jun 30, 2026",
+          "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+          "type": "regulator"
+        },
+        {
+          "label": "NCUA record, La Capitol FCU",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/14568",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "acquirer_assets": 2,
+        "acquirer_members": 2,
+        "acquirer_locations": 2,
+        "partner_assets": 2,
+        "partner_members": 2,
+        "partner_locations": 2,
+        "combined_assets": 2,
+        "combined_members": 2,
+        "combined_locations": 2,
+        "footprint": 2,
+        "size_as_of": 2,
+        "acquirer_ceo": 3,
+        "ceo": 3,
+        "acquirer_city": 3,
+        "status": 1,
+        "partner_ceo": 1,
+        "partner_city": 1
+      },
+      "history": [
+        {
+          "date": "2026-12-07",
+          "note": "Added"
+        }
+      ],
+      "added": "2026-12-07",
+      "updated": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "org_slugs": {
+        "acquirer": "la-capitol-fcu",
+        "partner": "louisiana-central-cu"
+      }
+    },
+    {
+      "id": "undated-credit-union-1-hobart-indiana-school-employees-federal-credit-union",
+      "fields": {
+        "announced": null,
+        "acquirer": "Credit Union 1",
+        "partner": "Hobart Indiana School Employees Federal Credit Union",
+        "deal_type": "CU merger",
+        "status": "Completed",
+        "expected_close": "Completed",
+        "member_vote": null,
+        "completed": "2026-10-01",
+        "new_name": null,
+        "ceo": "Todd Gunderson",
+        "acquirer_ceo": "Todd Gunderson",
+        "partner_ceo": "Johnathan Boyd",
+        "acquirer_city": "Lombard",
+        "partner_city": "Hobart",
+        "acquirer_assets": 2869.9,
+        "acquirer_members": 172066,
+        "acquirer_locations": 45,
+        "partner_assets": 1.3,
+        "partner_members": 312,
+        "partner_locations": 1,
+        "combined_assets": 2871.2,
+        "combined_members": 172378,
+        "combined_locations": 46,
+        "footprint": "IL, MN, IN, MI, GA, NV, FL, ND, WI",
+        "announced_figures": null,
+        "next_steps": null,
+        "size_as_of": "Q2 2026",
+        "state": "IL",
+        "partner_state": "IN",
+        "notes": "Added 2026-12-07 (missed at announcement). Federal Reserve NIC data (via BankRegReports) gives Oct 1, 2026 as the merger date; NCUA lists Hobart Ind School Employees FCU as inactive after a last call report of Jun 30, 2026. Credit Union 1's mergers page lists Hobart Schools Employee CU among its mergers. No announcement or member vote date found."
+      },
+      "sources": [
+        {
+          "label": "BankRegReports: credit union mergers (Federal Reserve NIC data)",
+          "url": "https://www.bankregreports.com/events/mergers/credit-unions/",
+          "type": "aggregator"
+        },
+        {
+          "label": "Credit Union 1 mergers page",
+          "url": "https://www.creditunion1.org/about/mergers/",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA record, Hobart Ind School Employees FCU (inactive)",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/8255",
+          "type": "regulator"
+        },
+        {
+          "label": "NCUA call report data, Jun 30, 2026",
+          "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "completed": 0,
+        "acquirer_assets": 3,
+        "acquirer_members": 3,
+        "acquirer_locations": 3,
+        "partner_assets": 3,
+        "partner_members": 3,
+        "partner_locations": 3,
+        "combined_assets": 3,
+        "combined_members": 3,
+        "combined_locations": 3,
+        "footprint": 3,
+        "size_as_of": 3,
+        "status": 2,
+        "partner_ceo": 2,
+        "partner_city": 2
+      },
+      "history": [
+        {
+          "date": "2026-12-07",
+          "note": "Added"
+        }
+      ],
+      "added": "2026-12-07",
+      "updated": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "org_slugs": {
+        "acquirer": "cu1",
+        "partner": "hobart-school-employees-fcu"
+      }
+    },
+    {
+      "id": "undated-community-first-credit-union-of-florida-first-southern-bank",
+      "fields": {
+        "announced": null,
+        "acquirer": "Community First Credit Union of Florida",
+        "partner": "First Southern Bank",
+        "deal_type": "Bank purchase",
+        "status": "Completed",
+        "expected_close": "Completed",
+        "member_vote": null,
+        "completed": "2026-10-02",
+        "new_name": null,
+        "ceo": "Sam Inman",
+        "acquirer_ceo": "Sam Inman",
+        "partner_ceo": "Daniel Hager",
+        "acquirer_city": "Jacksonville",
+        "partner_city": "Waycross",
+        "acquirer_assets": 3212.7,
+        "acquirer_members": 194282,
+        "acquirer_locations": 24,
+        "partner_assets": 347.2,
+        "partner_members": null,
+        "partner_locations": 7,
+        "combined_assets": 3559.9,
+        "combined_members": null,
+        "combined_locations": 31,
+        "footprint": "FL, GA",
+        "announced_figures": null,
+        "next_steps": null,
+        "size_as_of": "Q2 2026",
+        "state": "FL",
+        "partner_state": "GA",
+        "notes": "Added 2026-12-07 (missed at announcement). Announced in November 2025 after both boards approved it (Banking Dive covered it Nov 19, 2025); Community First bought First Southern Bank (FSBH Corp.) of Waycross, GA, and the purchase was completed Oct 2, 2026. First Southern's seven locations became Community First branches and all its employees were retained; Community First now reports 32 branches across Florida and Georgia. First Southern was led by chairman and CEO Daniel Hager. FDIC still lists the bank charter as active. Federal Reserve NIC data gives Oct 3."
+      },
+      "sources": [
+        {
+          "label": "Community First completion release (Oct 2, 2026)",
+          "url": "https://www.communityfirstfl.org/connect/community/media-releases/community-first-credit-union-of-florida-acquires-first-southern",
+          "type": "primary"
+        },
+        {
+          "label": "Community First announcement release",
+          "url": "https://www.communityfirstfl.org/connect/community/media-releases/acquire-assets-of-first-southern",
+          "type": "primary"
+        },
+        {
+          "label": "Banking Dive (Nov 19, 2025)",
+          "url": "https://www.bankingdive.com/news/florida-credit-union-buy-georgia-bank/805897/",
+          "type": "trade_press"
+        },
+        {
+          "label": "NCUA call report data, Jun 30, 2026",
+          "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+          "type": "regulator"
+        },
+        {
+          "label": "FDIC BankFind financials, First Southern Bank (Jun 30, 2026)",
+          "url": "https://api.fdic.gov/banks/financials?filters=CERT:10055%20AND%20REPDTE:20260630",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "acquirer_assets": 3,
+        "acquirer_members": 3,
+        "acquirer_locations": 3,
+        "acquirer_city": 3,
+        "size_as_of": 3,
+        "footprint": 3,
+        "combined_assets": 3,
+        "combined_locations": 3,
+        "partner_assets": 4,
+        "partner_locations": 4,
+        "partner_city": 4
+      },
+      "history": [
+        {
+          "date": "2026-12-07",
+          "note": "Added"
+        }
+      ],
+      "added": "2026-12-07",
+      "updated": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "org_slugs": {
+        "acquirer": "community-first-cu-fl",
+        "partner": "first-southern-bank"
+      }
+    },
+    {
+      "id": "undated-land-of-lincoln-credit-union-williamsville-state-bank-and-trust",
+      "fields": {
+        "announced": null,
+        "acquirer": "Land of Lincoln Credit Union",
+        "partner": "Williamsville State Bank & Trust",
+        "deal_type": "Bank purchase",
+        "status": "Completed",
+        "expected_close": "Completed",
+        "member_vote": null,
+        "completed": "2026-08-31",
+        "new_name": null,
+        "ceo": "Robert Ares",
+        "acquirer_ceo": "Robert Ares",
+        "partner_ceo": null,
+        "acquirer_city": "Decatur",
+        "partner_city": "Williamsville",
+        "acquirer_assets": 498.9,
+        "acquirer_members": 35747,
+        "acquirer_locations": 14,
+        "partner_assets": 93.8,
+        "partner_members": null,
+        "partner_locations": 3,
+        "combined_assets": 592.7,
+        "combined_members": null,
+        "combined_locations": 17,
+        "footprint": "IL",
+        "announced_figures": null,
+        "next_steps": null,
+        "size_as_of": "Q2 2026",
+        "state": "IL",
+        "partner_state": "IL",
+        "notes": "Added 2026-12-07 (missed at announcement). Land of Lincoln completed its acquisition of Williamsville State Bank & Trust on Monday, Aug 31, 2026, gaining three branch locations (Land of Lincoln, Sep 1, 2026). The deal was reported by Banking Dive on Sep 2, 2025; no exact announcement date found."
+      },
+      "sources": [
+        {
+          "label": "Land of Lincoln CU: acquisition finalized (Sep 1, 2026)",
+          "url": "https://www.llcu.org/Blog/Posts/1232/Uncategorized/2026/9/Land-of-Lincoln-Credit-Union-Finalizes-Acquisition-of-Williamsville-State-Bank-Trust/blog-post/",
+          "type": "primary"
+        },
+        {
+          "label": "Banking Dive (Sep 2, 2025)",
+          "url": "https://www.bankingdive.com/news/illinois-land-of-lincoln-buys-williamsville-bank-ncua-closes-maryland-credit-union/759002/",
+          "type": "trade_press"
+        },
+        {
+          "label": "NCUA call report data, Jun 30, 2026",
+          "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+          "type": "regulator"
+        },
+        {
+          "label": "FDIC BankFind financials, Williamsville State Bank & Trust (Jun 30, 2026)",
+          "url": "https://api.fdic.gov/banks/financials?filters=CERT:12388%20AND%20REPDTE:20260630",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "acquirer_assets": 2,
+        "acquirer_members": 2,
+        "acquirer_locations": 2,
+        "acquirer_city": 2,
+        "size_as_of": 2,
+        "footprint": 2,
+        "combined_assets": 2,
+        "combined_locations": 2,
+        "partner_assets": 3,
+        "partner_locations": 3,
+        "partner_city": 3
+      },
+      "history": [
+        {
+          "date": "2026-12-07",
+          "note": "Added"
+        }
+      ],
+      "added": "2026-12-07",
+      "updated": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "org_slugs": {
+        "acquirer": "llcu",
+        "partner": "williamsville-state-bank"
+      }
+    },
+    {
       "id": "undated-gfa-federal-credit-union-ngm-employees-federal-credit-union",
       "fields": {
         "announced": null,
@@ -8697,7 +9609,7 @@
       ],
       "added": "2026-12-03",
       "updated": "2026-12-05",
-      "last_checked": "2026-12-05",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "gfa-fcu",
         "partner": "ngm-employees-fcu"
@@ -8763,7 +9675,7 @@
       ],
       "added": "2026-12-03",
       "updated": "2026-12-03",
-      "last_checked": "2026-12-05",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "cornerstone-community-fcu",
         "partner": "alliance-niagara-fcu"
@@ -8829,7 +9741,7 @@
       ],
       "added": "2026-12-03",
       "updated": "2026-12-03",
-      "last_checked": "2026-12-05",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "cu1",
         "partner": "on-the-grid-financial-fcu"
@@ -8895,7 +9807,7 @@
       ],
       "added": "2026-12-03",
       "updated": "2026-12-03",
-      "last_checked": "2026-12-05",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "united-community-cu",
         "partner": "quincy-postal-employees-cu"
@@ -8985,7 +9897,7 @@
       ],
       "added": "2026-12-02",
       "updated": "2026-12-02",
-      "last_checked": "2026-12-05",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "arkansas-fcu",
         "partner": "nlr-educators-fcu"
@@ -9297,7 +10209,7 @@
         "status": "Completed",
         "expected_close": "Completed",
         "member_vote": "2026-08-11",
-        "completed": "Q3 2026",
+        "completed": "2026-09-01",
         "new_name": null,
         "ceo": "Michelle Jinks",
         "acquirer_ceo": "Michelle Jinks",
@@ -9319,7 +10231,7 @@
         "size_as_of": "Q2 2026",
         "state": "LA",
         "partner_state": "LA",
-        "notes": "Added Nov 22, 2026 (missed at announcement). NCUA lists GCA (G. C. A. FCU, Lake Charles) as inactive. Its last call report was Jun 30, 2026, so the merger took effect between the Aug 11 vote and Sep 30 (possibly before the feed's Aug 23 start)."
+        "notes": "Added Nov 22, 2026 (missed at announcement). NCUA lists GCA (G. C. A. FCU, Lake Charles) as inactive after a last call report of Jun 30, 2026; Federal Reserve NIC data (via BankRegReports) gives Sep 1, 2026 as the merger date."
       },
       "sources": [
         {
@@ -9341,11 +10253,16 @@
           "label": "NCUA record, Access of Louisiana FCU",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/10353",
           "type": "regulator"
+        },
+        {
+          "label": "BankRegReports: credit union mergers (Federal Reserve NIC data)",
+          "url": "https://www.bankregreports.com/events/mergers/credit-unions/",
+          "type": "aggregator"
         }
       ],
       "field_sources": {
         "status": 0,
-        "completed": 0,
+        "completed": 4,
         "partner_city": 0,
         "partner_state": 0,
         "partner_ceo": 0,
@@ -9364,17 +10281,37 @@
         "acquirer_city": 3,
         "state": 3,
         "acquirer_ceo": 3,
-        "ceo": 3
+        "ceo": 3,
+        "notes": 4
       },
       "history": [
         {
           "date": "2026-11-22",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-07",
+          "note": "Legal date Sep 1, 2026 from Federal Reserve NIC data (was Q3 2026)",
+          "changes": [
+            {
+              "field": "completed",
+              "old": "Q3 2026",
+              "new": "2026-09-01"
+            },
+            {
+              "field": "notes",
+              "old": "Added Nov 22, 2026 (missed at announcement). NCUA lists GCA (G. C. A. FCU, Lake Charles) as inactive. Its last call report was Jun 30, 2026, so the merger took effect between the Aug 11 vote and Sep 30 (possibly before the feed's Aug 23 start).",
+              "new": "Added Nov 22, 2026 (missed at announcement). NCUA lists GCA (G. C. A. FCU, Lake Charles) as inactive after a last call report of Jun 30, 2026; Federal Reserve NIC data (via BankRegReports) gives Sep 1, 2026 as the merger date."
+            }
+          ],
+          "sources": [
+            "https://www.bankregreports.com/events/mergers/credit-unions/"
+          ]
         }
       ],
       "added": "2026-11-22",
-      "updated": "2026-11-22",
-      "last_checked": "2026-11-22",
+      "updated": "2026-12-07",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "access-of-louisiana-fcu",
         "partner": "gca-fcu"
@@ -9500,10 +10437,10 @@
         "acquirer": "West-Aircomm Federal Credit Union",
         "partner": "SouthWest Communities Federal Credit Union",
         "deal_type": "CU merger",
-        "status": "Members approved",
-        "expected_close": "Q4 2026",
+        "status": "Completed",
+        "expected_close": "Completed",
         "member_vote": "2026-03-26",
-        "completed": null,
+        "completed": "2026-11-01",
         "new_name": null,
         "ceo": "Scott Brunner",
         "acquirer_ceo": "Scott Brunner",
@@ -9521,11 +10458,11 @@
         "combined_locations": 5,
         "footprint": "PA",
         "announced_figures": null,
-        "next_steps": "Legal merger, scheduled for Nov 1, 2026 (completion not yet confirmed)",
+        "next_steps": null,
         "size_as_of": "Q3 2026",
         "state": "PA",
         "partner_state": "PA",
-        "notes": "Added Nov 22, 2026 (missed at announcement). West-Aircomm's Mar 26, 2026 release said SouthWest Communities members approved the merger. SouthWest's merger newsletter sets the effective date as Nov 1, 2026, with its Carnegie office reopening as West-Aircomm FCU on Nov 2, and swcfcu.org now redirects to West-Aircomm's site; NCUA still lists SouthWest as active, so completion is not yet confirmed. SouthWest CEO Barbara Heil retires Dec 24, 2026."
+        "notes": "Added Nov 22, 2026 (missed at announcement). West-Aircomm's Mar 26, 2026 release said SouthWest Communities members approved the merger. SouthWest's merger newsletter set the effective date as Nov 1, 2026, with its Carnegie office reopening as West-Aircomm FCU on Nov 2; swcfcu.org now redirects to West-Aircomm's site, which lists the Carnegie branch, and Federal Reserve NIC data (via BankRegReports) records the merger effective Nov 1, 2026. NCUA still lists SouthWest as active (its record lags). SouthWest CEO Barbara Heil retires Dec 24, 2026."
       },
       "sources": [
         {
@@ -9552,15 +10489,25 @@
           "label": "NCUA record, SouthWest Communities FCU (Sep 30, 2026 call report)",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/3278",
           "type": "regulator"
+        },
+        {
+          "label": "BankRegReports: credit union mergers (Federal Reserve NIC data)",
+          "url": "https://www.bankregreports.com/events/mergers/credit-unions/",
+          "type": "aggregator"
+        },
+        {
+          "label": "West-Aircomm FCU homepage",
+          "url": "https://westaircomm.com/",
+          "type": "primary"
         }
       ],
       "field_sources": {
-        "status": 0,
+        "status": 5,
         "acquirer_ceo": 0,
         "ceo": 0,
         "partner_ceo": 0,
-        "expected_close": 1,
-        "next_steps": 1,
+        "expected_close": 5,
+        "next_steps": 5,
         "member_vote": 2,
         "acquirer_assets": 3,
         "acquirer_members": 3,
@@ -9576,17 +10523,55 @@
         "partner_members": 4,
         "partner_locations": 4,
         "partner_city": 4,
-        "partner_state": 4
+        "partner_state": 4,
+        "completed": 5,
+        "notes": 5
       },
       "history": [
         {
           "date": "2026-11-22",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-07",
+          "note": "Completed Nov 1, 2026 (Fed NIC merger record matches SouthWest's stated effective date)",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Members approved",
+              "new": "Completed"
+            },
+            {
+              "field": "completed",
+              "old": null,
+              "new": "2026-11-01"
+            },
+            {
+              "field": "expected_close",
+              "old": "Q4 2026",
+              "new": "Completed"
+            },
+            {
+              "field": "next_steps",
+              "old": "Legal merger, scheduled for Nov 1, 2026 (completion not yet confirmed)",
+              "new": null
+            },
+            {
+              "field": "notes",
+              "old": "Added Nov 22, 2026 (missed at announcement). West-Aircomm's Mar 26, 2026 release said SouthWest Communities members approved the merger. SouthWest's merger newsletter sets the effective date as Nov 1, 2026, with its Carnegie office reopening as West-Aircomm FCU on Nov 2, and swcfcu.org now redirects to West-Aircomm's site; NCUA still lists SouthWest as active, so completion is not yet confirmed. SouthWest CEO Barbara Heil retires Dec 24, 2026.",
+              "new": "Added Nov 22, 2026 (missed at announcement). West-Aircomm's Mar 26, 2026 release said SouthWest Communities members approved the merger. SouthWest's merger newsletter set the effective date as Nov 1, 2026, with its Carnegie office reopening as West-Aircomm FCU on Nov 2; swcfcu.org now redirects to West-Aircomm's site, which lists the Carnegie branch, and Federal Reserve NIC data (via BankRegReports) records the merger effective Nov 1, 2026. NCUA still lists SouthWest as active (its record lags). SouthWest CEO Barbara Heil retires Dec 24, 2026."
+            }
+          ],
+          "sources": [
+            "https://www.bankregreports.com/events/mergers/credit-unions/",
+            "https://prodcmsassets.static-content.blossom.net/prod/1470/1785866955842.pdf",
+            "https://westaircomm.com/"
+          ]
         }
       ],
       "added": "2026-11-22",
-      "updated": "2026-11-22",
-      "last_checked": "2026-12-05",
+      "updated": "2026-12-07",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "west-aircomm-fcu",
         "partner": "southwest-communities-fcu"
@@ -9797,7 +10782,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-23",
-      "last_checked": "2026-12-05",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "cu1",
         "partner": "gulf-coast-fcu"
@@ -12692,7 +13677,7 @@
         "size_as_of": "Q3 2026",
         "state": "IN",
         "partner_state": "IN",
-        "notes": "On NCUA's proposed-merger list. Great Horizons FCU's website says its members voted to approve the merger with Tech CU at the Oct 8, 2026 special meeting and sends members to Tech CU's member support. No legal merger date published yet.",
+        "notes": "On NCUA's proposed-merger list. Great Horizons FCU's website says its members voted to approve the merger with Tech CU at the Oct 8, 2026 special meeting and sends members to Tech CU's member support. Federal Reserve NIC data (via BankRegReports) lists the merger effective Oct 22, 2026; NCUA still lists Great Horizons as active and no release or news confirms completion yet.",
         "acquirer_city": "Crown Point",
         "partner_city": "Munster",
         "acquirer_ceo": "Eugene Novello",
@@ -12726,6 +13711,11 @@
           "label": "Great Horizons FCU website",
           "url": "https://greathorizonsfcu.org/",
           "type": "primary"
+        },
+        {
+          "label": "BankRegReports: credit union mergers (Federal Reserve NIC data)",
+          "url": "https://www.bankregreports.com/events/mergers/credit-unions/",
+          "type": "aggregator"
         }
       ],
       "field_sources": {
@@ -12753,7 +13743,7 @@
         "combined_locations": 3,
         "footprint": 3,
         "ceo": 1,
-        "notes": 4
+        "notes": 5
       },
       "history": [
         {
@@ -12843,11 +13833,25 @@
           "sources": [
             "https://greathorizonsfcu.org/"
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "note": "Fed NIC data lists the merger effective Oct 22, 2026 (not yet confirmed)",
+          "changes": [
+            {
+              "field": "notes",
+              "old": "On NCUA's proposed-merger list. Great Horizons FCU's website says its members voted to approve the merger with Tech CU at the Oct 8, 2026 special meeting and sends members to Tech CU's member support. No legal merger date published yet.",
+              "new": "On NCUA's proposed-merger list. Great Horizons FCU's website says its members voted to approve the merger with Tech CU at the Oct 8, 2026 special meeting and sends members to Tech CU's member support. Federal Reserve NIC data (via BankRegReports) lists the merger effective Oct 22, 2026; NCUA still lists Great Horizons as active and no release or news confirms completion yet."
+            }
+          ],
+          "sources": [
+            "https://www.bankregreports.com/events/mergers/credit-unions/"
+          ]
         }
       ],
       "added": "2026-11-21",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-05",
+      "updated": "2026-12-07",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "tech-cu",
         "partner": "great-horizons-fcu"
@@ -12876,7 +13880,7 @@
         "size_as_of": "Q3 2026",
         "state": "GA",
         "partner_state": "GA",
-        "notes": "On NCUA's proposed-merger list. Member vote was set for Oct 6, 2026; result not yet confirmed.",
+        "notes": "On NCUA's proposed-merger list. Member vote was set for Oct 6, 2026; result not yet published. Federal Reserve NIC data (via BankRegReports) lists Harris Employees CU as merged into Robins Financial effective Nov 1, 2026, but NCUA still lists Harris as active and no release or news confirms completion yet.",
         "acquirer_city": "Warner Robins",
         "partner_city": "Cordele",
         "acquirer_ceo": "Christina O'Brien",
@@ -12905,6 +13909,11 @@
           "label": "NCUA call report data (branch file), Jun 30, 2026",
           "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
           "type": "regulator"
+        },
+        {
+          "label": "BankRegReports: credit union mergers (Federal Reserve NIC data)",
+          "url": "https://www.bankregreports.com/events/mergers/credit-unions/",
+          "type": "aggregator"
         }
       ],
       "field_sources": {
@@ -12931,7 +13940,8 @@
         "combined_members": 1,
         "combined_locations": 3,
         "footprint": 3,
-        "ceo": 1
+        "ceo": 1,
+        "notes": 4
       },
       "history": [
         {
@@ -13002,11 +14012,25 @@
           "sources": [
             "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68670"
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "note": "Fed NIC data lists the merger effective Nov 1, 2026 (not yet confirmed)",
+          "changes": [
+            {
+              "field": "notes",
+              "old": "On NCUA's proposed-merger list. Member vote was set for Oct 6, 2026; result not yet confirmed.",
+              "new": "On NCUA's proposed-merger list. Member vote was set for Oct 6, 2026; result not yet published. Federal Reserve NIC data (via BankRegReports) lists Harris Employees CU as merged into Robins Financial effective Nov 1, 2026, but NCUA still lists Harris as active and no release or news confirms completion yet."
+            }
+          ],
+          "sources": [
+            "https://www.bankregreports.com/events/mergers/credit-unions/"
+          ]
         }
       ],
       "added": "2026-11-21",
-      "updated": "2026-11-21",
-      "last_checked": "2026-12-06",
+      "updated": "2026-12-07",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "robins-financial",
         "partner": "harris-employees-cu"
@@ -13408,7 +14432,7 @@
         "partner": "Martin County Co-Op Credit Union",
         "deal_type": "CU merger",
         "status": "Members approved",
-        "expected_close": "Not Disclosed",
+        "expected_close": "Q1 2027",
         "member_vote": "2026-08-24",
         "completed": null,
         "new_name": null,
@@ -13423,7 +14447,7 @@
         "size_as_of": "Q3 2026",
         "state": "IN",
         "partner_state": "IN",
-        "notes": "Martin County Co-Op members approved the merger (reported Oct 7, 2026).",
+        "notes": "Martin County Co-Op members approved the merger (reported Oct 7, 2026). Hoosier Hills' Oct 6, 2026 release and WBIW say the merger officially takes effect Mar 1, 2027, when the Loogootee office becomes a permanent Hoosier Hills service center. Federal Reserve NIC data (via BankRegReports) instead lists a merger date of Nov 1, 2026; NCUA still lists Martin County as active. Indiana DFI's Jul 9, 2026 meeting agenda listed Hoosier Hills' merger application.",
         "acquirer_city": "Bedford",
         "partner_city": "Loogootee",
         "acquirer_ceo": "Travis Markley",
@@ -13431,7 +14455,7 @@
         "combined_members": 41130,
         "combined_locations": 11,
         "footprint": "IN",
-        "next_steps": "Closing"
+        "next_steps": "Merger takes effect Mar 1, 2027, when the Loogootee office becomes a Hoosier Hills service center"
       },
       "sources": [
         {
@@ -13458,11 +14482,31 @@
           "label": "WBIW (via Google News)",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOalRvRXV1eFhoRlgxMUh5ZEZ0N1NQX2hDWm9BOTh4ODlqYU1oa21aLTZjSVF3NG5VTHFRMTlfRUxCc053bldpQmNJby0tb2hzWlRibG5kSVZzazJFR2QwdHNlM2JrQm9OTzJvNkJLRUpTWlpDTURvQXVyLTVILXpvaWN2cS1vUG9RN2J0ZEM0N0kxbFo1Uk5kU0swV3E5Y1N4a1lKZU5BQ1VRUUI0NkhKU0FtQWdhcjZYY3BOZA?oc=5",
           "type": "trade_press"
+        },
+        {
+          "label": "Hoosier Hills: Martin County Co-Op merger (Oct 6, 2026)",
+          "url": "https://www.hoosierhills.com/martin-county-co-op-credit-union-merger",
+          "type": "primary"
+        },
+        {
+          "label": "WBIW (Oct 7, 2026)",
+          "url": "https://www.wbiw.com/2026/10/07/martin-county-co-op-credit-union-members-approve-merger-with-hoosier-hills-credit-union/",
+          "type": "trade_press"
+        },
+        {
+          "label": "BankRegReports: credit union mergers (Federal Reserve NIC data)",
+          "url": "https://www.bankregreports.com/events/mergers/credit-unions/",
+          "type": "aggregator"
+        },
+        {
+          "label": "Indiana DFI members' meeting agenda (Jul 9, 2026)",
+          "url": "https://secure.in.gov/dfi/files/7-9-26-Agenda.pdf",
+          "type": "regulator"
         }
       ],
       "field_sources": {
         "status": 4,
-        "expected_close": 0,
+        "expected_close": 5,
         "acquirer": 0,
         "partner": 0,
         "deal_type": 0,
@@ -13484,8 +14528,8 @@
         "combined_members": 1,
         "combined_locations": 3,
         "footprint": 3,
-        "next_steps": 4,
-        "notes": 4,
+        "next_steps": 5,
+        "notes": 5,
         "ceo": 1
       },
       "history": [
@@ -13582,11 +14626,38 @@
             "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/67762",
             "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/60768"
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "note": "Credit unions give Mar 1, 2027 as the effective date; Fed NIC data lists Nov 1, 2026",
+          "changes": [
+            {
+              "field": "expected_close",
+              "old": "Not Disclosed",
+              "new": "Q1 2027"
+            },
+            {
+              "field": "next_steps",
+              "old": "Closing",
+              "new": "Merger takes effect Mar 1, 2027, when the Loogootee office becomes a Hoosier Hills service center"
+            },
+            {
+              "field": "notes",
+              "old": "Martin County Co-Op members approved the merger (reported Oct 7, 2026).",
+              "new": "Martin County Co-Op members approved the merger (reported Oct 7, 2026). Hoosier Hills' Oct 6, 2026 release and WBIW say the merger officially takes effect Mar 1, 2027, when the Loogootee office becomes a permanent Hoosier Hills service center. Federal Reserve NIC data (via BankRegReports) instead lists a merger date of Nov 1, 2026; NCUA still lists Martin County as active. Indiana DFI's Jul 9, 2026 meeting agenda listed Hoosier Hills' merger application."
+            }
+          ],
+          "sources": [
+            "https://www.hoosierhills.com/martin-county-co-op-credit-union-merger",
+            "https://www.wbiw.com/2026/10/07/martin-county-co-op-credit-union-members-approve-merger-with-hoosier-hills-credit-union/",
+            "https://www.bankregreports.com/events/mergers/credit-unions/",
+            "https://secure.in.gov/dfi/files/7-9-26-Agenda.pdf"
+          ]
         }
       ],
       "added": "2026-11-21",
-      "updated": "2026-11-21",
-      "last_checked": "2026-12-04",
+      "updated": "2026-12-07",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "hoosier-hills",
         "partner": "martin-county-co-op-cu"
@@ -13602,7 +14673,7 @@
         "status": "Completed",
         "expected_close": "Completed",
         "member_vote": "2026-08-25",
-        "completed": "Q3 2026",
+        "completed": "2026-09-01",
         "new_name": null,
         "ceo": "John Harmond",
         "acquirer_assets": 144.9,
@@ -13615,7 +14686,7 @@
         "size_as_of": "Q2 2026",
         "state": "MS",
         "partner_state": "MS",
-        "notes": "Water's Edge members approved the merger on Aug 25, 2026 (Water's Edge website). NCUA lists Water's Edge as inactive; its last call report was Jun 30, 2026, so the merger took effect between the Aug 25 vote and Sep 30.",
+        "notes": "Water's Edge members approved the merger on Aug 25, 2026 (Water's Edge website). NCUA lists Water's Edge as inactive after a last call report of Jun 30, 2026; Federal Reserve NIC data (via BankRegReports) gives Sep 1, 2026 as the merger date.",
         "acquirer_city": "Hattiesburg",
         "partner_city": "Biloxi",
         "acquirer_ceo": "John Harmond",
@@ -13649,6 +14720,11 @@
           "label": "Water's Edge FCU homepage (vote result notice)",
           "url": "https://www.watersedgefcu.com/",
           "type": "primary"
+        },
+        {
+          "label": "BankRegReports: credit union mergers (Federal Reserve NIC data)",
+          "url": "https://www.bankregreports.com/events/mergers/credit-unions/",
+          "type": "aggregator"
         }
       ],
       "field_sources": {
@@ -13676,8 +14752,8 @@
         "combined_locations": 2,
         "footprint": 2,
         "ceo": 3,
-        "completed": 0,
-        "notes": 4
+        "completed": 5,
+        "notes": 5
       },
       "history": [
         {
@@ -13768,11 +14844,30 @@
           "sources": [
             "https://www.watersedgefcu.com/"
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "note": "Legal date Sep 1, 2026 from Federal Reserve NIC data (was Q3 2026)",
+          "changes": [
+            {
+              "field": "completed",
+              "old": "Q3 2026",
+              "new": "2026-09-01"
+            },
+            {
+              "field": "notes",
+              "old": "Water's Edge members approved the merger on Aug 25, 2026 (Water's Edge website). NCUA lists Water's Edge as inactive; its last call report was Jun 30, 2026, so the merger took effect between the Aug 25 vote and Sep 30.",
+              "new": "Water's Edge members approved the merger on Aug 25, 2026 (Water's Edge website). NCUA lists Water's Edge as inactive after a last call report of Jun 30, 2026; Federal Reserve NIC data (via BankRegReports) gives Sep 1, 2026 as the merger date."
+            }
+          ],
+          "sources": [
+            "https://www.bankregreports.com/events/mergers/credit-unions/"
+          ]
         }
       ],
       "added": "2026-11-21",
-      "updated": "2026-11-22",
-      "last_checked": "2026-11-22",
+      "updated": "2026-12-07",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "centuryfirst",
         "partner": "water-s-edge-fcu"
@@ -13788,7 +14883,7 @@
         "status": "Completed",
         "expected_close": "Completed",
         "member_vote": "2026-08-10",
-        "completed": "Q3 2026",
+        "completed": "2026-09-01",
         "new_name": null,
         "ceo": "Michael Powers",
         "acquirer_assets": 495.5,
@@ -13801,7 +14896,7 @@
         "size_as_of": "Q2 2026",
         "state": "NJ",
         "partner_state": "NJ",
-        "notes": "NCUA lists GAF Linden as inactive; its last call report was Jun 30, 2026, so the merger took effect between the Aug 10 vote and Sep 30.",
+        "notes": "NCUA lists GAF Linden as inactive after a last call report of Jun 30, 2026; Federal Reserve NIC data (via BankRegReports) gives Sep 1, 2026 as the merger date.",
         "acquirer_city": "Parsippany",
         "partner_city": "Parsippany",
         "acquirer_ceo": "Michael Powers",
@@ -13830,6 +14925,11 @@
           "label": "NCUA record, Garden Savings FCU",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/18710",
           "type": "regulator"
+        },
+        {
+          "label": "BankRegReports: credit union mergers (Federal Reserve NIC data)",
+          "url": "https://www.bankregreports.com/events/mergers/credit-unions/",
+          "type": "aggregator"
         }
       ],
       "field_sources": {
@@ -13857,7 +14957,8 @@
         "combined_locations": 2,
         "footprint": 2,
         "ceo": 3,
-        "completed": 0
+        "completed": 4,
+        "notes": 4
       },
       "history": [
         {
@@ -13929,11 +15030,30 @@
             "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/18710",
             "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/2348"
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "note": "Legal date Sep 1, 2026 from Federal Reserve NIC data (was Q3 2026)",
+          "changes": [
+            {
+              "field": "completed",
+              "old": "Q3 2026",
+              "new": "2026-09-01"
+            },
+            {
+              "field": "notes",
+              "old": "NCUA lists GAF Linden as inactive; its last call report was Jun 30, 2026, so the merger took effect between the Aug 10 vote and Sep 30.",
+              "new": "NCUA lists GAF Linden as inactive after a last call report of Jun 30, 2026; Federal Reserve NIC data (via BankRegReports) gives Sep 1, 2026 as the merger date."
+            }
+          ],
+          "sources": [
+            "https://www.bankregreports.com/events/mergers/credit-unions/"
+          ]
         }
       ],
       "added": "2026-11-21",
-      "updated": "2026-11-21",
-      "last_checked": "2026-11-21",
+      "updated": "2026-12-07",
+      "last_checked": "2026-12-07",
       "org_slugs": {
         "acquirer": "garden-savings-fcu",
         "partner": "gaf-linden-employees-fcu"
