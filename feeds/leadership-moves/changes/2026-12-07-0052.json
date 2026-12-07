@@ -1,0 +1,100 @@
+{
+  "feed": "leadership-moves",
+  "run": {
+    "started": "2026-12-07T00:19:00-05:00",
+    "finished": "2026-12-07T00:52:00-05:00",
+    "searches": 80,
+    "errors": [
+      "The add_repo tool isn't offered in this session (3 tries); the repo was already reachable with push access, so it was cloned and pushed normally",
+      "Waiting list: 10 items, 1 new move (BrightStar CU's Rafael Guijarro, CFO: BrightStar's Dec 3 release on CUInsight, CU Daily Dec 6). Naven FCU's Jay Fee (Pulse 2.0) is already tracked; the rest weren't U.S. credit union moves (SELCO classroom grants x2, Schumer retirement x2, Truist, an Ameriprise filing, an Irish credit union cyberattack)",
+      "Monday sweep (30 days): nothing else new. Already tracked or out of scope: TCUC's Dec 4 roundup (Innes, USALLIANCE x3, Eiswert, Vaught, Phillips, French; Greylock associate board and Maine State CU board seats; InterLutions is a CUSO), CU Times' Dec 4 Naven story and its Nov 5/16/17 roundups. Skipped as announced before Oct 20: Silver State Schools CU's Scott Arkills retirement (Feb 17), Kitsap CU's Eleni Willis (May), Metro CU's Traci Michel (Sept 30), Tigers Community CU's Jay Lewis (Sept 1), Navigant CU's Brian Bouvier (Oct 1), Lebanon FCU's Matt Gehman (June), Credit Union West's Jeff Lee (March), Pasadena FCU's Naomi Mead and Johns Hopkins FCU's Kris Callahan (2025); Ocala Community CU promotions are below Director",
+      "United FCU: its own press-release page dates the Vaught/Phillips promotions Nov 20 and Jim Maskell's hire Nov 18 (the rows had CU Daily's Nov 25 and Nov 19), so announced dates were corrected and United's releases added as primary sources",
+      "CU Circle (30 days): no new posts since Dec 5; all 23 posts in the window were already handled",
+      "Re-checks (20): no changes. NCUA still lists the outgoing CEO at all 13 credit unions with open rows (Plus CU's NCUA data is still Q2 2026 with no CEO listed); no successor named yet for Santa Cruz Community CU's Beth Carr (CU Daily Dec 3: 'early 2027'), WESTconsin's Jim Wookey or Plus CU's Carol Schumacher",
+      "Logos: BrightStar CU added from its 2026 Top Workplaces profile (bscu.org refuses us); the verifier shows it BLOCKED until a dated copy from the last 12 months confirms it (tried builtin.com, creditdonkey, BlastPoint, CUInsight, PR Newswire, Business Wire). Weekly check: 53 current, 3 confirmed, 4 reviewed (7 17 CU's site now shows the stacked layout of the same mark, marked reviewed). Still unresolved: First City CU and United FCU (BLOCKED), FORUM CU and Whitefish CU (STALE-RISK); Whitefish Legacy Partners, SponsorPitch and Grantable pages tried this run, nothing usable"
+    ]
+  },
+  "reviewed": ["486651fa4e16", "08850f68939b", "5805a9f6ae0e", "603c27ecba6a", "e0b4bf5a93a5", "68299e04e2f4", "674bf3d1b8e7", "0a7b6a3aa301", "f576998efea0", "2d1ed52d70a5"],
+  "adds": [
+    {
+      "fields": {
+        "announced": "2026-12-03",
+        "name": "Rafael Guijarro",
+        "organization": "BrightStar Credit Union",
+        "move": "Hired",
+        "title": "Chief Financial Officer",
+        "level": "C-suite",
+        "function": "Finance",
+        "status": "In effect",
+        "previous_title": "Senior Vice President and Controller",
+        "previous_org": "City National Bank of Florida",
+        "city": "Hollywood",
+        "state": "FL",
+        "org_assets": 1065.4,
+        "org_members": 59558,
+        "assets_as_of": "Q3 2026",
+        "notes": "More than 17 years in financial services, including nearly nine years auditing credit unions at Doeren Mayhew; began his career as a credit union teller. Hired just after BrightStar passed $1 billion in assets."
+      },
+      "sources": [
+        {"label": "BrightStar CU release (CUInsight)", "url": "https://www.cuinsight.com/press-release/brightstar-credit-union-appoints-rafael-guijarro-to-chief-financial-officer/", "type": "primary"},
+        {"label": "Credit Union Daily", "url": "https://thecudaily.com/brightstar-cu-names-rafael-guijarro-as-cfo/", "type": "trade_press"},
+        {"label": "NCUA", "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/67347", "type": "regulator"}
+      ],
+      "field_sources": {
+        "announced": 0, "name": 0, "organization": 0, "move": 0, "title": 0, "level": 0,
+        "function": 0, "status": 0, "previous_title": 0, "previous_org": 0, "notes": 0,
+        "city": 2, "state": 2, "org_assets": 2, "org_members": 2, "assets_as_of": 2
+      }
+    }
+  ],
+  "updates": [
+    {
+      "id": "2026-11-25-tina-vaught-united-federal-credit-union-promoted",
+      "set": {"announced": "2026-11-20", "previous_title": "Branch Manager and Group Leader for Southwest Michigan"},
+      "note": "United's own release is dated Nov 20 (CUInsight repost Nov 24, CU Daily Nov 25); announced date corrected and previous title added",
+      "sources": [
+        {"label": "United FCU release", "url": "https://unitedfcu.com/press-releases/united-fcu-promotes-tina-vaught-and-darian-phillips-to-leadership-roles", "type": "primary"},
+        {"label": "United FCU release (CUInsight)", "url": "https://www.cuinsight.com/?p=219845", "type": "primary"}
+      ]
+    },
+    {
+      "id": "2026-11-25-darian-phillips-united-federal-credit-union-promoted",
+      "set": {"announced": "2026-11-20"},
+      "note": "United's own release is dated Nov 20 (CUInsight repost Nov 24, CU Daily Nov 25); announced date corrected",
+      "sources": [
+        {"label": "United FCU release", "url": "https://unitedfcu.com/press-releases/united-fcu-promotes-tina-vaught-and-darian-phillips-to-leadership-roles", "type": "primary"},
+        {"label": "United FCU release (CUInsight)", "url": "https://www.cuinsight.com/?p=219845", "type": "primary"}
+      ]
+    },
+    {
+      "id": "2026-11-19-jim-maskell-united-federal-credit-union-hired",
+      "set": {"announced": "2026-11-18"},
+      "note": "United's own release is dated Nov 18 (CU Daily Nov 19); announced date corrected",
+      "sources": [
+        {"label": "United FCU release", "url": "https://unitedfcu.com/press-releases/experienced-financial-services-executive-jim-maskell-joins-united-as-chief-commercial-officer", "type": "primary"}
+      ]
+    }
+  ],
+  "rechecked": [
+    "2026-12-02-beth-carr-santa-cruz-community-credit-union-retiring",
+    "2026-12-01-larry-tobin-fairwinds-credit-union-retiring",
+    "2026-12-01-jim-adamczyk-fairwinds-credit-union-promoted",
+    "2026-11-19-tina-tracy-credit-union-one-promoted",
+    "2026-11-18-meghan-chenoweth-tba-credit-union-promoted",
+    "2026-11-18-karen-browne-tba-credit-union-retiring",
+    "2026-11-12-steve-pagenstecher-point-west-credit-union-promoted",
+    "2026-11-12-amy-nelson-point-west-credit-union-retiring",
+    "2026-11-11-bryan-price-indiana-university-credit-union-retiring",
+    "2026-11-11-andy-allard-indiana-university-credit-union-promoted",
+    "2026-11-06-jim-wookey-westconsin-credit-union-retiring",
+    "2026-11-02-alycia-nichols-tlc-community-credit-union-promoted",
+    "2026-11-02-jeff-brehmer-tlc-community-credit-union-retiring",
+    "2026-10-29-christine-monteiro-all-one-credit-union-hired",
+    "2026-10-26-walt-martin-peach-state-federal-credit-union-hired",
+    "2026-10-23-julie-willse-greater-iowa-credit-union-promoted",
+    "2026-10-23-scott-zahnle-greater-iowa-credit-union-retiring",
+    "2026-10-22-carol-schumacher-plus-credit-union-retiring",
+    "2026-10-21-michael-pierino-great-erie-federal-credit-union-promoted",
+    "2026-10-20-debbie-cook-sun-east-federal-credit-union-retiring"
+  ]
+}
