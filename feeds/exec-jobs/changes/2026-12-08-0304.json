@@ -1,0 +1,231 @@
+{
+ "feed": "exec-jobs",
+ "run": {
+  "started": "2026-12-08T02:42:00-05:00",
+  "finished": "2026-12-08T03:04:00-05:00",
+  "searches": 105,
+  "errors": [
+   "Careers boards failing (items not reported gone): 19 Workday boards answered HTTP 429 on the full sweep and again on a one-at-a-time retry (SECU NC, SchoolsFirst, BECU, RBFCU, Broadview, Redstone, CEFCU, Virginia CU, Service CU, Wescom, Truliant, WSECU, TDECU, Georgia's Own, Connexus, GTE, APGFCU, JSC, LGE); Fibre FCU EasyApply 403; 3850 NCPD and 65722 Freedom Northwest careers pages 404; CUInsight job board 403",
+   "CUES job board: the direct WebFetch of the board needed an approval nobody could give, so it was skipped; pages 1-2 of 3 were then read through search-result links (stored copies from Dec 7) - every VP-and-up posting is already tracked",
+   "Not re-checked today: Workday 429 rows (Georgia's Own VP, Accounting and VP, Product & Marketing; SECU NC VP QA Engineering and SVP Identity & Access Management; SchoolsFirst VP, Consumer Loan Operations and VP, Consumer Loan Originations; Broadview VP, Payments Strategy and VP, Cyber Assurance & Defense; WSECU VP, Consumer Lending); Oregon State CU VP, Corporate Finance (only Teal copies, which refuse us; Mediabistro copy gone); SECU (MD) VP, Corporate Counsel (Built In copy expired Oct 4); First Tech VP, Payment Operations and VP, Data Governance (no current job-site copy found); Landmark VP, IT Platforms (Built In copy expired Nov 20; Ladders and Teal refuse us). All kept open until 30 days without a current copy",
+   "Job-site lookups (67 credit unions): no new current postings; PenFed's own careers site still lists its three tracked openings. Leads not added (stale, undated or unreadable): Golden 1 VP, Member Service Contact Center (Ladders refuses us; Vaia copy gone); MainStreet CU (KS) SVP, Chief Financial Officer (job-site copy from Jul 2026, not on its own Rippling board); Teachers FCU VP Operations (Jun 2026) and VP, Head of Marketing (undated); Everwise VP, IT Infrastructure + Operations (Ladders refuses us); Summit CU VP Vendor Risk Management and VP, Executive Office, HVCU VP/Director of Project Execution and VP Creative Director (undated); Apple FCU VP of Strategic Implementation (unreadable); CommonWealth Central Chief Growth & Experience Officer (about a year old); West Community, Consumer CU (TN), BFSFCU, State Farm FCU and Coastal FCU titles seen only on Teal/ZipRecruiter (employer unconfirmed)",
+   "Tracked row that may be stale: MSUFCU VP, Finance & Capital Markets (first posted about Apr 2026; DiversityJobs copy now says expired)",
+   "Board leads out of scope: De Novo Bank CFO (Shanley; a bank), Navari COO (Zealyst; MCUL's CUSO), Keesler EverSouth Mortgage VP and ORNL 7 Mortgage President (subsidiaries), producer roles at Nusenda and Freedom First, Meridian Trust VP Branch Leader (single-branch manager role)",
+   "Inbox: Highway Alliance CU President/CEO added (Cornerstone, via The Credit Union Connection); Qualstar CU and FAIRWINDS named their CEO successors (no search)",
+   "Logo reviews: capital-cu-wi, superior-choice-cu, mission-fed and midcoast-fcu kept (live logo unchanged; their sources are inline SVG or CSS, which the checker can't download); frontwave-cu kept (source image loads again); msufcu left open (source address dead and msufcu.org refuses us until Dec 30); 14 reviews for other feeds' organizations left to those feeds",
+   "Logos still missing: bfsfcu, columbia-cu, everwise, first-tech-fcu, logix-fcu, oregon-state-cu, wright-patt (sites refuse us until late Dec; Wright-Patt's careers board shows only a 40px icon)",
+   "add_repo tool not available in this session (the repo was already in scope with push access); cloned with git directly"
+  ]
+ },
+ "reviewed": [
+  "dfb012af367c",
+  "2867f2c7cf5d",
+  "29ef10b40a56",
+  "d5f16ec8dbd8"
+ ],
+ "adds": [
+  {
+   "fields": {
+    "posted": "2026-12-07",
+    "organization": "Highway Alliance Credit Union",
+    "title": "President & CEO",
+    "level": "CEO",
+    "function": "Executive",
+    "status": "Open",
+    "search_firm": "Cornerstone Resources",
+    "job_location": "Jefferson City, MO",
+    "job_url": "https://thecreditunionconnection.com/job/highway-alliance-credit-union-president-ceo-cornerstone/",
+    "size_band": "Under $500M",
+    "city": "Jefferson City",
+    "state": "MO",
+    "org_assets": 29.8,
+    "org_members": 1647,
+    "assets_as_of": "Q3 2026"
+   },
+   "sources": [
+    {
+     "label": "The Credit Union Connection job board (Cornerstone Resources posting)",
+     "url": "https://thecreditunionconnection.com/job/highway-alliance-credit-union-president-ceo-cornerstone/",
+     "type": "aggregator"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/67700",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-12-07",
+    "organization": "Great Meadow Federal Credit Union",
+    "title": "VP, Lending",
+    "level": "EVP / SVP / VP",
+    "function": "Lending",
+    "status": "Open",
+    "search_firm": "Zealyst",
+    "pay_range": "$85K-$115K",
+    "job_location": "Queensbury, NY",
+    "job_url": "https://zealyst.app.loxo.co/job/NDU1NzgtdXJkMW1tbG92NnBycWswZA==",
+    "size_band": "Under $500M",
+    "city": "Granville",
+    "state": "NY",
+    "org_assets": 86.1,
+    "org_members": 6601,
+    "assets_as_of": "Q3 2026",
+    "notes": "New executive role reporting to the President/CEO; takes over real estate and mortgage lending from the CEO."
+   },
+   "sources": [
+    {
+     "label": "Zealyst posting",
+     "url": "https://zealyst.app.loxo.co/job/NDU1NzgtdXJkMW1tbG92NnBycWswZA==",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/11402",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-12-07",
+    "organization": "Great Meadow Federal Credit Union",
+    "title": "VP, Retail",
+    "level": "EVP / SVP / VP",
+    "function": "Retail",
+    "status": "Open",
+    "search_firm": "Zealyst",
+    "pay_range": "$85K-$115K",
+    "job_location": "Queensbury, NY",
+    "job_url": "https://zealyst.app.loxo.co/job/NDU1NzgtbmxtdWdwamNzbmo2eXM4bQ==",
+    "size_band": "Under $500M",
+    "city": "Granville",
+    "state": "NY",
+    "org_assets": 86.1,
+    "org_members": 6601,
+    "assets_as_of": "Q3 2026",
+    "notes": "New executive role reporting to the President/CEO, over the branches and contact center."
+   },
+   "sources": [
+    {
+     "label": "Zealyst posting",
+     "url": "https://zealyst.app.loxo.co/job/NDU1NzgtbmxtdWdwamNzbmo2eXM4bQ==",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/11402",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-12-07",
+    "organization": "Community Credit Union of Florida",
+    "title": "VP, Mortgage Services",
+    "level": "EVP / SVP / VP",
+    "function": "Lending",
+    "status": "Open",
+    "pay_range": "$170K-$189K",
+    "job_location": "Rockledge, FL",
+    "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cdf8ac04-4ce0-49aa-91a9-31969e649618&ccId=19000101_000001&jobId=9205269493556_16&lang=en_US",
+    "size_band": "$1B-$5B",
+    "city": "Rockledge",
+    "state": "FL",
+    "org_assets": 1450.9,
+    "org_members": 57031,
+    "assets_as_of": "Q3 2026"
+   },
+   "sources": [
+    {
+     "label": "CCU Florida careers (ADP)",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cdf8ac04-4ce0-49aa-91a9-31969e649618&ccId=19000101_000001&jobId=9205269493556_16&lang=en_US",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/60816",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "undated-service-1st-federal-credit-union-vp-branch-market",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-08"
+   },
+   "note": "Posting came down from Service 1st's JazzHR careers board (the job page now returns 410); no hire announced",
+   "sources": [
+    {
+     "label": "Service 1st careers (JazzHR, posting removed)",
+     "url": "https://service1stfederalcreditunion.applytojob.com/apply/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-09-30-apple-federal-credit-union-svp-people-development",
+   "set": {
+    "posted": "2026-06-11"
+   },
+   "note": "Earlier posting date found: The Credit Union Connection's copy of the D. Hilton posting is dated Jun 11, 2026",
+   "sources": [
+    {
+     "label": "The Credit Union Connection job board (D. Hilton posting)",
+     "url": "https://thecreditunionconnection.com/job/senior-vice-president-people-development-apple-federal-credit-union-hilton/",
+     "type": "aggregator"
+    }
+   ]
+  }
+ ],
+ "rechecked": [
+  "2026-11-20-members-first-credit-union-vp-finance-i",
+  "undated-mountain-america-federal-credit-union-vp-consumer-lending",
+  "undated-global-federal-credit-union-svp-special-credits",
+  "undated-united-nations-federal-credit-union-vp-investment-management",
+  "undated-logix-federal-credit-union-vp-it-governance-architecture-and-service-management",
+  "undated-logix-federal-credit-union-vp-real-estate-lending",
+  "undated-logix-federal-credit-union-vp-commercial-lending",
+  "undated-travis-credit-union-vp-assistant-general-counsel",
+  "undated-achieva-credit-union-vp-enterprise-project-management",
+  "undated-park-federal-credit-union-vp-operations"
+ ]
+}
