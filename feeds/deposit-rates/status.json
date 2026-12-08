@@ -2,15 +2,15 @@
   "feed": "deposit-rates",
   "title": "Local Deposit Rates",
   "result": "ok",
-  "last_build": "2026-12-08T04:51:54-05:00",
+  "last_build": "2026-12-08T04:57:12-05:00",
   "last_collect": "",
   "last_collect_result": "",
   "collect_errors": [],
-  "last_review": "2026-12-07T04:58:04-05:00",
+  "last_review": "2026-12-08T04:56:42-05:00",
   "last_review_result": "partial",
   "review_errors": [
-    "17 institutions still have no rows. Tried again today without success: Bank of America (cd-accounts page shows only APY ranges, no ZIP/location), TD Bank (Choice CD page has blank promotional APYs and no location), KeyBank (tiered CD page shows no APYs), Citizens (APYs still unrendered placeholders), Dime Bank (no own rate page; aggregators undated), Essex Bank, Dutch Point, NBT, Enfield Community and Manchester Municipal (no own rate page found). Not retried: AFN, Comtrust, CT Postal, Kief, MDC Employees, Polam and UBI.",
-    "No logo for Beacon Bank & Trust, Coastal1 Credit Union or Self-Help FCU: all three sites still return 403 to curl (self-help.org too); no press release or other source with the institution's own logo was found."
+    "17 institutions still have no rows. Tried again today without success: Essex Bank (old rate links now go to the essex.bank homepage; its rates page loads tables by script and the request for that data was refused), Citizens (Bankrate's page gives no region and conflicting dates), Dime Bank, Dutch Point, NBT and Enfield Community (searches found no own rate page; aggregator data too old or undated). Not retried: Bank of America, TD Bank, KeyBank, Manchester Municipal, AFN, Comtrust, CT Postal, Kief, MDC Employees, Polam and UBI.",
+    "No logo for Beacon Bank & Trust, Coastal1 Credit Union or Self-Help FCU: all three sites still return 403 to curl; the only press-release logo found for Beacon is the holding company's (Beacon Financial Corporation), not the bank's, so it was not used."
   ],
   "items": 546,
   "open_items": 546,
