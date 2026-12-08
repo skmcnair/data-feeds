@@ -1,26 +1,42 @@
 {
-  "last_review": "2026-12-07T03:15:00-05:00",
-  "last_review_file": "2026-12-07-0315.json",
+  "last_review": "2026-12-08T03:04:00-05:00",
+  "last_review_file": "2026-12-08-0304.json",
   "last_review_result": "partial",
   "last_review_errors": [
-    "Careers boards failing (items not reported gone): 18 Workday boards answered HTTP 429 on the full sweep and again on a retry (SECU NC, SchoolsFirst, BECU, RBFCU, Broadview, Redstone, CEFCU, Virginia CU, Service CU, Truliant, WSECU, TDECU, Georgia's Own, Connexus, GTE, APGFCU, JSC, LGE); Wescom Workday 429 then 422; Fibre FCU EasyApply 403; 3850 NCPD and 65722 Freedom Northwest careers pages 404; CUInsight job board 403",
-    "CUES job board read with WebFetch (pages 1-3 of 3; the board shows three pages): every VP-and-up posting is already tracked; Ascentra's Chief Technology & Innovation Officer still listed (apply by Dec 31)",
-    "Not re-checked today: Georgia's Own VP, Accounting (Workday 429); Oregon State CU VP, Corporate Finance (only Teal copies, which refuse us; career.com copy dates from Mar 2026); SECU (MD) VP, Corporate Counsel (Built In copies show Sep 4-Oct 4 only; SECU's own board can't be read); First Tech VP, Payment Operations and VP, Data Governance (no current job-site copy found; First Tech's old Jobvite board now redirects away). All kept open until 30 days without a current copy",
-    "Job-site lookups (67 credit unions): no new current postings. PenFed's own careers site confirms SVP, Chief Accounting Officer, VP, Deposit Products and VP, Intelligent Banking Platform are still listed. Expired, undated or unreadable leads not added: First Tech VP, Consumer Loan Servicing (expired) and VP, Controller; Alliant VP, Firstline Operational Risk (Built In, expired Aug 2026); Everwise VP, IT Infrastructure + Operations and VP, Wealth Management (sites refuse us); DFCU Financial SVP, Director of Mortgage Lending and VP, Associate General Counsel (Dayforce pages can't be read); Summit CU VP, Vendor Risk Management and VP, Executive Office (undated); HVCU VP, Director of Project Execution (undated); MIT FCU SVP, Member Experience (bot check); Superior Choice CU COO and United Labor CU CEO (Cornerstone; CareerBuilder copies only say 30+ days ago)",
-    "Careers board found but not mapped: Wright-Patt's SilkRoad board (jobs.silkroad.com/WPCU/Careers, 15 jobs, none VP-and-up) reads 0 jobs with the generic reader, so it stays a job-site lookup (--unmap with note)",
-    "Monday league boards: GoWest RSS, New England (CCUA) and Wisconsin league boards read - only tracked openings (Greylock VP, Real Estate Lending; Winnebago VP, Finance, which expires Dec 31). League rotation this week: Cornerstone (executive-opportunities page lists no searches) and Heartland (no job board found); next week Carolinas and The League of CUs & Affiliates. Cornerstone's Credit Union Job Network still down (HTTP 521)",
-    "Board leads out of scope: De Novo Bank CFO (Shanley; a bank), Navari COO (Zealyst and CUES; MCUL's CUSO), Keesler EverSouth Mortgage VP and ORNL 7 Mortgage President (subsidiaries), producer roles at California CU, Nusenda and Freedom First, Meridian Trust VP Branch Leader (single-branch manager role)",
-    "Leads not added: NEVADA Plus CU CEO Carol Schumacher retires at end of 2026 (CU Daily, Oct 26; the article names no search firm or national search, only that the board is preparing); All One CU and HRCU successors were named before the first load (Oct 29 and Jul 21)",
-    "Logo check (Monday, all organizations): 145 current, 8 confirmed, 11 reviewed; public-safety-cu-mo marked reviewed (header shows only the logo's icons; saved full logo matches the sharing image); apple-fcu and point-breeze-cu BLOCKED, greenstate STALE-RISK and sdfcu NO-SITE (no source from the last 12 months found; GlobeNewswire, which carries Apple FCU's Feb 2026 release, refuses us)",
+    "Careers boards failing (items not reported gone): 19 Workday boards answered HTTP 429 on the full sweep and again on a one-at-a-time retry (SECU NC, SchoolsFirst, BECU, RBFCU, Broadview, Redstone, CEFCU, Virginia CU, Service CU, Wescom, Truliant, WSECU, TDECU, Georgia's Own, Connexus, GTE, APGFCU, JSC, LGE); Fibre FCU EasyApply 403; 3850 NCPD and 65722 Freedom Northwest careers pages 404; CUInsight job board 403",
+    "CUES job board: the direct WebFetch of the board needed an approval nobody could give, so it was skipped; pages 1-2 of 3 were then read through search-result links (stored copies from Dec 7) - every VP-and-up posting is already tracked",
+    "Not re-checked today: Workday 429 rows (Georgia's Own VP, Accounting and VP, Product & Marketing; SECU NC VP QA Engineering and SVP Identity & Access Management; SchoolsFirst VP, Consumer Loan Operations and VP, Consumer Loan Originations; Broadview VP, Payments Strategy and VP, Cyber Assurance & Defense; WSECU VP, Consumer Lending); Oregon State CU VP, Corporate Finance (only Teal copies, which refuse us; Mediabistro copy gone); SECU (MD) VP, Corporate Counsel (Built In copy expired Oct 4); First Tech VP, Payment Operations and VP, Data Governance (no current job-site copy found); Landmark VP, IT Platforms (Built In copy expired Nov 20; Ladders and Teal refuse us). All kept open until 30 days without a current copy",
+    "Job-site lookups (67 credit unions): no new current postings; PenFed's own careers site still lists its three tracked openings. Leads not added (stale, undated or unreadable): Golden 1 VP, Member Service Contact Center (Ladders refuses us; Vaia copy gone); MainStreet CU (KS) SVP, Chief Financial Officer (job-site copy from Jul 2026, not on its own Rippling board); Teachers FCU VP Operations (Jun 2026) and VP, Head of Marketing (undated); Everwise VP, IT Infrastructure + Operations (Ladders refuses us); Summit CU VP Vendor Risk Management and VP, Executive Office, HVCU VP/Director of Project Execution and VP Creative Director (undated); Apple FCU VP of Strategic Implementation (unreadable); CommonWealth Central Chief Growth & Experience Officer (about a year old); West Community, Consumer CU (TN), BFSFCU, State Farm FCU and Coastal FCU titles seen only on Teal/ZipRecruiter (employer unconfirmed)",
+    "Tracked row that may be stale: MSUFCU VP, Finance & Capital Markets (first posted about Apr 2026; DiversityJobs copy now says expired)",
+    "Board leads out of scope: De Novo Bank CFO (Shanley; a bank), Navari COO (Zealyst; MCUL's CUSO), Keesler EverSouth Mortgage VP and ORNL 7 Mortgage President (subsidiaries), producer roles at Nusenda and Freedom First, Meridian Trust VP Branch Leader (single-branch manager role)",
+    "Inbox: Highway Alliance CU President/CEO added (Cornerstone, via The Credit Union Connection); Qualstar CU and FAIRWINDS named their CEO successors (no search)",
+    "Logo reviews: capital-cu-wi, superior-choice-cu, mission-fed and midcoast-fcu kept (live logo unchanged; their sources are inline SVG or CSS, which the checker can't download); frontwave-cu kept (source image loads again); msufcu left open (source address dead and msufcu.org refuses us until Dec 30); 14 reviews for other feeds' organizations left to those feeds",
     "Logos still missing: bfsfcu, columbia-cu, everwise, first-tech-fcu, logix-fcu, oregon-state-cu, wright-patt (sites refuse us until late Dec; Wright-Patt's careers board shows only a 40px icon)",
     "add_repo tool not available in this session (the repo was already in scope with push access); cloned with git directly"
   ],
   "last_review_report": {
-    "added": [],
+    "added": [
+      {
+        "id": "2026-12-07-highway-alliance-credit-union-president-and-ceo",
+        "summary": "Highway Alliance Credit Union / President & CEO"
+      },
+      {
+        "id": "2026-12-07-great-meadow-federal-credit-union-vp-lending",
+        "summary": "Great Meadow Federal Credit Union / VP, Lending"
+      },
+      {
+        "id": "2026-12-07-great-meadow-federal-credit-union-vp-retail",
+        "summary": "Great Meadow Federal Credit Union / VP, Retail"
+      },
+      {
+        "id": "2026-12-07-community-credit-union-of-florida-vp-mortgage-services",
+        "summary": "Community Credit Union of Florida / VP, Mortgage Services"
+      }
+    ],
     "updated": [
       {
-        "id": "2026-10-28-fairwinds-credit-union-vp-commercial-credit-administration",
-        "note": "Posting came down from FAIRWINDS' UKG careers board; no hire announced",
+        "id": "undated-service-1st-federal-credit-union-vp-branch-market",
+        "note": "Posting came down from Service 1st's JazzHR careers board (the job page now returns 410); no hire announced",
         "changes": [
           {
             "field": "status",
@@ -30,55 +46,37 @@
           {
             "field": "closed",
             "old": null,
-            "new": "2026-12-07"
+            "new": "2026-12-08"
           }
         ],
         "kept": []
       },
       {
-        "id": "undated-richland-federal-credit-union-chief-financial-officer",
-        "note": "GoWest posting's Nov 30 closing date passed and it is no longer on GoWest's job board; no hire announced",
+        "id": "2026-09-30-apple-federal-credit-union-svp-people-development",
+        "note": "Earlier posting date found: The Credit Union Connection's copy of the D. Hilton posting is dated Jun 11, 2026",
         "changes": [
           {
-            "field": "status",
-            "old": "Open",
-            "new": "Closed"
-          },
-          {
-            "field": "closed",
-            "old": null,
-            "new": "2026-12-07"
+            "field": "posted",
+            "old": "2026-09-30",
+            "new": "2026-06-11"
           }
         ],
         "kept": []
       }
     ],
     "rechecked": [
-      "2026-11-16-ascentra-credit-union-chief-technology-and-innovation-officer",
-      "2026-04-20-noble-federal-credit-union-chief-operations-officer",
-      "2026-03-13-credit-union-of-texas-vp-title-operations",
-      "2026-02-24-chevron-federal-credit-union-vp-business-development",
-      "2025-09-03-town-and-country-credit-union-vp-agricultural-lending",
-      "undated-seattle-metropolitan-credit-union-president-and-ceo",
-      "undated-credit-union-1-chief-technology-officer",
-      "undated-community-first-credit-union-of-florida-svp-enterprise-applications",
-      "undated-community-first-credit-union-of-florida-vp-internal-audit",
-      "undated-multipli-federal-credit-union-svp-real-estate-lending",
-      "undated-truity-federal-credit-union-chief-financial-officer",
-      "undated-golden-circle-credit-union-chief-financial-officer",
-      "undated-americhoice-federal-credit-union-president-and-ceo",
-      "undated-golden-circle-credit-union-president-and-ceo",
-      "undated-we-florida-financial-credit-union-vp-sales-and-service",
-      "undated-utilities-employees-credit-union-vp-marketing-and-business-development",
-      "undated-first-heritage-federal-credit-union-president-and-ceo",
-      "2026-11-23-community-first-credit-union-of-florida-vp-integrated-marketing-strategy",
-      "2026-11-20-rev-federal-credit-union-regional-vp",
-      "2026-11-26-pentagon-federal-credit-union-svp-chief-accounting-officer",
-      "2026-11-16-pentagon-federal-credit-union-vp-intelligent-banking-platform",
-      "2026-11-16-pentagon-federal-credit-union-vp-deposit-products",
-      "2026-09-17-winnebago-community-credit-union-vp-finance"
+      "2026-11-20-members-first-credit-union-vp-finance-i",
+      "undated-mountain-america-federal-credit-union-vp-consumer-lending",
+      "undated-global-federal-credit-union-svp-special-credits",
+      "undated-united-nations-federal-credit-union-vp-investment-management",
+      "undated-logix-federal-credit-union-vp-it-governance-architecture-and-service-management",
+      "undated-logix-federal-credit-union-vp-real-estate-lending",
+      "undated-logix-federal-credit-union-vp-commercial-lending",
+      "undated-travis-credit-union-vp-assistant-general-counsel",
+      "undated-achieva-credit-union-vp-enterprise-project-management",
+      "undated-park-federal-credit-union-vp-operations"
     ],
-    "reviewed": 3,
+    "reviewed": 4,
     "rejected": []
   },
   "last_collect": "2026-12-08T02:39:26-05:00",
