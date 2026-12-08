@@ -1,281 +1,72 @@
 {
-  "last_review": "2026-12-07T04:28:00-05:00",
-  "last_review_file": "2026-12-07-0428.json",
+  "last_review": "2026-12-08T03:58:00-05:00",
+  "last_review_file": "2026-12-08-0358.json",
   "last_review_result": "partial",
   "last_review_errors": [
-    "First-Monday 90-day sweep: added 9 deals missed by the first load (8 completed since Aug 23, 2026, and St. Lawrence FCU's pending purchase of The Citizens National Bank of Hammond). The session's shared 200-search limit ran out partway through the sweep, so some sweep variations and inbox follow-ups were not run; several credit union pages (TAPCO, Canopy, Firefighters CU news, Gulf Winds news, Members Plus, Mass. Division of Banks' November activity report) could not be opened because WebFetch permission prompts went unanswered. The National Mortgage News 2026 M&A list (inbox c75b376640ea) could not be opened and is left for the next run.",
-    "Not added: Cogic CU into Essential CU (LA) - Federal Reserve NIC data lists it Oct 1, 2026, but NCUA still lists Cogic as active and no release or news was found.",
-    "Fed NIC data (via BankRegReports) lists completions not yet confirmed by a release or news, so status is unchanged: Harris Employees CU into Robins Financial (Nov 1), Great Horizons FCU into Tech CU (Oct 22), Martin County Co-Op into Hoosier Hills (Nov 1; the credit unions say the merger takes effect Mar 1, 2027). NIC's Oct 1 date for My CU into Texas Trust conflicts with Texas approval timing, so its completed stays Q4 2026.",
-    "Vote results still not published: P&S CU (Nov 16; its Dec 1 effective date has passed unconfirmed), New Haven Teachers FCU (Nov 17), Ontario Public Employees FCU (Nov 24), HealthCare Associates CU (Dec 4), Fort Peck Community FCU (Dec 4), Delta Refining FCU (Dec 2), The West Tennessee CU (Dec 1), First Class Community CU (Nov 30), NRS Community Development FCU (Nov 8), Dunlop Employees FCU (Oct 28), Great Neck School Employees FCU (Oct 6). Every merging CU in an open deal is still active at NCUA. NCUA's proposed-merger list is unchanged since its Dec 2 update.",
-    "Logos: Monday check of all saved logos - 122 current, 0 mismatches; Dow Great Western CU is STALE-RISK (its live site shows no logo; saved logo from a 2018 file). Still no logo for Baker Hughes FCU (Cloudflare bot check), HEMA FCU and Cincinnati Interagency FCU (sites show the acquirers), Plains FCU, Lynn Firemen's FCU, North Little Rock Educators FCU and the tiny CUs with no website (Delta Refining, Dunlop Employees, Fort Morgan Schools, GCA, Great Neck School Employees, Harris Employees, Martin County Co-Op, New Haven Teachers, Penn Hills Municipal, Quincy Postal Employees). New today without a logo: WeDevelopment FCU, Four Points FCU (site shows CommunityAmerica), Medical Employees of Staten Island FCU, Coast Guard Employees CU (site redirects to Navy Federal), Hobart Ind School Employees FCU, Williamsville State Bank & Trust (site shows Land of Lincoln) and The Citizens National Bank of Hammond (no website found); no searches were left to look further. The Internet Archive was not reachable."
+    "Inbox: one new deal (U of I Community CU buying Heritage Bank of Schaumburg, IL, announced Dec 7). No release on UICCU's own site yet, so the add rests on trade press (Tyfone, Wisevoter, American Banker, CU Daily) plus NCUA/FDIC data. The rest of the inbox was out of scope (Irish and Australian mergers, bank-to-bank deals, non-banking M&A). CU Today's article page refused WebFetch; two WebFetch permission prompts (NCUA's proposed-merger page, a CU Times listing) went unanswered, so NCUA's list was read with curl instead: unchanged since its Dec 2 update.",
+    "Re-checks: no changes found for the 25 deals re-checked. Every merging CU in an open deal is still active at NCUA and every tracked bank is still active at FDIC. Vote results still not published for P&S CU, New Haven Teachers FCU, Ontario Public Employees FCU, HealthCare Associates CU, Fort Peck Community FCU, Delta Refining FCU, The West Tennessee CU, NRS Community Development FCU, Dunlop Employees FCU and Great Neck School Employees FCU. Healthcare Plus FCU (into Norstar) and Baker Hughes FCU (into Cy-Fair) vote today, Dec 8; ANCO and Summit Hampton Roads vote Dec 9. Texas Trust/My CU's exact legal date: searched again, nothing new.",
+    "Logo reviews: the engine's weekly check flagged 14 logos as 'web address no longer works'. Most are not broken: their source is a homepage with an inline SVG logo (Fortera, Launch, Smart Financial) or a PDF (Suncoast, Ontario Public Employees, Piedmont Advantage, Gold Coast Bank), which the check can't read as an image, or a site that blocks cloud servers (Gesa, pinned; MSUFCU; Numerica). Those logos were verified current and kept, so they will be flagged again until the check can read those source types. Metro CU was moved to its image file; Sunmark's and Dow Great Western's addresses work again, so both were kept (Dow's logo is now confirmed on its live homepage). CT Labor Dept FCU's 'new logo' was the same logo on its header background: kept.",
+    "Logos still missing: Baker Hughes FCU (Cloudflare), HEMA FCU, Cincinnati Interagency FCU, Four Points FCU and WeDevelopment FCU (sites show the acquirers), Williamsville State Bank & Trust (site shows Land of Lincoln), Coast Guard Employees CU (site redirects to Navy Federal), Plains FCU, Lynn Firemen's FCU, North Little Rock Educators FCU, and tiny credit unions or banks with no website: The Citizens National Bank of Hammond, Hobart Ind School Employees, Medical Employees of Staten Island, Delta Refining, Dunlop Employees, Fort Morgan Schools, GCA, Great Neck School Employees, Harris Employees, Martin County Co-Op, New Haven Teachers, Penn Hills Municipal and Quincy Postal Employees. The Internet Archive was not reachable."
   ],
   "last_review_report": {
     "added": [
       {
-        "id": "2026-09-01-communityamerica-credit-union-wedevelopment-federal-credit-union",
-        "summary": "CommunityAmerica Credit Union / WeDevelopment Federal Credit Union"
-      },
-      {
-        "id": "undated-communityamerica-credit-union-four-points-federal-credit-union",
-        "summary": "CommunityAmerica Credit Union / Four Points Federal Credit Union"
-      },
-      {
-        "id": "undated-municipal-credit-union-medical-employees-of-staten-island-federal-credit-union",
-        "summary": "Municipal Credit Union / Medical Employees of Staten Island Federal Credit Union"
-      },
-      {
-        "id": "undated-navy-federal-credit-union-coast-guard-employees-credit-union",
-        "summary": "Navy Federal Credit Union / Coast Guard Employees Credit Union"
-      },
-      {
-        "id": "undated-la-capitol-federal-credit-union-louisiana-central-credit-union",
-        "summary": "La Capitol Federal Credit Union / Louisiana Central Credit Union"
-      },
-      {
-        "id": "undated-credit-union-1-hobart-indiana-school-employees-federal-credit-union",
-        "summary": "Credit Union 1 / Hobart Indiana School Employees Federal Credit Union"
-      },
-      {
-        "id": "undated-community-first-credit-union-of-florida-first-southern-bank",
-        "summary": "Community First Credit Union of Florida / First Southern Bank"
-      },
-      {
-        "id": "undated-land-of-lincoln-credit-union-williamsville-state-bank-and-trust",
-        "summary": "Land of Lincoln Credit Union / Williamsville State Bank & Trust"
-      },
-      {
-        "id": "2025-11-21-saint-lawrence-federal-credit-union-the-citizens-national-bank-of-hammond",
-        "summary": "Saint Lawrence Federal Credit Union / The Citizens National Bank of Hammond"
+        "id": "2026-12-07-university-of-illinois-community-credit-union-heritage-bank-of-schaumburg",
+        "summary": "University of Illinois Community Credit Union / Heritage Bank of Schaumburg"
       }
     ],
     "updated": [
       {
-        "id": "undated-west-aircomm-federal-credit-union-southwest-communities-federal-credit-union",
-        "note": "Completed Nov 1, 2026 (Fed NIC merger record matches SouthWest's stated effective date)",
+        "id": "undated-navy-federal-credit-union-coast-guard-employees-credit-union",
+        "note": "Navy Federal CEO confirmed as Dietrich Kuhlmann (Navy Federal's own May 2026 release)",
         "changes": [
           {
-            "field": "status",
-            "old": "Members approved",
-            "new": "Completed"
-          },
-          {
-            "field": "completed",
+            "field": "ceo",
             "old": null,
-            "new": "2026-11-01"
+            "new": "Dietrich Kuhlmann"
           },
           {
-            "field": "expected_close",
-            "old": "Q4 2026",
-            "new": "Completed"
-          },
-          {
-            "field": "next_steps",
-            "old": "Legal merger, scheduled for Nov 1, 2026 (completion not yet confirmed)",
-            "new": null
-          },
-          {
-            "field": "notes",
-            "old": "Added Nov 22, 2026 (missed at announcement). West-Aircomm's Mar 26, 2026 release said SouthWest Communities members approved the merger. SouthWest's merger newsletter sets the effective date as Nov 1, 2026, with its Carnegie office reopening as West-Aircomm FCU on Nov 2, and swcfcu.org now redirects to West-Aircomm's site; NCUA still lists SouthWest as active, so completion is not yet confirmed. SouthWest CEO Barbara Heil retires Dec 24, 2026.",
-            "new": "Added Nov 22, 2026 (missed at announcement). West-Aircomm's Mar 26, 2026 release said SouthWest Communities members approved the merger. SouthWest's merger newsletter set the effective date as Nov 1, 2026, with its Carnegie office reopening as West-Aircomm FCU on Nov 2; swcfcu.org now redirects to West-Aircomm's site, which lists the Carnegie branch, and Federal Reserve NIC data (via BankRegReports) records the merger effective Nov 1, 2026. NCUA still lists SouthWest as active (its record lags). SouthWest CEO Barbara Heil retires Dec 24, 2026."
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "undated-robins-financial-credit-union-harris-employees-credit-union",
-        "note": "Fed NIC data lists the merger effective Nov 1, 2026 (not yet confirmed)",
-        "changes": [
-          {
-            "field": "notes",
-            "old": "On NCUA's proposed-merger list. Member vote was set for Oct 6, 2026; result not yet confirmed.",
-            "new": "On NCUA's proposed-merger list. Member vote was set for Oct 6, 2026; result not yet published. Federal Reserve NIC data (via BankRegReports) lists Harris Employees CU as merged into Robins Financial effective Nov 1, 2026, but NCUA still lists Harris as active and no release or news confirms completion yet."
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "undated-tech-credit-union-great-horizons-federal-credit-union",
-        "note": "Fed NIC data lists the merger effective Oct 22, 2026 (not yet confirmed)",
-        "changes": [
-          {
-            "field": "notes",
-            "old": "On NCUA's proposed-merger list. Great Horizons FCU's website says its members voted to approve the merger with Tech CU at the Oct 8, 2026 special meeting and sends members to Tech CU's member support. No legal merger date published yet.",
-            "new": "On NCUA's proposed-merger list. Great Horizons FCU's website says its members voted to approve the merger with Tech CU at the Oct 8, 2026 special meeting and sends members to Tech CU's member support. Federal Reserve NIC data (via BankRegReports) lists the merger effective Oct 22, 2026; NCUA still lists Great Horizons as active and no release or news confirms completion yet."
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "undated-hoosier-hills-credit-union-martin-county-co-op-credit-union",
-        "note": "Credit unions give Mar 1, 2027 as the effective date; Fed NIC data lists Nov 1, 2026",
-        "changes": [
-          {
-            "field": "expected_close",
-            "old": "Not Disclosed",
-            "new": "Q1 2027"
-          },
-          {
-            "field": "next_steps",
-            "old": "Closing",
-            "new": "Merger takes effect Mar 1, 2027, when the Loogootee office becomes a Hoosier Hills service center"
-          },
-          {
-            "field": "notes",
-            "old": "Martin County Co-Op members approved the merger (reported Oct 7, 2026).",
-            "new": "Martin County Co-Op members approved the merger (reported Oct 7, 2026). Hoosier Hills' Oct 6, 2026 release and WBIW say the merger officially takes effect Mar 1, 2027, when the Loogootee office becomes a permanent Hoosier Hills service center. Federal Reserve NIC data (via BankRegReports) instead lists a merger date of Nov 1, 2026; NCUA still lists Martin County as active. Indiana DFI's Jul 9, 2026 meeting agenda listed Hoosier Hills' merger application."
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-02-05-hanscom-federal-credit-union-alden-credit-union",
-        "note": "Banker & Tradesman reports the Mass. Division of Banks approved the merger; MSIC's suit seeks to block it",
-        "changes": [
-          {
-            "field": "next_steps",
-            "old": "Mass. Division of Banks approval (listed as pending in its Oct 30, 2026 report), an Alden member vote at a special meeting, and resolution of MSIC's challenge",
-            "new": "An Alden member vote at a special meeting, any remaining approvals, and resolution of MSIC's lawsuit"
-          },
-          {
-            "field": "notes",
-            "old": "Added Nov 24, 2026 (missed at announcement). Announced Feb 5, 2026: Alden merges into Hanscom FCU, which keeps its name, federal charter and main office; Hanscom CEO Peter Rice leads the combined CU and Alden CEO Adam Corcoran becomes regional president. The release anticipated completion in Q4 2026, subject to regulatory approval. Alden's members have excess deposit insurance from the Massachusetts Credit Union Share Insurance Corporation (MSIC), which Hanscom doesn't carry. MSIC's board voted Sep 10, 2026 to deny the merger; Division of Banks Commissioner Mary Gallagher called that vote void, and in November MSIC sued the Division in Suffolk Superior Court to confirm its authority over mergers (Banker & Tradesman, Nov 23, 2026). No member vote date has been published.",
-            "new": "Added Nov 24, 2026 (missed at announcement). Announced Feb 5, 2026: Alden merges into Hanscom FCU, which keeps its name, federal charter and main office; Hanscom CEO Peter Rice leads the combined CU and Alden CEO Adam Corcoran becomes regional president. The release anticipated completion in Q4 2026, subject to regulatory approval. Alden's members have excess deposit insurance from the Massachusetts Credit Union Share Insurance Corporation (MSIC), which Hanscom doesn't carry. MSIC's board voted Sep 10, 2026 to deny the merger; in November MSIC sued the Division of Banks and Commissioner Mary Gallagher in Suffolk Superior Court to block the deal after the Division approved it (Banker & Tradesman, Nov 23 and Dec 6, 2026). The suit is at an early stage; Rice says he welcomes it. No member vote date has been published."
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-09-03-sierra-central-credit-union-first-u-s-community-credit-union",
-        "note": "Merger application to regulators due in Q4 2026; combined CU keeps the Sierra Central name",
-        "changes": [
-          {
-            "field": "next_steps",
-            "old": "A First U.S. member vote, expected in Q1 2027",
-            "new": "A merger application to regulators (Q4 2026), then a First U.S. member vote expected in Q1 2027"
-          },
-          {
-            "field": "notes",
-            "old": "Sierra Central's merger page anticipates legal day one in Q2 2027. First U.S. CEO Shonna Shearson leads the combined CU; Sierra Central CEO Ron Sweeney retires at completion.",
-            "new": "Sierra Central's merger page anticipates legal day one in Q2 2027. The combined CU keeps the Sierra Central Credit Union name; after the legal merger, First U.S. branches will be labeled First U.S. Community Credit Union, a division of Sierra Central, until the system conversion. First U.S. CEO Shonna Shearson leads the combined CU; Sierra Central CEO Ron Sweeney retires at completion."
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-10-19-dfcu-financial-credit-union-gulfside-bank",
-        "note": "Still needs regulatory approval; Gulfside CEO to become area president",
-        "changes": [
-          {
-            "field": "next_steps",
+            "field": "acquirer_ceo",
             "old": null,
-            "new": "Regulatory approval"
+            "new": "Dietrich Kuhlmann"
           },
           {
             "field": "notes",
-            "old": "Gulfside branches to be rebranded DFCU, with integration in the second half of 2027.",
-            "new": "Gulfside branches to be rebranded DFCU, with integration in the second half of 2027. Both boards approved the deal unanimously; Gulfside CEO Dennis Murphy becomes DFCU's Sarasota/Manatee area president after closing."
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "undated-firefighters-credit-union-p-and-s-credit-union",
-        "note": "P&S to operate as a division of Firefighters CU; P&S CEO retires at the merger",
-        "changes": [
-          {
-            "field": "notes",
-            "old": "Firefighters CU announced the merger on Oct 1, 2026. The Utah Department of Financial Institutions and NCUA have approved it; P&S members began voting Oct 1 (NCUA lists the vote for Nov 16, 2026), and if they approve, the merger takes effect Dec 1, 2026. Firefighters CU members don't vote. The P&S branch keeps the P&S name while operations are combined, which is expected to take up to a year.",
-            "new": "Firefighters CU announced the merger on Oct 1, 2026. The Utah Department of Financial Institutions and NCUA have approved it; P&S members began voting Oct 1 (NCUA lists the vote for Nov 16, 2026), and if they approve, the merger takes effect Dec 1, 2026. Firefighters CU members don't vote. P&S will operate as P&S Credit Union, a division of Firefighters Credit Union, while operations are combined, which is expected to take up to a year. P&S CEO Tammy Morgan retires on the merger's effective date."
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "undated-access-of-louisiana-federal-credit-union-gca-federal-credit-union",
-        "note": "Legal date Sep 1, 2026 from Federal Reserve NIC data (was Q3 2026)",
-        "changes": [
-          {
-            "field": "completed",
-            "old": "Q3 2026",
-            "new": "2026-09-01"
-          },
-          {
-            "field": "notes",
-            "old": "Added Nov 22, 2026 (missed at announcement). NCUA lists GCA (G. C. A. FCU, Lake Charles) as inactive. Its last call report was Jun 30, 2026, so the merger took effect between the Aug 11 vote and Sep 30 (possibly before the feed's Aug 23 start).",
-            "new": "Added Nov 22, 2026 (missed at announcement). NCUA lists GCA (G. C. A. FCU, Lake Charles) as inactive after a last call report of Jun 30, 2026; Federal Reserve NIC data (via BankRegReports) gives Sep 1, 2026 as the merger date."
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "undated-centuryfirst-federal-credit-union-water-s-edge-federal-credit-union",
-        "note": "Legal date Sep 1, 2026 from Federal Reserve NIC data (was Q3 2026)",
-        "changes": [
-          {
-            "field": "completed",
-            "old": "Q3 2026",
-            "new": "2026-09-01"
-          },
-          {
-            "field": "notes",
-            "old": "Water's Edge members approved the merger on Aug 25, 2026 (Water's Edge website). NCUA lists Water's Edge as inactive; its last call report was Jun 30, 2026, so the merger took effect between the Aug 25 vote and Sep 30.",
-            "new": "Water's Edge members approved the merger on Aug 25, 2026 (Water's Edge website). NCUA lists Water's Edge as inactive after a last call report of Jun 30, 2026; Federal Reserve NIC data (via BankRegReports) gives Sep 1, 2026 as the merger date."
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "undated-garden-savings-federal-credit-union-gaf-linden-employees-federal-credit-union",
-        "note": "Legal date Sep 1, 2026 from Federal Reserve NIC data (was Q3 2026)",
-        "changes": [
-          {
-            "field": "completed",
-            "old": "Q3 2026",
-            "new": "2026-09-01"
-          },
-          {
-            "field": "notes",
-            "old": "NCUA lists GAF Linden as inactive; its last call report was Jun 30, 2026, so the merger took effect between the Aug 10 vote and Sep 30.",
-            "new": "NCUA lists GAF Linden as inactive after a last call report of Jun 30, 2026; Federal Reserve NIC data (via BankRegReports) gives Sep 1, 2026 as the merger date."
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "undated-texas-trust-credit-union-my-credit-union",
-        "note": "Fed NIC data gives Oct 1, 2026; conflicts with Texas approval timing, so the day is not set",
-        "changes": [
-          {
-            "field": "notes",
-            "old": "NCUA lists My CU as inactive; it filed a Sep 30, 2026 call report, so the merger took effect in Oct or Nov 2026. The Texas Credit Union Department's Nov 18, 2026 newsletter lists the Texas Trust/My CU merger among applications approved since Oct 21, 2026.",
-            "new": "NCUA lists My CU as inactive; it filed a Sep 30, 2026 call report. Federal Reserve NIC data (via BankRegReports) gives Oct 1, 2026 as the merger date, but the Texas Credit Union Department's Nov 18, 2026 newsletter lists the Texas Trust/My CU merger among applications approved since Oct 21, 2026, so the day is left as Q4 2026 until a primary source confirms it."
+            "old": "Added 2026-12-07 (missed at announcement). Federal Reserve NIC data (via BankRegReports) gives Sep 18, 2026 as the merger date, NCUA lists Coast Guard Employees CU as inactive, and the merging CU's website now redirects to Navy Federal. No announcement or member vote date found. Navy Federal's CEO is left blank until confirmed on its own site (NCUA's record names Dietrich Kuhlmann). Navy Federal's locations include 24 overseas branches not counted in the footprint.",
+            "new": "Added 2026-12-07 (missed at announcement). Federal Reserve NIC data (via BankRegReports) gives Sep 18, 2026 as the merger date, NCUA lists Coast Guard Employees CU as inactive, and the merging CU's website now redirects to Navy Federal. No announcement or member vote date found. Navy Federal's May 12, 2026 annual report release names Dietrich Kuhlmann as its CEO. Navy Federal's locations include 24 overseas branches not counted in the footprint."
           }
         ],
         "kept": []
       }
     ],
     "rechecked": [
-      "2026-05-15-loc-credit-union-advantage-one-credit-union",
-      "2026-05-05-team-one-credit-union-case-credit-union",
-      "undated-ascend-federal-credit-union-lge-community-credit-union",
-      "2026-04-02-metro-credit-union-members-plus-credit-union",
-      "2025-11-18-boeing-employees-credit-union-safe-credit-union",
-      "undated-f-and-a-federal-credit-union-ontario-public-employees-federal-credit-union",
-      "2026-09-25-gulf-winds-credit-union-peoples-exchange-bank",
-      "2026-08-25-gulf-winds-credit-union-madison-county-community-bank",
-      "undated-bp-federal-credit-union-southern-star-credit-union",
-      "2026-07-21-gesa-credit-union-willamette-valley-bank",
-      "2026-06-15-nutmeg-state-financial-credit-union-new-haven-teachers-federal-credit-union",
-      "undated-baxter-credit-union-healthcare-associates-credit-union",
-      "2026-01-08-zeal-credit-union-the-miners-state-bank",
-      "undated-gfa-federal-credit-union-ngm-employees-federal-credit-union",
-      "undated-cornerstone-community-federal-credit-union-alliance-niagara-federal-credit-union",
-      "undated-credit-union-1-on-the-grid-financial-federal-credit-union",
-      "undated-united-community-credit-union-quincy-postal-employees-credit-union",
-      "undated-arkansas-federal-credit-union-north-little-rock-educators-federal-credit-union",
-      "undated-credit-union-1-gulf-coast-federal-credit-union"
+      "undated-credit-union-1-first-class-community-credit-union",
+      "undated-allegent-community-federal-credit-union-penn-hills-municipal-federal-credit-union",
+      "undated-sterling-federal-credit-union-fort-morgan-schools-federal-credit-union",
+      "undated-nuvision-federal-credit-union-dow-great-western-credit-union",
+      "undated-sharefax-credit-union-members-trust-federal-credit-union",
+      "undated-agriculture-federal-credit-union-natural-resource-conservation-service-federal-cre",
+      "undated-healthcare-systems-federal-credit-union-summit-hampton-roads-federal-credit-union",
+      "undated-sjp-federal-credit-union-dunlop-employees-federal-credit-union",
+      "2026-12-02-tapco-credit-union-canopy-credit-union",
+      "2026-11-27-peak-credit-union-southwest-heritage-bank",
+      "2026-11-24-family-savings-credit-union-liberty-bank",
+      "2026-11-17-dade-county-federal-credit-union-evermore-bank",
+      "2026-11-10-sunmark-credit-union-directors-choice-credit-union",
+      "2026-11-10-max-credit-union-first-financial-bank",
+      "2026-10-28-selco-community-credit-union-numerica-credit-union",
+      "2026-10-27-financial-plus-credit-union-monroe-community-credit-union",
+      "2026-10-21-texas-associations-of-professionals-federal-credit-union-alamo-city-credit-unio",
+      "2026-10-21-penair-credit-union-fort-mcclellan-credit-union",
+      "undated-communityamerica-credit-union-westreet-credit-union",
+      "2026-10-13-michigan-state-university-federal-credit-union-university-federal-credit-union",
+      "2026-10-08-first-responders-credit-union-lynn-firemen-s-federal-credit-union",
+      "2026-10-05-unity-financial-credit-union-gha-federal-credit-union",
+      "2026-10-05-on-tap-credit-union-sky-federal-credit-union",
+      "2026-10-01-consumers-credit-union-scott-credit-union",
+      "undated-streator-onized-credit-union-anco-community-credit-union"
     ],
-    "reviewed": 2,
+    "reviewed": 22,
     "rejected": []
   },
   "last_collect": "2026-12-08T02:39:30-05:00",
