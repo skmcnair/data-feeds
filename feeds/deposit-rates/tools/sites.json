@@ -118,7 +118,7 @@
   "citizens": {
     "method": "webfetch",
     "name": "Citizens Bank",
-    "note": "Bot check; Dec 2, 2026: WebFetch of /savings-and-cds/cds.aspx shows Rhode Island with unrendered APY placeholders; Dec 7, 2026: WebFetch of /savings-and-cds/cds.aspx (from search) still shows unrendered APY placeholders (Rhode Island)",
+    "note": "Bot check; Dec 2, 2026: WebFetch of /savings-and-cds/cds.aspx shows Rhode Island with unrendered APY placeholders; Dec 7, 2026: WebFetch of /savings-and-cds/cds.aspx (from search) still shows unrendered APY placeholders (Rhode Island); Dec 8, 2026: Bankrate's Citizens CD page (aggregator) lists APYs with no region/ZIP and conflicting dates (not used)",
     "pages": [
       "https://www.citizensbank.com/rates/"
     ]
@@ -216,7 +216,7 @@
   "essex-bank": {
     "method": "webfetch",
     "name": "Essex Bank",
-    "note": "Browser render shows no rates on essex.bank or essexsavings.com rate pages (Nov 25, 2026); essexsavings.com/?p=1493 (CD rates) and ?p=1486 (savings rates) from search now redirect to the essex.bank homepage with no rates (Nov 28, 2026); needs WebFetch; Dec 2, 2026: essexsavings.com/?p=1493 redirects to essex.bank/?p=1493 and WebFetch of that was refused; Dec 3, 2026: search still returns only essexsavings.com/?p=1493, which redirects to essex.bank/?p=1493 (not retried); Dec 7, 2026: search again returned only essexsavings.com/?p=1493 (not retried) and aggregators without current dated rates",
+    "note": "Browser render shows no rates on essex.bank or essexsavings.com rate pages (Nov 25, 2026); essexsavings.com/?p=1493 (CD rates) and ?p=1486 (savings rates) from search now redirect to the essex.bank homepage with no rates (Nov 28, 2026); needs WebFetch; Dec 2, 2026: essexsavings.com/?p=1493 redirects to essex.bank/?p=1493 and WebFetch of that was refused; Dec 3, 2026: search still returns only essexsavings.com/?p=1493, which redirects to essex.bank/?p=1493 (not retried); Dec 7, 2026: search again returned only essexsavings.com/?p=1493 (not retried) and aggregators without current dated rates; Dec 8, 2026: essexsavings.com/?p=1493 and ?p=1486 redirect to the essex.bank homepage (no rates); essex.bank/learn/current-rates fills its tables by script from /learn/current-rates/rates_all/1363 (a direct request to that address was refused in this run, not retried)",
     "pages": [
       "https://www.essex.bank/learn/current-rates"
     ]
