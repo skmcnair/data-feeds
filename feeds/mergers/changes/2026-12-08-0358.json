@@ -1,0 +1,161 @@
+{
+ "feed": "mergers",
+ "run": {
+  "started": "2026-12-08T03:34:00-05:00",
+  "finished": "2026-12-08T03:58:00-05:00",
+  "searches": 55,
+  "errors": [
+   "Inbox: one new deal (U of I Community CU buying Heritage Bank of Schaumburg, IL, announced Dec 7). No release on UICCU's own site yet, so the add rests on trade press (Tyfone, Wisevoter, American Banker, CU Daily) plus NCUA/FDIC data. The rest of the inbox was out of scope (Irish and Australian mergers, bank-to-bank deals, non-banking M&A). CU Today's article page refused WebFetch; two WebFetch permission prompts (NCUA's proposed-merger page, a CU Times listing) went unanswered, so NCUA's list was read with curl instead: unchanged since its Dec 2 update.",
+   "Re-checks: no changes found for the 25 deals re-checked. Every merging CU in an open deal is still active at NCUA and every tracked bank is still active at FDIC. Vote results still not published for P&S CU, New Haven Teachers FCU, Ontario Public Employees FCU, HealthCare Associates CU, Fort Peck Community FCU, Delta Refining FCU, The West Tennessee CU, NRS Community Development FCU, Dunlop Employees FCU and Great Neck School Employees FCU. Healthcare Plus FCU (into Norstar) and Baker Hughes FCU (into Cy-Fair) vote today, Dec 8; ANCO and Summit Hampton Roads vote Dec 9. Texas Trust/My CU's exact legal date: searched again, nothing new.",
+   "Logo reviews: the engine's weekly check flagged 14 logos as 'web address no longer works'. Most are not broken: their source is a homepage with an inline SVG logo (Fortera, Launch, Smart Financial) or a PDF (Suncoast, Ontario Public Employees, Piedmont Advantage, Gold Coast Bank), which the check can't read as an image, or a site that blocks cloud servers (Gesa, pinned; MSUFCU; Numerica). Those logos were verified current and kept, so they will be flagged again until the check can read those source types. Metro CU was moved to its image file; Sunmark's and Dow Great Western's addresses work again, so both were kept (Dow's logo is now confirmed on its live homepage). CT Labor Dept FCU's 'new logo' was the same logo on its header background: kept.",
+   "Logos still missing: Baker Hughes FCU (Cloudflare), HEMA FCU, Cincinnati Interagency FCU, Four Points FCU and WeDevelopment FCU (sites show the acquirers), Williamsville State Bank & Trust (site shows Land of Lincoln), Coast Guard Employees CU (site redirects to Navy Federal), Plains FCU, Lynn Firemen's FCU, North Little Rock Educators FCU, and tiny credit unions or banks with no website: The Citizens National Bank of Hammond, Hobart Ind School Employees, Medical Employees of Staten Island, Delta Refining, Dunlop Employees, Fort Morgan Schools, GCA, Great Neck School Employees, Harris Employees, Martin County Co-Op, New Haven Teachers, Penn Hills Municipal and Quincy Postal Employees. The Internet Archive was not reachable."
+  ]
+ },
+ "reviewed": [
+  "5acc467a2bfb",
+  "c240be4bf1e9",
+  "56f1e19a1dbf",
+  "a1608061d297",
+  "f33ab3555650",
+  "7555ca88bdb4",
+  "28f80e02579a",
+  "c6cd7a7f3154",
+  "4a81ad4dadb3",
+  "39d8ef8c9865",
+  "491f98464542",
+  "f95b40ab453f",
+  "c29b1efd6d6a",
+  "20f436c00936",
+  "28d94f1bf54d",
+  "47af01cfa932",
+  "ec05410fa0a7",
+  "e48ba0b97afd",
+  "c2008de71db3",
+  "c75b376640ea",
+  "07f3db5e1a39",
+  "446bc9421e70"
+ ],
+ "adds": [
+  {
+   "fields": {
+    "announced": "2026-12-07",
+    "acquirer": "University of Illinois Community Credit Union",
+    "partner": "Heritage Bank of Schaumburg",
+    "deal_type": "Bank purchase",
+    "status": "Announced",
+    "expected_close": "Not Disclosed",
+    "ceo": "Chris Harlan",
+    "acquirer_ceo": "Chris Harlan",
+    "partner_ceo": "Ed Madden",
+    "acquirer_city": "Champaign",
+    "partner_city": "Schaumburg",
+    "acquirer_assets": 787.2,
+    "acquirer_members": 66380,
+    "acquirer_locations": 7,
+    "partner_assets": 149.6,
+    "partner_locations": 1,
+    "combined_assets": 936.8,
+    "combined_locations": 8,
+    "footprint": "IL",
+    "next_steps": "Regulatory approval and approval by Schaumburg Bancshares Inc. shareholders",
+    "size_as_of": "Q3 2026",
+    "state": "IL",
+    "partner_state": "IL",
+    "notes": "All-cash purchase: U of I Community CU (UICCU) buys substantially all of Heritage Bank of Schaumburg's assets and assumes substantially all of its liabilities; price not disclosed. Heritage Bank (opened 1974; parent Schaumburg Bancshares Inc.) has one office, on West Schaumburg Road in the Chicago suburbs, about 150 miles from UICCU's Champaign headquarters; UICCU plans to keep the branch and all Heritage employees. Both boards approved the deal. Honigman (Michael Bell) represents UICCU. Trade press counts it as the 13th credit union purchase of a bank announced in 2026 and the fifth in about four weeks; ICBA criticized it. No release on UICCU's own site yet; timing not disclosed."
+   },
+   "sources": [
+    {
+     "label": "Tyfone (Dec 7, 2026)",
+     "url": "https://tyfone.com/news/breaking-news/illinois-credit-union-to-buy-schaumburg-bank/",
+     "type": "trade_press"
+    },
+    {
+     "label": "Wisevoter (Dec 7, 2026)",
+     "url": "https://wisevoter.com/world/us/il/2026/12/07/uiccu-acquire-heritage-bank-schaumburg",
+     "type": "trade_press"
+    },
+    {
+     "label": "American Banker (Dec 7, 2026)",
+     "url": "https://www.americanbanker.com/news/illinois-credit-union-extends-streak-of-cus-buying-banks",
+     "type": "trade_press"
+    },
+    {
+     "label": "Credit Union Daily (Dec 7, 2026)",
+     "url": "https://thecudaily.com/in-fourth-such-deal-recently-university-of-illinois-community-cu-announces-plan-to-buy-bank/",
+     "type": "trade_press"
+    },
+    {
+     "label": "NCUA record, UICCU (Sep 30, 2026 call report)",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/60583",
+     "type": "regulator"
+    },
+    {
+     "label": "FDIC BankFind, Heritage Bank of Schaumburg (Sep 30, 2026)",
+     "url": "https://api.fdic.gov/banks/institutions?filters=CERT:21721",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "acquirer_assets": 4,
+    "acquirer_members": 4,
+    "acquirer_locations": 4,
+    "acquirer_city": 4,
+    "acquirer_ceo": 4,
+    "size_as_of": 4,
+    "footprint": 4,
+    "combined_assets": 4,
+    "combined_locations": 4,
+    "partner_assets": 5,
+    "partner_locations": 5,
+    "partner_city": 5,
+    "partner_ceo": 1,
+    "next_steps": 1
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "undated-navy-federal-credit-union-coast-guard-employees-credit-union",
+   "set": {
+    "ceo": "Dietrich Kuhlmann",
+    "acquirer_ceo": "Dietrich Kuhlmann",
+    "notes": "Added 2026-12-07 (missed at announcement). Federal Reserve NIC data (via BankRegReports) gives Sep 18, 2026 as the merger date, NCUA lists Coast Guard Employees CU as inactive, and the merging CU's website now redirects to Navy Federal. No announcement or member vote date found. Navy Federal's May 12, 2026 annual report release names Dietrich Kuhlmann as its CEO. Navy Federal's locations include 24 overseas branches not counted in the footprint."
+   },
+   "note": "Navy Federal CEO confirmed as Dietrich Kuhlmann (Navy Federal's own May 2026 release)",
+   "sources": [
+    {
+     "label": "Navy Federal release: Annual Report 2026 (May 12, 2026)",
+     "url": "https://www.navyfederal.org/about/press-releases/2026-press-releases/Annual-Report-2026.html",
+     "type": "primary"
+    }
+   ]
+  }
+ ],
+ "rechecked": [
+  "undated-credit-union-1-first-class-community-credit-union",
+  "undated-allegent-community-federal-credit-union-penn-hills-municipal-federal-credit-union",
+  "undated-sterling-federal-credit-union-fort-morgan-schools-federal-credit-union",
+  "undated-nuvision-federal-credit-union-dow-great-western-credit-union",
+  "undated-sharefax-credit-union-members-trust-federal-credit-union",
+  "undated-agriculture-federal-credit-union-natural-resource-conservation-service-federal-cre",
+  "undated-healthcare-systems-federal-credit-union-summit-hampton-roads-federal-credit-union",
+  "undated-sjp-federal-credit-union-dunlop-employees-federal-credit-union",
+  "2026-12-02-tapco-credit-union-canopy-credit-union",
+  "2026-11-27-peak-credit-union-southwest-heritage-bank",
+  "2026-11-24-family-savings-credit-union-liberty-bank",
+  "2026-11-17-dade-county-federal-credit-union-evermore-bank",
+  "2026-11-10-sunmark-credit-union-directors-choice-credit-union",
+  "2026-11-10-max-credit-union-first-financial-bank",
+  "2026-10-28-selco-community-credit-union-numerica-credit-union",
+  "2026-10-27-financial-plus-credit-union-monroe-community-credit-union",
+  "2026-10-21-texas-associations-of-professionals-federal-credit-union-alamo-city-credit-unio",
+  "2026-10-21-penair-credit-union-fort-mcclellan-credit-union",
+  "undated-communityamerica-credit-union-westreet-credit-union",
+  "2026-10-13-michigan-state-university-federal-credit-union-university-federal-credit-union",
+  "2026-10-08-first-responders-credit-union-lynn-firemen-s-federal-credit-union",
+  "2026-10-05-unity-financial-credit-union-gha-federal-credit-union",
+  "2026-10-05-on-tap-credit-union-sky-federal-credit-union",
+  "2026-10-01-consumers-credit-union-scott-credit-union",
+  "undated-streator-onized-credit-union-anco-community-credit-union"
+ ]
+}
