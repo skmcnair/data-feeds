@@ -1,72 +1,48 @@
 {
-  "last_review": "2026-12-08T03:58:00-05:00",
-  "last_review_file": "2026-12-08-0358.json",
+  "last_review": "2026-12-09T03:54:00-05:00",
+  "last_review_file": "2026-12-09-0354.json",
   "last_review_result": "partial",
   "last_review_errors": [
-    "Inbox: one new deal (U of I Community CU buying Heritage Bank of Schaumburg, IL, announced Dec 7). No release on UICCU's own site yet, so the add rests on trade press (Tyfone, Wisevoter, American Banker, CU Daily) plus NCUA/FDIC data. The rest of the inbox was out of scope (Irish and Australian mergers, bank-to-bank deals, non-banking M&A). CU Today's article page refused WebFetch; two WebFetch permission prompts (NCUA's proposed-merger page, a CU Times listing) went unanswered, so NCUA's list was read with curl instead: unchanged since its Dec 2 update.",
-    "Re-checks: no changes found for the 25 deals re-checked. Every merging CU in an open deal is still active at NCUA and every tracked bank is still active at FDIC. Vote results still not published for P&S CU, New Haven Teachers FCU, Ontario Public Employees FCU, HealthCare Associates CU, Fort Peck Community FCU, Delta Refining FCU, The West Tennessee CU, NRS Community Development FCU, Dunlop Employees FCU and Great Neck School Employees FCU. Healthcare Plus FCU (into Norstar) and Baker Hughes FCU (into Cy-Fair) vote today, Dec 8; ANCO and Summit Hampton Roads vote Dec 9. Texas Trust/My CU's exact legal date: searched again, nothing new.",
-    "Logo reviews: the engine's weekly check flagged 14 logos as 'web address no longer works'. Most are not broken: their source is a homepage with an inline SVG logo (Fortera, Launch, Smart Financial) or a PDF (Suncoast, Ontario Public Employees, Piedmont Advantage, Gold Coast Bank), which the check can't read as an image, or a site that blocks cloud servers (Gesa, pinned; MSUFCU; Numerica). Those logos were verified current and kept, so they will be flagged again until the check can read those source types. Metro CU was moved to its image file; Sunmark's and Dow Great Western's addresses work again, so both were kept (Dow's logo is now confirmed on its live homepage). CT Labor Dept FCU's 'new logo' was the same logo on its header background: kept.",
-    "Logos still missing: Baker Hughes FCU (Cloudflare), HEMA FCU, Cincinnati Interagency FCU, Four Points FCU and WeDevelopment FCU (sites show the acquirers), Williamsville State Bank & Trust (site shows Land of Lincoln), Coast Guard Employees CU (site redirects to Navy Federal), Plains FCU, Lynn Firemen's FCU, North Little Rock Educators FCU, and tiny credit unions or banks with no website: The Citizens National Bank of Hammond, Hobart Ind School Employees, Medical Employees of Staten Island, Delta Refining, Dunlop Employees, Fort Morgan Schools, GCA, Great Neck School Employees, Harris Employees, Martin County Co-Op, New Haven Teachers, Penn Hills Municipal and Quincy Postal Employees. The Internet Archive was not reachable."
+    "Inbox: one new deal (VyStar CU + Sharonview FCU, announced Dec 8), confirmed on both credit unions' own merger pages (vystarcu.org/sharonview, sharonview.org/vystar). VyStar's full media release page answered with a bot-check (Radware) page and was not retried; CU Today, Jacksonville Daily Record and Queen City News refused WebFetch, so their stories were read through News4JAX, CU Times and Wisevoter instead. Tyfone's 'Two Washington credit unions' story is TAPCO/Canopy (already tracked); its 'two Fairfax, Virginia credit unions' story is Apple FCU/NextMark from 2024 (completed before the first load). The rest of the inbox was out of scope (bank-to-bank, Australian mutual banks, insurance, health care and other non-banking M&A). NCUA's proposed-merger list (read with curl) is unchanged since its Dec 2 update.",
+    "Re-checks: no changes found for the 25 deals re-checked. Every merging CU in an open deal is still active at NCUA and every tracked bank is still active at FDIC. Vote results still not published for Healthcare Plus FCU and Baker Hughes FCU (both voted Dec 8), HealthCare Associates CU and Fort Peck Community FCU (Dec 4), Delta Refining FCU, The West Tennessee CU, Ontario Public Employees FCU, New Haven Teachers FCU, P&S CU, NRS Community Development FCU and Great Neck School Employees FCU. ANCO and Summit Hampton Roads vote today, Dec 9; Members Plus on Dec 14. St. Lawrence FCU's page still gives Nov 1 as the Citizens National Bank of Hammond closing with no completion notice. Nutmeg's and Members Plus's merger pages refused requests (403). Texas Trust/My CU's exact legal date: searched again, nothing new.",
+    "Logos: Sharonview FCU added from its homepage header (inline SVG). Still missing: Baker Hughes FCU (Cloudflare), HEMA FCU (site now shows Bienestar, PAHO/WHO's new name), Cincinnati Interagency FCU, Four Points FCU and WeDevelopment FCU (sites show the acquirers), Williamsville State Bank & Trust (site shows Land of Lincoln), Coast Guard Employees CU (site redirects to Navy Federal), Plains FCU (only an NCUA badge on its site), Lynn Firemen's FCU, North Little Rock Educators FCU (site 404), and tiny credit unions or banks with no website: The Citizens National Bank of Hammond, Hobart Ind School Employees, Medical Employees of Staten Island, Delta Refining, Dunlop Employees, Fort Morgan Schools, GCA, Great Neck School Employees, Harris Employees, Martin County Co-Op, New Haven Teachers, Penn Hills Municipal and Quincy Postal Employees. The Internet Archive was not reachable."
   ],
   "last_review_report": {
     "added": [
       {
-        "id": "2026-12-07-university-of-illinois-community-credit-union-heritage-bank-of-schaumburg",
-        "summary": "University of Illinois Community Credit Union / Heritage Bank of Schaumburg"
+        "id": "2026-12-08-vystar-credit-union-sharonview-federal-credit-union",
+        "summary": "VyStar Credit Union / Sharonview Federal Credit Union"
       }
     ],
-    "updated": [
-      {
-        "id": "undated-navy-federal-credit-union-coast-guard-employees-credit-union",
-        "note": "Navy Federal CEO confirmed as Dietrich Kuhlmann (Navy Federal's own May 2026 release)",
-        "changes": [
-          {
-            "field": "ceo",
-            "old": null,
-            "new": "Dietrich Kuhlmann"
-          },
-          {
-            "field": "acquirer_ceo",
-            "old": null,
-            "new": "Dietrich Kuhlmann"
-          },
-          {
-            "field": "notes",
-            "old": "Added 2026-12-07 (missed at announcement). Federal Reserve NIC data (via BankRegReports) gives Sep 18, 2026 as the merger date, NCUA lists Coast Guard Employees CU as inactive, and the merging CU's website now redirects to Navy Federal. No announcement or member vote date found. Navy Federal's CEO is left blank until confirmed on its own site (NCUA's record names Dietrich Kuhlmann). Navy Federal's locations include 24 overseas branches not counted in the footprint.",
-            "new": "Added 2026-12-07 (missed at announcement). Federal Reserve NIC data (via BankRegReports) gives Sep 18, 2026 as the merger date, NCUA lists Coast Guard Employees CU as inactive, and the merging CU's website now redirects to Navy Federal. No announcement or member vote date found. Navy Federal's May 12, 2026 annual report release names Dietrich Kuhlmann as its CEO. Navy Federal's locations include 24 overseas branches not counted in the footprint."
-          }
-        ],
-        "kept": []
-      }
-    ],
+    "updated": [],
     "rechecked": [
-      "undated-credit-union-1-first-class-community-credit-union",
-      "undated-allegent-community-federal-credit-union-penn-hills-municipal-federal-credit-union",
-      "undated-sterling-federal-credit-union-fort-morgan-schools-federal-credit-union",
-      "undated-nuvision-federal-credit-union-dow-great-western-credit-union",
-      "undated-sharefax-credit-union-members-trust-federal-credit-union",
-      "undated-agriculture-federal-credit-union-natural-resource-conservation-service-federal-cre",
-      "undated-healthcare-systems-federal-credit-union-summit-hampton-roads-federal-credit-union",
-      "undated-sjp-federal-credit-union-dunlop-employees-federal-credit-union",
-      "2026-12-02-tapco-credit-union-canopy-credit-union",
-      "2026-11-27-peak-credit-union-southwest-heritage-bank",
-      "2026-11-24-family-savings-credit-union-liberty-bank",
-      "2026-11-17-dade-county-federal-credit-union-evermore-bank",
-      "2026-11-10-sunmark-credit-union-directors-choice-credit-union",
-      "2026-11-10-max-credit-union-first-financial-bank",
-      "2026-10-28-selco-community-credit-union-numerica-credit-union",
-      "2026-10-27-financial-plus-credit-union-monroe-community-credit-union",
-      "2026-10-21-texas-associations-of-professionals-federal-credit-union-alamo-city-credit-unio",
-      "2026-10-21-penair-credit-union-fort-mcclellan-credit-union",
-      "undated-communityamerica-credit-union-westreet-credit-union",
-      "2026-10-13-michigan-state-university-federal-credit-union-university-federal-credit-union",
-      "2026-10-08-first-responders-credit-union-lynn-firemen-s-federal-credit-union",
-      "2026-10-05-unity-financial-credit-union-gha-federal-credit-union",
-      "2026-10-05-on-tap-credit-union-sky-federal-credit-union",
-      "2026-10-01-consumers-credit-union-scott-credit-union",
-      "undated-streator-onized-credit-union-anco-community-credit-union"
+      "undated-cy-fair-federal-credit-union-baker-hughes-federal-credit-union",
+      "undated-norstar-federal-credit-union-healthcare-plus-federal-credit-union",
+      "undated-daniels-sheridan-federal-credit-union-fort-peck-community-federal-credit-union",
+      "undated-first-south-financial-federal-credit-union-delta-refining-co-emp-federal-credit-un",
+      "undated-kimberly-clark-credit-union-the-west-tennessee-credit-union",
+      "undated-hope-federal-credit-union-nrs-community-development-federal-credit-union",
+      "undated-port-washington-federal-credit-union-great-neck-school-employees-federal-credit-un",
+      "2026-10-19-dfcu-financial-credit-union-gulfside-bank",
+      "undated-firefighters-credit-union-p-and-s-credit-union",
+      "undated-f-and-a-federal-credit-union-ontario-public-employees-federal-credit-union",
+      "2026-09-25-gulf-winds-credit-union-peoples-exchange-bank",
+      "2026-09-03-sierra-central-credit-union-first-u-s-community-credit-union",
+      "2026-08-25-gulf-winds-credit-union-madison-county-community-bank",
+      "undated-bp-federal-credit-union-southern-star-credit-union",
+      "2026-07-21-gesa-credit-union-willamette-valley-bank",
+      "2026-06-15-nutmeg-state-financial-credit-union-new-haven-teachers-federal-credit-union",
+      "undated-baxter-credit-union-healthcare-associates-credit-union",
+      "2026-05-15-loc-credit-union-advantage-one-credit-union",
+      "2026-05-05-team-one-credit-union-case-credit-union",
+      "undated-ascend-federal-credit-union-lge-community-credit-union",
+      "2026-04-02-metro-credit-union-members-plus-credit-union",
+      "2026-02-05-hanscom-federal-credit-union-alden-credit-union",
+      "2026-01-08-zeal-credit-union-the-miners-state-bank",
+      "2025-11-21-saint-lawrence-federal-credit-union-the-citizens-national-bank-of-hammond",
+      "2025-11-18-boeing-employees-credit-union-safe-credit-union"
     ],
-    "reviewed": 22,
+    "reviewed": 24,
     "rejected": []
   },
   "last_collect": "2026-12-09T03:08:11-05:00",
