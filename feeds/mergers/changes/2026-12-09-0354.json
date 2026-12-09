@@ -1,0 +1,76 @@
+{
+ "feed": "mergers",
+ "run": {
+  "started": "2026-12-09T03:34:00-05:00",
+  "finished": "2026-12-09T03:54:00-05:00",
+  "searches": 49,
+  "errors": [
+   "Inbox: one new deal (VyStar CU + Sharonview FCU, announced Dec 8), confirmed on both credit unions' own merger pages (vystarcu.org/sharonview, sharonview.org/vystar). VyStar's full media release page answered with a bot-check (Radware) page and was not retried; CU Today, Jacksonville Daily Record and Queen City News refused WebFetch, so their stories were read through News4JAX, CU Times and Wisevoter instead. Tyfone's 'Two Washington credit unions' story is TAPCO/Canopy (already tracked); its 'two Fairfax, Virginia credit unions' story is Apple FCU/NextMark from 2024 (completed before the first load). The rest of the inbox was out of scope (bank-to-bank, Australian mutual banks, insurance, health care and other non-banking M&A). NCUA's proposed-merger list (read with curl) is unchanged since its Dec 2 update.",
+   "Re-checks: no changes found for the 25 deals re-checked. Every merging CU in an open deal is still active at NCUA and every tracked bank is still active at FDIC. Vote results still not published for Healthcare Plus FCU and Baker Hughes FCU (both voted Dec 8), HealthCare Associates CU and Fort Peck Community FCU (Dec 4), Delta Refining FCU, The West Tennessee CU, Ontario Public Employees FCU, New Haven Teachers FCU, P&S CU, NRS Community Development FCU and Great Neck School Employees FCU. ANCO and Summit Hampton Roads vote today, Dec 9; Members Plus on Dec 14. St. Lawrence FCU's page still gives Nov 1 as the Citizens National Bank of Hammond closing with no completion notice. Nutmeg's and Members Plus's merger pages refused requests (403). Texas Trust/My CU's exact legal date: searched again, nothing new.",
+   "Logos: Sharonview FCU added from its homepage header (inline SVG). Still missing: Baker Hughes FCU (Cloudflare), HEMA FCU (site now shows Bienestar, PAHO/WHO's new name), Cincinnati Interagency FCU, Four Points FCU and WeDevelopment FCU (sites show the acquirers), Williamsville State Bank & Trust (site shows Land of Lincoln), Coast Guard Employees CU (site redirects to Navy Federal), Plains FCU (only an NCUA badge on its site), Lynn Firemen's FCU, North Little Rock Educators FCU (site 404), and tiny credit unions or banks with no website: The Citizens National Bank of Hammond, Hobart Ind School Employees, Medical Employees of Staten Island, Delta Refining, Dunlop Employees, Fort Morgan Schools, GCA, Great Neck School Employees, Harris Employees, Martin County Co-Op, New Haven Teachers, Penn Hills Municipal and Quincy Postal Employees. The Internet Archive was not reachable."
+  ]
+ },
+ "reviewed": ["b8ecfeb99dee", "d4a58cd6ef98", "81e45efb1e5d", "e73aa5002565", "ecca41173287", "317286637351", "08f397181489", "216a2f42cfc2", "de55b79e08fd", "9e83971c57e0", "0c4e4d14138c", "838f5c9a4661", "63f2cd349739", "eb99bc7ac24d", "99464cf0e28f", "16f7950d624e", "63c1bd1ca265", "ffe0f1d1c9e4", "c0e5d621d5fb", "37c5aa177ccc", "54634ecd3568", "0397d6877523", "c78d6fae5e9a", "e8027108ea96"],
+ "adds": [
+  {
+   "fields": {
+    "announced": "2026-12-08",
+    "acquirer": "VyStar Credit Union",
+    "partner": "Sharonview Federal Credit Union",
+    "deal_type": "CU merger",
+    "status": "Announced",
+    "expected_close": "Not Disclosed",
+    "ceo": "Brian Wolfburg",
+    "acquirer_ceo": "Brian Wolfburg",
+    "partner_ceo": "Herb White",
+    "acquirer_city": "Jacksonville",
+    "partner_city": "Indian Land",
+    "acquirer_assets": 14437.0,
+    "acquirer_members": 1033625,
+    "acquirer_locations": 99,
+    "partner_assets": 1297.2,
+    "partner_members": 80618,
+    "partner_locations": 16,
+    "combined_assets": 15734.2,
+    "combined_members": 1114243,
+    "combined_locations": 115,
+    "footprint": "FL, GA, NC, SC",
+    "announced_figures": "More than 1 million members and 95 locations across Florida, Georgia, North Carolina and South Carolina",
+    "next_steps": "Regulatory approval, a vote by Sharonview members and other customary closing conditions",
+    "size_as_of": "Q3 2026",
+    "state": "FL",
+    "partner_state": "SC",
+    "notes": "If approved, the combined credit union operates as VyStar Credit Union, headquartered in Jacksonville; Sharonview would operate as a division of VyStar during integration. Both credit unions operate independently until the merger is complete; no timeline was given. Sharonview members vote after the regulatory steps are complete. No branch decisions have been announced. Adds North and South Carolina to VyStar's Florida and Georgia footprint. VyStar (the 18th-largest U.S. credit union) cites 80 full-service branches and Sharonview 15 locations; NCUA's profiles list 99 and 16 member-service sites. Sharonview is headquartered in Indian Land, SC, in the Charlotte area."
+   },
+   "sources": [
+    {"label": "VyStar merger page: VyStar + Sharonview (Dec 2026)", "url": "https://vystarcu.org/sharonview", "type": "primary"},
+    {"label": "Sharonview merger page: VyStar + Sharonview (Dec 2026)", "url": "https://www.sharonview.org/vystar", "type": "primary"},
+    {"label": "News4JAX (Dec 8, 2026)", "url": "https://www.news4jax.com/news/local/2026/12/08/vystar-sharonview-credit-unions-announce-intent-to-merge/", "type": "trade_press"},
+    {"label": "CU Times (Dec 8, 2026)", "url": "https://cutimes.com/2026/12/08/a-bigger-credit-union-takes-shape-in-the-southeast", "type": "trade_press"},
+    {"label": "NCUA record, VyStar CU (Sep 30, 2026 call report)", "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68490", "type": "regulator"},
+    {"label": "NCUA record, Sharonview FCU (Sep 30, 2026 call report)", "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/22458", "type": "regulator"}
+   ],
+   "field_sources": {
+    "announced": 2,
+    "acquirer_ceo": 2,
+    "partner_ceo": 2,
+    "acquirer_city": 4,
+    "partner_city": 5,
+    "acquirer_assets": 4,
+    "acquirer_members": 4,
+    "acquirer_locations": 4,
+    "partner_assets": 5,
+    "partner_members": 5,
+    "partner_locations": 5,
+    "combined_assets": 4,
+    "combined_members": 4,
+    "combined_locations": 4,
+    "footprint": 4,
+    "size_as_of": 4,
+    "announced_figures": 2
+   }
+  }
+ ],
+ "updates": [],
+ "rechecked": ["undated-cy-fair-federal-credit-union-baker-hughes-federal-credit-union", "undated-norstar-federal-credit-union-healthcare-plus-federal-credit-union", "undated-daniels-sheridan-federal-credit-union-fort-peck-community-federal-credit-union", "undated-first-south-financial-federal-credit-union-delta-refining-co-emp-federal-credit-un", "undated-kimberly-clark-credit-union-the-west-tennessee-credit-union", "undated-hope-federal-credit-union-nrs-community-development-federal-credit-union", "undated-port-washington-federal-credit-union-great-neck-school-employees-federal-credit-un", "2026-10-19-dfcu-financial-credit-union-gulfside-bank", "undated-firefighters-credit-union-p-and-s-credit-union", "undated-f-and-a-federal-credit-union-ontario-public-employees-federal-credit-union", "2026-09-25-gulf-winds-credit-union-peoples-exchange-bank", "2026-09-03-sierra-central-credit-union-first-u-s-community-credit-union", "2026-08-25-gulf-winds-credit-union-madison-county-community-bank", "undated-bp-federal-credit-union-southern-star-credit-union", "2026-07-21-gesa-credit-union-willamette-valley-bank", "2026-06-15-nutmeg-state-financial-credit-union-new-haven-teachers-federal-credit-union", "undated-baxter-credit-union-healthcare-associates-credit-union", "2026-05-15-loc-credit-union-advantage-one-credit-union", "2026-05-05-team-one-credit-union-case-credit-union", "undated-ascend-federal-credit-union-lge-community-credit-union", "2026-04-02-metro-credit-union-members-plus-credit-union", "2026-02-05-hanscom-federal-credit-union-alden-credit-union", "2026-01-08-zeal-credit-union-the-miners-state-bank", "2025-11-21-saint-lawrence-federal-credit-union-the-citizens-national-bank-of-hammond", "2025-11-18-boeing-employees-credit-union-safe-credit-union"]
+}
