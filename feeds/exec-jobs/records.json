@@ -1,6 +1,63 @@
 {
   "records": [
     {
+      "id": "2026-12-08-pacific-service-credit-union-svp-strategic-marketing",
+      "fields": {
+        "posted": "2026-12-08",
+        "organization": "Pacific Service Credit Union",
+        "title": "SVP, Strategic Marketing",
+        "level": "EVP / SVP / VP",
+        "function": "Marketing",
+        "status": "Open",
+        "closed": null,
+        "filled_by": null,
+        "search_firm": null,
+        "pay_range": "$191K-$250K",
+        "work_mode": "Hybrid",
+        "job_location": "Concord, CA",
+        "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=619eb214-8e90-4c8d-95ba-93b4eeefad80&ccId=19000101_000001&jobId=9201886602837_80&lang=en_US",
+        "size_band": "$1B-$5B",
+        "city": "Concord",
+        "state": "CA",
+        "org_assets": 1346.4,
+        "org_members": 71130,
+        "assets_as_of": "Q3 2026",
+        "notes": null
+      },
+      "sources": [
+        {
+          "label": "Pacific Service careers (ADP)",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=619eb214-8e90-4c8d-95ba-93b4eeefad80&ccId=19000101_000001&jobId=9201886602837_80&lang=en_US",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68413",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "size_band": 1,
+        "city": 1,
+        "state": 1
+      },
+      "history": [
+        {
+          "date": "2026-12-09",
+          "note": "Added"
+        }
+      ],
+      "added": "2026-12-09",
+      "updated": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "org_slugs": {
+        "organization": "pacific-service-cu"
+      }
+    },
+    {
       "id": "2026-12-07-highway-alliance-credit-union-president-and-ceo",
       "fields": {
         "posted": "2026-12-07",
@@ -1309,8 +1366,8 @@
         "title": "VP, Risk Management",
         "level": "EVP / SVP / VP",
         "function": "Risk & Compliance",
-        "status": "Open",
-        "closed": null,
+        "status": "Closed",
+        "closed": "2026-12-09",
         "filled_by": null,
         "search_firm": null,
         "pay_range": null,
@@ -1343,17 +1400,38 @@
         "assets_as_of": 1,
         "size_band": 1,
         "city": 1,
-        "state": 1
+        "state": 1,
+        "status": 0,
+        "closed": 0
       },
       "history": [
         {
           "date": "2026-11-25",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-09",
+          "note": "Posting came down from Eglin's ADP careers board; no hire announced",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Closed"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-12-09"
+            }
+          ],
+          "sources": [
+            "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3c2698ff-6da5-49e7-b80e-48a94f6d1385&ccId=9200981781889_2&jobId=9201265490888_89&lang=en_US"
+          ]
         }
       ],
       "added": "2026-11-25",
-      "updated": "2026-11-25",
-      "last_checked": "2026-12-01",
+      "updated": "2026-12-09",
+      "last_checked": "2026-12-09",
       "org_slugs": {
         "organization": "eglin-fcu"
       }
@@ -2826,7 +2904,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-09",
       "org_slugs": {
         "organization": "elements-financial-fcu"
       }
@@ -2883,7 +2961,7 @@
       ],
       "added": "2026-11-24",
       "updated": "2026-11-24",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-09",
       "org_slugs": {
         "organization": "border-fcu"
       }
@@ -3097,7 +3175,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-09",
       "org_slugs": {
         "organization": "keesler-fcu"
       }
@@ -3499,9 +3577,92 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-09",
       "org_slugs": {
         "organization": "navigant-cu"
+      }
+    },
+    {
+      "id": "undated-golden-circle-credit-union-chief-financial-officer",
+      "fields": {
+        "posted": "2026-11-16",
+        "organization": "Golden Circle Credit Union",
+        "title": "Chief Financial Officer",
+        "level": "C-suite",
+        "function": "Finance",
+        "status": "Open",
+        "closed": null,
+        "filled_by": null,
+        "search_firm": "JSpire Recruiting",
+        "pay_range": null,
+        "work_mode": null,
+        "job_url": "https://www.theapplicantmanager.com/jobs?pos=js572",
+        "size_band": "Under $500M",
+        "city": "Massillon",
+        "state": "OH",
+        "org_assets": 104.2,
+        "org_members": 6568,
+        "assets_as_of": "Q3 2026",
+        "notes": null
+      },
+      "sources": [
+        {
+          "label": "JSpire posting",
+          "url": "https://www.theapplicantmanager.com/jobs?pos=js572",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/61239",
+          "type": "regulator"
+        },
+        {
+          "label": "The Credit Union Connection job board (JSpire posting)",
+          "url": "https://thecreditunionconnection.com/job/chief-financial-officer-golden-circle-credit-union-jspire/",
+          "type": "aggregator"
+        }
+      ],
+      "field_sources": {
+        "organization": 0,
+        "title": 0,
+        "level": 0,
+        "function": 0,
+        "status": 0,
+        "job_url": 0,
+        "size_band": 1,
+        "city": 1,
+        "state": 1,
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "search_firm": 0,
+        "posted": 2
+      },
+      "history": [
+        {
+          "date": "2026-11-23",
+          "note": "Added"
+        },
+        {
+          "date": "2026-12-09",
+          "note": "Posting date found: The Credit Union Connection's copy of the JSpire posting is dated Nov 16, 2026",
+          "changes": [
+            {
+              "field": "posted",
+              "old": null,
+              "new": "2026-11-16"
+            }
+          ],
+          "sources": [
+            "https://thecreditunionconnection.com/job/chief-financial-officer-golden-circle-credit-union-jspire/"
+          ]
+        }
+      ],
+      "added": "2026-11-23",
+      "updated": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "org_slugs": {
+        "organization": "golden-circle-cu"
       }
     },
     {
@@ -3778,7 +3939,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-24",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-09",
       "org_slugs": {
         "organization": "wellby-financial"
       }
@@ -5214,6 +5375,89 @@
       }
     },
     {
+      "id": "undated-truity-federal-credit-union-chief-financial-officer",
+      "fields": {
+        "posted": "2026-11-04",
+        "organization": "Truity Federal Credit Union",
+        "title": "Chief Financial Officer",
+        "level": "C-suite",
+        "function": "Finance",
+        "status": "Open",
+        "closed": null,
+        "filled_by": null,
+        "search_firm": "JSpire Recruiting",
+        "pay_range": null,
+        "work_mode": null,
+        "job_url": "https://www.theapplicantmanager.com/jobs?pos=js571",
+        "size_band": "$1B-$5B",
+        "city": "Bartlesville",
+        "state": "OK",
+        "org_assets": 1319.7,
+        "org_members": 76492,
+        "assets_as_of": "Q3 2026",
+        "notes": null
+      },
+      "sources": [
+        {
+          "label": "JSpire posting",
+          "url": "https://www.theapplicantmanager.com/jobs?pos=js571",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/3130",
+          "type": "regulator"
+        },
+        {
+          "label": "The Credit Union Connection job board (JSpire posting)",
+          "url": "https://thecreditunionconnection.com/job/truity-credit-union-cfo-jspire/",
+          "type": "aggregator"
+        }
+      ],
+      "field_sources": {
+        "organization": 0,
+        "title": 0,
+        "level": 0,
+        "function": 0,
+        "status": 0,
+        "job_url": 0,
+        "size_band": 1,
+        "city": 1,
+        "state": 1,
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "search_firm": 0,
+        "posted": 2
+      },
+      "history": [
+        {
+          "date": "2026-11-23",
+          "note": "Added"
+        },
+        {
+          "date": "2026-12-09",
+          "note": "Posting date found: The Credit Union Connection's copy of the JSpire posting is dated Nov 4, 2026",
+          "changes": [
+            {
+              "field": "posted",
+              "old": null,
+              "new": "2026-11-04"
+            }
+          ],
+          "sources": [
+            "https://thecreditunionconnection.com/job/truity-credit-union-cfo-jspire/"
+          ]
+        }
+      ],
+      "added": "2026-11-23",
+      "updated": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "org_slugs": {
+        "organization": "truity-fcu"
+      }
+    },
+    {
       "id": "2026-11-03-san-francisco-fire-credit-union-vp-sales-and-marketing",
       "fields": {
         "posted": "2026-11-03",
@@ -5585,6 +5829,89 @@
       "last_checked": "2026-12-02",
       "org_slugs": {
         "organization": "charter-oak-fcu"
+      }
+    },
+    {
+      "id": "undated-utilities-employees-credit-union-vp-marketing-and-business-development",
+      "fields": {
+        "posted": "2026-11-02",
+        "organization": "Utilities Employees Credit Union",
+        "title": "VP, Marketing & Business Development",
+        "level": "EVP / SVP / VP",
+        "function": "Marketing",
+        "status": "Open",
+        "closed": null,
+        "filled_by": null,
+        "search_firm": "JSpire Recruiting",
+        "pay_range": null,
+        "work_mode": null,
+        "job_url": "https://www.theapplicantmanager.com/jobs?pos=js371",
+        "size_band": "$1B-$5B",
+        "city": "Wyomissing",
+        "state": "PA",
+        "org_assets": 1489.8,
+        "org_members": 64693,
+        "assets_as_of": "Q3 2026",
+        "notes": null
+      },
+      "sources": [
+        {
+          "label": "JSpire posting",
+          "url": "https://www.theapplicantmanager.com/jobs?pos=js371",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/64896",
+          "type": "regulator"
+        },
+        {
+          "label": "The Credit Union Connection job board (JSpire posting)",
+          "url": "https://thecreditunionconnection.com/job/vice-president-marketing-and-business-development/",
+          "type": "aggregator"
+        }
+      ],
+      "field_sources": {
+        "organization": 0,
+        "title": 0,
+        "level": 0,
+        "function": 0,
+        "status": 0,
+        "job_url": 0,
+        "size_band": 1,
+        "city": 1,
+        "state": 1,
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "search_firm": 0,
+        "posted": 2
+      },
+      "history": [
+        {
+          "date": "2026-11-23",
+          "note": "Added"
+        },
+        {
+          "date": "2026-12-09",
+          "note": "Posting date found: The Credit Union Connection's copy of the JSpire posting is dated Nov 2, 2026",
+          "changes": [
+            {
+              "field": "posted",
+              "old": null,
+              "new": "2026-11-02"
+            }
+          ],
+          "sources": [
+            "https://thecreditunionconnection.com/job/vice-president-marketing-and-business-development/"
+          ]
+        }
+      ],
+      "added": "2026-11-23",
+      "updated": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "org_slugs": {
+        "organization": "uecu"
       }
     },
     {
@@ -7060,6 +7387,89 @@
       }
     },
     {
+      "id": "undated-golden-circle-credit-union-president-and-ceo",
+      "fields": {
+        "posted": "2026-10-20",
+        "organization": "Golden Circle Credit Union",
+        "title": "President & CEO",
+        "level": "CEO",
+        "function": "Executive",
+        "status": "Open",
+        "closed": null,
+        "filled_by": null,
+        "search_firm": "JSpire Recruiting",
+        "pay_range": null,
+        "work_mode": null,
+        "job_url": "https://www.theapplicantmanager.com/jobs?pos=js570",
+        "size_band": "Under $500M",
+        "city": "Massillon",
+        "state": "OH",
+        "org_assets": 104.2,
+        "org_members": 6568,
+        "assets_as_of": "Q3 2026",
+        "notes": null
+      },
+      "sources": [
+        {
+          "label": "JSpire posting",
+          "url": "https://www.theapplicantmanager.com/jobs?pos=js570",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/61239",
+          "type": "regulator"
+        },
+        {
+          "label": "The Credit Union Connection job board (JSpire posting)",
+          "url": "https://thecreditunionconnection.com/job/golden-circle-credit-union-jspire/",
+          "type": "aggregator"
+        }
+      ],
+      "field_sources": {
+        "organization": 0,
+        "title": 0,
+        "level": 0,
+        "function": 0,
+        "status": 0,
+        "job_url": 0,
+        "size_band": 1,
+        "city": 1,
+        "state": 1,
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "search_firm": 0,
+        "posted": 2
+      },
+      "history": [
+        {
+          "date": "2026-11-23",
+          "note": "Added"
+        },
+        {
+          "date": "2026-12-09",
+          "note": "Posting date found: The Credit Union Connection's copy of the JSpire posting is dated Oct 20, 2026",
+          "changes": [
+            {
+              "field": "posted",
+              "old": null,
+              "new": "2026-10-20"
+            }
+          ],
+          "sources": [
+            "https://thecreditunionconnection.com/job/golden-circle-credit-union-jspire/"
+          ]
+        }
+      ],
+      "added": "2026-11-23",
+      "updated": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "org_slugs": {
+        "organization": "golden-circle-cu"
+      }
+    },
+    {
       "id": "2026-10-19-champions-first-credit-union-vp-retail-operations",
       "fields": {
         "posted": "2026-10-19",
@@ -7360,6 +7770,89 @@
       "last_checked": "2026-12-02",
       "org_slugs": {
         "organization": "gecu"
+      }
+    },
+    {
+      "id": "undated-multipli-federal-credit-union-svp-real-estate-lending",
+      "fields": {
+        "posted": "2026-10-16",
+        "organization": "Multipli Federal Credit Union",
+        "title": "SVP, Real Estate Lending",
+        "level": "EVP / SVP / VP",
+        "function": "Lending",
+        "status": "Open",
+        "closed": null,
+        "filled_by": null,
+        "search_firm": "D. Hilton Associates",
+        "pay_range": null,
+        "work_mode": null,
+        "job_url": "https://www.dhilton.com/find-a-career/multipli-credit-union-senior-vice-president-real-estate",
+        "size_band": "$1B-$5B",
+        "city": "Jefferson City",
+        "state": "MO",
+        "org_assets": 1507.7,
+        "org_members": 78566,
+        "assets_as_of": "Q3 2026",
+        "notes": null
+      },
+      "sources": [
+        {
+          "label": "D. Hilton posting",
+          "url": "https://www.dhilton.com/find-a-career/multipli-credit-union-senior-vice-president-real-estate",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24955",
+          "type": "regulator"
+        },
+        {
+          "label": "The Credit Union Connection job board (D. Hilton posting)",
+          "url": "https://thecreditunionconnection.com/job/senior-vice-president-real-estate-hilton-multipli-credit-union/",
+          "type": "aggregator"
+        }
+      ],
+      "field_sources": {
+        "organization": 0,
+        "title": 0,
+        "level": 0,
+        "function": 0,
+        "status": 0,
+        "job_url": 0,
+        "size_band": 1,
+        "city": 1,
+        "state": 1,
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "search_firm": 0,
+        "posted": 2
+      },
+      "history": [
+        {
+          "date": "2026-11-23",
+          "note": "Added"
+        },
+        {
+          "date": "2026-12-09",
+          "note": "Posting date found: The Credit Union Connection's copy of the D. Hilton posting is dated Oct 16, 2026",
+          "changes": [
+            {
+              "field": "posted",
+              "old": null,
+              "new": "2026-10-16"
+            }
+          ],
+          "sources": [
+            "https://thecreditunionconnection.com/job/senior-vice-president-real-estate-hilton-multipli-credit-union/"
+          ]
+        }
+      ],
+      "added": "2026-11-23",
+      "updated": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "org_slugs": {
+        "organization": "multipli-cu"
       }
     },
     {
@@ -8543,75 +9036,6 @@
       }
     },
     {
-      "id": "2026-09-30-kinetic-federal-credit-union-vp-chief-strategy-and-marketing-officer",
-      "fields": {
-        "posted": "2026-09-30",
-        "organization": "Kinetic Federal Credit Union",
-        "title": "VP, Chief Strategy & Marketing Officer",
-        "level": "C-suite",
-        "function": "Strategy",
-        "status": "Open",
-        "closed": null,
-        "filled_by": null,
-        "search_firm": "D. Hilton Associates",
-        "pay_range": null,
-        "work_mode": null,
-        "job_url": "https://www.dhilton.com/find-a-career/kinetic-credit-union-vice-president-chief-strategy-and-marketing-officer",
-        "size_band": "$500M-$1B",
-        "city": "Columbus",
-        "state": "GA",
-        "org_assets": 659.1,
-        "org_members": 45054,
-        "assets_as_of": "Q3 2026",
-        "notes": null
-      },
-      "sources": [
-        {
-          "label": "D. Hilton posting",
-          "url": "https://www.dhilton.com/find-a-career/kinetic-credit-union-vice-president-chief-strategy-and-marketing-officer",
-          "type": "primary"
-        },
-        {
-          "label": "CUES job board",
-          "url": "https://www.cues.org/networking/credit-union-job-board/vice-president-chief-strategy-and-marketing-officer",
-          "type": "aggregator"
-        },
-        {
-          "label": "NCUA",
-          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/10866",
-          "type": "regulator"
-        }
-      ],
-      "field_sources": {
-        "organization": 0,
-        "title": 0,
-        "level": 0,
-        "function": 0,
-        "status": 0,
-        "job_url": 0,
-        "size_band": 2,
-        "city": 2,
-        "state": 2,
-        "org_assets": 2,
-        "org_members": 2,
-        "assets_as_of": 2,
-        "search_firm": 0,
-        "posted": 0
-      },
-      "history": [
-        {
-          "date": "2026-11-23",
-          "note": "Added"
-        }
-      ],
-      "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-04",
-      "org_slugs": {
-        "organization": "kinetic-cu"
-      }
-    },
-    {
       "id": "2026-09-30-intrepid-credit-union-vp-member-growth-and-retail-services",
       "fields": {
         "posted": "2026-09-30",
@@ -8743,75 +9167,6 @@
       "last_checked": "2026-12-04",
       "org_slugs": {
         "organization": "orsa-cu"
-      }
-    },
-    {
-      "id": "2026-09-29-san-francisco-fire-credit-union-chief-people-officer",
-      "fields": {
-        "posted": "2026-09-29",
-        "organization": "San Francisco Fire Credit Union",
-        "title": "Chief People Officer",
-        "level": "C-suite",
-        "function": "People",
-        "status": "Open",
-        "closed": null,
-        "filled_by": null,
-        "search_firm": "D. Hilton Associates",
-        "pay_range": null,
-        "work_mode": null,
-        "job_url": "https://www.dhilton.com/find-a-career/san-francisco-fire-credit-union-chief-people-officer",
-        "size_band": "$1B-$5B",
-        "city": "San Francisco",
-        "state": "CA",
-        "org_assets": 1617.7,
-        "org_members": 72752,
-        "assets_as_of": "Q2 2026",
-        "notes": null
-      },
-      "sources": [
-        {
-          "label": "D. Hilton posting",
-          "url": "https://www.dhilton.com/find-a-career/san-francisco-fire-credit-union-chief-people-officer",
-          "type": "primary"
-        },
-        {
-          "label": "CUES job board",
-          "url": "https://www.cues.org/networking/credit-union-job-board/chief-people-officer",
-          "type": "aggregator"
-        },
-        {
-          "label": "NCUA",
-          "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
-          "type": "regulator"
-        }
-      ],
-      "field_sources": {
-        "organization": 0,
-        "title": 0,
-        "level": 0,
-        "function": 0,
-        "status": 0,
-        "job_url": 0,
-        "size_band": 2,
-        "city": 2,
-        "state": 2,
-        "org_assets": 2,
-        "org_members": 2,
-        "assets_as_of": 2,
-        "search_firm": 0,
-        "posted": 0
-      },
-      "history": [
-        {
-          "date": "2026-11-23",
-          "note": "Added"
-        }
-      ],
-      "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-04",
-      "org_slugs": {
-        "organization": "sf-fire-cu"
       }
     },
     {
@@ -9269,6 +9624,89 @@
       "last_checked": "2026-12-05",
       "org_slugs": {
         "organization": "keesler-fcu"
+      }
+    },
+    {
+      "id": "undated-americhoice-federal-credit-union-president-and-ceo",
+      "fields": {
+        "posted": "2026-09-21",
+        "organization": "AmeriChoice Federal Credit Union",
+        "title": "President & CEO",
+        "level": "CEO",
+        "function": "Executive",
+        "status": "Open",
+        "closed": null,
+        "filled_by": null,
+        "search_firm": "JSpire Recruiting",
+        "pay_range": null,
+        "work_mode": null,
+        "job_url": "https://www.theapplicantmanager.com/jobs?pos=js569",
+        "size_band": "Under $500M",
+        "city": "Mechanicsburg",
+        "state": "PA",
+        "org_assets": 239.3,
+        "org_members": 15898,
+        "assets_as_of": "Q3 2026",
+        "notes": null
+      },
+      "sources": [
+        {
+          "label": "JSpire posting",
+          "url": "https://www.theapplicantmanager.com/jobs?pos=js569",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/20041",
+          "type": "regulator"
+        },
+        {
+          "label": "The Credit Union Connection job board (JSpire posting)",
+          "url": "https://thecreditunionconnection.com/job/president-chief-executive-officer-3-jspire/",
+          "type": "aggregator"
+        }
+      ],
+      "field_sources": {
+        "organization": 0,
+        "title": 0,
+        "level": 0,
+        "function": 0,
+        "status": 0,
+        "job_url": 0,
+        "size_band": 1,
+        "city": 1,
+        "state": 1,
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "search_firm": 0,
+        "posted": 2
+      },
+      "history": [
+        {
+          "date": "2026-11-23",
+          "note": "Added"
+        },
+        {
+          "date": "2026-12-09",
+          "note": "Posting date found: The Credit Union Connection's copy of the JSpire posting is dated Sep 21, 2026",
+          "changes": [
+            {
+              "field": "posted",
+              "old": null,
+              "new": "2026-09-21"
+            }
+          ],
+          "sources": [
+            "https://thecreditunionconnection.com/job/president-chief-executive-officer-3-jspire/"
+          ]
+        }
+      ],
+      "added": "2026-11-23",
+      "updated": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "org_slugs": {
+        "organization": "americhoice-fcu"
       }
     },
     {
@@ -9787,8 +10225,8 @@
         "title": "VP, Director of Retail Operations",
         "level": "EVP / SVP / VP",
         "function": "Operations",
-        "status": "Open",
-        "closed": null,
+        "status": "Closed",
+        "closed": "2026-12-09",
         "filled_by": null,
         "search_firm": null,
         "pay_range": null,
@@ -9821,17 +10259,38 @@
         "assets_as_of": 1,
         "size_band": 1,
         "city": 1,
-        "state": 1
+        "state": 1,
+        "status": 0,
+        "closed": 0
       },
       "history": [
         {
           "date": "2026-11-30",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-09",
+          "note": "UT FCU's ApplicantPro page now says the position has been closed; no hire announced",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Closed"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-12-09"
+            }
+          ],
+          "sources": [
+            "https://utfcu.applicantpro.com/jobs/4205336.html"
+          ]
         }
       ],
       "added": "2026-11-30",
-      "updated": "2026-11-30",
-      "last_checked": "2026-11-30",
+      "updated": "2026-12-09",
+      "last_checked": "2026-12-09",
       "org_slugs": {
         "organization": "utfcu"
       }
@@ -11067,6 +11526,89 @@
       }
     },
     {
+      "id": "undated-we-florida-financial-credit-union-vp-sales-and-service",
+      "fields": {
+        "posted": "2026-08-19",
+        "organization": "We Florida Financial Credit Union",
+        "title": "VP, Sales & Service",
+        "level": "EVP / SVP / VP",
+        "function": "Retail",
+        "status": "Open",
+        "closed": null,
+        "filled_by": null,
+        "search_firm": "JSpire Recruiting",
+        "pay_range": null,
+        "work_mode": null,
+        "job_url": "https://www.theapplicantmanager.com/jobs?pos=js566",
+        "size_band": "$500M-$1B",
+        "city": "Pembroke Pines",
+        "state": "FL",
+        "org_assets": 682.3,
+        "org_members": 40032,
+        "assets_as_of": "Q3 2026",
+        "notes": null
+      },
+      "sources": [
+        {
+          "label": "JSpire posting",
+          "url": "https://www.theapplicantmanager.com/jobs?pos=js566",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/61525",
+          "type": "regulator"
+        },
+        {
+          "label": "The Credit Union Connection job board (JSpire posting)",
+          "url": "https://thecreditunionconnection.com/job/vice-president-sales-and-service/",
+          "type": "aggregator"
+        }
+      ],
+      "field_sources": {
+        "organization": 0,
+        "title": 0,
+        "level": 0,
+        "function": 0,
+        "status": 0,
+        "job_url": 0,
+        "size_band": 1,
+        "city": 1,
+        "state": 1,
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "search_firm": 0,
+        "posted": 2
+      },
+      "history": [
+        {
+          "date": "2026-11-23",
+          "note": "Added"
+        },
+        {
+          "date": "2026-12-09",
+          "note": "Posting date found: The Credit Union Connection's copy of the JSpire posting is dated Aug 19, 2026",
+          "changes": [
+            {
+              "field": "posted",
+              "old": null,
+              "new": "2026-08-19"
+            }
+          ],
+          "sources": [
+            "https://thecreditunionconnection.com/job/vice-president-sales-and-service/"
+          ]
+        }
+      ],
+      "added": "2026-11-23",
+      "updated": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "org_slugs": {
+        "organization": "we-florida-financial"
+      }
+    },
+    {
       "id": "2026-08-18-desert-financial-credit-union-vp-member-experience",
       "fields": {
         "posted": "2026-08-18",
@@ -11139,9 +11681,9 @@
         "title": "Chief Member Experience Officer",
         "level": "C-suite",
         "function": "Member Experience",
-        "status": "Open",
-        "closed": null,
-        "filled_by": null,
+        "status": "Filled",
+        "closed": "2026-12-01",
+        "filled_by": "Brian Hamilton",
         "search_firm": "Mitchell Stankovic & Associates",
         "pay_range": null,
         "work_mode": null,
@@ -11165,6 +11707,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/7835",
           "type": "regulator"
+        },
+        {
+          "label": "Rize CU release (CUInsight)",
+          "url": "https://www.cuinsight.com/press-release/rize-credit-union-lands-industry-powerhouse-brian-hamilton-as-cmxo/",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -11173,17 +11720,44 @@
         "assets_as_of": 1,
         "size_band": 1,
         "city": 1,
-        "state": 1
+        "state": 1,
+        "status": 2,
+        "closed": 2,
+        "filled_by": 2
       },
       "history": [
         {
           "date": "2026-11-28",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-09",
+          "note": "Rize named Brian Hamilton Chief Member Experience Officer (release dated Dec 1, 2026)",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Filled"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-12-01"
+            },
+            {
+              "field": "filled_by",
+              "old": null,
+              "new": "Brian Hamilton"
+            }
+          ],
+          "sources": [
+            "https://www.cuinsight.com/press-release/rize-credit-union-lands-industry-powerhouse-brian-hamilton-as-cmxo/"
+          ]
         }
       ],
       "added": "2026-11-28",
-      "updated": "2026-11-28",
-      "last_checked": "2026-12-06",
+      "updated": "2026-12-09",
+      "last_checked": "2026-12-09",
       "org_slugs": {
         "organization": "rize-cu"
       }
@@ -11429,6 +12003,94 @@
       }
     },
     {
+      "id": "2026-09-29-san-francisco-fire-credit-union-chief-people-officer",
+      "fields": {
+        "posted": "2026-08-07",
+        "organization": "San Francisco Fire Credit Union",
+        "title": "Chief People Officer",
+        "level": "C-suite",
+        "function": "People",
+        "status": "Open",
+        "closed": null,
+        "filled_by": null,
+        "search_firm": "D. Hilton Associates",
+        "pay_range": null,
+        "work_mode": null,
+        "job_url": "https://www.dhilton.com/find-a-career/san-francisco-fire-credit-union-chief-people-officer",
+        "size_band": "$1B-$5B",
+        "city": "San Francisco",
+        "state": "CA",
+        "org_assets": 1617.7,
+        "org_members": 72752,
+        "assets_as_of": "Q2 2026",
+        "notes": null
+      },
+      "sources": [
+        {
+          "label": "D. Hilton posting",
+          "url": "https://www.dhilton.com/find-a-career/san-francisco-fire-credit-union-chief-people-officer",
+          "type": "primary"
+        },
+        {
+          "label": "CUES job board",
+          "url": "https://www.cues.org/networking/credit-union-job-board/chief-people-officer",
+          "type": "aggregator"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+          "type": "regulator"
+        },
+        {
+          "label": "The Credit Union Connection job board (D. Hilton posting)",
+          "url": "https://thecreditunionconnection.com/job/chief-people-officer/",
+          "type": "aggregator"
+        }
+      ],
+      "field_sources": {
+        "organization": 0,
+        "title": 0,
+        "level": 0,
+        "function": 0,
+        "status": 0,
+        "job_url": 0,
+        "size_band": 2,
+        "city": 2,
+        "state": 2,
+        "org_assets": 2,
+        "org_members": 2,
+        "assets_as_of": 2,
+        "search_firm": 0,
+        "posted": 3
+      },
+      "history": [
+        {
+          "date": "2026-11-23",
+          "note": "Added"
+        },
+        {
+          "date": "2026-12-09",
+          "note": "Earlier posting date found: The Credit Union Connection's copy of the D. Hilton posting is dated Aug 7, 2026",
+          "changes": [
+            {
+              "field": "posted",
+              "old": "2026-09-29",
+              "new": "2026-08-07"
+            }
+          ],
+          "sources": [
+            "https://thecreditunionconnection.com/job/chief-people-officer/"
+          ]
+        }
+      ],
+      "added": "2026-11-23",
+      "updated": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "org_slugs": {
+        "organization": "sf-fire-cu"
+      }
+    },
+    {
       "id": "2026-08-07-frontwave-credit-union-vp-consumer-lending",
       "fields": {
         "posted": "2026-08-07",
@@ -11648,6 +12310,94 @@
       "last_checked": "2026-12-06",
       "org_slugs": {
         "organization": "lafayette-fcu"
+      }
+    },
+    {
+      "id": "2026-09-30-kinetic-federal-credit-union-vp-chief-strategy-and-marketing-officer",
+      "fields": {
+        "posted": "2026-07-30",
+        "organization": "Kinetic Federal Credit Union",
+        "title": "VP, Chief Strategy & Marketing Officer",
+        "level": "C-suite",
+        "function": "Strategy",
+        "status": "Open",
+        "closed": null,
+        "filled_by": null,
+        "search_firm": "D. Hilton Associates",
+        "pay_range": null,
+        "work_mode": null,
+        "job_url": "https://www.dhilton.com/find-a-career/kinetic-credit-union-vice-president-chief-strategy-and-marketing-officer",
+        "size_band": "$500M-$1B",
+        "city": "Columbus",
+        "state": "GA",
+        "org_assets": 659.1,
+        "org_members": 45054,
+        "assets_as_of": "Q3 2026",
+        "notes": null
+      },
+      "sources": [
+        {
+          "label": "D. Hilton posting",
+          "url": "https://www.dhilton.com/find-a-career/kinetic-credit-union-vice-president-chief-strategy-and-marketing-officer",
+          "type": "primary"
+        },
+        {
+          "label": "CUES job board",
+          "url": "https://www.cues.org/networking/credit-union-job-board/vice-president-chief-strategy-and-marketing-officer",
+          "type": "aggregator"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/10866",
+          "type": "regulator"
+        },
+        {
+          "label": "The Credit Union Connection job board (D. Hilton posting)",
+          "url": "https://thecreditunionconnection.com/job/vice-president-chief-strategy-and-marketing-officer/",
+          "type": "aggregator"
+        }
+      ],
+      "field_sources": {
+        "organization": 0,
+        "title": 0,
+        "level": 0,
+        "function": 0,
+        "status": 0,
+        "job_url": 0,
+        "size_band": 2,
+        "city": 2,
+        "state": 2,
+        "org_assets": 2,
+        "org_members": 2,
+        "assets_as_of": 2,
+        "search_firm": 0,
+        "posted": 3
+      },
+      "history": [
+        {
+          "date": "2026-11-23",
+          "note": "Added"
+        },
+        {
+          "date": "2026-12-09",
+          "note": "Earlier posting date found: The Credit Union Connection's copy of the D. Hilton posting is dated Jul 30, 2026",
+          "changes": [
+            {
+              "field": "posted",
+              "old": "2026-09-30",
+              "new": "2026-07-30"
+            }
+          ],
+          "sources": [
+            "https://thecreditunionconnection.com/job/vice-president-chief-strategy-and-marketing-officer/"
+          ]
+        }
+      ],
+      "added": "2026-11-23",
+      "updated": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "org_slugs": {
+        "organization": "kinetic-cu"
       }
     },
     {
@@ -12321,6 +13071,100 @@
       }
     },
     {
+      "id": "undated-community-first-credit-union-of-florida-vp-internal-audit",
+      "fields": {
+        "posted": "2026-06-04",
+        "organization": "Community First Credit Union of Florida",
+        "title": "VP, Internal Audit",
+        "level": "EVP / SVP / VP",
+        "function": "Risk & Compliance",
+        "status": "Closed",
+        "closed": "2026-12-09",
+        "filled_by": null,
+        "search_firm": "D. Hilton Associates",
+        "pay_range": null,
+        "work_mode": null,
+        "job_url": "https://www.dhilton.com/find-a-career/community-first-credit-union-vice-president-of-internal-audit",
+        "size_band": "$1B-$5B",
+        "city": "Jacksonville",
+        "state": "FL",
+        "org_assets": 3203.7,
+        "org_members": 199182,
+        "assets_as_of": "Q3 2026",
+        "notes": null
+      },
+      "sources": [
+        {
+          "label": "D. Hilton posting",
+          "url": "https://www.dhilton.com/find-a-career/community-first-credit-union-vice-president-of-internal-audit",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/67290",
+          "type": "regulator"
+        },
+        {
+          "label": "The Credit Union Connection job board (D. Hilton posting)",
+          "url": "https://thecreditunionconnection.com/job/vice-president-of-internal-audit-community-first-credit-union-hilton/",
+          "type": "aggregator"
+        }
+      ],
+      "field_sources": {
+        "organization": 0,
+        "title": 0,
+        "level": 0,
+        "function": 0,
+        "status": 2,
+        "job_url": 0,
+        "size_band": 1,
+        "city": 1,
+        "state": 1,
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "search_firm": 0,
+        "closed": 2,
+        "posted": 2
+      },
+      "history": [
+        {
+          "date": "2026-11-23",
+          "note": "Added"
+        },
+        {
+          "date": "2026-12-09",
+          "note": "D. Hilton took the posting down (404); no hire announced (the CUES copy is still up, but the firm's removal outranks it). The Credit Union Connection's copy dates the posting Jun 4, 2026",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Closed"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-12-09"
+            },
+            {
+              "field": "posted",
+              "old": null,
+              "new": "2026-06-04"
+            }
+          ],
+          "sources": [
+            "https://thecreditunionconnection.com/job/vice-president-of-internal-audit-community-first-credit-union-hilton/"
+          ]
+        }
+      ],
+      "added": "2026-11-23",
+      "updated": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "org_slugs": {
+        "organization": "community-first-cu-fl"
+      }
+    },
+    {
       "id": "2026-05-18-alabama-credit-union-chief-financial-officer",
       "fields": {
         "posted": "2026-05-18",
@@ -12644,6 +13488,89 @@
       "last_checked": "2026-12-07",
       "org_slugs": {
         "organization": "noble-cu"
+      }
+    },
+    {
+      "id": "undated-community-first-credit-union-of-florida-svp-enterprise-applications",
+      "fields": {
+        "posted": "2026-04-16",
+        "organization": "Community First Credit Union of Florida",
+        "title": "SVP, Enterprise Applications",
+        "level": "EVP / SVP / VP",
+        "function": "Technology",
+        "status": "Open",
+        "closed": null,
+        "filled_by": null,
+        "search_firm": "D. Hilton Associates",
+        "pay_range": null,
+        "work_mode": null,
+        "job_url": "https://www.dhilton.com/find-a-career/community-first-credit-union-svp-enterprise",
+        "size_band": "$1B-$5B",
+        "city": "Jacksonville",
+        "state": "FL",
+        "org_assets": 3203.7,
+        "org_members": 199182,
+        "assets_as_of": "Q3 2026",
+        "notes": null
+      },
+      "sources": [
+        {
+          "label": "D. Hilton posting",
+          "url": "https://www.dhilton.com/find-a-career/community-first-credit-union-svp-enterprise",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/67290",
+          "type": "regulator"
+        },
+        {
+          "label": "The Credit Union Connection job board (D. Hilton posting)",
+          "url": "https://thecreditunionconnection.com/job/senior-vice-president-of-enterprise-applications-community-first-credit-union-hilton/",
+          "type": "aggregator"
+        }
+      ],
+      "field_sources": {
+        "organization": 0,
+        "title": 0,
+        "level": 0,
+        "function": 0,
+        "status": 0,
+        "job_url": 0,
+        "size_band": 1,
+        "city": 1,
+        "state": 1,
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "search_firm": 0,
+        "posted": 2
+      },
+      "history": [
+        {
+          "date": "2026-11-23",
+          "note": "Added"
+        },
+        {
+          "date": "2026-12-09",
+          "note": "Posting date found: The Credit Union Connection's copy of the D. Hilton posting is dated Apr 16, 2026",
+          "changes": [
+            {
+              "field": "posted",
+              "old": null,
+              "new": "2026-04-16"
+            }
+          ],
+          "sources": [
+            "https://thecreditunionconnection.com/job/senior-vice-president-of-enterprise-applications-community-first-credit-union-hilton/"
+          ]
+        }
+      ],
+      "added": "2026-11-23",
+      "updated": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "org_slugs": {
+        "organization": "community-first-cu-fl"
       }
     },
     {
@@ -13823,8 +14750,8 @@
         "title": "President & CEO",
         "level": "CEO",
         "function": "Executive",
-        "status": "Open",
-        "closed": null,
+        "status": "Closed",
+        "closed": "2026-12-09",
         "filled_by": null,
         "search_firm": "D. Hilton Associates",
         "pay_range": null,
@@ -13848,6 +14775,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68315",
           "type": "regulator"
+        },
+        {
+          "label": "Seattle CU leadership page",
+          "url": "https://www.seattlecu.com/leadership",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -13855,7 +14787,7 @@
         "title": 0,
         "level": 0,
         "function": 0,
-        "status": 0,
+        "status": 2,
         "job_url": 0,
         "size_band": 1,
         "city": 1,
@@ -13864,17 +14796,37 @@
         "org_members": 1,
         "assets_as_of": 1,
         "search_firm": 0,
-        "notes": 0
+        "notes": 0,
+        "closed": 2
       },
       "history": [
         {
           "date": "2026-11-23",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-09",
+          "note": "D. Hilton took the posting down (404); no permanent CEO announced - Michael Cruz is still listed as interim President/CEO",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Closed"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-12-09"
+            }
+          ],
+          "sources": [
+            "https://www.seattlecu.com/leadership"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-07",
+      "updated": "2026-12-09",
+      "last_checked": "2026-12-09",
       "org_slugs": {
         "organization": "seattle-cu"
       }
@@ -14027,132 +14979,6 @@
       }
     },
     {
-      "id": "undated-community-first-credit-union-of-florida-svp-enterprise-applications",
-      "fields": {
-        "posted": null,
-        "organization": "Community First Credit Union of Florida",
-        "title": "SVP, Enterprise Applications",
-        "level": "EVP / SVP / VP",
-        "function": "Technology",
-        "status": "Open",
-        "closed": null,
-        "filled_by": null,
-        "search_firm": "D. Hilton Associates",
-        "pay_range": null,
-        "work_mode": null,
-        "job_url": "https://www.dhilton.com/find-a-career/community-first-credit-union-svp-enterprise",
-        "size_band": "$1B-$5B",
-        "city": "Jacksonville",
-        "state": "FL",
-        "org_assets": 3203.7,
-        "org_members": 199182,
-        "assets_as_of": "Q3 2026",
-        "notes": null
-      },
-      "sources": [
-        {
-          "label": "D. Hilton posting",
-          "url": "https://www.dhilton.com/find-a-career/community-first-credit-union-svp-enterprise",
-          "type": "primary"
-        },
-        {
-          "label": "NCUA",
-          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/67290",
-          "type": "regulator"
-        }
-      ],
-      "field_sources": {
-        "organization": 0,
-        "title": 0,
-        "level": 0,
-        "function": 0,
-        "status": 0,
-        "job_url": 0,
-        "size_band": 1,
-        "city": 1,
-        "state": 1,
-        "org_assets": 1,
-        "org_members": 1,
-        "assets_as_of": 1,
-        "search_firm": 0
-      },
-      "history": [
-        {
-          "date": "2026-11-23",
-          "note": "Added"
-        }
-      ],
-      "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-07",
-      "org_slugs": {
-        "organization": "community-first-cu-fl"
-      }
-    },
-    {
-      "id": "undated-community-first-credit-union-of-florida-vp-internal-audit",
-      "fields": {
-        "posted": null,
-        "organization": "Community First Credit Union of Florida",
-        "title": "VP, Internal Audit",
-        "level": "EVP / SVP / VP",
-        "function": "Risk & Compliance",
-        "status": "Open",
-        "closed": null,
-        "filled_by": null,
-        "search_firm": "D. Hilton Associates",
-        "pay_range": null,
-        "work_mode": null,
-        "job_url": "https://www.dhilton.com/find-a-career/community-first-credit-union-vice-president-of-internal-audit",
-        "size_band": "$1B-$5B",
-        "city": "Jacksonville",
-        "state": "FL",
-        "org_assets": 3203.7,
-        "org_members": 199182,
-        "assets_as_of": "Q3 2026",
-        "notes": null
-      },
-      "sources": [
-        {
-          "label": "D. Hilton posting",
-          "url": "https://www.dhilton.com/find-a-career/community-first-credit-union-vice-president-of-internal-audit",
-          "type": "primary"
-        },
-        {
-          "label": "NCUA",
-          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/67290",
-          "type": "regulator"
-        }
-      ],
-      "field_sources": {
-        "organization": 0,
-        "title": 0,
-        "level": 0,
-        "function": 0,
-        "status": 0,
-        "job_url": 0,
-        "size_band": 1,
-        "city": 1,
-        "state": 1,
-        "org_assets": 1,
-        "org_members": 1,
-        "assets_as_of": 1,
-        "search_firm": 0
-      },
-      "history": [
-        {
-          "date": "2026-11-23",
-          "note": "Added"
-        }
-      ],
-      "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-07",
-      "org_slugs": {
-        "organization": "community-first-cu-fl"
-      }
-    },
-    {
       "id": "undated-georgia-s-own-credit-union-chief-financial-officer",
       "fields": {
         "posted": null,
@@ -14238,447 +15064,6 @@
       "last_checked": "2026-11-24",
       "org_slugs": {
         "organization": "georgia-s-own"
-      }
-    },
-    {
-      "id": "undated-multipli-federal-credit-union-svp-real-estate-lending",
-      "fields": {
-        "posted": null,
-        "organization": "Multipli Federal Credit Union",
-        "title": "SVP, Real Estate Lending",
-        "level": "EVP / SVP / VP",
-        "function": "Lending",
-        "status": "Open",
-        "closed": null,
-        "filled_by": null,
-        "search_firm": "D. Hilton Associates",
-        "pay_range": null,
-        "work_mode": null,
-        "job_url": "https://www.dhilton.com/find-a-career/multipli-credit-union-senior-vice-president-real-estate",
-        "size_band": "$1B-$5B",
-        "city": "Jefferson City",
-        "state": "MO",
-        "org_assets": 1507.7,
-        "org_members": 78566,
-        "assets_as_of": "Q3 2026",
-        "notes": null
-      },
-      "sources": [
-        {
-          "label": "D. Hilton posting",
-          "url": "https://www.dhilton.com/find-a-career/multipli-credit-union-senior-vice-president-real-estate",
-          "type": "primary"
-        },
-        {
-          "label": "NCUA",
-          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24955",
-          "type": "regulator"
-        }
-      ],
-      "field_sources": {
-        "organization": 0,
-        "title": 0,
-        "level": 0,
-        "function": 0,
-        "status": 0,
-        "job_url": 0,
-        "size_band": 1,
-        "city": 1,
-        "state": 1,
-        "org_assets": 1,
-        "org_members": 1,
-        "assets_as_of": 1,
-        "search_firm": 0
-      },
-      "history": [
-        {
-          "date": "2026-11-23",
-          "note": "Added"
-        }
-      ],
-      "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-07",
-      "org_slugs": {
-        "organization": "multipli-cu"
-      }
-    },
-    {
-      "id": "undated-truity-federal-credit-union-chief-financial-officer",
-      "fields": {
-        "posted": null,
-        "organization": "Truity Federal Credit Union",
-        "title": "Chief Financial Officer",
-        "level": "C-suite",
-        "function": "Finance",
-        "status": "Open",
-        "closed": null,
-        "filled_by": null,
-        "search_firm": "JSpire Recruiting",
-        "pay_range": null,
-        "work_mode": null,
-        "job_url": "https://www.theapplicantmanager.com/jobs?pos=js571",
-        "size_band": "$1B-$5B",
-        "city": "Bartlesville",
-        "state": "OK",
-        "org_assets": 1319.7,
-        "org_members": 76492,
-        "assets_as_of": "Q3 2026",
-        "notes": null
-      },
-      "sources": [
-        {
-          "label": "JSpire posting",
-          "url": "https://www.theapplicantmanager.com/jobs?pos=js571",
-          "type": "primary"
-        },
-        {
-          "label": "NCUA",
-          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/3130",
-          "type": "regulator"
-        }
-      ],
-      "field_sources": {
-        "organization": 0,
-        "title": 0,
-        "level": 0,
-        "function": 0,
-        "status": 0,
-        "job_url": 0,
-        "size_band": 1,
-        "city": 1,
-        "state": 1,
-        "org_assets": 1,
-        "org_members": 1,
-        "assets_as_of": 1,
-        "search_firm": 0
-      },
-      "history": [
-        {
-          "date": "2026-11-23",
-          "note": "Added"
-        }
-      ],
-      "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-07",
-      "org_slugs": {
-        "organization": "truity-fcu"
-      }
-    },
-    {
-      "id": "undated-golden-circle-credit-union-chief-financial-officer",
-      "fields": {
-        "posted": null,
-        "organization": "Golden Circle Credit Union",
-        "title": "Chief Financial Officer",
-        "level": "C-suite",
-        "function": "Finance",
-        "status": "Open",
-        "closed": null,
-        "filled_by": null,
-        "search_firm": "JSpire Recruiting",
-        "pay_range": null,
-        "work_mode": null,
-        "job_url": "https://www.theapplicantmanager.com/jobs?pos=js572",
-        "size_band": "Under $500M",
-        "city": "Massillon",
-        "state": "OH",
-        "org_assets": 104.2,
-        "org_members": 6568,
-        "assets_as_of": "Q3 2026",
-        "notes": null
-      },
-      "sources": [
-        {
-          "label": "JSpire posting",
-          "url": "https://www.theapplicantmanager.com/jobs?pos=js572",
-          "type": "primary"
-        },
-        {
-          "label": "NCUA",
-          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/61239",
-          "type": "regulator"
-        }
-      ],
-      "field_sources": {
-        "organization": 0,
-        "title": 0,
-        "level": 0,
-        "function": 0,
-        "status": 0,
-        "job_url": 0,
-        "size_band": 1,
-        "city": 1,
-        "state": 1,
-        "org_assets": 1,
-        "org_members": 1,
-        "assets_as_of": 1,
-        "search_firm": 0
-      },
-      "history": [
-        {
-          "date": "2026-11-23",
-          "note": "Added"
-        }
-      ],
-      "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-07",
-      "org_slugs": {
-        "organization": "golden-circle-cu"
-      }
-    },
-    {
-      "id": "undated-americhoice-federal-credit-union-president-and-ceo",
-      "fields": {
-        "posted": null,
-        "organization": "AmeriChoice Federal Credit Union",
-        "title": "President & CEO",
-        "level": "CEO",
-        "function": "Executive",
-        "status": "Open",
-        "closed": null,
-        "filled_by": null,
-        "search_firm": "JSpire Recruiting",
-        "pay_range": null,
-        "work_mode": null,
-        "job_url": "https://www.theapplicantmanager.com/jobs?pos=js569",
-        "size_band": "Under $500M",
-        "city": "Mechanicsburg",
-        "state": "PA",
-        "org_assets": 239.3,
-        "org_members": 15898,
-        "assets_as_of": "Q3 2026",
-        "notes": null
-      },
-      "sources": [
-        {
-          "label": "JSpire posting",
-          "url": "https://www.theapplicantmanager.com/jobs?pos=js569",
-          "type": "primary"
-        },
-        {
-          "label": "NCUA",
-          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/20041",
-          "type": "regulator"
-        }
-      ],
-      "field_sources": {
-        "organization": 0,
-        "title": 0,
-        "level": 0,
-        "function": 0,
-        "status": 0,
-        "job_url": 0,
-        "size_band": 1,
-        "city": 1,
-        "state": 1,
-        "org_assets": 1,
-        "org_members": 1,
-        "assets_as_of": 1,
-        "search_firm": 0
-      },
-      "history": [
-        {
-          "date": "2026-11-23",
-          "note": "Added"
-        }
-      ],
-      "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-07",
-      "org_slugs": {
-        "organization": "americhoice-fcu"
-      }
-    },
-    {
-      "id": "undated-golden-circle-credit-union-president-and-ceo",
-      "fields": {
-        "posted": null,
-        "organization": "Golden Circle Credit Union",
-        "title": "President & CEO",
-        "level": "CEO",
-        "function": "Executive",
-        "status": "Open",
-        "closed": null,
-        "filled_by": null,
-        "search_firm": "JSpire Recruiting",
-        "pay_range": null,
-        "work_mode": null,
-        "job_url": "https://www.theapplicantmanager.com/jobs?pos=js570",
-        "size_band": "Under $500M",
-        "city": "Massillon",
-        "state": "OH",
-        "org_assets": 104.2,
-        "org_members": 6568,
-        "assets_as_of": "Q3 2026",
-        "notes": null
-      },
-      "sources": [
-        {
-          "label": "JSpire posting",
-          "url": "https://www.theapplicantmanager.com/jobs?pos=js570",
-          "type": "primary"
-        },
-        {
-          "label": "NCUA",
-          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/61239",
-          "type": "regulator"
-        }
-      ],
-      "field_sources": {
-        "organization": 0,
-        "title": 0,
-        "level": 0,
-        "function": 0,
-        "status": 0,
-        "job_url": 0,
-        "size_band": 1,
-        "city": 1,
-        "state": 1,
-        "org_assets": 1,
-        "org_members": 1,
-        "assets_as_of": 1,
-        "search_firm": 0
-      },
-      "history": [
-        {
-          "date": "2026-11-23",
-          "note": "Added"
-        }
-      ],
-      "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-07",
-      "org_slugs": {
-        "organization": "golden-circle-cu"
-      }
-    },
-    {
-      "id": "undated-we-florida-financial-credit-union-vp-sales-and-service",
-      "fields": {
-        "posted": null,
-        "organization": "We Florida Financial Credit Union",
-        "title": "VP, Sales & Service",
-        "level": "EVP / SVP / VP",
-        "function": "Retail",
-        "status": "Open",
-        "closed": null,
-        "filled_by": null,
-        "search_firm": "JSpire Recruiting",
-        "pay_range": null,
-        "work_mode": null,
-        "job_url": "https://www.theapplicantmanager.com/jobs?pos=js566",
-        "size_band": "$500M-$1B",
-        "city": "Pembroke Pines",
-        "state": "FL",
-        "org_assets": 682.3,
-        "org_members": 40032,
-        "assets_as_of": "Q3 2026",
-        "notes": null
-      },
-      "sources": [
-        {
-          "label": "JSpire posting",
-          "url": "https://www.theapplicantmanager.com/jobs?pos=js566",
-          "type": "primary"
-        },
-        {
-          "label": "NCUA",
-          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/61525",
-          "type": "regulator"
-        }
-      ],
-      "field_sources": {
-        "organization": 0,
-        "title": 0,
-        "level": 0,
-        "function": 0,
-        "status": 0,
-        "job_url": 0,
-        "size_band": 1,
-        "city": 1,
-        "state": 1,
-        "org_assets": 1,
-        "org_members": 1,
-        "assets_as_of": 1,
-        "search_firm": 0
-      },
-      "history": [
-        {
-          "date": "2026-11-23",
-          "note": "Added"
-        }
-      ],
-      "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-07",
-      "org_slugs": {
-        "organization": "we-florida-financial"
-      }
-    },
-    {
-      "id": "undated-utilities-employees-credit-union-vp-marketing-and-business-development",
-      "fields": {
-        "posted": null,
-        "organization": "Utilities Employees Credit Union",
-        "title": "VP, Marketing & Business Development",
-        "level": "EVP / SVP / VP",
-        "function": "Marketing",
-        "status": "Open",
-        "closed": null,
-        "filled_by": null,
-        "search_firm": "JSpire Recruiting",
-        "pay_range": null,
-        "work_mode": null,
-        "job_url": "https://www.theapplicantmanager.com/jobs?pos=js371",
-        "size_band": "$1B-$5B",
-        "city": "Wyomissing",
-        "state": "PA",
-        "org_assets": 1489.8,
-        "org_members": 64693,
-        "assets_as_of": "Q3 2026",
-        "notes": null
-      },
-      "sources": [
-        {
-          "label": "JSpire posting",
-          "url": "https://www.theapplicantmanager.com/jobs?pos=js371",
-          "type": "primary"
-        },
-        {
-          "label": "NCUA",
-          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/64896",
-          "type": "regulator"
-        }
-      ],
-      "field_sources": {
-        "organization": 0,
-        "title": 0,
-        "level": 0,
-        "function": 0,
-        "status": 0,
-        "job_url": 0,
-        "size_band": 1,
-        "city": 1,
-        "state": 1,
-        "org_assets": 1,
-        "org_members": 1,
-        "assets_as_of": 1,
-        "search_firm": 0
-      },
-      "history": [
-        {
-          "date": "2026-11-23",
-          "note": "Added"
-        }
-      ],
-      "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-07",
-      "org_slugs": {
-        "organization": "uecu"
       }
     },
     {
@@ -15624,8 +16009,8 @@
         "title": "VP Real Estate Lending",
         "level": "EVP / SVP / VP",
         "function": "Lending",
-        "status": "Open",
-        "closed": null,
+        "status": "Closed",
+        "closed": "2026-12-09",
         "filled_by": null,
         "search_firm": null,
         "pay_range": null,
@@ -15665,17 +16050,37 @@
         "org_assets": 1,
         "org_members": 1,
         "assets_as_of": 1,
-        "work_mode": 0
+        "work_mode": 0,
+        "closed": 0
       },
       "history": [
         {
           "date": "2026-11-23",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-09",
+          "note": "Posting came down from Logix's iCIMS careers board (the job page now returns 410); no hire announced",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Closed"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-12-09"
+            }
+          ],
+          "sources": [
+            "https://careers-logixbanking.icims.com/jobs/1732/vp-real-estate-lending-hybrid/job"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-08",
+      "updated": "2026-12-09",
+      "last_checked": "2026-12-09",
       "org_slugs": {
         "organization": "logix-fcu"
       }
@@ -16423,7 +16828,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-11-29",
+      "last_checked": "2026-12-09",
       "org_slugs": {
         "organization": "meridian-trust-fcu"
       }
