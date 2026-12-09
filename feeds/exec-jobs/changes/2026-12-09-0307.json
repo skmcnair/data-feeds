@@ -1,0 +1,304 @@
+{
+ "feed": "exec-jobs",
+ "run": {
+  "started": "2026-12-09T02:42:00-05:00",
+  "finished": "2026-12-09T03:07:00-05:00",
+  "searches": 108,
+  "errors": [
+   "Careers boards failing (items not reported gone): 17 Workday boards answered HTTP 429 on the full sweep and again one at a time (SECU NC, SchoolsFirst, BECU, RBFCU, Broadview, CEFCU, Virginia CU, Service CU, Wescom, Truliant, WSECU, TDECU, Georgia's Own, Connexus, GTE, JSC, LGE); Redstone and APGFCU read fine on the retry (no VP-and-up jobs); Veridian careers page bot check; 3850 NCPD and 65722 Freedom Northwest careers pages 404; CUInsight job board 403",
+   "CUES job board: the direct WebFetch needed an approval nobody could give; pages 1-2 of 4 were read through the search-result link (page 2 a stored copy from Dec 8) - every VP-and-up posting is already tracked",
+   "Not re-checked today: Workday 429 rows (Georgia's Own VP, Accounting and VP, Product & Marketing; SECU NC VP QA Engineering, SVP Identity & Access Management and VP Identity Access Management; SchoolsFirst VP, Consumer Loan Operations and VP, Consumer Loan Originations; Broadview VP, Payments Strategy and VP, Cyber Assurance & Defense; WSECU VP, Consumer Lending; RBFCU VP, Project Management Office); job-site-only rows with no current copy found today (Oregon State CU VP, Corporate Finance; SECU (MD) VP, Corporate Counsel; Landmark VP, IT Platforms; First Tech VP, Payment Operations, VP, Data Governance, SVP, Market Risk Management, VP, Total Rewards and VP, Information Security). All kept open until 30 days without a current copy",
+   "Job-site lookups (67 credit unions): no new current postings. First Tech's Jobvite job links now redirect to Jobvite's invalid-page notice, so its board can't be mapped there. Leads not added (undated or old): PenFed SVP, Enterprise Risk Office (not on careers.penfed.org's list today), Apple FCU VP, Member Solutions and VP of Internal Audit, Via CU EVP, First New York FCU President/CEO, City of Boston CU CFO, Golden 1 VP - Chief Information Security Officer, SECU (MD) VP, Controller, Teachers FCU and Summit CU VP titles (undated); Partners 1st FCU CEO Carla Bienz retiring but no search posting found",
+   "Board leads out of scope: First Community CU (TX) Vice President Commercial Lending (outside-sales producer role, 3 years' experience), California CU VP, Mortgage Loan Officer, Freedom First VP Mortgage Loan Originator and Nusenda VP Commercial Relationship Manager (producers), Keesler EverSouth Mortgage VP and ORNL 7 Mortgage President (subsidiaries), Meridian Trust VP Branch Leader (single branch), De Novo Bank CFO (Shanley; a bank), Navari COO (Zealyst; MCUL's CUSO)",
+   "Logos still missing: bfsfcu, columbia-cu, everwise, first-tech-fcu, logix-fcu, oregon-state-cu, wright-patt (sites refuse us until late Dec; tried PR Newswire, CUInsight, Built In, Indeed and iCIMS pages - only a First Tech + DCU merger graphic and an executive photo turned up, neither usable)"
+  ]
+ },
+ "reviewed": [
+  "e72679d9f7e8",
+  "ead9383e800f"
+ ],
+ "adds": [
+  {
+   "fields": {
+    "posted": "2026-12-08",
+    "organization": "Pacific Service Credit Union",
+    "title": "SVP, Strategic Marketing",
+    "level": "EVP / SVP / VP",
+    "function": "Marketing",
+    "status": "Open",
+    "pay_range": "$191K-$250K",
+    "work_mode": "Hybrid",
+    "job_location": "Concord, CA",
+    "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=619eb214-8e90-4c8d-95ba-93b4eeefad80&ccId=19000101_000001&jobId=9201886602837_80&lang=en_US",
+    "size_band": "$1B-$5B",
+    "city": "Concord",
+    "state": "CA",
+    "org_assets": 1346.4,
+    "org_members": 71130,
+    "assets_as_of": "Q3 2026"
+   },
+   "sources": [
+    {
+     "label": "Pacific Service careers (ADP)",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=619eb214-8e90-4c8d-95ba-93b4eeefad80&ccId=19000101_000001&jobId=9201886602837_80&lang=en_US",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68413",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "2026-08-12-rize-federal-credit-union-chief-member-experience-officer",
+   "set": {
+    "status": "Filled",
+    "closed": "2026-12-01",
+    "filled_by": "Brian Hamilton"
+   },
+   "note": "Rize named Brian Hamilton Chief Member Experience Officer (release dated Dec 1, 2026)",
+   "sources": [
+    {
+     "label": "Rize CU release (CUInsight)",
+     "url": "https://www.cuinsight.com/press-release/rize-credit-union-lands-industry-powerhouse-brian-hamilton-as-cmxo/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "undated-seattle-metropolitan-credit-union-president-and-ceo",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-09"
+   },
+   "note": "D. Hilton took the posting down (404); no permanent CEO announced - Michael Cruz is still listed as interim President/CEO",
+   "sources": [
+    {
+     "label": "Seattle CU leadership page",
+     "url": "https://www.seattlecu.com/leadership",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "undated-community-first-credit-union-of-florida-vp-internal-audit",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-09",
+    "posted": "2026-06-04"
+   },
+   "note": "D. Hilton took the posting down (404); no hire announced (the CUES copy is still up, but the firm's removal outranks it). The Credit Union Connection's copy dates the posting Jun 4, 2026",
+   "sources": [
+    {
+     "label": "The Credit Union Connection job board (D. Hilton posting)",
+     "url": "https://thecreditunionconnection.com/job/vice-president-of-internal-audit-community-first-credit-union-hilton/",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-24-eglin-federal-credit-union-vp-risk-management",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-09"
+   },
+   "note": "Posting came down from Eglin's ADP careers board; no hire announced",
+   "sources": [
+    {
+     "label": "Eglin FCU careers (ADP, posting removed)",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3c2698ff-6da5-49e7-b80e-48a94f6d1385&ccId=9200981781889_2&jobId=9201265490888_89&lang=en_US",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-09-11-ut-federal-credit-union-vp-director-of-retail-operations",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-09"
+   },
+   "note": "UT FCU's ApplicantPro page now says the position has been closed; no hire announced",
+   "sources": [
+    {
+     "label": "UT FCU careers (ApplicantPro, position closed)",
+     "url": "https://utfcu.applicantpro.com/jobs/4205336.html",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "undated-logix-federal-credit-union-vp-real-estate-lending",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-09"
+   },
+   "note": "Posting came down from Logix's iCIMS careers board (the job page now returns 410); no hire announced",
+   "sources": [
+    {
+     "label": "Logix careers (iCIMS, posting removed)",
+     "url": "https://careers-logixbanking.icims.com/jobs/1732/vp-real-estate-lending-hybrid/job",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "undated-golden-circle-credit-union-chief-financial-officer",
+   "set": {
+    "posted": "2026-11-16"
+   },
+   "note": "Posting date found: The Credit Union Connection's copy of the JSpire posting is dated Nov 16, 2026",
+   "sources": [
+    {
+     "label": "The Credit Union Connection job board (JSpire posting)",
+     "url": "https://thecreditunionconnection.com/job/chief-financial-officer-golden-circle-credit-union-jspire/",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "id": "undated-golden-circle-credit-union-president-and-ceo",
+   "set": {
+    "posted": "2026-10-20"
+   },
+   "note": "Posting date found: The Credit Union Connection's copy of the JSpire posting is dated Oct 20, 2026",
+   "sources": [
+    {
+     "label": "The Credit Union Connection job board (JSpire posting)",
+     "url": "https://thecreditunionconnection.com/job/golden-circle-credit-union-jspire/",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "id": "undated-truity-federal-credit-union-chief-financial-officer",
+   "set": {
+    "posted": "2026-11-04"
+   },
+   "note": "Posting date found: The Credit Union Connection's copy of the JSpire posting is dated Nov 4, 2026",
+   "sources": [
+    {
+     "label": "The Credit Union Connection job board (JSpire posting)",
+     "url": "https://thecreditunionconnection.com/job/truity-credit-union-cfo-jspire/",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "id": "undated-utilities-employees-credit-union-vp-marketing-and-business-development",
+   "set": {
+    "posted": "2026-11-02"
+   },
+   "note": "Posting date found: The Credit Union Connection's copy of the JSpire posting is dated Nov 2, 2026",
+   "sources": [
+    {
+     "label": "The Credit Union Connection job board (JSpire posting)",
+     "url": "https://thecreditunionconnection.com/job/vice-president-marketing-and-business-development/",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "id": "undated-americhoice-federal-credit-union-president-and-ceo",
+   "set": {
+    "posted": "2026-09-21"
+   },
+   "note": "Posting date found: The Credit Union Connection's copy of the JSpire posting is dated Sep 21, 2026",
+   "sources": [
+    {
+     "label": "The Credit Union Connection job board (JSpire posting)",
+     "url": "https://thecreditunionconnection.com/job/president-chief-executive-officer-3-jspire/",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "id": "undated-we-florida-financial-credit-union-vp-sales-and-service",
+   "set": {
+    "posted": "2026-08-19"
+   },
+   "note": "Posting date found: The Credit Union Connection's copy of the JSpire posting is dated Aug 19, 2026",
+   "sources": [
+    {
+     "label": "The Credit Union Connection job board (JSpire posting)",
+     "url": "https://thecreditunionconnection.com/job/vice-president-sales-and-service/",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "id": "undated-multipli-federal-credit-union-svp-real-estate-lending",
+   "set": {
+    "posted": "2026-10-16"
+   },
+   "note": "Posting date found: The Credit Union Connection's copy of the D. Hilton posting is dated Oct 16, 2026",
+   "sources": [
+    {
+     "label": "The Credit Union Connection job board (D. Hilton posting)",
+     "url": "https://thecreditunionconnection.com/job/senior-vice-president-real-estate-hilton-multipli-credit-union/",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "id": "undated-community-first-credit-union-of-florida-svp-enterprise-applications",
+   "set": {
+    "posted": "2026-04-16"
+   },
+   "note": "Posting date found: The Credit Union Connection's copy of the D. Hilton posting is dated Apr 16, 2026",
+   "sources": [
+    {
+     "label": "The Credit Union Connection job board (D. Hilton posting)",
+     "url": "https://thecreditunionconnection.com/job/senior-vice-president-of-enterprise-applications-community-first-credit-union-hilton/",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "id": "2026-09-29-san-francisco-fire-credit-union-chief-people-officer",
+   "set": {
+    "posted": "2026-08-07"
+   },
+   "note": "Earlier posting date found: The Credit Union Connection's copy of the D. Hilton posting is dated Aug 7, 2026",
+   "sources": [
+    {
+     "label": "The Credit Union Connection job board (D. Hilton posting)",
+     "url": "https://thecreditunionconnection.com/job/chief-people-officer/",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "id": "2026-09-30-kinetic-federal-credit-union-vp-chief-strategy-and-marketing-officer",
+   "set": {
+    "posted": "2026-07-30"
+   },
+   "note": "Earlier posting date found: The Credit Union Connection's copy of the D. Hilton posting is dated Jul 30, 2026",
+   "sources": [
+    {
+     "label": "The Credit Union Connection job board (D. Hilton posting)",
+     "url": "https://thecreditunionconnection.com/job/vice-president-chief-strategy-and-marketing-officer/",
+     "type": "aggregator"
+    }
+   ]
+  }
+ ],
+ "rechecked": [
+  "undated-meridian-trust-federal-credit-union-vp-risk-and-compliance",
+  "2026-11-19-elements-financial-federal-credit-union-vp-legal-and-risk-management",
+  "2026-11-18-border-federal-credit-union-president-and-ceo",
+  "2026-11-17-keesler-federal-credit-union-vp-head-of-digital",
+  "2026-11-16-navigant-credit-union-vp-internal-audit",
+  "2026-11-13-jsc-federal-credit-union-vp-wealth-management"
+ ]
+}
