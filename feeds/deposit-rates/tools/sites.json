@@ -141,7 +141,7 @@
   "comtrust-fcu": {
     "method": "webfetch",
     "name": "Comtrust Federal Credit Union",
-    "note": "Bot check; Dec 5, 2026: search found no own rate page; Dec 6, 2026: comfedcu.org (in search results) is Communication FCU (OK/KS), a different credit union",
+    "note": "Bot check; Dec 5, 2026: search found no own rate page; Dec 6, 2026: comfedcu.org (in search results) is Communication FCU (OK/KS), a different credit union; Dec 10, 2026: search found no own rate page; BestCashCow's Comtrust page lists rates only under the page's own date heading (no rate date; not used)",
     "pages": [
       "https://www.comtrustfcu.com/"
     ]
@@ -184,7 +184,7 @@
   "dime-bank": {
     "method": "webfetch",
     "name": "Dime Bank",
-    "note": "Refuses curl and WebFetch. Aggregators (MonitorBankRates Aug 28, 2026; BestCashCow 2025) are too old to use; Dec 2, 2026: search found no rate page on dime-bank.com; Dec 3, 2026: search again found no rate page (thedimebank.com is The Dime Bank of Pennsylvania, a different bank); Dec 6, 2026: search found dime-bank.bank/rates/cd-rates, which also returns a bot check to curl and WebFetch; DepositAccounts' Dime Bank page shows no dates (not used); Dec 7, 2026: search found no own rate page; switchwize shows only a call-report average and BestCashCow one undated 30-month CD (not used); Dec 9, 2026: search found no own rate page; BestCashCow's New London CD list shows Dime (East Lyme) 1-year 0.20% with no rate date (not used)",
+    "note": "Refuses curl and WebFetch. Aggregators (MonitorBankRates Aug 28, 2026; BestCashCow 2025) are too old to use; Dec 2, 2026: search found no rate page on dime-bank.com; Dec 3, 2026: search again found no rate page (thedimebank.com is The Dime Bank of Pennsylvania, a different bank); Dec 6, 2026: search found dime-bank.bank/rates/cd-rates, which also returns a bot check to curl and WebFetch; DepositAccounts' Dime Bank page shows no dates (not used); Dec 7, 2026: search found no own rate page; switchwize shows only a call-report average and BestCashCow one undated 30-month CD (not used); Dec 9, 2026: search found no own rate page; BestCashCow's New London CD list shows Dime (East Lyme) 1-year 0.20% with no rate date (not used); Dec 10, 2026: search found no own rate page; BestCashCow's Dime Bank page lists rates only under the page's own date heading (no rate date; not used)",
     "pages": [
       "https://www.dime-bank.com/"
     ]
@@ -478,7 +478,7 @@
   "ubi-fcu": {
     "method": "webfetch",
     "name": "United Business & Industry Federal Credit Union",
-    "note": "No website on NCUA's record; find it; Dec 2, 2026: no website found by search",
+    "note": "No website on NCUA's record; find it; Dec 2, 2026: no website found by search; Dec 10, 2026: still no website found; Hartford Business reports UBI planned to convert to a state charter and rename itself UBI Financial Credit Union (no site found under that name either); BestCashCow has no rates for it",
     "pages": []
   },
   "union-savings-bank": {
