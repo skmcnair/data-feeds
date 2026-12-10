@@ -1,39 +1,49 @@
 {
-  "last_review": "2026-12-09T00:47:00-05:00",
-  "last_review_file": "2026-12-09-0047.json",
+  "last_review": "2026-12-10T00:24:00-05:00",
+  "last_review_file": "2026-12-10-0024.json",
   "last_review_result": "partial",
   "last_review_errors": [
     "The add_repo tool isn't offered in this session (3 tries, 30 seconds apart); the repo was already reachable, so it was cloned and pushed normally",
-    "Inbox and site URLs can't be opened directly in this session (WebFetch needs them to come from a search first, and each direct try waits 5 minutes for an approval nobody gives), so leads were found again by search",
-    "Waiting list: 24 items, 4 new rows. Financial Partners CU's Nader Moghaddam retirement and Matthew Herrick succession (CU Connection, Downey Patriot, Wisevoter); Qualstar CU's Mike Elfstrom retirement (CU Today, The Business Journals, Howl.Link); CU Times' Dec 8 roundup led to Clearwater CU's new CLO Casey Filburn (its HVCU moves are tracked; InterLutions is a CUSO). Already tracked: LLCU's Ben Austin, GTE Financial's Tyra Nelson. Out of scope: GHF is the Greenville Housing Fund, 'Kincellis' is Kincell Bio, Earnest (Brent Dann, fintech), Narmi (vendor), DCUC, Langley FCU's ad agency, Patelco's brand ambassador, First Alliance CEO's Mayor's Medal (award), Cummins, Controlled Thermal, Holex",
-    "Qualstar CU: both stories say a successor was named, but CU Today refused automated reading and The Business Journals story only opens through a Google News link this session can't follow; 12 searches didn't surface the successor's name, so the Elfstrom row has no successor yet and the incoming CEO has no row. The next re-check should look again",
-    "Search sweep (3 days): nothing else new. Skipped as announced before Oct 20: Centra CU (Nov 2025), University CU's interim CEO (2025), Desert Financial CFO Jamie Britton (June), Reliant CU (Sept), Rhode Island CU and UnitedOne CU (already noted). The League of Credit Unions' new CEO is an association",
-    "CU Circle (4 days): 5 posts (Hamilton, Phillips, Vaught, French, Fee), all already tracked",
-    "Re-checks (20): no changes. NCUA (Q3 2026) still lists the outgoing CEO at all 13 credit unions with open rows; Plus CU's NCUA data is still Q2 2026. No successor named yet for Santa Cruz Community CU's Beth Carr, WESTconsin's Jim Wookey or Plus CU's Carol Schumacher. All One CU's leadership page still lists Barbara Mahoney; Great Erie's lists no CEO",
-    "Logos: Clearwater CU and Qualstar CU from their live site headers (verifier: current). Financial Partners CU's site refuses us (Cloudflare 403); its logo came from its Top Workplaces company page (Energage image), confirmed current by that page's 2026 awards",
-    "Page reading: CU Today, one CUInsight press-release page and Financial Partners' own site refused automated reading"
+    "Waiting list: 53 items, 1 new row (BCU's Bill Lang, CU Connection Dec 9). CU Daily's Dec 9 story named Qualstar CU's successor CEO, Michael Bishop (added; Elfstrom row updated). Already tracked: Financial Partners CU's Moghaddam/Herrick (CU Times, CUInsight, CU Daily), Financial Center First's MeChelle Callen (Wisevoter, Indianapolis Recorder). Out of scope: Canadian Credit Union Association (non-U.S. association), EPN LEAD cohort (development program), First Alliance CEO's Mayor's Medal (award), CU Today's CEO pay feature (no named move), GHF (Greenville Housing Fund), Affidian/MANTL (vendor deal), Earnest (fintech), DCUC, Fed rate and 401(k) vendor news, and about 30 non-credit-union corporate items from Wisevoter",
+    "Search sweep (3 days): nothing else new. Skipped as announced before Oct 20: Raiz FCU's three VPs (Sept 3), AmeriCU's Nicole Messore (Aug 6), Tinker FCU (March), JM Associates FCU (Aug), TBA CU promotions (Sept 3, below Director), Fort Worth Community/Worth CU, Elevations, Oregonians, Family First CU interim CEO (Sept 25). BCU's Mike Valentine retirement plan dates to the July 2026 leadership change, so it stays out",
+    "CU Circle (4 days): 2 posts (Hamilton, Phillips), both already tracked",
+    "Re-checks (23): Qualstar updated (successor). No other changes. NCUA (Q3 2026) still lists the outgoing CEO at every credit union with open rows; Plus CU's NCUA data is still Q2 2026. No successor named yet for Santa Cruz Community CU's Beth Carr, WESTconsin's Jim Wookey or Plus CU's Carol Schumacher",
+    "Michael Bishop's title is CEO as CU Daily gives it (he succeeds Elfstrom, whom it calls CEO); Qualstar's own release wasn't found",
+    "Page reading: CU Today, one CUInsight press-release page and El Paso Inc refused automated reading; the CUInsight Financial Partners release couldn't be found by search, so those rows still have no primary source"
   ],
   "last_review_report": {
     "added": [
       {
-        "id": "2026-12-08-nader-moghaddam-financial-partners-credit-union-retiring",
-        "summary": "Nader Moghaddam / Financial Partners Credit Union / Retiring"
+        "id": "2026-12-09-bill-lang-baxter-credit-union-hired",
+        "summary": "Bill Lang / Baxter Credit Union / Hired"
       },
       {
-        "id": "2026-12-08-matthew-herrick-financial-partners-credit-union-promoted",
-        "summary": "Matthew Herrick / Financial Partners Credit Union / Promoted"
-      },
-      {
-        "id": "2026-12-08-mike-elfstrom-qualstar-credit-union-retiring",
-        "summary": "Mike Elfstrom / Qualstar Credit Union / Retiring"
-      },
-      {
-        "id": "2026-11-30-casey-filburn-clearwater-federal-credit-union-hired",
-        "summary": "Casey Filburn / Clearwater Federal Credit Union / Hired"
+        "id": "2026-12-07-michael-bishop-qualstar-credit-union-promoted",
+        "summary": "Michael Bishop / Qualstar Credit Union / Promoted"
       }
     ],
-    "updated": [],
+    "updated": [
+      {
+        "id": "2026-12-08-mike-elfstrom-qualstar-credit-union-retiring",
+        "note": "Successor named: EVP Michael Bishop becomes CEO Jan 1, 2027; CU Daily dates the announcement Dec 7",
+        "changes": [
+          {
+            "field": "successor",
+            "old": null,
+            "new": "Michael Bishop"
+          },
+          {
+            "field": "announced",
+            "old": "2026-12-08",
+            "new": "2026-12-07"
+          }
+        ],
+        "kept": []
+      }
+    ],
     "rechecked": [
+      "2026-12-08-nader-moghaddam-financial-partners-credit-union-retiring",
+      "2026-12-08-matthew-herrick-financial-partners-credit-union-promoted",
       "2026-12-02-beth-carr-santa-cruz-community-credit-union-retiring",
       "2026-12-01-larry-tobin-fairwinds-credit-union-retiring",
       "2026-12-01-jim-adamczyk-fairwinds-credit-union-promoted",
@@ -55,7 +65,7 @@
       "2026-10-21-michael-pierino-great-erie-federal-credit-union-promoted",
       "2026-10-20-debbie-cook-sun-east-federal-credit-union-retiring"
     ],
-    "reviewed": 24,
+    "reviewed": 53,
     "rejected": []
   },
   "last_collect": "2026-12-10T00:02:18-05:00",

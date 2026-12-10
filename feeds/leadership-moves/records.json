@@ -1,6 +1,77 @@
 {
   "records": [
     {
+      "id": "2026-12-09-bill-lang-baxter-credit-union-hired",
+      "fields": {
+        "announced": "2026-12-09",
+        "name": "Bill Lang",
+        "organization": "Baxter Credit Union",
+        "move": "Hired",
+        "title": "EVP, Chief Digital Information Officer",
+        "level": "C-suite",
+        "function": "Technology",
+        "status": "In effect",
+        "effective": null,
+        "previous_title": "SVP, Chief Technology Officer",
+        "previous_org": "Wintrust Financial Corporation",
+        "succeeds": null,
+        "successor": null,
+        "city": "Vernon Hills",
+        "state": "IL",
+        "org_assets": 6450.9,
+        "org_members": 371640,
+        "assets_as_of": "Q3 2026",
+        "notes": "Leads BCU's digital, data and technology teams. More than 20 years in technology leadership; at Wintrust he oversaw technology across several bank brands with about $74B in assets."
+      },
+      "sources": [
+        {
+          "label": "The Credit Union Connection",
+          "url": "https://thecreditunionconnection.com/bcu-names-bill-lang-chief-digital-information-officer/",
+          "type": "trade_press"
+        },
+        {
+          "label": "BCU senior leadership team page",
+          "url": "https://www.BCU.org/About-Us/Leadership/Meet-our-Senior-Leadership-Team",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68187",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "announced": 0,
+        "name": 0,
+        "organization": 0,
+        "move": 0,
+        "title": 1,
+        "level": 0,
+        "function": 0,
+        "status": 0,
+        "previous_title": 1,
+        "previous_org": 1,
+        "notes": 0,
+        "city": 2,
+        "state": 2,
+        "org_assets": 2,
+        "org_members": 2,
+        "assets_as_of": 2
+      },
+      "history": [
+        {
+          "date": "2026-12-10",
+          "note": "Added"
+        }
+      ],
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "last_checked": "2026-12-10",
+      "org_slugs": {
+        "organization": "bcu"
+      }
+    },
+    {
       "id": "2026-12-08-nader-moghaddam-financial-partners-credit-union-retiring",
       "fields": {
         "announced": "2026-12-08",
@@ -66,7 +137,7 @@
       ],
       "added": "2026-12-09",
       "updated": "2026-12-09",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "org_slugs": {
         "organization": "financial-partners-cu"
       }
@@ -138,15 +209,82 @@
       ],
       "added": "2026-12-09",
       "updated": "2026-12-09",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "org_slugs": {
         "organization": "financial-partners-cu"
       }
     },
     {
+      "id": "2026-12-07-michael-bishop-qualstar-credit-union-promoted",
+      "fields": {
+        "announced": "2026-12-07",
+        "name": "Michael Bishop",
+        "organization": "Qualstar Credit Union",
+        "move": "Promoted",
+        "title": "CEO",
+        "level": "CEO",
+        "function": "Executive",
+        "status": "Announced",
+        "effective": "2027-01-01",
+        "previous_title": "EVP",
+        "previous_org": null,
+        "succeeds": "Mike Elfstrom",
+        "successor": null,
+        "city": "Bothell",
+        "state": "WA",
+        "org_assets": 959.2,
+        "org_members": 63426,
+        "assets_as_of": "Q3 2026",
+        "notes": "Joined Qualstar in 2022 as SVP of operations; 22 years in financial services, including BECU, Wells Fargo and Salal CU, where he was VP of retail banking."
+      },
+      "sources": [
+        {
+          "label": "Credit Union Daily",
+          "url": "https://thecudaily.com/qualstars-mike-elfstrom-financial-partners-nader-moghaddam-set-retirement-dates-successor-ceos-named/",
+          "type": "trade_press"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68223",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "announced": 0,
+        "name": 0,
+        "organization": 0,
+        "move": 0,
+        "title": 0,
+        "level": 0,
+        "function": 0,
+        "status": 0,
+        "effective": 0,
+        "previous_title": 0,
+        "succeeds": 0,
+        "notes": 0,
+        "city": 1,
+        "state": 1,
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1
+      },
+      "history": [
+        {
+          "date": "2026-12-10",
+          "note": "Added"
+        }
+      ],
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "last_checked": "2026-12-10",
+      "org_slugs": {
+        "organization": "qualstar-cu"
+      }
+    },
+    {
       "id": "2026-12-08-mike-elfstrom-qualstar-credit-union-retiring",
       "fields": {
-        "announced": "2026-12-08",
+        "announced": "2026-12-07",
         "name": "Mike Elfstrom",
         "organization": "Qualstar Credit Union",
         "move": "Retiring",
@@ -158,7 +296,7 @@
         "previous_title": null,
         "previous_org": null,
         "succeeds": null,
-        "successor": null,
+        "successor": "Michael Bishop",
         "city": "Bothell",
         "state": "WA",
         "org_assets": 959.2,
@@ -186,10 +324,15 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68223",
           "type": "regulator"
+        },
+        {
+          "label": "Credit Union Daily",
+          "url": "https://thecudaily.com/qualstars-mike-elfstrom-financial-partners-nader-moghaddam-set-retirement-dates-successor-ceos-named/",
+          "type": "trade_press"
         }
       ],
       "field_sources": {
-        "announced": 1,
+        "announced": 4,
         "name": 0,
         "organization": 0,
         "move": 0,
@@ -203,17 +346,37 @@
         "state": 3,
         "org_assets": 3,
         "org_members": 3,
-        "assets_as_of": 3
+        "assets_as_of": 3,
+        "successor": 4
       },
       "history": [
         {
           "date": "2026-12-09",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-10",
+          "note": "Successor named: EVP Michael Bishop becomes CEO Jan 1, 2027; CU Daily dates the announcement Dec 7",
+          "changes": [
+            {
+              "field": "successor",
+              "old": null,
+              "new": "Michael Bishop"
+            },
+            {
+              "field": "announced",
+              "old": "2026-12-08",
+              "new": "2026-12-07"
+            }
+          ],
+          "sources": [
+            "https://thecudaily.com/qualstars-mike-elfstrom-financial-partners-nader-moghaddam-set-retirement-dates-successor-ceos-named/"
+          ]
         }
       ],
       "added": "2026-12-09",
-      "updated": "2026-12-09",
-      "last_checked": "2026-12-09",
+      "updated": "2026-12-10",
+      "last_checked": "2026-12-10",
       "org_slugs": {
         "organization": "qualstar-cu"
       }
@@ -501,7 +664,7 @@
       ],
       "added": "2026-12-03",
       "updated": "2026-12-03",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "org_slugs": {
         "organization": "santa-cruz-community-cu"
       }
@@ -899,7 +1062,7 @@
       ],
       "added": "2026-12-03",
       "updated": "2026-12-03",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "org_slugs": {
         "organization": "fairwinds"
       }
@@ -1074,7 +1237,7 @@
       ],
       "added": "2026-12-02",
       "updated": "2026-12-03",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "org_slugs": {
         "organization": "fairwinds"
       }
@@ -2262,7 +2425,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "org_slugs": {
         "organization": "credit-union-one"
       }
@@ -2886,7 +3049,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "org_slugs": {
         "organization": "tba-cu"
       }
@@ -2965,7 +3128,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "org_slugs": {
         "organization": "tba-cu"
       }
@@ -3515,7 +3678,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "org_slugs": {
         "organization": "point-west-cu"
       }
@@ -3595,7 +3758,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "org_slugs": {
         "organization": "point-west-cu"
       }
@@ -3744,7 +3907,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "org_slugs": {
         "organization": "iucu"
       }
@@ -3830,7 +3993,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "org_slugs": {
         "organization": "iucu"
       }
@@ -4834,7 +4997,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "org_slugs": {
         "organization": "westconsin-cu"
       }
@@ -5064,7 +5227,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "org_slugs": {
         "organization": "tlc"
       }
@@ -5148,7 +5311,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "org_slugs": {
         "organization": "tlc"
       }
@@ -5591,7 +5754,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "org_slugs": {
         "organization": "all-one"
       }
@@ -6921,7 +7084,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "org_slugs": {
         "organization": "peach-state-fcu"
       }
@@ -7072,7 +7235,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "org_slugs": {
         "organization": "greater-iowa-cu"
       }
@@ -7157,7 +7320,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "org_slugs": {
         "organization": "greater-iowa-cu"
       }
@@ -7379,7 +7542,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "org_slugs": {
         "organization": "plus-cu"
       }
@@ -7510,7 +7673,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "org_slugs": {
         "organization": "great-erie-fcu"
       }
@@ -7815,7 +7978,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "org_slugs": {
         "organization": "sun-east-fcu"
       }
