@@ -1,0 +1,171 @@
+{
+  "feed": "leadership-moves",
+  "run": {
+    "started": "2026-12-11T00:17:00-05:00",
+    "finished": "2026-12-11T00:38:00-05:00",
+    "searches": 58,
+    "errors": [
+      "The add_repo tool isn't offered in this session (3 tries, 30 seconds apart); the repo was already reachable, so it was cloned and pushed normally",
+      "Waiting list: 26 items, 2 new rows (Old Hickory CU's Bonnette Dawson retiring and CFO Amy Harris named successor CEO, from CUInsight/CUbroadcast). Already tracked: GTE Financial's Tyra Nelson (NewsBreak). Out of scope: Canadian Credit Union Association (non-U.S. association), America's Credit Unions Top Lobbyists list (association, honor), Purple Bridges board (nonprofit board), ex-JAFCU CEO property dispute (no move), Summit CU/Mahalo (vendor deal), SDCCU bowl game, Velera award, CU Times branch-appointment and Nvidia stories, and about 12 non-credit-union corporate items (MGIC, Motus, UBS, NAEM, Bluespring, Manitoba Canola Growers, UVG Bancshares, Galesburg fire chief, Sacramento Choral Society)",
+      "Old Hickory CU: CUInsight's own press-release page couldn't be opened (Google News link too long, direct address not reachable), so the two rows rest on CUbroadcast's Dec 9 story plus NCUA. Amy Harris's start date isn't stated (she steps in when Dawson retires Dec 31), so effective is left blank",
+      "Search sweep (3 days): nothing else new. Skipped as announced before Oct 20: Holy Rosary CU's Kayla Selhorst (July 21), University CU's Richard Wada (Dec 2025), Desert Financial's Kevin Martin (July) and Jamie Britton (June), America First's Jessica Graham (April), WSECU's Harry Zhu (Aug), 7 17 CU's Sherri Bercheni (Oct 3), Lenco CU (2025-26). Already tracked: American Eagle Financial's Matthew Saunig (Law360 general counsel story), HVCU's Dec 9 Westfair item, BCU's Bill Lang",
+      "CU Circle (4 days): 2 posts (Hamilton at Rize, Phillips at United FCU), both already tracked",
+      "Re-checks (24): no changes. The credit unions' own CUInsight releases turned up for Financial Partners CU (https://www.cuinsight.com/press-release/nader-moghaddam-to-retire-from-financial-partners-credit-union-matthew-herrick-named-successor/, Dec 8) and Qualstar CU (https://www.cuinsight.com/press-release/qualstar-credit-union-ceo-mike-elfstrom-to-retire-after-34-years-michael-bishop-named-successor/, Dec 7); they match the four rows, but the engine only stores a new source alongside a field change, so they aren't attached yet. NCUA (Q3 2026) still lists the outgoing CEO at every credit union with open rows; Plus CU's NCUA data is still Q2 2026. No successor named yet for Santa Cruz Community CU's Beth Carr, WESTconsin's Jim Wookey or Plus CU's Carol Schumacher; Great Erie FCU's site still names no CEO"
+    ]
+  },
+  "reviewed": [
+    "94535458faf9",
+    "bd5ac3fc28ec",
+    "1787213f09fc",
+    "72c25ef56388",
+    "9f02a01f13a5",
+    "9294bc14e312",
+    "94c03dc11dac",
+    "eb0143544510",
+    "20ce7271212c",
+    "ba2a1f1482a2",
+    "32491b8efb7d",
+    "6fe2100924fe",
+    "2f791e429d68",
+    "0fe32f25271f",
+    "988961bdd974",
+    "33f2cd70decc",
+    "be8a3efe0617",
+    "2f8b91b6757d",
+    "5ca73c97d438",
+    "0938b192d314",
+    "69d26996169a",
+    "267ce49bec97",
+    "5c6e97e9200d",
+    "2990e65e13be",
+    "fbb5c503a973",
+    "09a117bb8725"
+  ],
+  "adds": [
+    {
+      "fields": {
+        "announced": "2026-12-09",
+        "name": "Bonnette Dawson",
+        "organization": "Old Hickory Credit Union",
+        "move": "Retiring",
+        "title": "President and CEO",
+        "level": "CEO",
+        "function": "Executive",
+        "status": "Announced",
+        "effective": "2026-12-31",
+        "successor": "Amy Harris",
+        "city": "Nashville",
+        "state": "TN",
+        "org_assets": 350.6,
+        "org_members": 21565,
+        "assets_as_of": "Q3 2026",
+        "notes": "Retires after a 51-year career with the credit union; inducted into the Tennessee Credit Union Hall of Fame in 2017."
+      },
+      "sources": [
+        {
+          "label": "CUbroadcast",
+          "url": "https://www.cubroadcast.com/news/bonnette-dawson-announces-retirement-after-51-years-of-service-to-old-hickory-credit-union",
+          "type": "trade_press"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/67982",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "announced": 0,
+        "name": 0,
+        "organization": 0,
+        "move": 0,
+        "title": 0,
+        "level": 0,
+        "function": 0,
+        "status": 0,
+        "effective": 0,
+        "successor": 0,
+        "notes": 0,
+        "city": 1,
+        "state": 1,
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1
+      }
+    },
+    {
+      "fields": {
+        "announced": "2026-12-09",
+        "name": "Amy Harris",
+        "organization": "Old Hickory Credit Union",
+        "move": "Promoted",
+        "title": "President and CEO",
+        "level": "CEO",
+        "function": "Executive",
+        "status": "Announced",
+        "previous_title": "Chief Financial Officer",
+        "succeeds": "Bonnette Dawson",
+        "city": "Nashville",
+        "state": "TN",
+        "org_assets": 350.6,
+        "org_members": 21565,
+        "assets_as_of": "Q3 2026"
+      },
+      "sources": [
+        {
+          "label": "CUbroadcast",
+          "url": "https://www.cubroadcast.com/news/bonnette-dawson-announces-retirement-after-51-years-of-service-to-old-hickory-credit-union",
+          "type": "trade_press"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/67982",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "announced": 0,
+        "name": 0,
+        "organization": 0,
+        "move": 0,
+        "title": 0,
+        "level": 0,
+        "function": 0,
+        "status": 0,
+        "previous_title": 0,
+        "succeeds": 0,
+        "city": 1,
+        "state": 1,
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1
+      }
+    }
+  ],
+  "updates": [],
+  "rechecked": [
+    "2026-12-08-nader-moghaddam-financial-partners-credit-union-retiring",
+    "2026-12-08-matthew-herrick-financial-partners-credit-union-promoted",
+    "2026-12-07-michael-bishop-qualstar-credit-union-promoted",
+    "2026-12-08-mike-elfstrom-qualstar-credit-union-retiring",
+    "2026-12-02-beth-carr-santa-cruz-community-credit-union-retiring",
+    "2026-12-01-larry-tobin-fairwinds-credit-union-retiring",
+    "2026-12-01-jim-adamczyk-fairwinds-credit-union-promoted",
+    "2026-11-19-tina-tracy-credit-union-one-promoted",
+    "2026-11-18-meghan-chenoweth-tba-credit-union-promoted",
+    "2026-11-18-karen-browne-tba-credit-union-retiring",
+    "2026-11-12-steve-pagenstecher-point-west-credit-union-promoted",
+    "2026-11-12-amy-nelson-point-west-credit-union-retiring",
+    "2026-11-11-bryan-price-indiana-university-credit-union-retiring",
+    "2026-11-11-andy-allard-indiana-university-credit-union-promoted",
+    "2026-11-06-jim-wookey-westconsin-credit-union-retiring",
+    "2026-11-02-alycia-nichols-tlc-community-credit-union-promoted",
+    "2026-11-02-jeff-brehmer-tlc-community-credit-union-retiring",
+    "2026-10-29-christine-monteiro-all-one-credit-union-hired",
+    "2026-10-26-walt-martin-peach-state-federal-credit-union-hired",
+    "2026-10-23-julie-willse-greater-iowa-credit-union-promoted",
+    "2026-10-23-scott-zahnle-greater-iowa-credit-union-retiring",
+    "2026-10-22-carol-schumacher-plus-credit-union-retiring",
+    "2026-10-21-michael-pierino-great-erie-federal-credit-union-promoted",
+    "2026-10-20-debbie-cook-sun-east-federal-credit-union-retiring"
+  ]
+}
