@@ -2,21 +2,21 @@
   "feed": "deposit-rates",
   "title": "Local Deposit Rates",
   "result": "ok",
-  "last_build": "2026-12-11T03:51:24-05:00",
+  "last_build": "2026-12-11T05:01:54-05:00",
   "last_collect": "",
   "last_collect_result": "",
   "collect_errors": [],
-  "last_review": "2026-12-10T05:02:29-05:00",
+  "last_review": "2026-12-11T05:01:25-05:00",
   "last_review_result": "partial",
   "review_errors": [
-    "16 institutions still have no rows. Tried again without success: Dime Bank and Comtrust (BestCashCow pages show only an undated rate list under today's date heading; not used), Dutch Point, NBT, AFN, Polam, Manchester Municipal and UBI (searches found no own rate page; Hartford Business reports UBI plans to become UBI Financial Credit Union, but no website was found). Not retried: Bank of America, Citizens, TD Bank, KeyBank, Enfield Community, CT Postal, Kief and MDC Employees.",
-    "No logo for Self-Help FCU: self-helpfcu.org returns 403 to curl and redirects to self-help.org, which WebFetch could not open without approval; its media-release page has no logo image."
+    "Self-Help FCU could not read today: self-helpfcu.org/rates now redirects to self-help.org/rates, which shows no rate figures and returns 403 to curl; its 10 rows kept unchanged (rates effective May 1, 2026).",
+    "16 institutions still have no rows. Tried again without success: Dime Bank, NBT, Dutch Point, Polam, Enfield Community (searches found no own rate page) and Bank of America (featured CD page shows no APYs until a ZIP is entered). Not retried: Citizens, TD Bank, KeyBank, AFN, Comtrust, Manchester Municipal, UBI, CT Postal, Kief and MDC Employees."
   ],
-  "items": 556,
-  "open_items": 555,
+  "items": 559,
+  "open_items": 558,
   "pending_inbox": 0,
   "organizations_needed": 0,
-  "logos_missing": 1,
+  "logos_missing": 0,
   "warnings": [],
   "errors": [],
   "trial": true
