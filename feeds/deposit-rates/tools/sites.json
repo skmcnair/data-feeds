@@ -62,7 +62,7 @@
   "bank-of-america": {
     "method": "webfetch",
     "name": "Bank of America",
-    "note": "Bot check; rates by ZIP; Dec 2, 2026: WebFetch of /deposits/bank-account-interest-rates/ shows no rates until a ZIP is entered; Dec 7, 2026: WebFetch of /deposits/bank-cds/cd-accounts/ (from search) shows only APY ranges (Featured 0.11%-4.00%, as of 11/18/2026) with no ZIP/location and no per-term rates",
+    "note": "Bot check; rates by ZIP; Dec 2, 2026: WebFetch of /deposits/bank-account-interest-rates/ shows no rates until a ZIP is entered; Dec 7, 2026: WebFetch of /deposits/bank-cds/cd-accounts/ (from search) shows only APY ranges (Featured 0.11%-4.00%, as of 11/18/2026) with no ZIP/location and no per-term rates; Dec 11, 2026: WebFetch of /deposits/bank-cds/featured-cd/ (from search) shows no APYs until a ZIP is entered (APY 'accurate as of 11/18/2026')",
     "pages": [
       "https://www.bankofamerica.com/deposits/bank-account-interest-rates/?zip=06385"
     ]
@@ -184,7 +184,7 @@
   "dime-bank": {
     "method": "webfetch",
     "name": "Dime Bank",
-    "note": "Refuses curl and WebFetch. Aggregators (MonitorBankRates Aug 28, 2026; BestCashCow 2025) are too old to use; Dec 2, 2026: search found no rate page on dime-bank.com; Dec 3, 2026: search again found no rate page (thedimebank.com is The Dime Bank of Pennsylvania, a different bank); Dec 6, 2026: search found dime-bank.bank/rates/cd-rates, which also returns a bot check to curl and WebFetch; DepositAccounts' Dime Bank page shows no dates (not used); Dec 7, 2026: search found no own rate page; switchwize shows only a call-report average and BestCashCow one undated 30-month CD (not used); Dec 9, 2026: search found no own rate page; BestCashCow's New London CD list shows Dime (East Lyme) 1-year 0.20% with no rate date (not used); Dec 10, 2026: search found no own rate page; BestCashCow's Dime Bank page lists rates only under the page's own date heading (no rate date; not used)",
+    "note": "Refuses curl and WebFetch. Aggregators (MonitorBankRates Aug 28, 2026; BestCashCow 2025) are too old to use; Dec 2, 2026: search found no rate page on dime-bank.com; Dec 3, 2026: search again found no rate page (thedimebank.com is The Dime Bank of Pennsylvania, a different bank); Dec 6, 2026: search found dime-bank.bank/rates/cd-rates, which also returns a bot check to curl and WebFetch; DepositAccounts' Dime Bank page shows no dates (not used); Dec 7, 2026: search found no own rate page; switchwize shows only a call-report average and BestCashCow one undated 30-month CD (not used); Dec 9, 2026: search found no own rate page; BestCashCow's New London CD list shows Dime (East Lyme) 1-year 0.20% with no rate date (not used); Dec 10, 2026: search found no own rate page; BestCashCow's Dime Bank page lists rates only under the page's own date heading (no rate date; not used); Dec 11, 2026: search again found no own rate page (aggregators only)",
     "pages": [
       "https://www.dime-bank.com/"
     ]
@@ -192,7 +192,7 @@
   "dutch-point-cu": {
     "method": "webfetch",
     "name": "Dutch Point Credit Union",
-    "note": "Refuses curl; WebFetch works but no rate page found yet. Aggregator data is from 2025; Dec 2, 2026: search found no rate page; BestCashCow data is dated Sep 7, 2024; Dec 5, 2026: search again found no rate page; Dec 7, 2026: search again found no own rate page; Dec 9, 2026: search again found no own rate page (only aggregator branch listings)",
+    "note": "Refuses curl; WebFetch works but no rate page found yet. Aggregator data is from 2025; Dec 2, 2026: search found no rate page; BestCashCow data is dated Sep 7, 2024; Dec 5, 2026: search again found no rate page; Dec 7, 2026: search again found no own rate page; Dec 9, 2026: search again found no own rate page (only aggregator branch listings); Dec 11, 2026: search again found no own rate page",
     "pages": [
       "https://www.dutchpoint.org/"
     ]
@@ -208,7 +208,7 @@
   "enfield-community-fcu": {
     "method": "webfetch",
     "name": "Enfield Community Federal Credit Union",
-    "note": "Bot check; Dec 5, 2026: search found no own rate page; BestCashCow rates are dated Apr 17, 2025 (too old); Dec 7, 2026: search again found no own rate page; Dec 9, 2026: search again found no own rate page; BestCashCow rates still dated Apr 17, 2025 (not used)",
+    "note": "Bot check; Dec 5, 2026: search found no own rate page; BestCashCow rates are dated Apr 17, 2025 (too old); Dec 7, 2026: search again found no own rate page; Dec 9, 2026: search again found no own rate page; BestCashCow rates still dated Apr 17, 2025 (not used); Dec 11, 2026: search again found no own rate page (aggregators only)",
     "pages": [
       "https://www.enfieldcommunityfcu.org/"
     ]
@@ -328,7 +328,7 @@
   "nbt-bank": {
     "method": "webfetch",
     "name": "NBT Bank",
-    "note": "Bot check; Dec 2, 2026: search found no rate page on nbtbank.com; Dec 5, 2026: DepositAccounts' NBT page shows savings/MM but no dates and no CDs (not used); Dec 7, 2026: search again found no own rate page; Dec 9, 2026: search again found no own rate page (aggregators only)",
+    "note": "Bot check; Dec 2, 2026: search found no rate page on nbtbank.com; Dec 5, 2026: DepositAccounts' NBT page shows savings/MM but no dates and no CDs (not used); Dec 7, 2026: search again found no own rate page; Dec 9, 2026: search again found no own rate page (aggregators only); Dec 11, 2026: search again found no own rate page",
     "pages": [
       "https://www.nbtbank.com/"
     ]
@@ -374,7 +374,7 @@
   "polam-fcu": {
     "method": "webfetch",
     "name": "Polam Federal Credit Union",
-    "note": "Deposit rates are not on /rates (loans); /personal/savings and /personal/cds show none when rendered; Dec 5, 2026: search found no own rate page; BestCashCow's polam-21502 page is a California institution",
+    "note": "Deposit rates are not on /rates (loans); /personal/savings and /personal/cds show none when rendered; Dec 5, 2026: search found no own rate page; BestCashCow's polam-21502 page is a California institution; Dec 11, 2026: search found no own rate page",
     "pages": [
       "https://polamfcu.com/rates/"
     ]
@@ -418,7 +418,7 @@
   "self-help-fcu": {
     "method": "webfetch",
     "name": "Self-Help Federal Credit Union",
-    "note": "Bot check on curl. WebFetch is refused for URLs that only the checker printed; it works for URLs returned by a WebSearch in the same run (Dec 2, 2026). Rates page dated 'Rates Effective: 3/1/2025' (Dec 2, 2026); Dec 5, 2026: WebFetch of self-helpfcu.org/rates and www.self-helpfcu.org/rates (from search) both print 'Rates effective as of May 1, 2026'",
+    "note": "Bot check on curl. WebFetch is refused for URLs that only the checker printed; it works for URLs returned by a WebSearch in the same run (Dec 2, 2026). Rates page dated 'Rates Effective: 3/1/2025' (Dec 2, 2026); Dec 5, 2026: WebFetch of self-helpfcu.org/rates and www.self-helpfcu.org/rates (from search) both print 'Rates effective as of May 1, 2026'; Dec 11, 2026: self-helpfcu.org/rates now redirects to self-help.org/rates, which WebFetch opened but which shows no rate figures (links only to Account Rates); self-help.org returns 403 to curl; rows kept unchanged",
     "pages": [
       "https://self-helpfcu.org/rates"
     ]
