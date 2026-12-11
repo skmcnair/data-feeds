@@ -193,7 +193,7 @@
         "partner": "Sharonview Federal Credit Union",
         "deal_type": "CU merger",
         "status": "Announced",
-        "expected_close": "Not Disclosed",
+        "expected_close": "H2 2027",
         "member_vote": null,
         "completed": null,
         "new_name": null,
@@ -217,7 +217,7 @@
         "size_as_of": "Q3 2026",
         "state": "FL",
         "partner_state": "SC",
-        "notes": "If approved, the combined credit union operates as VyStar Credit Union, headquartered in Jacksonville; Sharonview would operate as a division of VyStar during integration. Both credit unions operate independently until the merger is complete; no timeline was given. Sharonview members vote after the regulatory steps are complete. No branch decisions have been announced. Adds North and South Carolina to VyStar's Florida and Georgia footprint. VyStar (the 18th-largest U.S. credit union) cites 80 full-service branches and Sharonview 15 locations; NCUA's profiles list 99 and 16 member-service sites. Sharonview is headquartered in Indian Land, SC, in the Charlotte area."
+        "notes": "If approved, the combined credit union operates as VyStar Credit Union, headquartered in Jacksonville; Sharonview would operate as a division of VyStar during integration. Both credit unions operate independently until the merger is complete. WSOC-TV (Dec 9) reports the deal is anticipated to close in late 2027; the credit unions' own merger pages give no timeline. Sharonview members vote after the regulatory steps are complete. No branch decisions have been announced. Adds North and South Carolina to VyStar's Florida and Georgia footprint. VyStar (the 18th-largest U.S. credit union) cites 80 full-service branches and Sharonview 15 locations; NCUA's profiles list 99 and 16 member-service sites. Sharonview is headquartered in Indian Land, SC, in the Charlotte area."
       },
       "sources": [
         {
@@ -249,6 +249,11 @@
           "label": "NCUA record, Sharonview FCU (Sep 30, 2026 call report)",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/22458",
           "type": "regulator"
+        },
+        {
+          "label": "WSOC-TV (Dec 9, 2026)",
+          "url": "https://www.wsoctv.com/news/local/sharonview-federal-credit-union-targeted-acquisition/GBU7XSIPUZHCLALJYUWVYV4VSU/",
+          "type": "trade_press"
         }
       ],
       "field_sources": {
@@ -268,17 +273,38 @@
         "combined_locations": 4,
         "footprint": 4,
         "size_as_of": 4,
-        "announced_figures": 2
+        "announced_figures": 2,
+        "expected_close": 6,
+        "notes": 6
       },
       "history": [
         {
           "date": "2026-12-09",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-11",
+          "note": "WSOC-TV reports the deal is anticipated to close in late 2027 (the credit unions' pages still give no timeline)",
+          "changes": [
+            {
+              "field": "expected_close",
+              "old": "Not Disclosed",
+              "new": "H2 2027"
+            },
+            {
+              "field": "notes",
+              "old": "If approved, the combined credit union operates as VyStar Credit Union, headquartered in Jacksonville; Sharonview would operate as a division of VyStar during integration. Both credit unions operate independently until the merger is complete; no timeline was given. Sharonview members vote after the regulatory steps are complete. No branch decisions have been announced. Adds North and South Carolina to VyStar's Florida and Georgia footprint. VyStar (the 18th-largest U.S. credit union) cites 80 full-service branches and Sharonview 15 locations; NCUA's profiles list 99 and 16 member-service sites. Sharonview is headquartered in Indian Land, SC, in the Charlotte area.",
+              "new": "If approved, the combined credit union operates as VyStar Credit Union, headquartered in Jacksonville; Sharonview would operate as a division of VyStar during integration. Both credit unions operate independently until the merger is complete. WSOC-TV (Dec 9) reports the deal is anticipated to close in late 2027; the credit unions' own merger pages give no timeline. Sharonview members vote after the regulatory steps are complete. No branch decisions have been announced. Adds North and South Carolina to VyStar's Florida and Georgia footprint. VyStar (the 18th-largest U.S. credit union) cites 80 full-service branches and Sharonview 15 locations; NCUA's profiles list 99 and 16 member-service sites. Sharonview is headquartered in Indian Land, SC, in the Charlotte area."
+            }
+          ],
+          "sources": [
+            "https://www.wsoctv.com/news/local/sharonview-federal-credit-union-targeted-acquisition/GBU7XSIPUZHCLALJYUWVYV4VSU/"
+          ]
         }
       ],
       "added": "2026-12-09",
-      "updated": "2026-12-09",
-      "last_checked": "2026-12-09",
+      "updated": "2026-12-11",
+      "last_checked": "2026-12-11",
       "org_slugs": {
         "acquirer": "vystar",
         "partner": "sharonview"
@@ -2165,7 +2191,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-07",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-11",
       "org_slugs": {
         "acquirer": "dfcu-financial",
         "partner": "gulfside-bank"
@@ -3252,7 +3278,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-11",
       "org_slugs": {
         "partner": "scott-cu",
         "acquirer": "consumers-cu"
@@ -3485,7 +3511,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-07",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-11",
       "org_slugs": {
         "acquirer": "firefighters-cu",
         "partner": "p-and-s-cu"
@@ -3684,7 +3710,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-23",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-11",
       "org_slugs": {
         "acquirer": "f-and-a-fcu",
         "partner": "ontario-public-employees-fcu"
@@ -3918,7 +3944,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-11",
       "org_slugs": {
         "acquirer": "streator-onized-cu",
         "partner": "anco-community-cu"
@@ -3947,7 +3973,7 @@
         "size_as_of": "Q3 2026",
         "state": "FL",
         "partner_state": "AL",
-        "notes": "Announced in a Friday release (Banking Dive, Sep 29). Regulatory approval expected mid-2027; integration by 2028. One of two Gulf Winds bank purchases.",
+        "notes": "Announced in a Friday release (Banking Dive, Sep 29). Regulatory approval expected mid-2027. Gulf Winds' page banner now says the TruWorth Credit Union name arrives Feb 25, 2027 (its FAQ still says spring 2027); bank customers move to TruWorth systems once the acquisition is fully approved, with full systems integration expected in late 2027. One of two Gulf Winds bank purchases.",
         "acquirer_city": "Pensacola",
         "partner_city": "Monroeville",
         "acquirer_ceo": "Daniel Souers",
@@ -3997,6 +4023,11 @@
           "label": "FDIC BankFind financials, Peoples Exchange Bank (Sep 30, 2026)",
           "url": "https://api.fdic.gov/banks/financials?filters=CERT:70%20AND%20REPDTE:20260930&fields=CERT,REPDTE,ASSET",
           "type": "regulator"
+        },
+        {
+          "label": "Gulf Winds 'Growing for Good' page (Dec 2026)",
+          "url": "https://gogulfwinds.com/growingforgood",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -4024,7 +4055,8 @@
         "footprint": 4,
         "announced_figures": 0,
         "next_steps": 6,
-        "partner_ceo": 0
+        "partner_ceo": 0,
+        "notes": 8
       },
       "history": [
         {
@@ -4131,11 +4163,25 @@
             "https://api.fdic.gov/banks/financials?filters=CERT:70%20AND%20REPDTE:20260930&fields=CERT,REPDTE,ASSET",
             "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68694"
           ]
+        },
+        {
+          "date": "2026-12-11",
+          "note": "Gulf Winds now dates the TruWorth rename Feb 25, 2027 and expects full systems integration in late 2027",
+          "changes": [
+            {
+              "field": "notes",
+              "old": "Announced in a Friday release (Banking Dive, Sep 29). Regulatory approval expected mid-2027; integration by 2028. One of two Gulf Winds bank purchases.",
+              "new": "Announced in a Friday release (Banking Dive, Sep 29). Regulatory approval expected mid-2027. Gulf Winds' page banner now says the TruWorth Credit Union name arrives Feb 25, 2027 (its FAQ still says spring 2027); bank customers move to TruWorth systems once the acquisition is fully approved, with full systems integration expected in late 2027. One of two Gulf Winds bank purchases."
+            }
+          ],
+          "sources": [
+            "https://gogulfwinds.com/growingforgood"
+          ]
         }
       ],
       "added": "2026-11-21",
-      "updated": "2026-11-27",
-      "last_checked": "2026-12-09",
+      "updated": "2026-12-11",
+      "last_checked": "2026-12-11",
       "org_slugs": {
         "acquirer": "gulf-winds",
         "partner": "peoples-exchange-bank"
@@ -4278,7 +4324,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-07",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-11",
       "org_slugs": {
         "acquirer": "sierra-central",
         "partner": "first-u-s"
@@ -4394,7 +4440,7 @@
         "size_as_of": "Q3 2026",
         "state": "FL",
         "partner_state": "FL",
-        "notes": "Gulf Winds renames itself TruWorth CU in spring 2027. Regulatory approval expected mid-2027; integration by 2028. One of two Gulf Winds bank purchases.",
+        "notes": "Gulf Winds' page banner now says the TruWorth Credit Union name arrives Feb 25, 2027 (its FAQ still says spring 2027). Regulatory approval expected mid-2027; bank customers move to TruWorth systems once the acquisition is fully approved, with full systems integration expected in late 2027. One of two Gulf Winds bank purchases.",
         "acquirer_city": "Pensacola",
         "partner_city": "Madison",
         "acquirer_ceo": "Daniel Souers",
@@ -4439,6 +4485,11 @@
           "label": "FDIC BankFind financials, Madison County Community Bank (Sep 30, 2026)",
           "url": "https://api.fdic.gov/banks/financials?filters=CERT:35056%20AND%20REPDTE:20260930&fields=CERT,REPDTE,ASSET",
           "type": "regulator"
+        },
+        {
+          "label": "Gulf Winds 'Growing for Good' page (Dec 2026)",
+          "url": "https://gogulfwinds.com/growingforgood",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -4466,7 +4517,8 @@
         "combined_locations": 4,
         "footprint": 4,
         "announced_figures": 5,
-        "next_steps": 5
+        "next_steps": 5,
+        "notes": 7
       },
       "history": [
         {
@@ -4570,11 +4622,25 @@
             "https://api.fdic.gov/banks/financials?filters=CERT:35056%20AND%20REPDTE:20260930&fields=CERT,REPDTE,ASSET",
             "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68694"
           ]
+        },
+        {
+          "date": "2026-12-11",
+          "note": "Gulf Winds now dates the TruWorth rename Feb 25, 2027 (was spring 2027) and expects full systems integration in late 2027",
+          "changes": [
+            {
+              "field": "notes",
+              "old": "Gulf Winds renames itself TruWorth CU in spring 2027. Regulatory approval expected mid-2027; integration by 2028. One of two Gulf Winds bank purchases.",
+              "new": "Gulf Winds' page banner now says the TruWorth Credit Union name arrives Feb 25, 2027 (its FAQ still says spring 2027). Regulatory approval expected mid-2027; bank customers move to TruWorth systems once the acquisition is fully approved, with full systems integration expected in late 2027. One of two Gulf Winds bank purchases."
+            }
+          ],
+          "sources": [
+            "https://gogulfwinds.com/growingforgood"
+          ]
         }
       ],
       "added": "2026-11-21",
-      "updated": "2026-11-27",
-      "last_checked": "2026-12-09",
+      "updated": "2026-12-11",
+      "last_checked": "2026-12-11",
       "org_slugs": {
         "acquirer": "gulf-winds",
         "partner": "madison-county-community-bank"
@@ -4909,7 +4975,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-05",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-11",
       "org_slugs": {
         "acquirer": "bp-fcu",
         "partner": "southern-star-cu"
@@ -4945,7 +5011,8 @@
         "combined_locations": 50,
         "footprint": "WA, OR, ID",
         "announced_figures": "Pushes Gesa past $7B in assets",
-        "next_steps": "Regulatory approval and customary closing conditions"
+        "next_steps": "Regulatory approval and customary closing conditions",
+        "partner_ceo": "Ryan Dempster"
       },
       "sources": [
         {
@@ -4992,6 +5059,11 @@
           "label": "FDIC BankFind financials, Willamette Valley Bank (Sep 30, 2026)",
           "url": "https://api.fdic.gov/banks/financials?filters=CERT:57033%20AND%20REPDTE:20260930&fields=CERT,REPDTE,ASSET",
           "type": "regulator"
+        },
+        {
+          "label": "Gesa CU / Willamette Valley Bank release (Jul 21, 2026)",
+          "url": "https://www.gesa.com/press-releases/gesa-credit-union-and-willamette-valley-bank-announce-acquisition-agreement/",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -5018,7 +5090,8 @@
         "footprint": 5,
         "announced_figures": 6,
         "next_steps": 7,
-        "notes": 7
+        "notes": 7,
+        "partner_ceo": 9
       },
       "history": [
         {
@@ -5117,11 +5190,25 @@
             "https://api.fdic.gov/banks/financials?filters=CERT:57033%20AND%20REPDTE:20260930&fields=CERT,REPDTE,ASSET",
             "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68278"
           ]
+        },
+        {
+          "date": "2026-12-11",
+          "note": "Partner CEO filled in from the Jul 21 announcement: Ryan Dempster, president and CEO of Willamette Valley Bank",
+          "changes": [
+            {
+              "field": "partner_ceo",
+              "old": null,
+              "new": "Ryan Dempster"
+            }
+          ],
+          "sources": [
+            "https://www.gesa.com/press-releases/gesa-credit-union-and-willamette-valley-bank-announce-acquisition-agreement/"
+          ]
         }
       ],
       "added": "2026-11-21",
-      "updated": "2026-11-27",
-      "last_checked": "2026-12-09",
+      "updated": "2026-12-11",
+      "last_checked": "2026-12-11",
       "org_slugs": {
         "acquirer": "gesa",
         "partner": "willamette-valley-bank"
@@ -5134,7 +5221,7 @@
         "acquirer": "Nutmeg State Financial Credit Union",
         "partner": "New Haven Teachers Federal Credit Union",
         "deal_type": "CU merger",
-        "status": "Approved",
+        "status": "Members approved",
         "expected_close": "Q4 2026",
         "member_vote": "2026-11-17",
         "completed": null,
@@ -5150,7 +5237,7 @@
         "size_as_of": "Q3 2026",
         "state": "CT",
         "partner_state": "CT",
-        "notes": "Announced date is Nutmeg's application to the CT Dept. of Banking, which approved the merger Jul 29. Expected to close in December. Nutmeg has converted to a federal charter: NCUA now lists it as Nutmeg State FCU (charter 24998). New Haven Teachers' member vote was Nov 17, 2026; result not yet published. New Haven Teachers keeps its name until systems combine (expected December 2026), and its 90 Hamilton Street branch closes on the effective date.",
+        "notes": "Announced date is Nutmeg's application to the CT Dept. of Banking, which approved the merger Jul 29. Nutmeg has converted to a federal charter: NCUA now lists it as Nutmeg State FCU (charter 24998). New Haven Teachers' member vote was Nov 17, 2026. Nutmeg's merger page now welcomes New Haven Teachers members \"with the merger officially approved\": they can use Nutmeg branches and must use Nutmeg's routing number from Dec 1, 2026, and the 90 Hamilton Street branch closed permanently on Dec 1. The final New Haven Teachers statement comes in December 2026 and the first Nutmeg statement in January 2027. No vote tally published; NCUA still lists New Haven Teachers as active, and no release or news has yet confirmed the legal completion date.",
         "acquirer_city": "Rocky Hill",
         "partner_city": "New Haven",
         "acquirer_ceo": "John Holt",
@@ -5158,7 +5245,7 @@
         "combined_members": 66707,
         "combined_locations": 13,
         "footprint": "CT",
-        "next_steps": "New Haven Teachers member approval (vote held Nov 17, 2026; result not yet published)"
+        "next_steps": "Confirmation of the legal merger: Nutmeg's page moved New Haven Teachers members to Nutmeg branches and its routing number on Dec 1, 2026"
       },
       "sources": [
         {
@@ -5207,7 +5294,7 @@
         "acquirer": 0,
         "partner": 0,
         "deal_type": 0,
-        "status": 0,
+        "status": 7,
         "expected_close": 0,
         "member_vote": 2,
         "partner_members": 4,
@@ -5229,7 +5316,7 @@
         "footprint": 3,
         "ceo": 5,
         "next_steps": 7,
-        "notes": 6
+        "notes": 7
       },
       "history": [
         {
@@ -5358,11 +5445,35 @@
             "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/19",
             "https://nutmegstatefcu.org/nhtfcu-merger/"
           ]
+        },
+        {
+          "date": "2026-12-11",
+          "note": "Nutmeg's merger page now says the merger is officially approved and welcomes New Haven Teachers members; they moved to Nutmeg branches and routing number Dec 1 and the Hamilton St. branch closed Dec 1",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Approved",
+              "new": "Members approved"
+            },
+            {
+              "field": "next_steps",
+              "old": "New Haven Teachers member approval (vote held Nov 17, 2026; result not yet published)",
+              "new": "Confirmation of the legal merger: Nutmeg's page moved New Haven Teachers members to Nutmeg branches and its routing number on Dec 1, 2026"
+            },
+            {
+              "field": "notes",
+              "old": "Announced date is Nutmeg's application to the CT Dept. of Banking, which approved the merger Jul 29. Expected to close in December. Nutmeg has converted to a federal charter: NCUA now lists it as Nutmeg State FCU (charter 24998). New Haven Teachers' member vote was Nov 17, 2026; result not yet published. New Haven Teachers keeps its name until systems combine (expected December 2026), and its 90 Hamilton Street branch closes on the effective date.",
+              "new": "Announced date is Nutmeg's application to the CT Dept. of Banking, which approved the merger Jul 29. Nutmeg has converted to a federal charter: NCUA now lists it as Nutmeg State FCU (charter 24998). New Haven Teachers' member vote was Nov 17, 2026. Nutmeg's merger page now welcomes New Haven Teachers members \"with the merger officially approved\": they can use Nutmeg branches and must use Nutmeg's routing number from Dec 1, 2026, and the 90 Hamilton Street branch closed permanently on Dec 1. The final New Haven Teachers statement comes in December 2026 and the first Nutmeg statement in January 2027. No vote tally published; NCUA still lists New Haven Teachers as active, and no release or news has yet confirmed the legal completion date."
+            }
+          ],
+          "sources": [
+            "https://nutmegstatefcu.org/nhtfcu-merger/"
+          ]
         }
       ],
       "added": "2026-11-21",
-      "updated": "2026-11-22",
-      "last_checked": "2026-12-09",
+      "updated": "2026-12-11",
+      "last_checked": "2026-12-11",
       "org_slugs": {
         "acquirer": "nutmeg",
         "partner": "new-haven-teachers-fcu"
@@ -5628,7 +5739,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-11",
       "org_slugs": {
         "acquirer": "bcu",
         "partner": "healthcare-associates-cu"
@@ -6048,7 +6159,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-11",
       "org_slugs": {
         "acquirer": "loc-cu",
         "partner": "advantage-one"
@@ -6373,7 +6484,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-11",
       "org_slugs": {
         "acquirer": "team-one",
         "partner": "case-cu"
@@ -6799,7 +6910,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-11",
       "org_slugs": {
         "acquirer": "ascend",
         "partner": "lge"
@@ -7237,7 +7348,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-11",
       "org_slugs": {
         "acquirer": "metro-cu",
         "partner": "members-plus-cu"
@@ -11249,7 +11360,7 @@
         "size_as_of": "Q3 2026",
         "state": "IL",
         "partner_state": "IA",
-        "notes": "A first member meeting was set for Jul 23, 2026 (proposed legal date Oct 31); NCUA then listed a member vote on Nov 30, 2026. First Class members approved the merger at the Nov 30, 2026 special meeting (CU1 merger page; First Class's merger page, updated Dec 1, says members voted to approve); no tally published. The legal merger date is Dec 31, 2026, and CU1's page now sets the core system conversion for Sep 30, 2027 (earlier May 31, 2027).",
+        "notes": "A first member meeting was set for Jul 23, 2026 (proposed legal date Oct 31); NCUA then listed a member vote on Nov 30, 2026. NCUA and the Illinois Department of Financial and Professional Regulation (IDFPR) have both approved the merger (CU1 merger page). First Class members approved the merger at the Nov 30, 2026 special meeting (CU1 merger page; First Class's merger page, updated Dec 1, says members voted to approve); no tally published. The legal merger date is Dec 31, 2026, and CU1's page sets the core system conversion for Sep 30, 2027 (earlier May 31, 2027).",
         "acquirer_city": "Lombard",
         "partner_city": "West Des Moines",
         "acquirer_ceo": "Todd Gunderson",
@@ -11452,11 +11563,25 @@
             "https://www.creditunion1.org/about/mergers/first-class-community/",
             "https://gofirstclass.org/merger/"
           ]
+        },
+        {
+          "date": "2026-12-11",
+          "note": "CU1's merger page now says NCUA and IDFPR have both approved the merger",
+          "changes": [
+            {
+              "field": "notes",
+              "old": "A first member meeting was set for Jul 23, 2026 (proposed legal date Oct 31); NCUA then listed a member vote on Nov 30, 2026. First Class members approved the merger at the Nov 30, 2026 special meeting (CU1 merger page; First Class's merger page, updated Dec 1, says members voted to approve); no tally published. The legal merger date is Dec 31, 2026, and CU1's page now sets the core system conversion for Sep 30, 2027 (earlier May 31, 2027).",
+              "new": "A first member meeting was set for Jul 23, 2026 (proposed legal date Oct 31); NCUA then listed a member vote on Nov 30, 2026. NCUA and the Illinois Department of Financial and Professional Regulation (IDFPR) have both approved the merger (CU1 merger page). First Class members approved the merger at the Nov 30, 2026 special meeting (CU1 merger page; First Class's merger page, updated Dec 1, says members voted to approve); no tally published. The legal merger date is Dec 31, 2026, and CU1's page sets the core system conversion for Sep 30, 2027 (earlier May 31, 2027)."
+            }
+          ],
+          "sources": [
+            "https://www.creditunion1.org/about/mergers/first-class-community/"
+          ]
         }
       ],
       "added": "2026-11-21",
-      "updated": "2026-12-05",
-      "last_checked": "2026-12-08",
+      "updated": "2026-12-11",
+      "last_checked": "2026-12-11",
       "org_slugs": {
         "acquirer": "cu1",
         "partner": "first-class-community-cu"
@@ -11835,7 +11960,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-11",
       "org_slugs": {
         "acquirer": "allegent",
         "partner": "penn-hills-municipal-fcu"
@@ -11987,7 +12112,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-11",
       "org_slugs": {
         "acquirer": "sterling-fcu",
         "partner": "fort-morgan-schools-fcu"
@@ -12166,7 +12291,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-11",
       "org_slugs": {
         "acquirer": "nuvision",
         "partner": "dow-great-western-cu"
@@ -12320,7 +12445,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-11",
       "org_slugs": {
         "acquirer": "sharefax",
         "partner": "members-trust-fcu"
@@ -12474,7 +12599,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-11",
       "org_slugs": {
         "acquirer": "agriculture-fcu",
         "partner": "nrcs-fcu"
@@ -12628,7 +12753,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-11",
       "org_slugs": {
         "acquirer": "healthcare-systems-fcu",
         "partner": "summit-hampton-roads-fcu"
@@ -13841,7 +13966,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-11",
       "org_slugs": {
         "acquirer": "sjp-fcu",
         "partner": "dunlop-employees-fcu"
