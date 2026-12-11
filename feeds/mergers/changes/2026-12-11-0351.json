@@ -1,0 +1,145 @@
+{
+  "feed": "mergers",
+  "run": {
+    "started": "2026-12-11T03:33:00-05:00",
+    "finished": "2026-12-11T03:51:00-05:00",
+    "searches": 115,
+    "errors": [
+      "Inbox: no new deals. Sound/Solarity stories (KIT, Yakima Herald, CU Times, Credit Union Daily) and the VyStar NewsBreak item are about deals already tracked; the Tyfone 'two Michigan credit unions' story is Team One/CASE (tracked); First Tech's Temenos story is a vendor item after the DCU/First Tech merger, which took effect Jan 1, 2026 (before this feed's window). The rest (law-firm, fund, senior-living, telecom, game-company and energy releases, a bank-marketing blog, a Supreme Court story) is out of scope. NCUA's proposed-merger list (read with curl) is unchanged since its Dec 2 update; every row is tracked.",
+      "Re-checks: six updates (Nutmeg/New Haven Teachers now Members approved; VyStar/Sharonview close H2 2027 per WSOC-TV; Gesa partner CEO; Gulf Winds' Feb 25, 2027 TruWorth date on both bank deals; CU1/First Class regulatory approvals). No vote results published yet for ANCO (Dec 9), Summit Hampton Roads (Dec 9), HACU (Dec 4), OPEFCU (Nov 24), P&S (Nov 16; Firefighters' pages still say the merger takes effect Dec 1 if approved), Dunlop (Oct 28) or Harris Employees (Oct 6). Every merging CU in an open deal is still Active at NCUA and every tracked bank partner is still active at FDIC. Texas Trust/My CU's exact legal date: still not found; the Texas CU Department's Sep-Nov 2026 newsletters could not be opened.",
+      "Logos: reran the finder for the organizations with websites; the live sites still show the acquirers (Kemba, Navy Federal, CommunityAmerica, Bienestar, Land of Lincoln) or only an NCUA badge (Plains FCU), Baker Hughes FCU is behind Cloudflare, and the Internet Archive was again not reachable from the finder. Still missing (23): Baker Hughes FCU, Cincinnati Interagency FCU, Coast Guard Employees CU, Four Points FCU, HEMA FCU, Lynn Firemen's FCU, North Little Rock Educators FCU, Plains FCU, WeDevelopment FCU, Williamsville State Bank & Trust, and tiny credit unions or banks with no website: The Citizens National Bank of Hammond, Delta Refining, Dunlop Employees, Fort Morgan Schools, GCA, Great Neck School Employees, Harris Employees, Hobart Ind School Employees, Martin County Co-Op, Medical Employees of Staten Island, New Haven Teachers, Penn Hills Municipal and Quincy Postal Employees."
+    ]
+  },
+  "reviewed": [
+    "fc1274c082a9",
+    "60dd81f2f6e4",
+    "9c15f3c6d134",
+    "3175128bd22f",
+    "2b1513dca7cc",
+    "96aff816587b",
+    "e4934933884f",
+    "6f7472e5e48b",
+    "9f3715aacd0a",
+    "f61c82cbfd0d",
+    "585ceba45dbd",
+    "ffefc49ae3bc",
+    "68fae78f7d19",
+    "aeee09b9e528",
+    "ba6962037879",
+    "654af3419033",
+    "93c68387d6e2",
+    "55474d022619",
+    "abc09ce627c4"
+  ],
+  "adds": [],
+  "updates": [
+    {
+      "id": "2026-06-15-nutmeg-state-financial-credit-union-new-haven-teachers-federal-credit-union",
+      "set": {
+        "status": "Members approved",
+        "next_steps": "Confirmation of the legal merger: Nutmeg's page moved New Haven Teachers members to Nutmeg branches and its routing number on Dec 1, 2026",
+        "notes": "Announced date is Nutmeg's application to the CT Dept. of Banking, which approved the merger Jul 29. Nutmeg has converted to a federal charter: NCUA now lists it as Nutmeg State FCU (charter 24998). New Haven Teachers' member vote was Nov 17, 2026. Nutmeg's merger page now welcomes New Haven Teachers members \"with the merger officially approved\": they can use Nutmeg branches and must use Nutmeg's routing number from Dec 1, 2026, and the 90 Hamilton Street branch closed permanently on Dec 1. The final New Haven Teachers statement comes in December 2026 and the first Nutmeg statement in January 2027. No vote tally published; NCUA still lists New Haven Teachers as active, and no release or news has yet confirmed the legal completion date."
+      },
+      "note": "Nutmeg's merger page now says the merger is officially approved and welcomes New Haven Teachers members; they moved to Nutmeg branches and routing number Dec 1 and the Hamilton St. branch closed Dec 1",
+      "sources": [
+        {
+          "label": "Nutmeg State FCU New Haven Teachers merger page (Dec 2026)",
+          "url": "https://nutmegstatefcu.org/nhtfcu-merger/",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-07-21-gesa-credit-union-willamette-valley-bank",
+      "set": {
+        "partner_ceo": "Ryan Dempster"
+      },
+      "note": "Partner CEO filled in from the Jul 21 announcement: Ryan Dempster, president and CEO of Willamette Valley Bank",
+      "sources": [
+        {
+          "label": "Gesa CU / Willamette Valley Bank release (Jul 21, 2026)",
+          "url": "https://www.gesa.com/press-releases/gesa-credit-union-and-willamette-valley-bank-announce-acquisition-agreement/",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-09-25-gulf-winds-credit-union-peoples-exchange-bank",
+      "set": {
+        "notes": "Announced in a Friday release (Banking Dive, Sep 29). Regulatory approval expected mid-2027. Gulf Winds' page banner now says the TruWorth Credit Union name arrives Feb 25, 2027 (its FAQ still says spring 2027); bank customers move to TruWorth systems once the acquisition is fully approved, with full systems integration expected in late 2027. One of two Gulf Winds bank purchases."
+      },
+      "note": "Gulf Winds now dates the TruWorth rename Feb 25, 2027 and expects full systems integration in late 2027",
+      "sources": [
+        {
+          "label": "Gulf Winds 'Growing for Good' page (Dec 2026)",
+          "url": "https://gogulfwinds.com/growingforgood",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-08-25-gulf-winds-credit-union-madison-county-community-bank",
+      "set": {
+        "notes": "Gulf Winds' page banner now says the TruWorth Credit Union name arrives Feb 25, 2027 (its FAQ still says spring 2027). Regulatory approval expected mid-2027; bank customers move to TruWorth systems once the acquisition is fully approved, with full systems integration expected in late 2027. One of two Gulf Winds bank purchases."
+      },
+      "note": "Gulf Winds now dates the TruWorth rename Feb 25, 2027 (was spring 2027) and expects full systems integration in late 2027",
+      "sources": [
+        {
+          "label": "Gulf Winds 'Growing for Good' page (Dec 2026)",
+          "url": "https://gogulfwinds.com/growingforgood",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-vystar-credit-union-sharonview-federal-credit-union",
+      "set": {
+        "expected_close": "H2 2027",
+        "notes": "If approved, the combined credit union operates as VyStar Credit Union, headquartered in Jacksonville; Sharonview would operate as a division of VyStar during integration. Both credit unions operate independently until the merger is complete. WSOC-TV (Dec 9) reports the deal is anticipated to close in late 2027; the credit unions' own merger pages give no timeline. Sharonview members vote after the regulatory steps are complete. No branch decisions have been announced. Adds North and South Carolina to VyStar's Florida and Georgia footprint. VyStar (the 18th-largest U.S. credit union) cites 80 full-service branches and Sharonview 15 locations; NCUA's profiles list 99 and 16 member-service sites. Sharonview is headquartered in Indian Land, SC, in the Charlotte area."
+      },
+      "note": "WSOC-TV reports the deal is anticipated to close in late 2027 (the credit unions' pages still give no timeline)",
+      "sources": [
+        {
+          "label": "WSOC-TV (Dec 9, 2026)",
+          "url": "https://www.wsoctv.com/news/local/sharonview-federal-credit-union-targeted-acquisition/GBU7XSIPUZHCLALJYUWVYV4VSU/",
+          "type": "trade_press"
+        }
+      ]
+    },
+    {
+      "id": "undated-credit-union-1-first-class-community-credit-union",
+      "set": {
+        "notes": "A first member meeting was set for Jul 23, 2026 (proposed legal date Oct 31); NCUA then listed a member vote on Nov 30, 2026. NCUA and the Illinois Department of Financial and Professional Regulation (IDFPR) have both approved the merger (CU1 merger page). First Class members approved the merger at the Nov 30, 2026 special meeting (CU1 merger page; First Class's merger page, updated Dec 1, says members voted to approve); no tally published. The legal merger date is Dec 31, 2026, and CU1's page sets the core system conversion for Sep 30, 2027 (earlier May 31, 2027)."
+      },
+      "note": "CU1's merger page now says NCUA and IDFPR have both approved the merger",
+      "sources": [
+        {
+          "label": "Credit Union 1 merger page: First Class Community (Dec 2026)",
+          "url": "https://www.creditunion1.org/about/mergers/first-class-community/",
+          "type": "primary"
+        }
+      ]
+    }
+  ],
+  "rechecked": [
+    "2026-10-01-consumers-credit-union-scott-credit-union",
+    "undated-streator-onized-credit-union-anco-community-credit-union",
+    "undated-allegent-community-federal-credit-union-penn-hills-municipal-federal-credit-union",
+    "undated-sterling-federal-credit-union-fort-morgan-schools-federal-credit-union",
+    "undated-nuvision-federal-credit-union-dow-great-western-credit-union",
+    "undated-sharefax-credit-union-members-trust-federal-credit-union",
+    "undated-agriculture-federal-credit-union-natural-resource-conservation-service-federal-cre",
+    "undated-healthcare-systems-federal-credit-union-summit-hampton-roads-federal-credit-union",
+    "undated-sjp-federal-credit-union-dunlop-employees-federal-credit-union",
+    "2026-10-19-dfcu-financial-credit-union-gulfside-bank",
+    "undated-firefighters-credit-union-p-and-s-credit-union",
+    "undated-f-and-a-federal-credit-union-ontario-public-employees-federal-credit-union",
+    "2026-09-03-sierra-central-credit-union-first-u-s-community-credit-union",
+    "undated-bp-federal-credit-union-southern-star-credit-union",
+    "undated-baxter-credit-union-healthcare-associates-credit-union",
+    "2026-05-15-loc-credit-union-advantage-one-credit-union",
+    "2026-05-05-team-one-credit-union-case-credit-union",
+    "undated-ascend-federal-credit-union-lge-community-credit-union",
+    "2026-04-02-metro-credit-union-members-plus-credit-union"
+  ]
+}
