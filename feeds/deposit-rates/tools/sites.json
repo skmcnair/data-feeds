@@ -23,7 +23,7 @@
   "afn-cu": {
     "method": "webfetch",
     "name": "America's First Network Credit Union",
-    "note": "Site returned 503; Dec 2, 2026: search found no rate page on afncu.com",
+    "note": "Site returned 503; Dec 2, 2026: search found no rate page on afncu.com; Dec 12, 2026: search again found no own rate page",
     "pages": [
       "https://www.afncu.com/"
     ]
@@ -118,7 +118,7 @@
   "citizens": {
     "method": "webfetch",
     "name": "Citizens Bank",
-    "note": "Bot check; Dec 2, 2026: WebFetch of /savings-and-cds/cds.aspx shows Rhode Island with unrendered APY placeholders; Dec 7, 2026: WebFetch of /savings-and-cds/cds.aspx (from search) still shows unrendered APY placeholders (Rhode Island); Dec 8, 2026: Bankrate's Citizens CD page (aggregator) lists APYs with no region/ZIP and conflicting dates (not used)",
+    "note": "Bot check; Dec 2, 2026: WebFetch of /savings-and-cds/cds.aspx shows Rhode Island with unrendered APY placeholders; Dec 7, 2026: WebFetch of /savings-and-cds/cds.aspx (from search) still shows unrendered APY placeholders (Rhode Island); Dec 8, 2026: Bankrate's Citizens CD page (aggregator) lists APYs with no region/ZIP and conflicting dates (not used); Dec 12, 2026: WebFetch of /savings/cds-certificates-of-deposit/overview.aspx (from search) still shows unrendered APY placeholders ('rates are for Rhode Island')",
     "pages": [
       "https://www.citizensbank.com/rates/"
     ]
@@ -141,7 +141,7 @@
   "comtrust-fcu": {
     "method": "webfetch",
     "name": "Comtrust Federal Credit Union",
-    "note": "Bot check; Dec 5, 2026: search found no own rate page; Dec 6, 2026: comfedcu.org (in search results) is Communication FCU (OK/KS), a different credit union; Dec 10, 2026: search found no own rate page; BestCashCow's Comtrust page lists rates only under the page's own date heading (no rate date; not used)",
+    "note": "Bot check; Dec 5, 2026: search found no own rate page; Dec 6, 2026: comfedcu.org (in search results) is Communication FCU (OK/KS), a different credit union; Dec 10, 2026: search found no own rate page; BestCashCow's Comtrust page lists rates only under the page's own date heading (no rate date; not used); Dec 12, 2026: search again found no own rate page (aggregators only)",
     "pages": [
       "https://www.comtrustfcu.com/"
     ]
@@ -260,7 +260,7 @@
   "keybank": {
     "method": "webfetch",
     "name": "KeyBank",
-    "note": "ZIP box did not take 06385 in the browser; rates page shows Cleveland 44114 by default; Dec 7, 2026: WebFetch of /content/kco/us/en/personal/cd/tiered-cd-rates.html (from search) shows no APYs and no location",
+    "note": "ZIP box did not take 06385 in the browser; rates page shows Cleveland 44114 by default; Dec 7, 2026: WebFetch of /content/kco/us/en/personal/cd/tiered-cd-rates.html (from search) shows no APYs and no location; Dec 12, 2026: WebFetch of /html/tiered-cd-rates.html (from search) shows only a blank APY placeholder and no location",
     "pages": [
       "https://www.key.com/personal/cd/tiered-cd-rates.html"
     ],
@@ -298,7 +298,7 @@
   "manchester-municipal-fcu": {
     "method": "webfetch",
     "name": "Manchester Municipal Federal Credit Union",
-    "note": "Bot check; Dec 2, 2026: search found no rate page (mmfcu.org is Mid Minnesota FCU, a different credit union); Dec 7, 2026: search again found no own rate page (only aggregator/financials pages)",
+    "note": "Bot check; Dec 2, 2026: search found no rate page (mmfcu.org is Mid Minnesota FCU, a different credit union); Dec 7, 2026: search again found no own rate page (only aggregator/financials pages); Dec 12, 2026: search again found no own rate page (aggregators only)",
     "pages": [
       "https://www.mmfcu.net/"
     ]
@@ -306,7 +306,7 @@
   "mdc-employees-cu": {
     "method": "webfetch",
     "name": "Metropolitan District Employees Credit Union",
-    "note": "Tiny site; may not post rates",
+    "note": "Tiny site; may not post rates; Dec 12, 2026: search found no rate page",
     "pages": [
       "http://www.mdecu.org/"
     ]
@@ -418,9 +418,9 @@
   "self-help-fcu": {
     "method": "webfetch",
     "name": "Self-Help Federal Credit Union",
-    "note": "Bot check on curl. WebFetch is refused for URLs that only the checker printed; it works for URLs returned by a WebSearch in the same run (Dec 2, 2026). Rates page dated 'Rates Effective: 3/1/2025' (Dec 2, 2026); Dec 5, 2026: WebFetch of self-helpfcu.org/rates and www.self-helpfcu.org/rates (from search) both print 'Rates effective as of May 1, 2026'; Dec 11, 2026: self-helpfcu.org/rates now redirects to self-help.org/rates, which WebFetch opened but which shows no rate figures (links only to Account Rates); self-help.org returns 403 to curl; rows kept unchanged",
+    "note": "Bot check on curl. WebFetch is refused for URLs that only the checker printed; it works for URLs returned by a WebSearch in the same run (Dec 2, 2026). Rates page dated 'Rates Effective: 3/1/2025' (Dec 2, 2026); Dec 5, 2026: WebFetch of self-helpfcu.org/rates and www.self-helpfcu.org/rates (from search) both print 'Rates effective as of May 1, 2026'; Dec 11, 2026: self-helpfcu.org/rates now redirects to self-help.org/rates, which WebFetch opened but which shows no rate figures (links only to Account Rates); self-help.org returns 403 to curl; rows kept unchanged; Dec 12, 2026: rates now on www.self-help.org/rates/account-rates (found by WebSearch; 'Effective Date: December 1, 2026'; one table for Self-Help FCU and Self-Help CU); WebFetch it after a WebSearch returns it",
     "pages": [
-      "https://self-helpfcu.org/rates"
+      "https://www.self-help.org/rates/account-rates"
     ]
   },
   "selfreliance-fcu": {
@@ -441,7 +441,7 @@
   "td-bank": {
     "method": "webfetch",
     "name": "TD Bank",
-    "note": "Rates by location; script page. Location picker (select #dropdownState) did not take Connecticut in the headless browser (Nov 30, 2026); Dec 1, 2026: selecting Connecticut and clicking 'Set my location' left the location cookie at the default (TX/Dallas) and the page never shows the chosen location, so rates can't be confirmed for CT; needs WebFetch or a working location step; Dec 2, 2026: WebFetch of the CD page shows no location and only an undated 1.00% Choice CD table; Dec 7, 2026: WebFetch of /certificates-of-deposit/choice-cd (from search) shows blank promotional APYs, 1.00% non-promotional, no location and no date",
+    "note": "Rates by location; script page. Location picker (select #dropdownState) did not take Connecticut in the headless browser (Nov 30, 2026); Dec 1, 2026: selecting Connecticut and clicking 'Set my location' left the location cookie at the default (TX/Dallas) and the page never shows the chosen location, so rates can't be confirmed for CT; needs WebFetch or a working location step; Dec 2, 2026: WebFetch of the CD page shows no location and only an undated 1.00% Choice CD table; Dec 7, 2026: WebFetch of /certificates-of-deposit/choice-cd (from search) shows blank promotional APYs, 1.00% non-promotional, no location and no date; Dec 12, 2026: search found only aggregator pages and the product pages already tried",
     "pages": [
       "https://www.td.com/us/en/personal-banking/certificates-of-deposit",
       "https://www.td.com/us/en/personal-banking/savings-accounts"
