@@ -1,0 +1,185 @@
+{
+  "feed": "exec-jobs",
+  "run": {
+    "started": "2026-12-13T02:41:52-05:00",
+    "finished": "2026-12-13T03:03:15-05:00",
+    "searches": 117,
+    "errors": [
+      "Careers boards failing (items not reported gone): 19 Workday boards answered HTTP 429/422 on the full sweep; SchoolsFirst read on a retry ~15 minutes later (two new VP postings; its job detail pages still 429, so no pay or work mode), and 18 still answered 429 on two retries (SECU NC, BECU, RBFCU, Broadview, Redstone, CEFCU, Virginia CU, Service CU, Wescom, Truliant, WSECU, TDECU, Georgia's Own, Connexus, GTE, APGFCU, JSC, LGE); 3850 NCPD and 65722 Freedom Northwest careers pages 404; CUInsight job board 403",
+      "CUES job board: page 0 read live (North Star COO, CCU of Florida CIO, Feliciana CEO and Frontwave VP Consumer Lending all tracked; the rest below VP); page 1 only as a stored copy from Dec 12 (all VP-and-up postings tracked)",
+      "Not re-checked today: Workday 429 rows (Georgia's Own VP, Accounting, VP, Product & Marketing and SVP, Senior Credit Officer; SECU NC VP QA Engineering, SVP Identity & Access Management, VP Identity Access Management and Associate EVP Cyber Defense; Broadview VP, Payments Strategy and VP, Cyber Assurance & Defense; WSECU VP, Consumer Lending; RBFCU VP, Project Management Office); job-site-only rows where search and fetch tools returned only stored copies of unknown date (First Tech VP, Payment Operations, VP, Data Governance, SVP, Market Risk Management, VP, Total Rewards and VP, Information Security; Golden 1 VP, Enterprise Risk Officer; Security Service SVP, Enterprise PMO; Canvas VP, Mortgage Operations & Capital Markets; Everwise VP, Accounting; Oregon State CU VP, Corporate Finance; USAlliance VP, Retail Network & Membership Growth; SDFCU VP, Human Resources). Teal and Ladders refuse curl (403). All kept open until 30 days without a current copy",
+      "Job-site lookups (67 credit unions): one add (Everwise VP, Information Technology Infrastructure + Operations, Ladders read live: 'Reposted 1 week ago'). Leads not added: Golden 1 VP Deputy General Counsel (Teal stored copy only) and VP - Chief Information Security Officer (recruiter.com copy now 404); SRP FCU Vice President, Lending (Teal stored copy only; SRP earlier named Kelley Martin VP of Lending); VyStar SVP, Loan Administration, First Community CU (OR) VP of Application Development and Whitefish CU VP Regional Operations Manager (Teal stored copies only); BFSFCU Vice President - Treasurer (Teal, undated); Shell FCU VP of Projects (copy now 404); DATCU VP Collections (expired); Self-Help VP Marketing & Communication (copy gone, employer unclear); VyStar Regional Vice President (Ladders only, as before)",
+      "Board mapping: Frontwave (iCIMS, its VP Consumer Lending posting gave pay and on-site) and OE Federal CU (iCIMS, no VP jobs) mapped; Greater Nevada's iCIMS board read 0 jobs (left unmapped); Alliant's iCIMS board answered 404 again",
+      "Cornerstone Resources (Credit Union Job Network): United Labor CU CEO, Superior Choice CU COO and Civic Central CU CEO still only on CareerBuilder stored copies marked '30+ days ago' - not added",
+      "Board leads out of scope: California CU VP, Mortgage Loan Officer, Freedom First VP Mortgage Loan Originator, Nusenda VP Commercial Relationship Manager and First Community CU (TX) Vice President Commercial Lending (producers), Keesler EverSouth Mortgage VP and ORNL 7 Mortgage President (subsidiaries), Meridian Trust VP Branch Leader (single branch), De Novo Bank CFO (Shanley; a bank), Navari COO (Zealyst; MCUL's CUSO); Shanley 'Just Filled' Park Community CSCO and UCU CTO already Filled",
+      "Logos: added first-tech-fcu, wright-patt, everwise, logix-fcu and columbia-cu from third-party copies because their sites refuse us (verify_logos: BLOCKED; columbia-cu STALE-RISK, source dated Aug 2024) - confirm when the sites answer; still missing: bfsfcu (only a white-on-blue tile found), black-hills-fcu, oregon-state-cu"
+    ]
+  },
+  "reviewed": [],
+  "adds": [
+    {
+      "fields": {
+        "organization": "SchoolsFirst Federal Credit Union",
+        "level": "EVP / SVP / VP",
+        "status": "Open",
+        "job_location": "Tustin, CA",
+        "size_band": "$5B+",
+        "city": "Tustin",
+        "state": "CA",
+        "org_assets": 36995.3,
+        "org_members": 1610831,
+        "assets_as_of": "Q3 2026",
+        "posted": "2026-12-08",
+        "title": "VP, Payment Services",
+        "function": "Operations",
+        "job_url": "https://schoolsfirstfcu.wd115.myworkdayjobs.com/Careers/job/Tustin-CA/Vice-President--Payment-Services_JR106599"
+      },
+      "sources": [
+        {
+          "label": "SchoolsFirst careers (Workday)",
+          "url": "https://schoolsfirstfcu.wd115.myworkdayjobs.com/Careers/job/Tustin-CA/Vice-President--Payment-Services_JR106599",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24212",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "size_band": 1,
+        "city": 1,
+        "state": 1
+      },
+      "org_slugs": {
+        "organization": "schoolsfirst-fcu"
+      }
+    },
+    {
+      "fields": {
+        "organization": "SchoolsFirst Federal Credit Union",
+        "level": "EVP / SVP / VP",
+        "status": "Open",
+        "job_location": "Tustin, CA",
+        "size_band": "$5B+",
+        "city": "Tustin",
+        "state": "CA",
+        "org_assets": 36995.3,
+        "org_members": 1610831,
+        "assets_as_of": "Q3 2026",
+        "posted": "2026-12-09",
+        "title": "VP, Cards & ATM Services",
+        "function": "Operations",
+        "job_url": "https://schoolsfirstfcu.wd115.myworkdayjobs.com/Careers/job/Tustin-CA/Vice-President--Cards---ATM-Services_JR106573"
+      },
+      "sources": [
+        {
+          "label": "SchoolsFirst careers (Workday)",
+          "url": "https://schoolsfirstfcu.wd115.myworkdayjobs.com/Careers/job/Tustin-CA/Vice-President--Cards---ATM-Services_JR106573",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24212",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "size_band": 1,
+        "city": 1,
+        "state": 1
+      },
+      "org_slugs": {
+        "organization": "schoolsfirst-fcu"
+      }
+    },
+    {
+      "fields": {
+        "organization": "Everwise Credit Union",
+        "size_band": "$5B+",
+        "city": "South Bend",
+        "state": "IN",
+        "org_assets": 5786.5,
+        "org_members": 300303,
+        "assets_as_of": "Q3 2026",
+        "title": "VP, Information Technology Infrastructure + Operations",
+        "level": "EVP / SVP / VP",
+        "function": "Technology",
+        "status": "Open",
+        "work_mode": "Hybrid",
+        "job_location": "South Bend, IN",
+        "job_url": "https://www.theladders.com/job/vp-information-technology-infrastructure-operations-everwise-credit-union-south-bend-in_88125741",
+        "notes": "Everwise's own careers site couldn't be read; seen on Ladders, reposted in early December."
+      },
+      "sources": [
+        {
+          "label": "Ladders",
+          "url": "https://www.theladders.com/job/vp-information-technology-infrastructure-operations-everwise-credit-union-south-bend-in_88125741",
+          "type": "aggregator"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/60060",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "size_band": 1,
+        "city": 1,
+        "state": 1
+      },
+      "org_slugs": {
+        "organization": "everwise"
+      }
+    }
+  ],
+  "updates": [
+    {
+      "id": "2026-08-07-frontwave-credit-union-vp-consumer-lending",
+      "set": {
+        "work_mode": "On-site",
+        "pay_range": "$141K-$212K",
+        "job_location": "Oceanside, CA"
+      },
+      "note": "Frontwave's own posting (iCIMS) gives on-site in Oceanside and $141K-$212K base pay",
+      "sources": [
+        {
+          "label": "Frontwave careers (iCIMS)",
+          "url": "https://careers-frontwavecu.icims.com/jobs/1956/vice-president-of-consumer-lending-%28onsite%29/job",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "undated-caltech-employees-federal-credit-union-vp-operations",
+      "set": {
+        "status": "Closed",
+        "closed": "2026-12-13"
+      },
+      "note": "Posting came down from Caltech EFCU's employment page; no hire announced",
+      "sources": [
+        {
+          "label": "Caltech Employees FCU employment page",
+          "url": "https://www.caltechefcu.org/home/about/employment-opportunities",
+          "type": "primary"
+        }
+      ]
+    }
+  ],
+  "rechecked": [
+    "undated-schoolsfirst-federal-credit-union-vp-consumer-loan-operations",
+    "undated-schoolsfirst-federal-credit-union-vp-consumer-loan-originations",
+    "2026-09-29-north-star-community-credit-union-chief-operating-officer",
+    "2026-09-29-community-credit-union-of-florida-chief-information-officer",
+    "2026-12-01-feliciana-federal-credit-union-president-and-ceo"
+  ]
+}
