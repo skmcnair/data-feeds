@@ -1,0 +1,45 @@
+{
+  "feed": "exec-jobs",
+  "run": {
+    "started": "2026-12-14T02:41:54-05:00",
+    "finished": "2026-12-14T03:13:22-05:00",
+    "searches": 107,
+    "errors": [
+      "Careers boards failing (items not reported gone): 18 Workday boards answered HTTP 429 on the full sweep and on two retries (SECU NC, SchoolsFirst, BECU, RBFCU, Broadview, Redstone, CEFCU, Virginia CU, Service CU, Truliant, WSECU, TDECU, Georgia's Own, Connexus, GTE, APGFCU, JSC, LGE); Wescom 429 then 422; 3850 NCPD and 65722 Freedom Northwest careers pages 404; CUInsight job board 403",
+      "CUES job board (Monday, all four pages): page 1 read live, pages 2-4 only as stored copies from Dec 13; every VP-and-up posting is tracked or already closed (Charter Oak SVP CTO and Community First VP Internal Audit still show there but stay Closed: deadline passed / firm removed it)",
+      "Not re-checked today: Workday 429 rows (Georgia's Own VP, Accounting, VP, Product & Marketing and SVP, Senior Credit Officer; SECU NC VP QA Engineering, SVP Identity & Access Management, VP Identity Access Management and Associate EVP Cyber Defense; Broadview VP, Payments Strategy and VP, Cyber Assurance & Defense; WSECU VP, Consumer Lending; RBFCU VP, Project Management Office); job-site-only rows where searches found only undated or stored copies (Oregon State CU VP, Corporate Finance; First Tech VP, Payment Operations, VP, Data Governance, SVP, Market Risk Management, VP, Total Rewards, VP, Information Security and VP, Consumer Lending (Indirect Auto Lending); Golden 1 VP, Enterprise Risk Officer; Security Service SVP, Enterprise PMO; Canvas VP, Mortgage Operations & Capital Markets; USAlliance VP, Retail Network & Membership Growth; SDFCU VP, Human Resources; Columbia CU VP, Treasurer). All kept open: none has gone 30 days without a current copy yet (earliest falls due about Dec 23)",
+      "Job-site lookups (67 credit unions): no new current postings. Leads not added (expired, undated, stored copies only, or no longer on the credit union's own board): Golden 1 VP - Member Service Contact Center (Ladders refuses us; no dated copy), Landmark VP, Analytics & AI and Security Service VP, AI Strategy & Solutions (Teal only), Tinker CFO (Teal; other copies from Feb 2025), LMCU VP Commercial Systems & Operations Officer and Everwise VP, Banking Platforms (CareerBuilder '30+ days ago'), American Airlines FCU VP, AACU Information Security & IT Operations (posted Jun 2025), Ent VP of Audit (removed Dec 2025), PenFed SVP Enterprise Risk Office (not on PenFed's own board), San Francisco FCU VP of Lending Strategy and VP ERM & Audit (JobScore board gone, 410), AllSouth VP of Marketing & Digital Services (not on AllSouth's open-positions page), Vibe VP of Risk (CUES deadline Aug 1, 2026), Apple FCU VP of Strategic Implementation and VP, Member Solutions, Whitefish VP of IT, Coastal VP Human Resources (undated). Several Paylocity VP postings turned up with no employer named; Paylocity's job pages answer 'Job Not Found' to us, so none could be checked",
+      "Board mapping: Golden 1 and Royal CU recorded as Dayforce portals (unsupported); Eastman's SilkRoad board (seen in search results) answers 404, left blocked",
+      "Monday league boards: GoWest (RSS), New England (CCUA, two pages) and Wisconsin league boards read - only tracked openings (Greylock VP, Real Estate Lending; Winnebago VP, Finance) plus Brewery CU's 'VP of Finance' listing that describes an Operations Manager (left out as before). League rotation this week: Carolinas and The League of CUs & Affiliates - search showed only the leagues' own jobs; next week MCUL and Ohio. Cornerstone's Credit Union Job Network still down (HTTP 521)",
+      "Review searches (30-day Monday lookback): no new credit union openings. Expired CUES postings not added: Capital CU (WI) SVP of Operations (DDJ Myers, deadline Sep 18) and InTouch CU SVP / Chief Growth Officer (deadline Oct 30); Seattle CU's SVP, Impact & Growth is no longer on its Rippling board",
+      "Board leads out of scope: California CU VP, Mortgage Loan Officer, Freedom First VP Mortgage Loan Originator, Nusenda VP Commercial Relationship Manager and First Community CU (TX) Vice President Commercial Lending (producers), Keesler EverSouth Mortgage VP and ORNL 7 Mortgage President (subsidiaries), Meridian Trust VP Branch Leader (single branch), De Novo Bank CFO (Shanley; a bank), Navari COO (Zealyst; MCUL's CUSO); Shanley 'Just Filled' Park Community CSCO and UCU CTO already Filled",
+      "Inbox: CU Today's JAFCU story (NCUA suit against the former CEO's husband) and Bank Midwest's CEO retirement (a bank) are not openings",
+      "Logos still missing: bfsfcu, black-hills-fcu, oregon-state-cu (their sites refuse us until late Dec; searched Built In, CUInsight, CB Insights, chamber and review sites - only a 128px icon for Black Hills, no full logo). Monday logo check: 149 current, 8 confirmed, 12 reviewed, no MISMATCH; apple-fcu, everwise, first-tech-fcu, logix-fcu, point-breeze-cu and wright-patt BLOCKED, columbia-cu and greenstate STALE-RISK, sdfcu and highway-alliance-cu NO-SITE (SSL error / connection reset) - no source from the last 12 months found to confirm them",
+      "add_repo tool not available in this session (the repo was already in scope with push access); cloned with git directly"
+    ]
+  },
+  "reviewed": [
+    "55bf4a724be0",
+    "4692109c1a6c",
+    "a7d0d19c281d"
+  ],
+  "adds": [],
+  "updates": [
+    {
+      "id": "2026-11-23-everwise-credit-union-vp-accounting",
+      "set": {
+        "job_url": "https://jofdav.com/jobs/52435829-vice-president-of-accounting",
+        "job_location": "South Bend or Indianapolis, IN"
+      },
+      "note": "Newer job-site copy (Jofdav, 'posted 3 days ago'); open to candidates in the South Bend or Indianapolis market",
+      "sources": [
+        {
+          "label": "Jofdav (newer copy)",
+          "url": "https://jofdav.com/jobs/52435829-vice-president-of-accounting",
+          "type": "aggregator"
+        }
+      ]
+    }
+  ],
+  "rechecked": []
+}
