@@ -1,0 +1,279 @@
+{
+  "feed": "mergers",
+  "run": {
+    "started": "2026-12-15T03:33:00-05:00",
+    "finished": "2026-12-15T03:52:48-05:00",
+    "searches": 71,
+    "errors": [
+      "Repo: the add_repo tool was not offered in this session (one ToolSearch, no match); the repo was already in this session's GitHub scope, so it was cloned and pushed directly.",
+      "Inbox: 16 articles. Credit Union Daily's 'Two Small Connecticut CUs' is Trumbull CU/Science Park FCU (added; it also answers the open question on Hartford Business Journal's Dec 11 story). The Business Journals' Colorado/Montana headline matches On Tap/Sky FCU's NCUA approval, already tracked. First Hawaiian/TriCo is bank-to-bank and the other 13 are unrelated company news; those were judged from headline and summary.",
+      "Sweep: no other new in-scope deal found in the last 3 days. NCUA's proposed-merger list still shows its Dec 2 update; only its newest 10 rows were read today (all tracked). CT DOB's mergers page lists nothing proposed, and the bulletins found online don't reach December.",
+      "Columbiana County School Employees CU/ASECU, left out on Dec 14 because no news had been found, was added: two news reports confirm it. Still not added: Bothwell Hospital Employees CU into R-G FCU and Salina Municipal CU into Great Plains FCU (both Dec 1) and Cogic CU into Essential CU (Oct 1). Only Fed NIC data lists them; NCUA shows all three active and no release or news was found. Jackson Area FCU (closed by NCUA, members and shares assumed by Five Star CU, Oct 1) is a liquidation, not a merger, so it was left out.",
+      "Re-checks: all 25 checked, plus 6 other open deals. Every merging CU in an open deal is still Active at NCUA and every bank partner is active at FDIC. No published result found for Members Plus (Dec 14), HACU (Dec 4), ANCO (Dec 9), Summit Hampton Roads (Dec 9), Baker Hughes (Dec 8), Fort Peck (Dec 4), Delta Refining (Dec 2), West Tennessee (Dec 1), OPEFCU (Nov 24), P&S (Nov 16), NRS (Nov 8) or Dunlop (Oct 28). Texas Trust/My CU's exact legal date: still not confirmed by a primary source.",
+      "Blocked or unreachable: Hartford Business Journal, one CU Today article, the On Tap member site and CommonWealth One's merger page.",
+      "Logos: added ASECU (checked against its live header) and Science Park FCU (its site refused two requests with 403, then answered the finder's rerun; logo taken from the live header, not re-requested for the checker). None found for Trumbull CU (no website) or Columbiana County School Employees CU (its address now shows ASECU). Apple FCU's flag stays: Wikimedia answered 429 (rate limit) again and Apple's site blocks automated checks. The 23 logos missing yesterday were not searched again today.",
+      "Web use: about 107 searches and page fetches, over the 100-call limit for a scheduled run; web work stopped there."
+    ]
+  },
+  "reviewed": [
+    "149edf608bd0",
+    "1d608173d650",
+    "7b394744be63",
+    "51ad62bbb5be",
+    "8cb8bdaf17cf",
+    "08c6528e73c0",
+    "db78fbc432c5",
+    "fc0f9056bf37",
+    "393ff29eb31f",
+    "26ef4267f3b5",
+    "009cd1d7a9f0",
+    "2357d8cf0320",
+    "2236a9740cdd",
+    "467edb257b27",
+    "73114663a2b4",
+    "64055fcd92b7"
+  ],
+  "adds": [
+    {
+      "fields": {
+        "announced": "2026-12-03",
+        "acquirer": "Science Park Federal Credit Union",
+        "partner": "Trumbull Credit Union",
+        "deal_type": "CU merger",
+        "status": "Announced",
+        "expected_close": "Not Disclosed",
+        "ceo": "Michelle Poudrier",
+        "acquirer_ceo": "Michelle Poudrier",
+        "partner_ceo": "Ross Murray",
+        "acquirer_city": "New Haven",
+        "partner_city": "Trumbull",
+        "acquirer_assets": "$3.6M",
+        "acquirer_members": 572,
+        "acquirer_locations": 1,
+        "partner_assets": "$2.7M",
+        "partner_members": 413,
+        "partner_locations": 1,
+        "combined_assets": "$6.3M",
+        "combined_members": 985,
+        "combined_locations": 2,
+        "footprint": "CT",
+        "state": "CT",
+        "partner_state": "CT",
+        "size_as_of": "Q3 2026",
+        "next_steps": "Connecticut Department of Banking approval of the merger application (filed Dec 3, 2026)",
+        "notes": "Added 2026-12-15 (missed at announcement). Trumbull CU and Science Park FCU applied to the Connecticut Department of Banking on Dec 3, 2026 to merge, with Science Park as the continuing credit union (Credit Union Daily, Dec 14, 2026, citing Hartford Business Journal reporting). No closing date, member vote date or release from either credit union has been found, and the merger is not yet on NCUA's proposed-merger list or the department's mergers page. Trumbull CU earlier agreed to a department consent order, without admitting or denying the findings, over governance, recordkeeping and compliance problems cited for Dec 31, 2022 to about Sep 30, 2025 (Credit Union Daily)."
+      },
+      "org_slugs": {
+        "acquirer": "science-park-fcu",
+        "partner": "trumbull-cu"
+      },
+      "sources": [
+        {
+          "label": "Credit Union Daily, Dec 14, 2026",
+          "url": "https://thecudaily.com/two-small-connecticut-cus-aiming-to-connect-in-merger/",
+          "type": "trade_press"
+        },
+        {
+          "label": "NCUA record, Science Park FCU (Sep 30, 2026 call report)",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/3790",
+          "type": "regulator"
+        },
+        {
+          "label": "NCUA record, Trumbull CU (Sep 30, 2026 call report)",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/61838",
+          "type": "regulator"
+        },
+        {
+          "label": "Credit Union Daily (Trumbull CU consent order)",
+          "url": "https://thecudaily.com/new-details-revealed-around-why-one-small-cu-entered-into-consent-order/",
+          "type": "trade_press"
+        }
+      ],
+      "field_sources": {
+        "acquirer_ceo": 1,
+        "ceo": 1,
+        "acquirer_city": 1,
+        "acquirer_assets": 1,
+        "acquirer_members": 1,
+        "acquirer_locations": 1,
+        "state": 1,
+        "size_as_of": 1,
+        "combined_assets": 1,
+        "combined_members": 1,
+        "combined_locations": 1,
+        "footprint": 1,
+        "partner_ceo": 2,
+        "partner_city": 2,
+        "partner_assets": 2,
+        "partner_members": 2,
+        "partner_locations": 2,
+        "partner_state": 2,
+        "announced": 0,
+        "acquirer": 0,
+        "partner": 0,
+        "deal_type": 0,
+        "status": 0,
+        "expected_close": 0,
+        "next_steps": 0,
+        "notes": 0
+      }
+    },
+    {
+      "fields": {
+        "announced": "2026-10-02",
+        "acquirer": "Associated School Employees Credit Union",
+        "partner": "Columbiana County School Employees Credit Union",
+        "deal_type": "CU merger",
+        "status": "Completed",
+        "expected_close": "Completed",
+        "completed": "2026-10-01",
+        "ceo": "Michael Kurish",
+        "acquirer_ceo": "Michael Kurish",
+        "partner_ceo": "Jennifer McCloskey",
+        "acquirer_city": "Youngstown",
+        "partner_city": "Lisbon",
+        "acquirer_assets": "$222.1M",
+        "acquirer_members": 15653,
+        "acquirer_locations": 4,
+        "partner_assets": "$6.0M",
+        "partner_members": 813,
+        "partner_locations": 1,
+        "combined_assets": "$228.2M",
+        "combined_members": 16466,
+        "combined_locations": 5,
+        "footprint": "OH",
+        "state": "OH",
+        "partner_state": "OH",
+        "size_as_of": "Q2 2026",
+        "notes": "Added 2026-12-15 (missed at announcement). The Business Journal (Youngstown, Oct 2, 2026) reported that Columbiana County School Employees CU officially merged into ASECU on Thursday, Oct 1, 2026; that report is the first public notice found. ASECU keeps a Lisbon branch at 330-B N. Market St., the former credit union's office. Federal Reserve NIC data (via BankRegReports) also gives Oct 1, 2026; NCUA still lists Columbiana County School Employees CU as active, but its last call report is Jun 30, 2026. Sizes are frozen at that quarter for both credit unions."
+      },
+      "org_slugs": {
+        "acquirer": "asecu",
+        "partner": "columbiana-county-school-employees-cu"
+      },
+      "sources": [
+        {
+          "label": "The Business Journal (Youngstown), Oct 2, 2026",
+          "url": "https://businessjournaldaily.com/asecu-columbiana-county-school-employees-credit-union-merge/",
+          "type": "trade_press"
+        },
+        {
+          "label": "Credit Union Daily, Oct 5, 2026",
+          "url": "https://thecudaily.com/columbiana-county-schools-ecu-associated-school-ecu-now-in-the-same-class/",
+          "type": "trade_press"
+        },
+        {
+          "label": "NCUA call report data, Jun 30, 2026",
+          "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
+          "type": "regulator"
+        },
+        {
+          "label": "NCUA record, Associated School Employees CU",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68587",
+          "type": "regulator"
+        },
+        {
+          "label": "NCUA record, Columbiana County School Employees CU",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/63676",
+          "type": "regulator"
+        },
+        {
+          "label": "BankRegReports: credit union mergers (Federal Reserve NIC data)",
+          "url": "https://www.bankregreports.com/events/mergers/credit-unions/",
+          "type": "aggregator"
+        }
+      ],
+      "field_sources": {
+        "acquirer_assets": 2,
+        "acquirer_members": 2,
+        "acquirer_locations": 2,
+        "partner_assets": 2,
+        "partner_members": 2,
+        "partner_locations": 2,
+        "combined_assets": 2,
+        "combined_members": 2,
+        "combined_locations": 2,
+        "footprint": 2,
+        "size_as_of": 2,
+        "acquirer_city": 2,
+        "partner_city": 2,
+        "state": 2,
+        "partner_state": 2,
+        "ceo": 3,
+        "acquirer_ceo": 3,
+        "partner_ceo": 4,
+        "announced": 0,
+        "acquirer": 0,
+        "partner": 0,
+        "deal_type": 0,
+        "status": 0,
+        "expected_close": 0,
+        "completed": 0,
+        "notes": 0
+      }
+    }
+  ],
+  "updates": [
+    {
+      "id": "undated-norstar-federal-credit-union-healthcare-plus-federal-credit-union",
+      "set": {
+        "status": "Members approved",
+        "next_steps": "Legal merger on Jan 1, 2027",
+        "notes": "On NCUA's proposed-merger list. Healthcare Plus says its members passed the merger vote (special meeting in Aberdeen set for Dec 8, 2026; no tally published) and that the effective date will be Jan 1, 2027. Norstar, the surviving credit union, also gives Jan 1, 2027 as the legal date, with systems integration targeted for Q3 2027. All Healthcare Plus employees are retained and its Aberdeen branch stays open."
+      },
+      "note": "Healthcare Plus members passed the merger vote; the merger takes effect Jan 1, 2027",
+      "sources": [
+        {
+          "label": "Healthcare Plus FCU merger updates (vote passed)",
+          "url": "https://www.hcpfcu.coop/merger",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "undated-communityamerica-credit-union-westreet-credit-union",
+      "set": {
+        "notes": "NCUA approved (joint release Oct 14, 2026). WeStreet members approved the merger at the Nov 20, 2026 special meeting; CommunityAmerica confirmed the result in a Dec 10, 2026 release, with no vote tally. The credit unions legally merge on January 1, 2027. Combined CU operates as CommunityAmerica under CEO Lisa Ginter; WeStreet CEO Greg Gallant becomes market president for Oklahoma and Arkansas. No WeStreet branch closures."
+      },
+      "note": "CommunityAmerica's Dec 10 release confirms WeStreet members approved the merger; legal merger still set for Jan 1, 2027",
+      "sources": [
+        {
+          "label": "CommunityAmerica release: WeStreet members approve merger (Dec 10, 2026)",
+          "url": "https://www.communityamerica.com/news/westreet-members-approve-merger",
+          "type": "primary"
+        }
+      ]
+    }
+  ],
+  "rechecked": [
+    "2026-10-21-penair-credit-union-fort-mcclellan-credit-union",
+    "2026-02-05-hanscom-federal-credit-union-alden-credit-union",
+    "2026-01-08-zeal-credit-union-the-miners-state-bank",
+    "2025-11-18-boeing-employees-credit-union-safe-credit-union",
+    "undated-cy-fair-federal-credit-union-baker-hughes-federal-credit-union",
+    "undated-daniels-sheridan-federal-credit-union-fort-peck-community-federal-credit-union",
+    "undated-first-south-financial-federal-credit-union-delta-refining-co-emp-federal-credit-un",
+    "undated-kimberly-clark-credit-union-the-west-tennessee-credit-union",
+    "undated-hope-federal-credit-union-nrs-community-development-federal-credit-union",
+    "undated-port-washington-federal-credit-union-great-neck-school-employees-federal-credit-un",
+    "2026-12-08-vystar-credit-union-sharonview-federal-credit-union",
+    "2026-10-19-dfcu-financial-credit-union-gulfside-bank",
+    "2026-10-13-michigan-state-university-federal-credit-union-university-federal-credit-union",
+    "2026-10-08-first-responders-credit-union-lynn-firemen-s-federal-credit-union",
+    "2026-10-05-unity-financial-credit-union-gha-federal-credit-union",
+    "2026-10-05-on-tap-credit-union-sky-federal-credit-union",
+    "2026-10-01-consumers-credit-union-scott-credit-union",
+    "undated-f-and-a-federal-credit-union-ontario-public-employees-federal-credit-union",
+    "undated-streator-onized-credit-union-anco-community-credit-union",
+    "2026-09-25-gulf-winds-credit-union-peoples-exchange-bank",
+    "2026-09-03-sierra-central-credit-union-first-u-s-community-credit-union",
+    "2026-08-25-gulf-winds-credit-union-madison-county-community-bank",
+    "undated-bp-federal-credit-union-southern-star-credit-union",
+    "2026-04-02-metro-credit-union-members-plus-credit-union",
+    "undated-baxter-credit-union-healthcare-associates-credit-union",
+    "2026-06-15-nutmeg-state-financial-credit-union-new-haven-teachers-federal-credit-union",
+    "undated-firefighters-credit-union-p-and-s-credit-union",
+    "undated-credit-union-1-first-class-community-credit-union",
+    "undated-credit-union-1-gulf-coast-federal-credit-union"
+  ]
+}
