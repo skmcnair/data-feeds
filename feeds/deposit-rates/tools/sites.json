@@ -23,9 +23,9 @@
   "afn-cu": {
     "method": "webfetch",
     "name": "America's First Network Credit Union",
-    "note": "Site returned 503; Dec 2, 2026: search found no rate page on afncu.com; Dec 12, 2026: search again found no own rate page; Dec 14, 2026: search again found no own rate page",
+    "note": "Refuses curl; WebFetch works on /rates/ once an 'extended' WebSearch returns it (a 'standard' one did not). First load Dec 15, 2026.",
     "pages": [
-      "https://www.afncu.com/"
+      "https://www.afncu.com/rates/"
     ]
   },
   "alero-financial": {
@@ -62,7 +62,7 @@
   "bank-of-america": {
     "method": "webfetch",
     "name": "Bank of America",
-    "note": "Bot check; rates by ZIP; Dec 2, 2026: WebFetch of /deposits/bank-account-interest-rates/ shows no rates until a ZIP is entered; Dec 7, 2026: WebFetch of /deposits/bank-cds/cd-accounts/ (from search) shows only APY ranges (Featured 0.11%-4.00%, as of 11/18/2026) with no ZIP/location and no per-term rates; Dec 11, 2026: WebFetch of /deposits/bank-cds/featured-cd/ (from search) shows no APYs until a ZIP is entered (APY 'accurate as of 11/18/2026'); Dec 13, 2026: WebFetch of /deposits/bank-cds/standard-term-cd/ (from search) shows no APYs until a ZIP is entered (APY 'accurate as of 11/18/2026')",
+    "note": "Bot check; rates by ZIP; Dec 2, 2026: WebFetch of /deposits/bank-account-interest-rates/ shows no rates until a ZIP is entered; Dec 7, 2026: WebFetch of /deposits/bank-cds/cd-accounts/ (from search) shows only APY ranges (Featured 0.11%-4.00%, as of 11/18/2026) with no ZIP/location and no per-term rates; Dec 11, 2026: WebFetch of /deposits/bank-cds/featured-cd/ (from search) shows no APYs until a ZIP is entered (APY 'accurate as of 11/18/2026'); Dec 13, 2026: WebFetch of /deposits/bank-cds/standard-term-cd/ (from search) shows no APYs until a ZIP is entered (APY 'accurate as of 11/18/2026'); Dec 15, 2026: WebFetch of /cd/ (from search) shows only APY ranges (Featured 0.11%-4.00%, as of 11/18/2026), no location",
     "pages": [
       "https://www.bankofamerica.com/deposits/bank-account-interest-rates/?zip=06385"
     ]
@@ -141,9 +141,10 @@
   "comtrust-fcu": {
     "method": "webfetch",
     "name": "Comtrust Federal Credit Union",
-    "note": "Bot check; Dec 5, 2026: search found no own rate page; Dec 6, 2026: comfedcu.org (in search results) is Communication FCU (OK/KS), a different credit union; Dec 10, 2026: search found no own rate page; BestCashCow's Comtrust page lists rates only under the page's own date heading (no rate date; not used); Dec 12, 2026: search again found no own rate page (aggregators only); Dec 14, 2026: search again found no own rate page (aggregators only)",
+    "note": "Bot check on curl (403). Dec 15, 2026: an 'extended' WebSearch returned its own pages: /certificates-of-deposit/ (WebFetch) shows undated 0.25%-0.40% certificates while DepositAccounts shows an undated 4.25% for the same terms, so neither was used; /products/savings/savings-accounts/ failed in WebFetch (client error).",
     "pages": [
-      "https://www.comtrustfcu.com/"
+      "https://www.comtrustfcu.com/certificates-of-deposit/",
+      "https://www.comtrustfcu.com/products/savings/savings-accounts/"
     ]
   },
   "cse-cu": {
@@ -170,7 +171,7 @@
   "ct-postal-fcu": {
     "method": "webfetch",
     "name": "Connecticut Postal Federal Credit Union",
-    "note": "No website on NCUA's record; may not post rates; Dec 13, 2026: search found no website or rate page (aggregator listings only)",
+    "note": "No website on NCUA's record; may not post rates; Dec 13, 2026: search found no website or rate page (aggregator listings only); Dec 15, 2026: 'standard' and 'extended' searches found no website or rate page",
     "pages": []
   },
   "ct-state-police-cu": {
@@ -184,17 +185,20 @@
   "dime-bank": {
     "method": "webfetch",
     "name": "Dime Bank",
-    "note": "Refuses curl and WebFetch. Aggregators (MonitorBankRates Aug 28, 2026; BestCashCow 2025) are too old to use; Dec 2, 2026: search found no rate page on dime-bank.com; Dec 3, 2026: search again found no rate page (thedimebank.com is The Dime Bank of Pennsylvania, a different bank); Dec 6, 2026: search found dime-bank.bank/rates/cd-rates, which also returns a bot check to curl and WebFetch; DepositAccounts' Dime Bank page shows no dates (not used); Dec 7, 2026: search found no own rate page; switchwize shows only a call-report average and BestCashCow one undated 30-month CD (not used); Dec 9, 2026: search found no own rate page; BestCashCow's New London CD list shows Dime (East Lyme) 1-year 0.20% with no rate date (not used); Dec 10, 2026: search found no own rate page; BestCashCow's Dime Bank page lists rates only under the page's own date heading (no rate date; not used); Dec 11, 2026: search again found no own rate page (aggregators only); Dec 13, 2026: search again found no own rate page (aggregators only)",
+    "note": "Refuses curl (403); WebFetch works on these pages once an 'extended' WebSearch returns it (a 'standard' one did not). First load Dec 15, 2026. thedimebank.com (Pennsylvania) and dime.com (New York) are different banks.",
     "pages": [
-      "https://www.dime-bank.com/"
+      "https://www.dime-bank.bank/rates/cd-rates",
+      "https://www.dime-bank.bank/rates/account-rates",
+      "https://www.dime-bank.bank/bank/start-saving/deposit-accelerator-money-market"
     ]
   },
   "dutch-point-cu": {
     "method": "webfetch",
     "name": "Dutch Point Credit Union",
-    "note": "Refuses curl; WebFetch works but no rate page found yet. Aggregator data is from 2025; Dec 2, 2026: search found no rate page; BestCashCow data is dated Sep 7, 2024; Dec 5, 2026: search again found no rate page; Dec 7, 2026: search again found no own rate page; Dec 9, 2026: search again found no own rate page (only aggregator branch listings); Dec 11, 2026: search again found no own rate page; Dec 13, 2026: two searches again found no own rate page (aggregators only)",
+    "note": "Refuses curl (403); WebFetch works on /about/monthly-specials once an 'extended' WebSearch returns it (a 'standard' one did not); /rates/savings-rates (the full rate table) failed in WebFetch Dec 15, 2026 (client error). Specials loaded Dec 15, 2026; standard rates still needed. 30-month special left out: the specials page says 4.25%, its own detail page says 4.00% (as of 10/1/2026). DepositAccounts' Dutch Point rates are undated and lower than the site's (not used).",
     "pages": [
-      "https://www.dutchpoint.org/"
+      "https://www.dutchpoint.org/about/monthly-specials",
+      "https://www.dutchpoint.org/rates/savings-rates"
     ]
   },
   "ellafi-fcu": {
@@ -208,9 +212,9 @@
   "enfield-community-fcu": {
     "method": "webfetch",
     "name": "Enfield Community Federal Credit Union",
-    "note": "Bot check; Dec 5, 2026: search found no own rate page; BestCashCow rates are dated Apr 17, 2025 (too old); Dec 7, 2026: search again found no own rate page; Dec 9, 2026: search again found no own rate page; BestCashCow rates still dated Apr 17, 2025 (not used); Dec 11, 2026: search again found no own rate page (aggregators only); Dec 13, 2026: search again found no own rate page (aggregators only)",
+    "note": "Refuses curl (403); WebFetch works on /rates/ once an 'extended' WebSearch returns it (a 'standard' one did not). First load Dec 15, 2026.",
     "pages": [
-      "https://www.enfieldcommunityfcu.org/"
+      "https://enfieldcommunityfcu.org/rates/"
     ]
   },
   "essex-bank": {
@@ -269,7 +273,7 @@
   "kief-cu": {
     "method": "webfetch",
     "name": "Kief Protective Mutual Benefit Association Credit Union",
-    "note": "No website on NCUA's record; may not post rates; Dec 13, 2026: search found no website or rate page (directory listings only)",
+    "note": "No website on NCUA's record; may not post rates; Dec 13, 2026: search found no website or rate page (directory listings only); Dec 15, 2026: search found no website or rate page",
     "pages": []
   },
   "l-m-hospital-employees-fcu": {
@@ -298,17 +302,17 @@
   "manchester-municipal-fcu": {
     "method": "webfetch",
     "name": "Manchester Municipal Federal Credit Union",
-    "note": "Bot check; Dec 2, 2026: search found no rate page (mmfcu.org is Mid Minnesota FCU, a different credit union); Dec 7, 2026: search again found no own rate page (only aggregator/financials pages); Dec 12, 2026: search again found no own rate page (aggregators only); Dec 14, 2026: search again found no own rate page (aggregators only)",
+    "note": "Refuses curl (403); WebFetch works on /savings-rates/ once an 'extended' WebSearch returns it (a 'standard' one did not). First load Dec 15, 2026. No effective date printed. mmfcu.org is Mid Minnesota FCU, a different credit union.",
     "pages": [
-      "https://www.mmfcu.net/"
+      "https://www.mmfcu.net/savings-rates/"
     ]
   },
   "mdc-employees-cu": {
-    "method": "webfetch",
+    "method": "curl",
     "name": "Metropolitan District Employees Credit Union",
-    "note": "Tiny site; may not post rates; Dec 12, 2026: search found no rate page; Dec 14, 2026: search again found no rate page",
+    "note": "Rates page found Dec 15, 2026 on ww2.mdecu.org, readable with curl. It prints the current date as the effective date every day.",
     "pages": [
-      "http://www.mdecu.org/"
+      "https://ww2.mdecu.org/rates/deposit-rates"
     ]
   },
   "navigant-cu": {
@@ -328,7 +332,7 @@
   "nbt-bank": {
     "method": "webfetch",
     "name": "NBT Bank",
-    "note": "Bot check; Dec 2, 2026: search found no rate page on nbtbank.com; Dec 5, 2026: DepositAccounts' NBT page shows savings/MM but no dates and no CDs (not used); Dec 7, 2026: search again found no own rate page; Dec 9, 2026: search again found no own rate page (aggregators only); Dec 11, 2026: search again found no own rate page; Dec 13, 2026: two searches again found no own rate page (aggregators only)",
+    "note": "Bot check; Dec 2, 2026: search found no rate page on nbtbank.com; Dec 5, 2026: DepositAccounts' NBT page shows savings/MM but no dates and no CDs (not used); Dec 7, 2026: search again found no own rate page; Dec 9, 2026: search again found no own rate page (aggregators only); Dec 11, 2026: search again found no own rate page; Dec 13, 2026: two searches again found no own rate page (aggregators only); Dec 15, 2026: 'standard' and 'extended' searches found no own rate page; DepositAccounts' NBT page is undated with no CDs (not used); nbt.bank is NBT Financial Bank, a different bank",
     "pages": [
       "https://www.nbtbank.com/"
     ]
@@ -374,7 +378,7 @@
   "polam-fcu": {
     "method": "webfetch",
     "name": "Polam Federal Credit Union",
-    "note": "Deposit rates are not on /rates (loans); /personal/savings and /personal/cds show none when rendered; Dec 5, 2026: search found no own rate page; BestCashCow's polam-21502 page is a California institution; Dec 11, 2026: search found no own rate page; Dec 13, 2026: search again found no own rate page (aggregators only)",
+    "note": "Charter 21502 (Redwood City, CA, with a New Britain, CT branch). polam.org is the Los Angeles credit union (charter 19739), a different one. Deposit rates are not on polamfcu.com/rates (loans); /personal/savings and /personal/cds show none when rendered; Dec 15, 2026: two more searches (one 'extended') found no own deposit-rate page; BestCashCow rates undated (not used).",
     "pages": [
       "https://polamfcu.com/rates/"
     ]
@@ -418,7 +422,7 @@
   "self-help-fcu": {
     "method": "webfetch",
     "name": "Self-Help Federal Credit Union",
-    "note": "Bot check on curl. WebFetch is refused for URLs that only the checker printed; it works for URLs returned by a WebSearch in the same run (Dec 2, 2026). Rates page dated 'Rates Effective: 3/1/2025' (Dec 2, 2026); Dec 5, 2026: WebFetch of self-helpfcu.org/rates and www.self-helpfcu.org/rates (from search) both print 'Rates effective as of May 1, 2026'; Dec 11, 2026: self-helpfcu.org/rates now redirects to self-help.org/rates, which WebFetch opened but which shows no rate figures (links only to Account Rates); self-help.org returns 403 to curl; rows kept unchanged; Dec 12, 2026: rates now on www.self-help.org/rates/account-rates (found by WebSearch; 'Effective Date: December 1, 2026'; one table for Self-Help FCU and Self-Help CU); WebFetch it after a WebSearch returns it",
+    "note": "Bot check on curl. WebFetch is refused for URLs that only the checker printed; it works for URLs returned by a WebSearch in the same run (Dec 2, 2026). Rates page dated 'Rates Effective: 3/1/2025' (Dec 2, 2026); Dec 5, 2026: WebFetch of self-helpfcu.org/rates and www.self-helpfcu.org/rates (from search) both print 'Rates effective as of May 1, 2026'; Dec 11, 2026: self-helpfcu.org/rates now redirects to self-help.org/rates, which WebFetch opened but which shows no rate figures (links only to Account Rates); self-help.org returns 403 to curl; rows kept unchanged; Dec 12, 2026: rates now on www.self-help.org/rates/account-rates (found by WebSearch; 'Effective Date: December 1, 2026'; one table for Self-Help FCU and Self-Help CU); WebFetch it after a WebSearch returns it; Dec 15, 2026: WebSearch returned self-help.org/rates but not /rates/account-rates, and WebFetch of /rates/account-rates needed approval; not read, rows kept",
     "pages": [
       "https://www.self-help.org/rates/account-rates"
     ]
@@ -476,10 +480,13 @@
     ]
   },
   "ubi-fcu": {
-    "method": "webfetch",
-    "name": "United Business & Industry Federal Credit Union",
-    "note": "No website on NCUA's record; find it; Dec 2, 2026: no website found by search; Dec 10, 2026: still no website found; Hartford Business reports UBI planned to convert to a state charter and rename itself UBI Financial Credit Union (no site found under that name either); BestCashCow has no rates for it; Dec 13, 2026: search found no website or rate page (directory and aggregator listings only)",
-    "pages": []
+    "method": "curl",
+    "name": "UBI Financial Credit Union",
+    "note": "Formerly United Business & Industry FCU (federal charter 7244); Connecticut state charter 68750 in NCUA's Sep 30, 2026 file. Own site found Dec 15, 2026 and readable with curl. /rates carries certificates, money market and savings; the savings-accounts page carries Kasasa Saver (no date printed).",
+    "pages": [
+      "https://www.ubifcu.com/rates",
+      "https://www.ubifcu.com/grow-your-money/savings-accounts"
+    ]
   },
   "union-savings-bank": {
     "method": "browser",
