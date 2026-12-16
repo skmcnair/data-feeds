@@ -1,0 +1,119 @@
+{
+ "feed": "mergers",
+ "run": {
+  "started": "2026-12-16T03:33:41-05:00",
+  "finished": "2026-12-16T03:50:45-05:00",
+  "searches": 55,
+  "errors": [
+   "Repo: the add_repo tool was not offered in this session; the repo was already in this session's GitHub scope, so it was cloned and pushed directly.",
+   "Inbox: 14 articles. BrightBridge CU's branch closings follow its merger with Arrha CU, which was finalized in December 2025, before this feed's start, so it is out of scope. The other 12 company-news items are unrelated and were judged from headline and summary.",
+   "Not resolved: The Business Journals' Dec 15 headline 'Buffalo's largest credit union announces merger plans' could not be opened (the Google News link is too long for the fetch tool and repeated searches did not return the article). It most likely means Cornerstone Community FCU, which Business First has called Western New York's largest credit union and whose merger with Alliance Niagara FCU is already tracked. The article was not read, so no announcement date or figures were added.",
+   "Sweep: no new in-scope deal confirmed in the last 3 days. NCUA's proposed-merger list still shows its Dec 2 update; only the first part of the table was readable. CT DOB's mergers page lists nothing proposed. Still not added, because only Fed NIC data lists them and NCUA shows them active: Bothwell Hospital Employees CU into R-G FCU, Salina Municipal CU into Great Plains FCU, Cogic CU into Essential CU.",
+   "Re-checks: all 25 checked by search and against the NCUA or FDIC record of the merging institution. Martin County Co-Op is the only merging credit union in an open deal that NCUA now lists as inactive. No published vote result found for Members Plus (Dec 14), HACU (Dec 4) or P&S (Nov 16). Texas Trust/My CU's exact legal date is still not confirmed by a primary source.",
+   "Unreachable: a Hartford Business Journal article on the Unity Financial/GHA merger and an East Aurora Advertiser article would not load. The Mass. Division of Banks' November 2026 activity report still lists Alden/Hanscom, Members Plus/Metro and Lynn Firemen's/First Responders as pending.",
+   "Logos: added Baker Hughes FCU (its BHFCU mark, cropped from the merger graphic on Cy-Fair FCU's Dec 9 post; its own site blocks automated checks). Tried HEMA FCU (its address now shows Bienestar FCU) and Lynn Firemen's FCU (nothing usable) again. The other 22 missing logos were not searched again today.",
+   "Web use: about 92 searches and page fetches, plus scripted NCUA and FDIC record lookups."
+  ]
+ },
+ "reviewed": [
+  "4ff2daac2d91",
+  "71fae05299ab",
+  "013a8e01b461",
+  "e3d394237731",
+  "8f847db2a44e",
+  "25b910007a93",
+  "39d6c192ca27",
+  "9572875453fa",
+  "92de5e116034",
+  "408f77945f74",
+  "abf1c8f87926",
+  "7bb8e5f1583a",
+  "a2a4220ff022",
+  "a30f329e3ebb"
+ ],
+ "adds": [],
+ "updates": [
+  {
+   "id": "undated-hoosier-hills-credit-union-martin-county-co-op-credit-union",
+   "set": {
+    "status": "Completed",
+    "completed": "Q4 2026",
+    "expected_close": "Completed",
+    "next_steps": null,
+    "ceo": "Travis Markley",
+    "notes": "Martin County Co-Op members approved the merger on Aug 24, 2026. NCUA now lists Martin County Co-Op as inactive (seen Dec 16, 2026) after a last call report of Sep 30, 2026, so the legal merger took place in Q4 2026. The exact day is not settled: Federal Reserve NIC data (via BankRegReports) gives Nov 1, 2026, while WBIW (Oct 7, 2026) reported that the merger would officially take effect Mar 1, 2027. Hoosier Hills' release gives Mar 1, 2027 as the date members gain its products and service centers and the Loogootee office becomes a permanent Hoosier Hills service center. Indiana DFI's Jul 9, 2026 meeting agenda listed Hoosier Hills' merger application. Sizes are frozen at Sep 30, 2026."
+   },
+   "note": "NCUA now lists Martin County Co-Op as inactive: legal merger completed in Q4 2026; member integration is still set for Mar 1, 2027",
+   "sources": [
+    {
+     "label": "NCUA record, Martin County Co-Op CU (inactive; last call report Sep 30, 2026)",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/67762",
+     "type": "regulator"
+    },
+    {
+     "label": "BankRegReports: credit union mergers (Federal Reserve NIC data)",
+     "url": "https://www.bankregreports.com/events/mergers/credit-unions/",
+     "type": "aggregator"
+    },
+    {
+     "label": "Hoosier Hills: Martin County Co-Op merger (Oct 6, 2026)",
+     "url": "https://www.hoosierhills.com/martin-county-co-op-credit-union-merger",
+     "type": "primary"
+    },
+    {
+     "label": "WBIW (Oct 7, 2026)",
+     "url": "https://www.wbiw.com/2026/10/07/martin-county-co-op-credit-union-members-approve-merger-with-hoosier-hills-credit-union/",
+     "type": "trade_press"
+    }
+   ]
+  },
+  {
+   "id": "undated-cy-fair-federal-credit-union-baker-hughes-federal-credit-union",
+   "set": {
+    "status": "Members approved",
+    "expected_close": "Q4 2026",
+    "next_steps": "Legal merger on Dec 31, 2026",
+    "notes": "Baker Hughes FCU members voted on Dec 8, 2026 to approve the merger, \"overwhelmingly\" according to Cy-Fair FCU's Dec 9 post (no tally published). The merger takes effect Dec 31, 2026, and Baker Hughes accounts and systems move to Cy-Fair's on Apr 1, 2027. Baker Hughes will operate as \"Baker Hughes Federal Credit Union, a division of Cy-Fair FCU\". On NCUA's proposed-merger list; no announcement earlier than the Dec 9 post has been found."
+   },
+   "note": "Baker Hughes members approved the merger Dec 8; it takes effect Dec 31, 2026, with systems moving Apr 1, 2027",
+   "sources": [
+    {
+     "label": "Cy-Fair FCU: Baker Hughes FCU Merges with Cy-Fair FCU (Dec 9, 2026)",
+     "url": "https://cyfairfcu.org/news-events/bhfcu-merger",
+     "type": "primary"
+    }
+   ]
+  }
+ ],
+ "rechecked": [
+  "2026-07-21-gesa-credit-union-willamette-valley-bank",
+  "undated-gfa-federal-credit-union-ngm-employees-federal-credit-union",
+  "undated-cornerstone-community-federal-credit-union-alliance-niagara-federal-credit-union",
+  "undated-credit-union-1-on-the-grid-financial-federal-credit-union",
+  "undated-united-community-credit-union-quincy-postal-employees-credit-union",
+  "undated-arkansas-federal-credit-union-north-little-rock-educators-federal-credit-union",
+  "undated-tech-credit-union-great-horizons-federal-credit-union",
+  "undated-robins-financial-credit-union-harris-employees-credit-union",
+  "2026-12-09-sound-credit-union-solarity-credit-union",
+  "2026-12-09-minnesota-power-employees-credit-union-the-first-national-bank-of-proctor",
+  "2026-12-07-university-of-illinois-community-credit-union-heritage-bank-of-schaumburg",
+  "2026-12-02-tapco-credit-union-canopy-credit-union",
+  "2026-11-27-peak-credit-union-southwest-heritage-bank",
+  "2026-11-24-family-savings-credit-union-liberty-bank",
+  "2026-11-17-dade-county-federal-credit-union-evermore-bank",
+  "2026-11-10-sunmark-credit-union-directors-choice-credit-union",
+  "2026-11-10-max-credit-union-first-financial-bank",
+  "2026-10-28-selco-community-credit-union-numerica-credit-union",
+  "2026-10-27-financial-plus-credit-union-monroe-community-credit-union",
+  "2026-10-21-texas-associations-of-professionals-federal-credit-union-alamo-city-credit-unio",
+  "2026-05-15-loc-credit-union-advantage-one-credit-union",
+  "2026-05-05-team-one-credit-union-case-credit-union",
+  "undated-ascend-federal-credit-union-lge-community-credit-union",
+  "2025-11-21-saint-lawrence-federal-credit-union-the-citizens-national-bank-of-hammond",
+  "2026-04-02-metro-credit-union-members-plus-credit-union",
+  "undated-firefighters-credit-union-p-and-s-credit-union",
+  "undated-baxter-credit-union-healthcare-associates-credit-union",
+  "2025-11-18-boeing-employees-credit-union-safe-credit-union",
+  "2026-06-15-nutmeg-state-financial-credit-union-new-haven-teachers-federal-credit-union"
+ ]
+}
