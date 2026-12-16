@@ -1,0 +1,2791 @@
+{
+ "feed": "exec-jobs",
+ "run": {
+  "started": "2026-12-16T02:42:34-05:00",
+  "finished": "2026-12-16T03:31:23-05:00",
+  "searches": 63,
+  "errors": [
+   "Most of today's 39 adds come from credit unions the careers sweep can't read (own site blocks us, or no board mapped). freehire.me has a public API (GET https://freehire.me/api/v1/jobs/search?q=...&q_fields=title&company_slug=...; its robots.txt points bots to it) with posted and last-seen dates; external_id names the credit union's real job board. Every add was then checked on the credit union's own board or the recruiter's page, except Independence Teachers CU's CEO search and Nova UA's VP, Chief Strategy & Business Development Officer (LinkedIn copies on freehire only)",
+   "Careers sweep still needs fixes in tools/careers_sweep.py (not changed: reviews may only change data). ADP: page 1 returns 19 jobs and later pages 20, whatever $top says, so step $skip by 20 until meta.totalNumber jobs are read. Workday: total is 0 after the first page. Run from a temporary corrected copy today; the unfixed tool would wrongly report as gone Municipal VP, IT Infrastructure & Technology, Gulf Winds VP, Commercial and VP, Mortgage Lending, and SDCCU VP, Card Operations & Services",
+   "tools/find_logo.py lost all 31 earlier entries in refused_sites.json today (parallel threads appear to overwrite each other); restored from git and merged with today's 8. Needs a lock in refused_mark",
+   "New ways to read boards listed as unsupported: Dayforce (jobs.dayforcehcm.com/en-US/<client>/CANDIDATEPORTAL) and Paycom (paycomonline.net/v4/ats/web.php/portal/<clientkey>/career-page) list every job on their public pages in a normal browser, and each posting page opens with plain curl. Read in full today: Golden 1 (185 jobs), Mission Fed, Tinker, Oregon State, Landmark, DFCU Financial, Nuvision, Bellco, BCU, OnPoint; SDFCU, Mazuma, PrimeWay, 4U, San Francisco FCU, Ascentra, Mocse, Black Hills. Security Service's ADP MyJobs board was searched for Vice President, SVP and Project",
+   "Careers boards failing (items not reported gone): 18 Workday boards answered HTTP 429 (SECU NC, SchoolsFirst, BECU, RBFCU, Broadview, Redstone, CEFCU, Virginia CU, Service CU, Truliant, WSECU, TDECU, Georgia's Own, Connexus, GTE, APGFCU, JSC, LGE), Wescom 422; 3850 NCPD and 65722 Freedom Northwest careers pages 404; CUInsight job board 403",
+   "Not re-checked (33 open rows): Workday 429 rows (SECU NC, SchoolsFirst, RBFCU, Broadview, Georgia's Own, WSECU, LMCU); First Tech's 7 rows (site behind a Cloudflare check, no current dated copy; the 30-day rule closes them from Dec 24); VyStar VP, Social & Creative Innovation, VP, IT Network & Communications and VP, Consumer Lending, Product Innovation & Credit Analytics (not on freehire's Dec 14 copy of VyStar's board, so probably closed); Altra VP, Internal Audit; WESTconsin CEO (CUInsight 403); Civic Central CEO; Bank-Fund Staff VP, Emerging Technologies; Arrowhead VP, Associate General Counsel",
+   "Board mapping (10 a run, largest first): Stanford, CoVantage, Arizona Financial, Dupaco, Coastal1, Vantage West, Premier America, Civic, Corning, HawaiiUSA. Arrowhead was left out because the UKG board freehire names showed no jobs. Found but not mapped yet: Lighthouse (secure7.saashr.com/ta/6149420), Financial Partners (ADP 0826c7cc-f7bb-42f2-adf1-cbfe512467ab), Suffolk (suffolkcu.applicantpro.com), Interra (UKG INT1063INTCU), Publix Employees (UKG PUB1005PEFCU), CoastHills (ADP 0ccbc5ee-4e9e-4ab2-b85b-76af5788ba44), Credit Union 1 AK (UKG CRE1023CRDT), Michigan First and Launch (iCIMS, from Dec 15); careers_page entries with real boards: Veridian, EECU, All In, USF, WEOKIE, Northrop Grumman and Clearwater (ADP), Advia and Vibrant (Paylocity)",
+   "Leads not added: gone from the credit union's own board (Coastal1 SVP/Head of Commercial Lending & Business Banking, Amplify VP, Information Security Officer, Forest Area CMO, Silver State Schools VP, Human Resources, Sunbelt VP, Residential Mortgage Lending); on an old Nuvision portal but not its current one (VP, Commercial Lending, posted Oct 2025); producer roles (CoVantage VP Commercial Lending 2, Dupaco VP, Business Lending, Create VP Commercial Lending, Columbia and Nusenda VP Commercial Relationship Manager, Royal, DFCU, Landmark and CCU of Florida commercial officers, Apple Regional VP of Commercial Lending, First Community TX Vice President Commercial Lending, California CU and Freedom First mortgage officers); single-branch roles (Columbia, Sound, Meridian Trust, VyStar Branch VP); subsidiaries (Keesler EverSouth Mortgage, ORNL 7 Mortgage); not a credit union (De Novo Bank, Navari, Catalyst Corporate, America's Credit Unions)",
+   "Confidential searches to add if the credit union is named: CIO in Mount Pleasant, MI (Angott Search Group, posted Dec 11); Vice President of Credit Union Operations in Mattoon, IL (StaffSolutions, posted Dec 7); Vice President Finance in Chesapeake, VA (Robert Half, posted Dec 4)",
+   "CUES pages 1-2 read as stored copies from Dec 15: nothing untracked at VP and above. The Credit Union Connection's whole job list is readable at thecreditunionconnection.com/wp-json/wp/v2/job-listings?per_page=50 (44 postings, with dates); it leaves some filled jobs up",
+   "Job-site lookups: all 61 credit unions due today checked on freehire, by web search or both; no other current postings",
+   "Inbox: the Commercial Lending story is Superior Choice's tracked opening (updated); Bienestar, McCoy and Reliant have all named their next CEOs, and only Reliant's was a tracked search (already Filled); the others are not openings",
+   "Logos: 24 added for new credit unions, plus Black Hills, missing since November. Amplify was also added to the shared list before its opening proved to be gone. Still missing: independence-teachers (its page is on a school district site that refuses us), bfsfcu and oregon-state-cu (their sites refuse us; Oregon State's Dayforce page shows a broken image)",
+   "Web calls: 76 of the 100 allowed (63 searches, 13 page fetches); boards, postings and the two public job APIs were read with scripts. add_repo tool not available in this session (the repo was already in scope with push access); cloned with git directly"
+  ]
+ },
+ "reviewed": [
+  "8b72905458a6",
+  "bdc1393a8b85",
+  "9fd61d45d929",
+  "a1574713b375",
+  "be735e54f783",
+  "7beb9a1468b9",
+  "37b0ded94064",
+  "f2c5fef8c006",
+  "ea5eb66f6dcb"
+ ],
+ "adds": [
+  {
+   "fields": {
+    "posted": "2026-11-30",
+    "organization": "Independence Teachers Credit Union",
+    "title": "President & CEO",
+    "level": "CEO",
+    "function": "Executive",
+    "status": "Open",
+    "job_url": "https://freehire.me/jobs/chief-executive-officer-cornerstone-resources-yrfsryry",
+    "size_band": "Under $500M",
+    "city": "Independence",
+    "state": "MO",
+    "org_assets": 16.5,
+    "org_members": 1870,
+    "assets_as_of": "Q3 2026",
+    "search_firm": "Cornerstone Resources",
+    "job_location": "Independence, MO"
+   },
+   "sources": [
+    {
+     "label": "freehire copy of Cornerstone's LinkedIn posting",
+     "url": "https://freehire.me/jobs/chief-executive-officer-cornerstone-resources-yrfsryry",
+     "type": "aggregator"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/62620",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "search_firm": 0,
+    "job_location": 0
+   },
+   "org_slugs": {
+    "organization": "independence-teachers"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-10-20",
+    "organization": "North Jersey Federal Credit Union",
+    "title": "Chief Financial Officer",
+    "level": "C-suite",
+    "function": "Finance",
+    "status": "Open",
+    "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0c0131b9-3aa6-44d7-ac63-0741977da3c9&ccId=19000101_000001&jobId=9201507875722_1&lang=en_US",
+    "size_band": "Under $500M",
+    "city": "Totowa",
+    "state": "NJ",
+    "org_assets": 248.7,
+    "org_members": 27373,
+    "assets_as_of": "Q3 2026",
+    "pay_range": "$150K-$195K",
+    "work_mode": "On-site",
+    "job_location": "Totowa, NJ",
+    "notes": "Also oversees collections."
+   },
+   "sources": [
+    {
+     "label": "North Jersey FCU careers (ADP)",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0c0131b9-3aa6-44d7-ac63-0741977da3c9&ccId=19000101_000001&jobId=9201507875722_1&lang=en_US",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/1015",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "pay_range": 0,
+    "work_mode": 0,
+    "job_location": 0,
+    "notes": 0
+   },
+   "org_slugs": {
+    "organization": "north-jersey-fcu"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-10-21",
+    "organization": "Credit Union 1",
+    "title": "Chief Risk Officer",
+    "level": "C-suite",
+    "function": "Risk & Compliance",
+    "status": "Open",
+    "job_url": "https://recruiting2.ultipro.com/CRE1023CRDT/JobBoard/fc692493-76c8-499d-906e-2a6a1fc90506/OpportunityDetail?opportunityId=76802d87-98e5-4471-9cd0-4d8977af63be",
+    "size_band": "$1B-$5B",
+    "city": "Anchorage",
+    "state": "AK",
+    "org_assets": 1770.9,
+    "org_members": 113491,
+    "assets_as_of": "Q3 2026",
+    "job_location": "Anchorage, AK",
+    "notes": "Requires travel across Alaska, including Fairbanks, Homer and the Mat-Su."
+   },
+   "sources": [
+    {
+     "label": "Credit Union 1 careers (UKG)",
+     "url": "https://recruiting2.ultipro.com/CRE1023CRDT/JobBoard/fc692493-76c8-499d-906e-2a6a1fc90506/OpportunityDetail?opportunityId=76802d87-98e5-4471-9cd0-4d8977af63be",
+     "type": "primary"
+    },
+    {
+     "label": "freehire (job site)",
+     "url": "https://freehire.me/jobs/chief-risk-officer-credit-union-1-jxqytouf",
+     "type": "aggregator"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/66157",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 1,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 2,
+    "city": 2,
+    "state": 2,
+    "org_assets": 2,
+    "org_members": 2,
+    "assets_as_of": 2,
+    "job_location": 0,
+    "notes": 0
+   },
+   "org_slugs": {
+    "organization": "cu1-ak"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-11-19",
+    "organization": "Chief Financial Federal Credit Union",
+    "title": "Chief Operating Officer",
+    "level": "C-suite",
+    "function": "Operations",
+    "status": "Open",
+    "job_url": "https://easyapply.co/job/chief-executive-officer-coo",
+    "size_band": "Under $500M",
+    "city": "Rochester Hills",
+    "state": "MI",
+    "org_assets": 247.1,
+    "org_members": 21285,
+    "assets_as_of": "Q3 2026",
+    "job_location": "Rochester Hills, MI",
+    "notes": "Posting runs to Dec 19, 2026."
+   },
+   "sources": [
+    {
+     "label": "Chief Financial careers (GetHired)",
+     "url": "https://easyapply.co/job/chief-executive-officer-coo",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/4271",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "job_location": 0,
+    "notes": 0
+   },
+   "org_slugs": {
+    "organization": "chief-financial"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-11-23",
+    "organization": "Nova UA Federal Credit Union",
+    "title": "VP, Chief Strategy & Business Development Officer",
+    "level": "C-suite",
+    "function": "Strategy",
+    "status": "Open",
+    "job_url": "https://freehire.me/jobs/vice-president-chief-strategy-business-development-officer-nova-ua-federal-credit-union-27bk6b6j",
+    "size_band": "Under $500M",
+    "city": "Clifton",
+    "state": "NJ",
+    "org_assets": 156.2,
+    "org_members": 3656,
+    "assets_as_of": "Q3 2026",
+    "job_location": "Clifton, NJ",
+    "notes": "Part of a succession plan: the hire is meant to become CEO when the current CEO retires."
+   },
+   "sources": [
+    {
+     "label": "freehire copy of Nova UA's LinkedIn posting",
+     "url": "https://freehire.me/jobs/vice-president-chief-strategy-business-development-officer-nova-ua-federal-credit-union-27bk6b6j",
+     "type": "aggregator"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/13439",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "job_location": 0,
+    "notes": 0
+   },
+   "org_slugs": {
+    "organization": "nova-ua"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-12-15",
+    "organization": "Lafayette Federal Credit Union",
+    "title": "VP, Marketing",
+    "level": "EVP / SVP / VP",
+    "function": "Marketing",
+    "status": "Open",
+    "job_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4735705",
+    "size_band": "$1B-$5B",
+    "city": "Rockville",
+    "state": "MD",
+    "org_assets": 2032.2,
+    "org_members": 56828,
+    "assets_as_of": "Q3 2026",
+    "pay_range": "$118K-$148K",
+    "work_mode": "Hybrid",
+    "job_location": "Rockville, MD",
+    "notes": "Applicants must live in DC, MD or VA."
+   },
+   "sources": [
+    {
+     "label": "Lafayette Federal careers (Paylocity)",
+     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4735705",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/619",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "pay_range": 0,
+    "work_mode": 0,
+    "job_location": 0,
+    "notes": 0
+   },
+   "org_slugs": {
+    "organization": "lafayette-fcu"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-12-15",
+    "organization": "Workers Federal Credit Union",
+    "title": "VP, Mortgage Lending",
+    "level": "EVP / SVP / VP",
+    "function": "Lending",
+    "status": "Open",
+    "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0b4bcbbf-22fd-42d8-b2bb-bc9994fbaee0&ccId=19000101_000001&jobId=9201071496000_3&lang=en_US",
+    "size_band": "$1B-$5B",
+    "city": "Littleton",
+    "state": "MA",
+    "org_assets": 2434.3,
+    "org_members": 119940,
+    "assets_as_of": "Q3 2026",
+    "pay_range": "$146K-$182K",
+    "job_location": "Littleton, MA"
+   },
+   "sources": [
+    {
+     "label": "Workers CU careers (ADP)",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0b4bcbbf-22fd-42d8-b2bb-bc9994fbaee0&ccId=19000101_000001&jobId=9201071496000_3&lang=en_US",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24923",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "pay_range": 0,
+    "job_location": 0
+   },
+   "org_slugs": {
+    "organization": "workers-cu"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-12-15",
+    "organization": "Financial Partners Credit Union",
+    "title": "VP, Investment & Insurance Services",
+    "level": "EVP / SVP / VP",
+    "function": "Other",
+    "status": "Open",
+    "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0826c7cc-f7bb-42f2-adf1-cbfe512467ab&ccId=19000101_000001&jobId=9201943830862_18&lang=en_US",
+    "size_band": "$1B-$5B",
+    "city": "Downey",
+    "state": "CA",
+    "org_assets": 2206.8,
+    "org_members": 93504,
+    "assets_as_of": "Q3 2026",
+    "pay_range": "$150K-$200K",
+    "job_location": "Downey or Costa Mesa, CA",
+    "notes": "Leads investment, retirement, insurance and wealth management."
+   },
+   "sources": [
+    {
+     "label": "Financial Partners careers (ADP)",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0826c7cc-f7bb-42f2-adf1-cbfe512467ab&ccId=19000101_000001&jobId=9201943830862_18&lang=en_US",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68457",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "pay_range": 0,
+    "job_location": 0,
+    "notes": 0
+   },
+   "org_slugs": {
+    "organization": "financial-partners-cu"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-12-09",
+    "organization": "Nutmeg State Financial Credit Union",
+    "title": "VP, Member Experience & Digital Delivery",
+    "level": "EVP / SVP / VP",
+    "function": "Member Experience",
+    "status": "Open",
+    "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=af1398ce-f3b4-4480-b34a-d9d88475dc56&ccId=19000101_000001&jobId=9201881564301_53&lang=en_US",
+    "size_band": "$500M-$1B",
+    "city": "Rocky Hill",
+    "state": "CT",
+    "org_assets": 947.1,
+    "org_members": 65688,
+    "assets_as_of": "Q3 2026",
+    "pay_range": "$125K-$160K",
+    "job_location": "Rocky Hill, CT or Wichita, KS"
+   },
+   "sources": [
+    {
+     "label": "Nutmeg careers (ADP)",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=af1398ce-f3b4-4480-b34a-d9d88475dc56&ccId=19000101_000001&jobId=9201881564301_53&lang=en_US",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA call report",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "pay_range": 0,
+    "job_location": 0
+   },
+   "org_slugs": {
+    "organization": "nutmeg"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-11-23",
+    "organization": "Nutmeg State Financial Credit Union",
+    "title": "VP, Accounting & Finance",
+    "level": "EVP / SVP / VP",
+    "function": "Finance",
+    "status": "Open",
+    "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=af1398ce-f3b4-4480-b34a-d9d88475dc56&ccId=19000101_000001&jobId=9201875270154_10&lang=en_US",
+    "size_band": "$500M-$1B",
+    "city": "Rocky Hill",
+    "state": "CT",
+    "org_assets": 947.1,
+    "org_members": 65688,
+    "assets_as_of": "Q3 2026",
+    "pay_range": "$150K-$180K",
+    "job_location": "Rocky Hill, CT"
+   },
+   "sources": [
+    {
+     "label": "Nutmeg careers (ADP)",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=af1398ce-f3b4-4480-b34a-d9d88475dc56&ccId=19000101_000001&jobId=9201875270154_10&lang=en_US",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA call report",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "pay_range": 0,
+    "job_location": 0
+   },
+   "org_slugs": {
+    "organization": "nutmeg"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-12-07",
+    "organization": "Vibrant Credit Union",
+    "title": "SVP, Lending Programs - Equipment",
+    "level": "EVP / SVP / VP",
+    "function": "Lending",
+    "status": "Open",
+    "job_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4715489",
+    "size_band": "$1B-$5B",
+    "city": "Moline",
+    "state": "IL",
+    "org_assets": 1191.1,
+    "org_members": 73887,
+    "assets_as_of": "Q3 2026",
+    "pay_range": "$158K-$245K",
+    "job_location": "Moline, IL",
+    "notes": "Builds and leads an equipment-lending program with manufacturers and dealers."
+   },
+   "sources": [
+    {
+     "label": "Vibrant careers (Paylocity)",
+     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4715489",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/61093",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "pay_range": 0,
+    "job_location": 0,
+    "notes": 0
+   },
+   "org_slugs": {
+    "organization": "vibrant"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-12-07",
+    "organization": "FedEx Employees Credit Association Federal Credit Union",
+    "title": "VP, Branch Operations",
+    "level": "EVP / SVP / VP",
+    "function": "Retail",
+    "status": "Open",
+    "job_url": "https://jobs-fecca.icims.com/jobs/1405/vice-president%2c-branch-operations/job",
+    "size_band": "$500M-$1B",
+    "city": "Memphis",
+    "state": "TN",
+    "org_assets": 655.6,
+    "org_members": 98219,
+    "assets_as_of": "Q3 2026",
+    "job_location": "Memphis, TN"
+   },
+   "sources": [
+    {
+     "label": "FedEx Employees CA careers (iCIMS)",
+     "url": "https://jobs-fecca.icims.com/jobs/1405/vice-president%2c-branch-operations/job",
+     "type": "primary"
+    },
+    {
+     "label": "freehire (job site)",
+     "url": "https://freehire.me/jobs/vice-president-branch-operations-fedex-employee-credit-association-smq3b7wo",
+     "type": "aggregator"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/21751",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 1,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 2,
+    "city": 2,
+    "state": 2,
+    "org_assets": 2,
+    "org_members": 2,
+    "assets_as_of": 2,
+    "job_location": 0
+   },
+   "org_slugs": {
+    "organization": "fedex-employees-ca"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-12-04",
+    "organization": "Chartway Federal Credit Union",
+    "title": "VP, Real Estate Lending",
+    "level": "EVP / SVP / VP",
+    "function": "Lending",
+    "status": "Open",
+    "job_url": "https://chartway.csod.com/ux/ats/careersite/8/home/requisition/2354?c=chartway",
+    "size_band": "$1B-$5B",
+    "city": "Virginia Beach",
+    "state": "VA",
+    "org_assets": 3355.7,
+    "org_members": 256755,
+    "assets_as_of": "Q3 2026",
+    "pay_range": "$170K-$200K",
+    "job_location": "Virginia Beach, VA or Salt Lake City, UT"
+   },
+   "sources": [
+    {
+     "label": "Chartway careers (Cornerstone OnDemand)",
+     "url": "https://chartway.csod.com/ux/ats/careersite/8/home/requisition/2354?c=chartway",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/13242",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "pay_range": 0,
+    "job_location": 0
+   },
+   "org_slugs": {
+    "organization": "chartway"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-11-25",
+    "organization": "4U Federal Credit Union",
+    "title": "VP, Operations",
+    "level": "EVP / SVP / VP",
+    "function": "Retail",
+    "status": "Open",
+    "job_url": "https://www.paycomonline.net/v4/ats/web.php/portal/948E5E86EE4735445DD2CF9651F69966/jobs/360593",
+    "size_band": "Under $500M",
+    "city": "Gainesville",
+    "state": "TX",
+    "org_assets": 156.8,
+    "org_members": 7543,
+    "assets_as_of": "Q3 2026",
+    "job_location": "Gainesville, TX",
+    "notes": "Oversees five branches across North Texas."
+   },
+   "sources": [
+    {
+     "label": "4U CU careers (Paycom)",
+     "url": "https://www.paycomonline.net/v4/ats/web.php/portal/948E5E86EE4735445DD2CF9651F69966/jobs/360593",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/11067",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "job_location": 0,
+    "notes": 0
+   },
+   "org_slugs": {
+    "organization": "4u-cu"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-11-25",
+    "organization": "Nuvision Federal Credit Union",
+    "title": "VP, Consumer Underwriting",
+    "level": "EVP / SVP / VP",
+    "function": "Lending",
+    "status": "Open",
+    "job_url": "https://jobs.dayforcehcm.com/en-US/nuvision/CANDIDATEPORTAL/jobs/13696",
+    "size_band": "$1B-$5B",
+    "city": "Huntington Beach",
+    "state": "CA",
+    "org_assets": 4012.3,
+    "org_members": 206853,
+    "assets_as_of": "Q3 2026",
+    "pay_range": "$106K-$184K",
+    "work_mode": "Remote",
+    "job_location": "Remote",
+    "notes": "Open to AK, AZ, CA, NV, WA and WY residents; pay scale depends on the state."
+   },
+   "sources": [
+    {
+     "label": "Nuvision careers (Dayforce)",
+     "url": "https://jobs.dayforcehcm.com/en-US/nuvision/CANDIDATEPORTAL/jobs/13696",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/566",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "pay_range": 0,
+    "work_mode": 0,
+    "job_location": 0,
+    "notes": 0
+   },
+   "org_slugs": {
+    "organization": "nuvision"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-10-16",
+    "organization": "Nuvision Federal Credit Union",
+    "title": "SVP, Information Technology",
+    "level": "EVP / SVP / VP",
+    "function": "Technology",
+    "status": "Open",
+    "job_url": "https://jobs.dayforcehcm.com/en-US/nuvision/CANDIDATEPORTAL/jobs/13608",
+    "size_band": "$1B-$5B",
+    "city": "Huntington Beach",
+    "state": "CA",
+    "org_assets": 4012.3,
+    "org_members": 206853,
+    "assets_as_of": "Q3 2026",
+    "pay_range": "$163K-$290K",
+    "work_mode": "Remote",
+    "job_location": "Remote",
+    "notes": "Open to AK, AZ, CA, FL, NV, TX, WA and WY residents; pay scale depends on the state."
+   },
+   "sources": [
+    {
+     "label": "Nuvision careers (Dayforce)",
+     "url": "https://jobs.dayforcehcm.com/en-US/nuvision/CANDIDATEPORTAL/jobs/13608",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/566",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "pay_range": 0,
+    "work_mode": 0,
+    "job_location": 0,
+    "notes": 0
+   },
+   "org_slugs": {
+    "organization": "nuvision"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-11-24",
+    "organization": "Mazuma Credit Union",
+    "title": "VP, Business Banking",
+    "level": "EVP / SVP / VP",
+    "function": "Commercial",
+    "status": "Open",
+    "job_url": "https://www.paycomonline.net/v4/ats/web.php/portal/67A776F97599331FAC0307828B4D848C/jobs/343649",
+    "size_band": "$1B-$5B",
+    "city": "Overland Park",
+    "state": "KS",
+    "org_assets": 1082.8,
+    "org_members": 75875,
+    "assets_as_of": "Q3 2026",
+    "pay_range": "$130K-$150K",
+    "job_location": "Overland Park, KS"
+   },
+   "sources": [
+    {
+     "label": "Mazuma careers (Paycom)",
+     "url": "https://www.paycomonline.net/v4/ats/web.php/portal/67A776F97599331FAC0307828B4D848C/jobs/343649",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/64084",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "pay_range": 0,
+    "job_location": 0
+   },
+   "org_slugs": {
+    "organization": "mazuma"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-11-24",
+    "organization": "TCT Federal Credit Union",
+    "title": "EVP/SVP, Lending & Finance",
+    "level": "EVP / SVP / VP",
+    "function": "Lending",
+    "status": "Open",
+    "job_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4692543",
+    "size_band": "Under $500M",
+    "city": "Ballston Spa",
+    "state": "NY",
+    "org_assets": 290.9,
+    "org_members": 14651,
+    "assets_as_of": "Q3 2026",
+    "pay_range": "$135K-$235K",
+    "job_location": "Ballston Spa, NY",
+    "notes": "One hire at either level: EVP $165K-$235K or SVP $135K-$189K."
+   },
+   "sources": [
+    {
+     "label": "TCT FCU careers (Paylocity)",
+     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4692543",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/12957",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "pay_range": 0,
+    "job_location": 0,
+    "notes": 0
+   },
+   "org_slugs": {
+    "organization": "tct-fcu"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-11-23",
+    "organization": "CoastHills Federal Credit Union",
+    "title": "VP, BSA & Fraud",
+    "level": "EVP / SVP / VP",
+    "function": "Risk & Compliance",
+    "status": "Open",
+    "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0ccbc5ee-4e9e-4ab2-b85b-76af5788ba44&ccId=19000101_000001&jobId=9201015100003_8&lang=en_US",
+    "size_band": "$1B-$5B",
+    "city": "Santa Maria",
+    "state": "CA",
+    "org_assets": 1751.2,
+    "org_members": 85647,
+    "assets_as_of": "Q3 2026",
+    "pay_range": "$160K-$180K",
+    "work_mode": "On-site",
+    "job_location": "Santa Maria, CA"
+   },
+   "sources": [
+    {
+     "label": "CoastHills careers (ADP)",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0ccbc5ee-4e9e-4ab2-b85b-76af5788ba44&ccId=19000101_000001&jobId=9201015100003_8&lang=en_US",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24957",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "pay_range": 0,
+    "work_mode": 0,
+    "job_location": 0
+   },
+   "org_slugs": {
+    "organization": "coasthills"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-11-23",
+    "organization": "ALERO Financial Credit Union",
+    "title": "First VP, Administration",
+    "level": "EVP / SVP / VP",
+    "function": "Other",
+    "status": "Open",
+    "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=70842960-a02c-4285-9140-405baff36e1b&ccId=19000101_000001&jobId=9201280738021_25&lang=en_US",
+    "size_band": "$500M-$1B",
+    "city": "Elgin",
+    "state": "IL",
+    "org_assets": 948.0,
+    "org_members": 62619,
+    "assets_as_of": "Q3 2026",
+    "pay_range": "$129K-$171K",
+    "job_location": "Elgin, IL",
+    "notes": "Runs projects and administration for the Chief Administrative Officer's division."
+   },
+   "sources": [
+    {
+     "label": "Alero careers (ADP)",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=70842960-a02c-4285-9140-405baff36e1b&ccId=19000101_000001&jobId=9201280738021_25&lang=en_US",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68215",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "pay_range": 0,
+    "job_location": 0,
+    "notes": 0
+   },
+   "org_slugs": {
+    "organization": "alero-financial"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-11-20",
+    "organization": "Civic Federal Credit Union",
+    "title": "VP, ALM & Treasury Services",
+    "level": "EVP / SVP / VP",
+    "function": "Finance",
+    "status": "Open",
+    "job_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4683289",
+    "size_band": "$1B-$5B",
+    "city": "Raleigh",
+    "state": "NC",
+    "org_assets": 2934.3,
+    "org_members": 323834,
+    "assets_as_of": "Q3 2026",
+    "job_location": "Raleigh, NC"
+   },
+   "sources": [
+    {
+     "label": "Civic careers (Paylocity)",
+     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4683289",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24003",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "job_location": 0
+   },
+   "org_slugs": {
+    "organization": "civic"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-11-19",
+    "organization": "Clearwater Federal Credit Union",
+    "title": "VP, Mortgage Originations",
+    "level": "EVP / SVP / VP",
+    "function": "Lending",
+    "status": "Open",
+    "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b56578bb-667a-44de-bf4f-a8a5629dcf57&ccId=19000101_000001&jobId=9207269177402_3&lang=en_US",
+    "size_band": "$1B-$5B",
+    "city": "Missoula",
+    "state": "MT",
+    "org_assets": 1167.2,
+    "org_members": 68659,
+    "assets_as_of": "Q3 2026",
+    "job_location": "Missoula, MT",
+    "notes": "Leads the mortgage loan originators."
+   },
+   "sources": [
+    {
+     "label": "Clearwater careers (ADP)",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b56578bb-667a-44de-bf4f-a8a5629dcf57&ccId=19000101_000001&jobId=9207269177402_3&lang=en_US",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/11300",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "job_location": 0,
+    "notes": 0
+   },
+   "org_slugs": {
+    "organization": "clearwater-cu"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-11-19",
+    "organization": "Sunmark Credit Union",
+    "title": "VP, Controller",
+    "level": "EVP / SVP / VP",
+    "function": "Finance",
+    "status": "Open",
+    "job_url": "https://sunmark.rec.pro.ukg.net/SUN1028SUNU/JobBoard/e3a05a0b-6e50-49e3-84e7-d582465c696b/OpportunityDetail?opportunityId=2a27adc0-5685-4495-8c10-fdd670aa76d2",
+    "size_band": "$1B-$5B",
+    "city": "Latham",
+    "state": "NY",
+    "org_assets": 1237.2,
+    "org_members": 89715,
+    "assets_as_of": "Q3 2026",
+    "pay_range": "$150K-$170K",
+    "work_mode": "On-site",
+    "job_location": "Latham, NY"
+   },
+   "sources": [
+    {
+     "label": "Sunmark careers (UKG)",
+     "url": "https://sunmark.rec.pro.ukg.net/SUN1028SUNU/JobBoard/e3a05a0b-6e50-49e3-84e7-d582465c696b/OpportunityDetail?opportunityId=2a27adc0-5685-4495-8c10-fdd670aa76d2",
+     "type": "primary"
+    },
+    {
+     "label": "freehire (job site)",
+     "url": "https://freehire.me/jobs/vp-controller-sunmark-credit-union-fh4n3fvp",
+     "type": "aggregator"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68710",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 1,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 2,
+    "city": 2,
+    "state": 2,
+    "org_assets": 2,
+    "org_members": 2,
+    "assets_as_of": 2,
+    "pay_range": 0,
+    "work_mode": 0,
+    "job_location": 0
+   },
+   "org_slugs": {
+    "organization": "sunmark"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-11-13",
+    "organization": "Priority One Credit Union",
+    "title": "VP, Operations",
+    "level": "EVP / SVP / VP",
+    "function": "Operations",
+    "status": "Open",
+    "job_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c6974d4d5801976037c32a0611&id=8a7885a8a184742e01a1c7e85578716e&source=&lang=en",
+    "size_band": "Under $500M",
+    "city": "South Pasadena",
+    "state": "CA",
+    "org_assets": 201.4,
+    "org_members": 17133,
+    "assets_as_of": "Q3 2026",
+    "job_location": "South Pasadena, CA",
+    "notes": "Also leads marketing and business development."
+   },
+   "sources": [
+    {
+     "label": "Priority One careers (Paycor)",
+     "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c6974d4d5801976037c32a0611&id=8a7885a8a184742e01a1c7e85578716e&source=&lang=en",
+     "type": "primary"
+    },
+    {
+     "label": "freehire (job site)",
+     "url": "https://freehire.me/jobs/vice-president-of-operations-priority-one-credit-union-amz33p7x",
+     "type": "aggregator"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/60024",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 1,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 2,
+    "city": 2,
+    "state": 2,
+    "org_assets": 2,
+    "org_members": 2,
+    "assets_as_of": 2,
+    "job_location": 0,
+    "notes": 0
+   },
+   "org_slugs": {
+    "organization": "priority-one"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-11-06",
+    "organization": "GHS Federal Credit Union",
+    "title": "VP, Finance",
+    "level": "EVP / SVP / VP",
+    "function": "Finance",
+    "status": "Open",
+    "job_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4647883",
+    "size_band": "Under $500M",
+    "city": "Binghamton",
+    "state": "NY",
+    "org_assets": 248.7,
+    "org_members": 19218,
+    "assets_as_of": "Q3 2026",
+    "pay_range": "$120K-$150K",
+    "work_mode": "On-site",
+    "job_location": "Binghamton, NY"
+   },
+   "sources": [
+    {
+     "label": "GHS FCU careers (Paylocity)",
+     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4647883",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/3841",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "pay_range": 0,
+    "work_mode": 0,
+    "job_location": 0
+   },
+   "org_slugs": {
+    "organization": "ghs-fcu"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-11-03",
+    "organization": "Patelco Credit Union",
+    "title": "VP, Financial Risk",
+    "level": "EVP / SVP / VP",
+    "function": "Risk & Compliance",
+    "status": "Open",
+    "job_url": "https://careers.patelco.org/jobs/7870",
+    "size_band": "$5B+",
+    "city": "Dublin",
+    "state": "CA",
+    "org_assets": 10070.2,
+    "org_members": 552730,
+    "assets_as_of": "Q3 2026",
+    "pay_range": "$240K-$250K",
+    "job_location": "Dublin, CA"
+   },
+   "sources": [
+    {
+     "label": "Patelco careers",
+     "url": "https://careers.patelco.org/jobs/7870",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68579",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "pay_range": 0,
+    "job_location": 0
+   },
+   "org_slugs": {
+    "organization": "patelco"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-09-08",
+    "organization": "Patelco Credit Union",
+    "title": "VP, Consumer Lending",
+    "level": "EVP / SVP / VP",
+    "function": "Lending",
+    "status": "Open",
+    "job_url": "https://careers.patelco.org/jobs/7776",
+    "size_band": "$5B+",
+    "city": "Dublin",
+    "state": "CA",
+    "org_assets": 10070.2,
+    "org_members": 552730,
+    "assets_as_of": "Q3 2026",
+    "pay_range": "$220K-$240K",
+    "job_location": "Dublin, CA"
+   },
+   "sources": [
+    {
+     "label": "Patelco careers",
+     "url": "https://careers.patelco.org/jobs/7776",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68579",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "pay_range": 0,
+    "job_location": 0
+   },
+   "org_slugs": {
+    "organization": "patelco"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-08-17",
+    "organization": "Patelco Credit Union",
+    "title": "VP, Home Loans",
+    "level": "EVP / SVP / VP",
+    "function": "Lending",
+    "status": "Open",
+    "job_url": "https://careers.patelco.org/jobs/7749",
+    "size_band": "$5B+",
+    "city": "Dublin",
+    "state": "CA",
+    "org_assets": 10070.2,
+    "org_members": 552730,
+    "assets_as_of": "Q3 2026",
+    "pay_range": "$240K-$260K",
+    "job_location": "Dublin, CA"
+   },
+   "sources": [
+    {
+     "label": "Patelco careers",
+     "url": "https://careers.patelco.org/jobs/7749",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68579",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "pay_range": 0,
+    "job_location": 0
+   },
+   "org_slugs": {
+    "organization": "patelco"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-10-27",
+    "organization": "Stanford Federal Credit Union",
+    "title": "VP, Enterprise Applications & Software Delivery",
+    "level": "EVP / SVP / VP",
+    "function": "Technology",
+    "status": "Open",
+    "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=00bee23c-6988-4e30-9843-76573d3e2605&ccId=19000101_000001&jobId=9201798938275_1&lang=en_US",
+    "size_band": "$1B-$5B",
+    "city": "Palo Alto",
+    "state": "CA",
+    "org_assets": 4664.6,
+    "org_members": 97848,
+    "assets_as_of": "Q3 2026",
+    "pay_range": "$210K-$260K",
+    "job_location": "Palo Alto, CA"
+   },
+   "sources": [
+    {
+     "label": "Stanford FCU careers (ADP)",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=00bee23c-6988-4e30-9843-76573d3e2605&ccId=19000101_000001&jobId=9201798938275_1&lang=en_US",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/13392",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "pay_range": 0,
+    "job_location": 0
+   },
+   "org_slugs": {
+    "organization": "stanford-fcu"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-10-24",
+    "organization": "Sunward Federal Credit Union",
+    "title": "VP, Communications",
+    "level": "EVP / SVP / VP",
+    "function": "Marketing",
+    "status": "Open",
+    "job_url": "https://www.careers-page.com/mjk-connections-llc/job/RYV93V7X",
+    "size_band": "$1B-$5B",
+    "city": "Albuquerque",
+    "state": "NM",
+    "org_assets": 4625.9,
+    "org_members": 178244,
+    "assets_as_of": "Q3 2026",
+    "search_firm": "MJK Connections",
+    "pay_range": "$171K-$228K",
+    "job_location": "Albuquerque, NM"
+   },
+   "sources": [
+    {
+     "label": "MJK Connections posting",
+     "url": "https://www.careers-page.com/mjk-connections-llc/job/RYV93V7X",
+     "type": "primary"
+    },
+    {
+     "label": "freehire (job site)",
+     "url": "https://freehire.me/jobs/vice-president-communications-mjk-connections-llc-n6zfld3u",
+     "type": "aggregator"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/5851",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 1,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 2,
+    "city": 2,
+    "state": 2,
+    "org_assets": 2,
+    "org_members": 2,
+    "assets_as_of": 2,
+    "search_firm": 0,
+    "pay_range": 0,
+    "job_location": 0
+   },
+   "org_slugs": {
+    "organization": "sunward"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-10-22",
+    "organization": "Alliance Credit Union",
+    "title": "SVP, Marketing",
+    "level": "EVP / SVP / VP",
+    "function": "Marketing",
+    "status": "Open",
+    "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8ca4a6f3-cb33-4ad8-8cfb-da381ed612f4&ccId=9200452960920_2&jobId=9201310110773_1&lang=en_US",
+    "size_band": "$1B-$5B",
+    "city": "Lubbock",
+    "state": "TX",
+    "org_assets": 1101.4,
+    "org_members": 84993,
+    "assets_as_of": "Q3 2026",
+    "job_location": "Lubbock, TX",
+    "notes": "Total cash compensation $135K-$175K."
+   },
+   "sources": [
+    {
+     "label": "Alliance careers (ADP)",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8ca4a6f3-cb33-4ad8-8cfb-da381ed612f4&ccId=9200452960920_2&jobId=9201310110773_1&lang=en_US",
+     "type": "primary"
+    },
+    {
+     "label": "freehire (job site)",
+     "url": "https://freehire.me/jobs/senior-vice-president-of-marketing-alliance-credit-union-yajery7a",
+     "type": "aggregator"
+    },
+    {
+     "label": "NCUA call report",
+     "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 1,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 2,
+    "city": 2,
+    "state": 2,
+    "org_assets": 2,
+    "org_members": 2,
+    "assets_as_of": 2,
+    "job_location": 0,
+    "notes": 0
+   },
+   "org_slugs": {
+    "organization": "alliance-cu"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-10-14",
+    "organization": "Metro Credit Union",
+    "title": "SVP, Operations",
+    "level": "EVP / SVP / VP",
+    "function": "Operations",
+    "status": "Open",
+    "job_url": "https://jobs.ashbyhq.com/metro-credit-union/032b4f78-8e6c-47dc-90cf-674294187494",
+    "size_band": "$1B-$5B",
+    "city": "Chelsea",
+    "state": "MA",
+    "org_assets": 3399.9,
+    "org_members": 224044,
+    "assets_as_of": "Q3 2026",
+    "work_mode": "Hybrid",
+    "job_location": "Chelsea, MA",
+    "notes": "Also covers digital banking, payments, risk and compliance, and facilities."
+   },
+   "sources": [
+    {
+     "label": "Metro CU careers (Ashby)",
+     "url": "https://jobs.ashbyhq.com/metro-credit-union/032b4f78-8e6c-47dc-90cf-674294187494",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/66364",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "work_mode": 0,
+    "job_location": 0,
+    "notes": 0
+   },
+   "org_slugs": {
+    "organization": "metro-cu"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-10-07",
+    "organization": "PrimeWay Federal Credit Union",
+    "title": "VP, Operations",
+    "level": "EVP / SVP / VP",
+    "function": "Retail",
+    "status": "Open",
+    "job_url": "https://www.paycomonline.net/v4/ats/web.php/portal/718E532B9B72FF7933D48F556C14E9E6/jobs/273522",
+    "size_band": "$500M-$1B",
+    "city": "Houston",
+    "state": "TX",
+    "org_assets": 742.8,
+    "org_members": 49184,
+    "assets_as_of": "Q3 2026",
+    "job_location": "Houston, TX",
+    "notes": "Directs the branches and their managers."
+   },
+   "sources": [
+    {
+     "label": "PrimeWay careers (Paycom)",
+     "url": "https://www.paycomonline.net/v4/ats/web.php/portal/718E532B9B72FF7933D48F556C14E9E6/jobs/273522",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/2131",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "job_location": 0,
+    "notes": 0
+   },
+   "org_slugs": {
+    "organization": "primeway"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-10-06",
+    "organization": "HawaiiUSA Federal Credit Union",
+    "title": "VP, Consumer & Real Estate Lending",
+    "level": "EVP / SVP / VP",
+    "function": "Lending",
+    "status": "Open",
+    "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c354fe84-adb5-4f67-91d3-3fe17326841f&ccId=19000101_000001&jobId=9203341516677_1&lang=en_US",
+    "size_band": "$1B-$5B",
+    "city": "Honolulu",
+    "state": "HI",
+    "org_assets": 2626.6,
+    "org_members": 131740,
+    "assets_as_of": "Q3 2026",
+    "pay_range": "$127K-$159K"
+   },
+   "sources": [
+    {
+     "label": "HawaiiUSA careers (ADP)",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c354fe84-adb5-4f67-91d3-3fe17326841f&ccId=19000101_000001&jobId=9203341516677_1&lang=en_US",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/1815",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "pay_range": 0
+   },
+   "org_slugs": {
+    "organization": "hawaiiusa"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-10-05",
+    "organization": "Credit Union 1",
+    "title": "VP, Business Services",
+    "level": "EVP / SVP / VP",
+    "function": "Commercial",
+    "status": "Open",
+    "job_url": "https://recruiting2.ultipro.com/CRE1023CRDT/JobBoard/fc692493-76c8-499d-906e-2a6a1fc90506/OpportunityDetail?opportunityId=743ddac3-a8f1-4fe7-91fc-85eecf75ce36",
+    "size_band": "$1B-$5B",
+    "city": "Anchorage",
+    "state": "AK",
+    "org_assets": 1770.9,
+    "org_members": 113491,
+    "assets_as_of": "Q3 2026",
+    "pay_range": "$128K-$196K",
+    "work_mode": "Hybrid",
+    "job_location": "Anchorage, AK",
+    "notes": "Builds the credit union's small-business program from the ground up."
+   },
+   "sources": [
+    {
+     "label": "Credit Union 1 careers (UKG)",
+     "url": "https://recruiting2.ultipro.com/CRE1023CRDT/JobBoard/fc692493-76c8-499d-906e-2a6a1fc90506/OpportunityDetail?opportunityId=743ddac3-a8f1-4fe7-91fc-85eecf75ce36",
+     "type": "primary"
+    },
+    {
+     "label": "freehire (job site)",
+     "url": "https://freehire.me/jobs/vp-business-services-credit-union-1-ira63pqz",
+     "type": "aggregator"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/66157",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 1,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 2,
+    "city": 2,
+    "state": 2,
+    "org_assets": 2,
+    "org_members": 2,
+    "assets_as_of": 2,
+    "pay_range": 0,
+    "work_mode": 0,
+    "job_location": 0,
+    "notes": 0
+   },
+   "org_slugs": {
+    "organization": "cu1-ak"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-09-17",
+    "organization": "Skyla Federal Credit Union",
+    "title": "VP, Finance & Accounting",
+    "level": "EVP / SVP / VP",
+    "function": "Finance",
+    "status": "Open",
+    "job_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882674e667b81014e6a26cfef01a6&id=8a7885a8a0abfd5001a0aff590e56519&source=&lang=en",
+    "size_band": "$1B-$5B",
+    "city": "Charlotte",
+    "state": "NC",
+    "org_assets": 1705.6,
+    "org_members": 112982,
+    "assets_as_of": "Q3 2026",
+    "work_mode": "On-site",
+    "job_location": "Charlotte, NC"
+   },
+   "sources": [
+    {
+     "label": "Skyla careers (Paycor)",
+     "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882674e667b81014e6a26cfef01a6&id=8a7885a8a0abfd5001a0aff590e56519&source=&lang=en",
+     "type": "primary"
+    },
+    {
+     "label": "freehire (job site)",
+     "url": "https://freehire.me/jobs/vp-of-finance-and-accounting-skyla-credit-union-hv43b3ai",
+     "type": "aggregator"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24808",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 1,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 2,
+    "city": 2,
+    "state": 2,
+    "org_assets": 2,
+    "org_members": 2,
+    "assets_as_of": 2,
+    "work_mode": 0,
+    "job_location": 0
+   },
+   "org_slugs": {
+    "organization": "skyla"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-09-16",
+    "organization": "Premier America Credit Union",
+    "title": "VP, Banking Operations",
+    "level": "EVP / SVP / VP",
+    "function": "Operations",
+    "status": "Open",
+    "job_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4504484",
+    "size_band": "$1B-$5B",
+    "city": "Chatsworth",
+    "state": "CA",
+    "org_assets": 3347.4,
+    "org_members": 125140,
+    "assets_as_of": "Q3 2026",
+    "pay_range": "$150K-$185K",
+    "job_location": "Chatsworth, CA"
+   },
+   "sources": [
+    {
+     "label": "Premier America careers (Paylocity)",
+     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4504484",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68428",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "pay_range": 0,
+    "job_location": 0
+   },
+   "org_slugs": {
+    "organization": "premier-america"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-07-21",
+    "organization": "Andrews Federal Credit Union",
+    "title": "VP, Credit Card Portfolio",
+    "level": "EVP / SVP / VP",
+    "function": "Product",
+    "status": "Open",
+    "job_url": "https://www.paycomonline.net/v4/ats/web.php/portal/94B6F066E7140D762CF5BCD63EC3DA30/jobs/210765",
+    "size_band": "$1B-$5B",
+    "city": "Suitland",
+    "state": "MD",
+    "org_assets": 2712.7,
+    "org_members": 166502,
+    "assets_as_of": "Q3 2026",
+    "job_location": "Suitland, MD"
+   },
+   "sources": [
+    {
+     "label": "Andrews FCU careers (Paycom)",
+     "url": "https://www.paycomonline.net/v4/ats/web.php/portal/94B6F066E7140D762CF5BCD63EC3DA30/jobs/210765",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/5754",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "job_location": 0
+   },
+   "org_slugs": {
+    "organization": "andrews-fcu"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-06-18",
+    "organization": "San Francisco Federal Credit Union",
+    "title": "SVP, Corporate & Commercial Banking",
+    "level": "EVP / SVP / VP",
+    "function": "Commercial",
+    "status": "Open",
+    "job_url": "https://www.paycomonline.net/v4/ats/web.php/portal/6B77927A2692215A7C72A4EB010E8AAE/jobs/63069",
+    "size_band": "$1B-$5B",
+    "city": "San Francisco",
+    "state": "CA",
+    "org_assets": 1893.6,
+    "org_members": 54688,
+    "assets_as_of": "Q3 2026",
+    "pay_range": "$250K-$280K",
+    "job_location": "San Francisco, CA",
+    "notes": "Posting runs to Dec 18, 2026."
+   },
+   "sources": [
+    {
+     "label": "San Francisco FCU careers (Paycom)",
+     "url": "https://www.paycomonline.net/v4/ats/web.php/portal/6B77927A2692215A7C72A4EB010E8AAE/jobs/63069",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24542",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "pay_range": 0,
+    "job_location": 0,
+    "notes": 0
+   },
+   "org_slugs": {
+    "organization": "san-francisco-fcu"
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "2026-10-30-pacific-service-credit-union-vp-commercial-services",
+   "note": "Came down from Pacific Service's own job board; no hire announced",
+   "sources": [
+    {
+     "label": "Pacific Service careers (ADP board)",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=619eb214-8e90-4c8d-95ba-93b4eeefad80&ccId=19000101_000001&lang=en_US",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-16",
+    "notes": null
+   }
+  },
+  {
+   "id": "2026-10-06-credit-union-of-southern-california-vp-digital-banking",
+   "note": "Came down from CU SoCal's own job board; no hire announced",
+   "sources": [
+    {
+     "label": "CU SoCal careers (Paylocity)",
+     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4562595",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-16",
+    "notes": null
+   }
+  },
+  {
+   "id": "2026-08-27-empeople-credit-union-evp",
+   "note": "Came down from Empeople's own job board; no hire announced",
+   "sources": [
+    {
+     "label": "Empeople careers (iCIMS)",
+     "url": "https://careers-empeople.icims.com/jobs/1105/executive-vice-president/job",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-16",
+    "notes": null
+   }
+  },
+  {
+   "id": "undated-logix-federal-credit-union-vp-it-governance-architecture-and-service-management",
+   "note": "Came down from Logix's own job board; no hire announced",
+   "sources": [
+    {
+     "label": "Logix careers (iCIMS)",
+     "url": "https://careers-logixbanking.icims.com/jobs/1764/vp-it-governance%2c-architecture-%26-service-management-hybrid/job",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-16",
+    "notes": null
+   }
+  },
+  {
+   "id": "2026-10-09-point-breeze-credit-union-vp-deposit-growth-and-member-relationships-officer",
+   "note": "Smith & Wilkinson no longer lists the search; no hire announced",
+   "sources": [
+    {
+     "label": "Smith & Wilkinson open searches",
+     "url": "https://smithandwilkinson.com/search-jobs/",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-16",
+    "notes": null
+   }
+  },
+  {
+   "id": "2026-06-22-members-choice-of-central-texas-federal-credit-union-vp-lending",
+   "note": "Cornerstone's posting came down; no hire announced",
+   "sources": [
+    {
+     "label": "The Credit Union Connection job board",
+     "url": "https://thecreditunionconnection.com/job/vice-president-of-lending-3-members-choice-of-central-texas-federal-credit-union-cornerstone/",
+     "type": "aggregator"
+    }
+   ],
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-16",
+    "notes": null
+   }
+  },
+  {
+   "id": "undated-oregon-state-credit-union-vp-corporate-finance",
+   "note": "Not on Oregon State's own job board, read directly for the first time today; no hire announced",
+   "sources": [
+    {
+     "label": "Oregon State CU careers (Dayforce)",
+     "url": "https://jobs.dayforcehcm.com/en-US/oscu/CANDIDATEPORTAL",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-16",
+    "notes": null
+   }
+  },
+  {
+   "id": "2026-12-02-mission-federal-credit-union-vp-operations",
+   "note": "Not on Mission Fed's own job board, read directly for the first time today; no hire announced",
+   "sources": [
+    {
+     "label": "Mission Fed careers (Dayforce)",
+     "url": "https://jobs.dayforcehcm.com/en-US/mfcu/CANDIDATEPORTAL",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-16",
+    "notes": null
+   }
+  },
+  {
+   "id": "2026-10-29-mission-federal-credit-union-1st-vp-member-business-lending",
+   "note": "Not on Mission Fed's own job board, read directly for the first time today; no hire announced",
+   "sources": [
+    {
+     "label": "Mission Fed careers (Dayforce)",
+     "url": "https://jobs.dayforcehcm.com/en-US/mfcu/CANDIDATEPORTAL",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-16",
+    "notes": null
+   }
+  },
+  {
+   "id": "2026-10-28-tinker-federal-credit-union-svp-mortgage-lending",
+   "note": "Not on Tinker's own job board, read directly for the first time today; no hire announced",
+   "sources": [
+    {
+     "label": "Tinker careers (Dayforce)",
+     "url": "https://jobs.dayforcehcm.com/en-US/mytfcuhr/CANDIDATEPORTAL",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-16",
+    "notes": null
+   }
+  },
+  {
+   "id": "2026-11-24-the-golden-1-credit-union-vp-enterprise-risk-officer",
+   "note": "Not on Golden 1's own job board, read directly for the first time today; no hire announced",
+   "sources": [
+    {
+     "label": "Golden 1 careers (Dayforce)",
+     "url": "https://jobs.dayforcehcm.com/en-US/golden1/CANDIDATEPORTAL",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-16",
+    "notes": null
+   }
+  },
+  {
+   "id": "2026-11-04-the-golden-1-credit-union-vp-enterprise-fraud",
+   "note": "Not on Golden 1's own job board, read directly for the first time today; no hire announced",
+   "sources": [
+    {
+     "label": "Golden 1 careers (Dayforce)",
+     "url": "https://jobs.dayforcehcm.com/en-US/golden1/CANDIDATEPORTAL",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-16",
+    "notes": null
+   }
+  },
+  {
+   "id": "2026-11-03-the-golden-1-credit-union-svp-chief-credit-officer",
+   "note": "Not on Golden 1's own job board, read directly for the first time today; no hire announced",
+   "sources": [
+    {
+     "label": "Golden 1 careers (Dayforce)",
+     "url": "https://jobs.dayforcehcm.com/en-US/golden1/CANDIDATEPORTAL",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-16",
+    "notes": null
+   }
+  },
+  {
+   "id": "undated-the-golden-1-credit-union-vp-deposits-and-loan-services",
+   "note": "Not on Golden 1's own job board, read directly for the first time today; no hire announced",
+   "sources": [
+    {
+     "label": "Golden 1 careers (Dayforce)",
+     "url": "https://jobs.dayforcehcm.com/en-US/golden1/CANDIDATEPORTAL",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-16",
+    "notes": null
+   }
+  },
+  {
+   "id": "2026-11-21-state-department-federal-credit-union-vp-human-resources",
+   "note": "Not on SDFCU's own job board, read directly for the first time today; no hire announced",
+   "sources": [
+    {
+     "label": "SDFCU careers (Paycom)",
+     "url": "https://www.paycomonline.net/v4/ats/web.php/portal/3AC4307069880890ABABB29C307ABE71/career-page",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-16",
+    "notes": null
+   }
+  },
+  {
+   "id": "2026-11-24-security-service-federal-credit-union-svp-enterprise-project-management-office",
+   "note": "Not on Security Service's own job board, read directly for the first time today; no hire announced",
+   "sources": [
+    {
+     "label": "Security Service careers (ADP)",
+     "url": "https://myjobs.adp.com/ssfcucareers/cx/job-listing",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-16",
+    "notes": null
+   }
+  },
+  {
+   "id": "2026-12-11-landmark-credit-union-svp-commercial-banking-regional-credit-officer",
+   "note": "Confirmed on Landmark's own job board; its posting ends today",
+   "sources": [
+    {
+     "label": "Landmark careers (Dayforce)",
+     "url": "https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19432",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "job_url": "https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19432",
+    "notes": "Posting runs to Dec 16, 2026."
+   }
+  },
+  {
+   "id": "2026-07-23-landmark-credit-union-svp-commercial-banking-team-lead",
+   "note": "Confirmed on the credit union's own job board, which is now the posting link",
+   "sources": [
+    {
+     "label": "Landmark careers (Dayforce)",
+     "url": "https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/18173",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "job_url": "https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/18173",
+    "notes": "Leads the commercial lenders for Green Bay and northern Wisconsin."
+   }
+  },
+  {
+   "id": "2026-10-21-landmark-credit-union-vp-it-platforms",
+   "note": "Confirmed on the credit union's own job board, which is now the posting link",
+   "sources": [
+    {
+     "label": "Landmark careers (Dayforce)",
+     "url": "https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/18280",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "job_url": "https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/18280",
+    "notes": null
+   }
+  },
+  {
+   "id": "2026-12-10-tinker-federal-credit-union-svp-organizational-change-management-and-internal-c",
+   "note": "Confirmed on Tinker's own job board; closing date added",
+   "sources": [
+    {
+     "label": "Tinker careers (Dayforce)",
+     "url": "https://jobs.dayforcehcm.com/en-US/mytfcuhr/CANDIDATEPORTAL/jobs/4355",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "job_url": "https://jobs.dayforcehcm.com/en-US/mytfcuhr/CANDIDATEPORTAL/jobs/4355",
+    "notes": "Posting runs to Dec 28, 2026."
+   }
+  },
+  {
+   "id": "2026-12-08-dfcu-financial-credit-union-vp-deposit-operations",
+   "note": "Confirmed on the credit union's own job board, which is now the posting link",
+   "sources": [
+    {
+     "label": "DFCU Financial careers (Dayforce)",
+     "url": "https://jobs.dayforcehcm.com/en-US/dfb/CANDIDATEPORTAL/jobs/12021",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "job_url": "https://jobs.dayforcehcm.com/en-US/dfb/CANDIDATEPORTAL/jobs/12021",
+    "notes": null
+   }
+  },
+  {
+   "id": "2026-11-23-dfcu-financial-credit-union-vp-application-development",
+   "note": "Confirmed on the credit union's own job board, which is now the posting link",
+   "sources": [
+    {
+     "label": "DFCU Financial careers (Dayforce)",
+     "url": "https://jobs.dayforcehcm.com/en-US/dfb/CANDIDATEPORTAL/jobs/11985",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "job_url": "https://jobs.dayforcehcm.com/en-US/dfb/CANDIDATEPORTAL/jobs/11985",
+    "notes": null
+   }
+  },
+  {
+   "id": "2026-11-21-the-golden-1-credit-union-vp-credit-risk-and-analytics",
+   "note": "Confirmed on the credit union's own job board, which is now the posting link",
+   "sources": [
+    {
+     "label": "Golden 1 careers (Dayforce)",
+     "url": "https://jobs.dayforcehcm.com/en-US/golden1/CANDIDATEPORTAL/jobs/54961",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "job_url": "https://jobs.dayforcehcm.com/en-US/golden1/CANDIDATEPORTAL/jobs/54961",
+    "notes": null
+   }
+  },
+  {
+   "id": "2026-09-24-the-golden-1-credit-union-evp-chief-lending-officer",
+   "note": "Confirmed on the credit union's own job board, which is now the posting link",
+   "sources": [
+    {
+     "label": "Golden 1 careers (Dayforce)",
+     "url": "https://jobs.dayforcehcm.com/en-US/golden1/CANDIDATEPORTAL/jobs/53869",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "job_url": "https://jobs.dayforcehcm.com/en-US/golden1/CANDIDATEPORTAL/jobs/53869",
+    "notes": null
+   }
+  },
+  {
+   "id": "2026-08-05-the-golden-1-credit-union-vp-treasurer-and-investment-officer",
+   "note": "Confirmed on the credit union's own job board, which is now the posting link",
+   "sources": [
+    {
+     "label": "Golden 1 careers (Dayforce)",
+     "url": "https://jobs.dayforcehcm.com/en-US/golden1/CANDIDATEPORTAL/jobs/52192",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "job_url": "https://jobs.dayforcehcm.com/en-US/golden1/CANDIDATEPORTAL/jobs/52192",
+    "notes": null
+   }
+  },
+  {
+   "id": "2026-09-11-mission-federal-credit-union-vp-enterprise-risk-management",
+   "note": "Confirmed on the credit union's own job board, which is now the posting link",
+   "sources": [
+    {
+     "label": "Mission Fed careers (Dayforce)",
+     "url": "https://jobs.dayforcehcm.com/en-US/mfcu/CANDIDATEPORTAL/jobs/7698",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "job_url": "https://jobs.dayforcehcm.com/en-US/mfcu/CANDIDATEPORTAL/jobs/7698",
+    "notes": null
+   }
+  },
+  {
+   "id": "undated-black-hills-federal-credit-union-chief-lending-officer",
+   "note": "Confirmed on Black Hills' own job board; posting date added (Sep 18, 2026)",
+   "sources": [
+    {
+     "label": "Black Hills FCU careers (Paycom)",
+     "url": "https://www.paycomonline.net/v4/ats/web.php/portal/08C489536736DC74D2C102147A2A4AA5/jobs/600524",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "job_url": "https://www.paycomonline.net/v4/ats/web.php/portal/08C489536736DC74D2C102147A2A4AA5/jobs/600524",
+    "posted": "2026-09-18",
+    "notes": null
+   }
+  },
+  {
+   "id": "2026-11-16-ascentra-credit-union-chief-technology-and-innovation-officer",
+   "note": "Confirmed on the credit union's own job board, which is now the posting link",
+   "sources": [
+    {
+     "label": "Ascentra careers (Paycom)",
+     "url": "https://www.paycomonline.net/v4/ats/web.php/portal/E2CF703F57E0CE8C306A653D7589CF99/jobs/877155",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "job_url": "https://www.paycomonline.net/v4/ats/web.php/portal/E2CF703F57E0CE8C306A653D7589CF99/jobs/877155"
+   }
+  },
+  {
+   "id": "2026-09-08-heart-of-louisiana-federal-credit-union-vp-business-lending",
+   "note": "The job-board copy came down, but the opening is live on the credit union's own job board",
+   "sources": [
+    {
+     "label": "Heart of Louisiana careers (Paylocity)",
+     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4681254",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "job_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4681254"
+   }
+  },
+  {
+   "id": "2026-08-10-mocse-federal-credit-union-vp-it-and-business-transformation",
+   "note": "Confirmed on Mocse's own job board, which first posted it Dec 23, 2025",
+   "sources": [
+    {
+     "label": "Mocse careers (Paycom)",
+     "url": "https://www.paycomonline.net/v4/ats/web.php/portal/09807DB07205B52D590BCAA08171FB9A/jobs/40582",
+     "type": "primary"
+    }
+   ],
+   "set": {
+    "job_url": "https://www.paycomonline.net/v4/ats/web.php/portal/09807DB07205B52D590BCAA08171FB9A/jobs/40582",
+    "posted": "2025-12-23"
+   }
+  },
+  {
+   "id": "2026-10-13-superior-choice-credit-union-vp-commercial-lending",
+   "note": "Cornerstone Resources is now running the search (posted Dec 15)",
+   "sources": [
+    {
+     "label": "The Credit Union Connection job board (Cornerstone posting)",
+     "url": "https://thecreditunionconnection.com/job/superior-choice-credit-union-vice-president-of-commercial-lending-cornerstone/",
+     "type": "aggregator"
+    }
+   ],
+   "set": {
+    "search_firm": "Cornerstone Resources",
+    "notes": "Will build the commercial lending department."
+   }
+  },
+  {
+   "id": "2026-09-29-north-star-community-credit-union-chief-operating-officer",
+   "note": "Earlier posting date found: Jun 9, 2026",
+   "sources": [
+    {
+     "label": "The Credit Union Connection job board (D. Hilton posting)",
+     "url": "https://thecreditunionconnection.com/job/chief-operating-officer-3-north-star-community-credit-union-hilton/",
+     "type": "aggregator"
+    }
+   ],
+   "set": {
+    "posted": "2026-06-09"
+   }
+  },
+  {
+   "id": "2026-09-29-community-credit-union-of-florida-chief-information-officer",
+   "note": "Earlier posting date found: Apr 7, 2026",
+   "sources": [
+    {
+     "label": "The Credit Union Connection job board (D. Hilton posting)",
+     "url": "https://thecreditunionconnection.com/job/chief-information-officer-community-credit-union-of-florida-hilton/",
+     "type": "aggregator"
+    }
+   ],
+   "set": {
+    "posted": "2026-04-07"
+   }
+  },
+  {
+   "id": "undated-credit-union-1-chief-technology-officer",
+   "note": "Posting date added: Jan 26, 2026",
+   "sources": [
+    {
+     "label": "The Credit Union Connection job board (D. Hilton posting)",
+     "url": "https://thecreditunionconnection.com/job/chief-technology-officer-credit-union-1-hilton/",
+     "type": "aggregator"
+    }
+   ],
+   "set": {
+    "posted": "2026-01-26"
+   }
+  }
+ ],
+ "rechecked": [
+  "2025-04-17-redwood-credit-union-svp-accounting-and-finance",
+  "2025-09-03-town-and-country-credit-union-vp-agricultural-lending",
+  "2026-01-20-leading-edge-credit-union-vp-lending",
+  "2026-02-24-chevron-federal-credit-union-vp-business-development",
+  "2026-03-13-credit-union-of-texas-vp-title-operations",
+  "2026-03-20-everwise-credit-union-vp-wealth-management",
+  "2026-04-20-noble-federal-credit-union-chief-operations-officer",
+  "2026-04-28-noble-federal-credit-union-chief-financial-officer",
+  "2026-05-04-arapahoe-credit-union-president-and-ceo",
+  "2026-05-18-alabama-credit-union-chief-financial-officer",
+  "2026-05-19-gulf-winds-credit-union-vp-mortgage-lending",
+  "2026-06-09-oswego-county-federal-credit-union-president-and-ceo",
+  "2026-06-15-san-diego-county-credit-union-vp-card-operations-and-services",
+  "2026-06-30-valley-first-federal-credit-union-vp-member-experience",
+  "2026-07-01-heritage-financial-federal-credit-union-vp-risk-management",
+  "2026-07-08-gulf-winds-credit-union-vp-commercial",
+  "2026-07-17-two-harbors-federal-credit-union-president-and-ceo",
+  "2026-07-24-credit-human-federal-credit-union-vp-mortgage-operations",
+  "2026-08-04-lafayette-federal-credit-union-regional-vp-branch-operations",
+  "2026-08-07-frontwave-credit-union-vp-consumer-lending",
+  "2026-08-07-salal-credit-union-svp-chief-financial-officer",
+  "2026-08-12-ardent-federal-credit-union-president-and-ceo",
+  "2026-08-12-levo-federal-credit-union-svp-member-services",
+  "2026-08-12-municipal-credit-union-vp-it-infrastructure-and-technology",
+  "2026-08-18-desert-financial-credit-union-vp-member-experience",
+  "2026-08-21-summit-credit-union-vp-deposit-and-payment-operations",
+  "2026-08-26-first-service-credit-union-vp-sales",
+  "2026-08-26-langley-federal-credit-union-vp-accounting-and-corporate-controller",
+  "2026-09-01-lafayette-federal-credit-union-principal-vp-of-consumer-lending",
+  "2026-09-02-credit-union-of-southern-california-vp-consumer-lending",
+  "2026-09-03-chevron-federal-credit-union-vp-accounting",
+  "2026-09-03-town-and-country-credit-union-vp-commercial-lending",
+  "2026-09-07-first-source-federal-credit-union-chief-lending-officer",
+  "2026-09-08-texoma-educators-federal-credit-union-president-and-ceo",
+  "2026-09-09-first-choice-credit-union-chief-operations-officer",
+  "2026-09-10-tower-federal-credit-union-vp-consumer-lending",
+  "2026-09-11-enrichment-federal-credit-union-chief-risk-officer",
+  "2026-09-14-greylock-federal-credit-union-vp-real-estate-lending",
+  "2026-09-16-pioneer-federal-credit-union-ceo",
+  "2026-09-16-zeal-credit-union-vp-lending",
+  "2026-09-17-credit-union-of-colorado-chief-lending-officer",
+  "2026-09-17-redwood-credit-union-vp-consumer-lending",
+  "2026-09-17-winnebago-community-credit-union-vp-finance",
+  "2026-09-18-first-community-credit-union-vp-product-management",
+  "2026-09-18-vystar-credit-union-vp-commercial-sales",
+  "2026-09-21-keesler-federal-credit-union-vp-corporate-training",
+  "2026-09-23-advantage-one-credit-union-president-and-ceo",
+  "2026-09-29-columbia-community-credit-union-chief-information-officer",
+  "2026-09-29-everwise-credit-union-chief-risk-officer",
+  "2026-09-29-san-francisco-fire-credit-union-chief-people-officer",
+  "2026-09-29-seaboard-federal-credit-union-president-and-ceo",
+  "2026-09-30-apple-federal-credit-union-svp-people-development",
+  "2026-09-30-intrepid-credit-union-vp-member-growth-and-retail-services",
+  "2026-09-30-kinetic-federal-credit-union-vp-chief-strategy-and-marketing-officer",
+  "2026-09-30-rockland-federal-credit-union-vp-residential-loan-operations",
+  "2026-10-05-capital-credit-union-vp-facilities",
+  "2026-10-05-gulf-winds-credit-union-svp-chief-people-officer",
+  "2026-10-06-san-francisco-fire-credit-union-vp-operations",
+  "2026-10-06-spectra-federal-credit-union-chief-member-experience-officer",
+  "2026-10-09-great-plains-federal-credit-union-chief-financial-officer",
+  "2026-10-13-arkansas-best-federal-credit-union-president-and-ceo",
+  "2026-10-13-hope-federal-credit-union-svp-regional-manager",
+  "2026-10-15-bronco-federal-credit-union-chief-financial-officer",
+  "2026-10-15-public-safety-credit-union-chief-financial-officer",
+  "2026-10-16-gecu-federal-credit-union-chief-financial-officer",
+  "2026-10-19-champions-first-credit-union-vp-retail-operations",
+  "2026-10-19-penair-credit-union-vp-consumer-lending",
+  "2026-10-20-telhio-credit-union-vp-balance-sheet-strategy",
+  "2026-10-21-apple-federal-credit-union-vp-deposits-and-membership",
+  "2026-10-21-chevron-federal-credit-union-chief-experience-officer",
+  "2026-10-22-americu-credit-union-chief-people-officer",
+  "2026-10-23-first-service-credit-union-vp-marketing",
+  "2026-10-26-kh-credit-union-inc-president-and-ceo",
+  "2026-10-27-allegacy-financial-federal-credit-union-vp-digital-operations",
+  "2026-10-27-gulf-winds-credit-union-vp-enterprise-technology",
+  "2026-10-27-members-choice-credit-union-vp-mortgage-lending",
+  "2026-10-28-peopleschoice-credit-union-chief-financial-officer",
+  "2026-10-29-metro-medical-credit-union-president",
+  "2026-10-30-midcoast-federal-credit-union-vp-loan-operations",
+  "2026-11-03-charter-oak-federal-credit-union-vp-loan-sales",
+  "2026-11-03-citadel-federal-credit-union-vp-infrastructure-and-cloud",
+  "2026-11-03-citadel-federal-credit-union-vp-product",
+  "2026-11-03-citadel-federal-credit-union-vp-technology-strategy-and-engineering",
+  "2026-11-03-san-francisco-fire-credit-union-vp-sales-and-marketing",
+  "2026-11-04-first-service-credit-union-vp-risk-management",
+  "2026-11-04-redwood-credit-union-vp-financial-assistance-and-loan-servicing",
+  "2026-11-04-telhio-credit-union-svp-member-experience",
+  "2026-11-07-blackhawk-community-credit-union-chief-financial-officer",
+  "2026-11-10-canvas-credit-union-vp-internal-audit",
+  "2026-11-10-telhio-credit-union-vp-business-development",
+  "2026-11-10-vystar-credit-union-vp-commercial-credit",
+  "2026-11-11-chevron-federal-credit-union-svp-marketing",
+  "2026-11-11-sandia-area-federal-credit-union-chief-information-officer",
+  "2026-11-12-brewery-credit-union-vp-lending",
+  "2026-11-12-tower-federal-credit-union-vp-collections",
+  "2026-11-13-allegacy-financial-federal-credit-union-vp-commercial-banking",
+  "2026-11-13-jsc-federal-credit-union-vp-wealth-management",
+  "2026-11-16-navigant-credit-union-vp-internal-audit",
+  "2026-11-16-pentagon-federal-credit-union-vp-deposit-products",
+  "2026-11-16-pentagon-federal-credit-union-vp-intelligent-banking-platform",
+  "2026-11-17-keesler-federal-credit-union-vp-head-of-digital",
+  "2026-11-17-orange-county-s-federal-credit-union-vp-money-movement-and-payments",
+  "2026-11-18-border-federal-credit-union-president-and-ceo",
+  "2026-11-18-deseret-first-federal-credit-union-chief-retail-officer",
+  "2026-11-19-bellco-credit-union-vp-commercial-underwriting-closing-and-portfolio-servicing",
+  "2026-11-19-elements-financial-federal-credit-union-vp-legal-and-risk-management",
+  "2026-11-20-first-service-credit-union-vp-special-projects",
+  "2026-11-20-jeanne-d-arc-credit-union-chief-lending-officer",
+  "2026-11-20-members-first-credit-union-vp-finance-i",
+  "2026-11-20-pfcu-credit-union-chief-member-experience-officer",
+  "2026-11-20-rev-federal-credit-union-regional-vp",
+  "2026-11-23-everwise-credit-union-vp-accounting",
+  "2026-11-23-hanscom-federal-credit-union-chief-banking-officer-maryland-market",
+  "2026-11-24-family-trust-federal-credit-union-chief-people-officer",
+  "2026-11-24-first-service-credit-union-svp-commercial-services",
+  "2026-11-24-maine-savings-federal-credit-union-vp-digital-banking-architect",
+  "2026-11-24-raiz-federal-credit-union-chief-financial-officer",
+  "2026-11-24-teachers-federal-credit-union-vp-lending-operations",
+  "2026-11-25-family-trust-federal-credit-union-vp-business-services",
+  "2026-11-26-pentagon-federal-credit-union-svp-chief-accounting-officer",
+  "2026-11-30-greenstate-credit-union-vp-technology-solutions",
+  "2026-11-30-safe-federal-credit-union-chief-financial-officer",
+  "2026-12-01-feliciana-federal-credit-union-president-and-ceo",
+  "2026-12-01-illinois-educators-credit-union-president-and-ceo",
+  "2026-12-01-magnifi-financial-credit-union-vp-sba-lending",
+  "2026-12-01-people-first-federal-credit-union-vp-information-technology",
+  "2026-12-01-santa-cruz-community-credit-union-president-and-ceo",
+  "2026-12-02-dort-financial-credit-union-vp-information-systems",
+  "2026-12-02-first-service-credit-union-vp-talent-acquisition-and-development",
+  "2026-12-03-1st-community-credit-union-president-and-ceo",
+  "2026-12-03-firefighters-first-federal-credit-union-vp-growth",
+  "2026-12-03-purdue-federal-credit-union-chief-technology-officer",
+  "2026-12-04-del-norte-credit-union-vp-treasury",
+  "2026-12-07-community-credit-union-of-florida-vp-mortgage-services",
+  "2026-12-07-great-meadow-federal-credit-union-vp-lending",
+  "2026-12-07-great-meadow-federal-credit-union-vp-retail",
+  "2026-12-07-highway-alliance-credit-union-president-and-ceo",
+  "2026-12-08-pacific-service-credit-union-svp-strategic-marketing",
+  "2026-12-09-allegacy-financial-federal-credit-union-svp-enterprise-technology",
+  "2026-12-09-vystar-credit-union-regional-vp",
+  "2026-12-11-educational-systems-federal-credit-union-chief-information-officer",
+  "2026-12-11-langley-federal-credit-union-chief-legal-and-risk-officer",
+  "2026-12-11-point-west-credit-union-chief-administrative-officer",
+  "undated-achieva-credit-union-vp-enterprise-project-management",
+  "undated-america-s-christian-credit-union-vp-finance",
+  "undated-americhoice-federal-credit-union-president-and-ceo",
+  "undated-coast-central-credit-union-svp-chief-human-resources-officer",
+  "undated-community-first-credit-union-of-florida-svp-enterprise-applications",
+  "undated-everwise-credit-union-vp-information-technology-infrastructure-operations",
+  "undated-first-heritage-federal-credit-union-president-and-ceo",
+  "undated-global-federal-credit-union-svp-special-credits",
+  "undated-golden-circle-credit-union-chief-financial-officer",
+  "undated-golden-circle-credit-union-president-and-ceo",
+  "undated-lafcu-vp-lending",
+  "undated-logix-federal-credit-union-vp-commercial-lending",
+  "undated-meridian-trust-federal-credit-union-vp-risk-and-compliance",
+  "undated-mountain-america-federal-credit-union-vp-consumer-lending",
+  "undated-multipli-federal-credit-union-svp-real-estate-lending",
+  "undated-park-federal-credit-union-vp-operations",
+  "undated-park-federal-credit-union-vp-retail-banking",
+  "undated-state-employees-credit-union-of-maryland-inc-vp-corporate-counsel",
+  "undated-together-credit-union-vp-branch-operations",
+  "undated-travis-credit-union-vp-assistant-general-counsel",
+  "undated-truity-federal-credit-union-chief-financial-officer",
+  "undated-united-nations-federal-credit-union-vp-investment-management",
+  "undated-utilities-employees-credit-union-vp-marketing-and-business-development",
+  "undated-we-florida-financial-credit-union-vp-sales-and-service"
+ ]
+}
