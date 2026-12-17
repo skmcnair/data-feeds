@@ -1,0 +1,655 @@
+{
+ "feed": "exec-jobs",
+ "run": {
+  "started": "2026-12-17T02:41:58-05:00",
+  "finished": "2026-12-17T03:28:36-05:00",
+  "searches": 44,
+  "errors": [
+   "Workday is not rate-limiting us: its HTTP 429 answers carry Cloudflare's bot challenge (cf-mitigated: challenge), so slowing down or retrying won't help. 17 boards refused: SECU NC, SchoolsFirst, BECU, Broadview, CEFCU, Virginia CU, Service CU, Wescom, Truliant, WSECU, TDECU, Georgia's Own, Connexus, GTE, APGFCU, JSC, LGE. RBFCU, Redstone, Everwise, PSECU and Members 1st answer. Also failing: Certified 520, NCPD and Freedom Northwest careers pages 404; CUInsight job board 403 to scripts (WebFetch gave a Dec 16 copy: nothing new)",
+   "Not re-checked (28 open rows): the Workday rows above; First Tech's 7 rows (no current dated copy; the 30-day rule closes them from Dec 27); Bank-Fund Staff VP, Emerging Technologies; Civic Central CEO; Arrowhead VP, Associate General Counsel; LMCU SVP Commercial Lending Manager; Independence Teachers CEO; Nova UA VP, Chief Strategy & Business Development Officer (only older copies found)",
+   "Careers sweep run from a temporary corrected copy again (the two paging bugs in tools/careers_sweep.py reported Dec 15-16 are still there; reviews may only change data). Without the fix it would miss jobs on big ADP and Workday boards",
+   "Boards the sweep skips can be read in a normal browser (the Playwright already installed here), all in about 4 minutes: 70 Paycom portals (/career-page: the page's own job-titles list) and 17 Dayforce portals (jobs.dayforcehcm.com/en-US/<client>/CANDIDATEPORTAL, page through), plus ADP MyJobs listings (GECU, Security Service, Eastman). Nothing new on any of them today. Worth adding to the sweep",
+   "Real job boards for about 100 credit unions marked blocked, unmapped or careers_page were found through freehire's employer list and read today: nothing new. Mapped 10: Members 1st (moved to Workday), Veridian, EECU, Advia, All In, Barksdale, Lighthouse, Financial Partners, Suffolk, Interra. Next: Publix Employees, Beacon, CU 1 AK, Northrop Grumman, WEOKIE, CoastHills, Ventura County, Vibrant, Clearwater, USF. Paycor boards (Star One, Jovia, TruMark, AmeriCU, Altra, ELGA, Honor) read fine but --map reports 0 jobs because that reader only returns executive titles, so they were left unmapped",
+   "freehire's free API is licensed for personal, non-commercial use only. It was used for leads; every new row rests on the credit union's or search firm's own posting. Sean to decide whether that use is fine for this feed",
+   "Leads not added: producer roles (Global CU Regional Vice President, Commercial Lending - PNW: a lender with a regional portfolio who reports to a director; Apple, CoVantage, Dupaco, First Community TX, Columbia, Create, DFCU, Landmark and Royal commercial lenders; California CU and Freedom First mortgage officers), single-branch roles (Meridian Trust, Columbia, Sound, VyStar), subsidiaries (Keesler EverSouth Mortgage, ORNL 7 Mortgage), not credit unions (De Novo Bank, Navari). Levo SVP - Lending, Branch & Recovery Operations (a job-site copy with no date; Levo's own board shows no openings)",
+   "Inbox: no openings. Banner and Citizens Business are banks; Valley First's new Chief Growth Officer (Jackie Taque) was never a tracked opening; Reliant is already Filled; the other two aren't about hiring",
+   "Logos still missing: bfsfcu, oregon-state-cu (their sites refuse us until Dec 25; today's search turned up only other organizations' marks) and independence-teachers (school district page refuses us). Bridgeway's site resets the checker's connection, so its logo was matched by eye to the site header",
+   "CUES page 1 read live, page 2 as a Dec 16 copy: every VP-and-up posting is tracked. Cornerstone's Credit Union Job Network still down (HTTP 521)",
+   "add_repo tool not available in this session (the repo was already attached with push access); cloned with git directly. Web calls: 57 of the 100 allowed"
+  ]
+ },
+ "reviewed": [
+  "af50c0fdbb17",
+  "0c64aad6d2d7",
+  "0b6259ec18ab",
+  "e835f104a3e0",
+  "818c80269a63",
+  "f21fbc68cba5"
+ ],
+ "adds": [
+  {
+   "fields": {
+    "posted": "2026-12-16",
+    "organization": "IDB Global Federal Credit Union",
+    "title": "Chief Financial Officer",
+    "level": "C-suite",
+    "function": "Finance",
+    "status": "Open",
+    "pay_range": "$223K-$297K",
+    "work_mode": "Hybrid",
+    "job_location": "Washington, DC",
+    "job_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4739402",
+    "size_band": "$500M-$1B",
+    "city": "Washington",
+    "state": "DC",
+    "org_assets": 845.6,
+    "org_members": 14454,
+    "assets_as_of": "Q3 2026",
+    "notes": "Also oversees marketing and communications."
+   },
+   "sources": [
+    {
+     "label": "IDB Global careers (Paylocity)",
+     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4739402",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/14176",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "pay_range": 0,
+    "work_mode": 0,
+    "job_location": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "notes": 0
+   },
+   "org_slugs": {
+    "organization": "idb-global-fcu"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-12-15",
+    "organization": "Soarion Federal Credit Union",
+    "title": "Chief Financial Officer",
+    "level": "C-suite",
+    "function": "Finance",
+    "status": "Open",
+    "search_firm": "DDJ Myers",
+    "job_location": "San Antonio, TX",
+    "job_url": "https://ddjmyers.com/open-positions/chief-financial-officer-soarion",
+    "size_band": "$500M-$1B",
+    "city": "San Antonio",
+    "state": "TX",
+    "org_assets": 566.3,
+    "org_members": 58773,
+    "assets_as_of": "Q3 2026",
+    "notes": "Second in command to the CEO; leads work to restore net worth."
+   },
+   "sources": [
+    {
+     "label": "DDJ Myers posting",
+     "url": "https://ddjmyers.com/open-positions/chief-financial-officer-soarion",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/8169",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "search_firm": 0,
+    "job_location": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "notes": 0
+   },
+   "org_slugs": {
+    "organization": "soarion"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-12-15",
+    "organization": "The Bridgeway Federal Credit Union",
+    "title": "Chief Operations Officer",
+    "level": "C-suite",
+    "function": "Operations",
+    "status": "Open",
+    "pay_range": "$75K-$100K",
+    "job_location": "Phenix City, AL or Albany, GA",
+    "job_url": "https://bridgewaycu.bamboohr.com/careers/52",
+    "size_band": "Under $500M",
+    "city": "Phenix City",
+    "state": "AL",
+    "org_assets": 62.1,
+    "org_members": 6892,
+    "assets_as_of": "Q3 2026"
+   },
+   "sources": [
+    {
+     "label": "Bridgeway careers (BambooHR), Phenix City",
+     "url": "https://bridgewaycu.bamboohr.com/careers/52",
+     "type": "primary"
+    },
+    {
+     "label": "Bridgeway careers (BambooHR), Albany",
+     "url": "https://bridgewaycu.bamboohr.com/careers/53",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/13852",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "pay_range": 0,
+    "job_location": 0,
+    "job_url": 0,
+    "size_band": 2,
+    "city": 2,
+    "state": 2,
+    "org_assets": 2,
+    "org_members": 2,
+    "assets_as_of": 2
+   },
+   "org_slugs": {
+    "organization": "bridgeway-cu"
+   }
+  },
+  {
+   "fields": {
+    "posted": "2026-12-16",
+    "organization": "Langley Federal Credit Union",
+    "title": "VP, Strategy & Chief of Staff",
+    "level": "EVP / SVP / VP",
+    "function": "Strategy",
+    "status": "Open",
+    "pay_range": "$160K-$220K",
+    "work_mode": "On-site",
+    "job_location": "Newport News, VA",
+    "job_url": "https://recruiting.ultipro.com/LAN1016LNG/JobBoard/12f70bc9-bbe9-4f42-a296-04a65ee6be60/OpportunityDetail?opportunityId=01b27332-aec4-493a-ac18-8efe8b024fa8",
+    "size_band": "$5B+",
+    "city": "Newport News",
+    "state": "VA",
+    "org_assets": 5654.5,
+    "org_members": 409897,
+    "assets_as_of": "Q3 2026",
+    "notes": "Advises the CEO and leads enterprise strategic planning."
+   },
+   "sources": [
+    {
+     "label": "Langley careers (UKG)",
+     "url": "https://recruiting.ultipro.com/LAN1016LNG/JobBoard/12f70bc9-bbe9-4f42-a296-04a65ee6be60/OpportunityDetail?opportunityId=01b27332-aec4-493a-ac18-8efe8b024fa8",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/1261",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "posted": 0,
+    "organization": 0,
+    "title": 0,
+    "level": 0,
+    "function": 0,
+    "status": 0,
+    "pay_range": 0,
+    "work_mode": 0,
+    "job_location": 0,
+    "job_url": 0,
+    "size_band": 1,
+    "city": 1,
+    "state": 1,
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "notes": 0
+   },
+   "org_slugs": {
+    "organization": "langley-fcu"
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "2026-10-16-gecu-federal-credit-union-chief-financial-officer",
+   "set": {
+    "job_url": "https://myjobs.adp.com/gecucareers/cx/job-details?reqId=5001200129606",
+    "search_firm": null,
+    "posted": "2026-05-19",
+    "job_location": "El Paso, TX"
+   },
+   "note": "Still open: DDJ Myers took its posting down, but GECU still lists the job on its own careers site",
+   "sources": [
+    {
+     "label": "GECU careers (ADP)",
+     "url": "https://myjobs.adp.com/gecucareers/cx/job-details?reqId=5001200129606",
+     "type": "primary"
+    },
+    {
+     "label": "freehire (job site)",
+     "url": "https://freehire.me/companies/gecu-federal-credit-union",
+     "type": "aggregator"
+    }
+   ],
+   "field_sources": {
+    "job_url": 0,
+    "job_location": 0,
+    "posted": 1
+   }
+  },
+  {
+   "id": "2026-11-24-first-service-credit-union-svp-commercial-services",
+   "set": {
+    "search_firm": "Smith & Wilkinson",
+    "job_url": "https://smithandwilkinson.com/search-jobs/",
+    "notes": "First priority is building out treasury management."
+   },
+   "note": "First Service hired search firm Smith & Wilkinson for the search (posted Dec 14)",
+   "sources": [
+    {
+     "label": "Smith & Wilkinson posting",
+     "url": "https://smithandwilkinson.com/search-jobs/",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-06-30-valley-first-federal-credit-union-vp-member-experience",
+   "set": {
+    "pay_range": "$165K-$185K"
+   },
+   "note": "Pay range added from the DDJ Myers posting",
+   "sources": [
+    {
+     "label": "DDJ Myers posting",
+     "url": "https://ddjmyers.com/open-positions/vice-president-member-experience",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-09-11-enrichment-federal-credit-union-chief-risk-officer",
+   "set": {
+    "pay_range": "$175K-$200K"
+   },
+   "note": "Pay range added from the DDJ Myers posting",
+   "sources": [
+    {
+     "label": "DDJ Myers posting",
+     "url": "https://ddjmyers.com/open-positions/chief-risk-officer-2",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-randolph-brooks-federal-credit-union-svp-branch-operations",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-17",
+    "notes": null
+   },
+   "note": "Came down from RBFCU's own job board; no hire announced",
+   "sources": [
+    {
+     "label": "RBFCU careers (Workday)",
+     "url": "https://rbfcu.wd503.myworkdayjobs.com/RBFCUCareers",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-05-18-alabama-credit-union-chief-financial-officer",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-17",
+    "notes": null
+   },
+   "note": "Came down from Alabama CU's own job board; no hire announced",
+   "sources": [
+    {
+     "label": "Alabama careers (Paylocity)",
+     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4179446",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-landmark-credit-union-svp-commercial-banking-regional-credit-officer",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-17",
+    "notes": null
+   },
+   "note": "Landmark's posting expired Dec 17; no hire announced",
+   "sources": [
+    {
+     "label": "Landmark careers (Dayforce)",
+     "url": "https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19432",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-24-altra-federal-credit-union-vp-internal-audit",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-17",
+    "notes": null
+   },
+   "note": "No longer on Altra's own job board; no hire announced",
+   "sources": [
+    {
+     "label": "Altra careers (Paycor)",
+     "url": "https://recruitingbypaycor.com/career/CareerHome.action?clientId=8a7883d09ddb30d9019ddfdd1d890112",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-13-vystar-credit-union-vp-consumer-lending-product-innovation-and-credit-analytics",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-12",
+    "notes": null
+   },
+   "note": "Built In shows the posting was removed Dec 12; no hire announced",
+   "sources": [
+    {
+     "label": "Built In",
+     "url": "https://builtin.com/job/vp-consumer-lending-product-innovation-credit-analytics/11427304",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-11-vystar-credit-union-vp-social-and-creative-innovation",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-17",
+    "notes": null
+   },
+   "note": "Posting is gone and a Dec 14 copy of VyStar's job board doesn't list it; no hire announced",
+   "sources": [
+    {
+     "label": "Copy of VyStar's job board (freehire)",
+     "url": "https://freehire.me/companies/vystar-credit-union",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-07-vystar-credit-union-vp-it-network-and-communications",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-17",
+    "notes": null
+   },
+   "note": "Posting is gone and a Dec 14 copy of VyStar's job board doesn't list it; no hire announced",
+   "sources": [
+    {
+     "label": "Copy of VyStar's job board (freehire)",
+     "url": "https://freehire.me/companies/vystar-credit-union",
+     "type": "aggregator"
+    }
+   ]
+  }
+ ],
+ "rechecked": [
+  "2025-04-17-redwood-credit-union-svp-accounting-and-finance",
+  "2025-09-03-town-and-country-credit-union-vp-agricultural-lending",
+  "2026-01-20-leading-edge-credit-union-vp-lending",
+  "2026-02-24-chevron-federal-credit-union-vp-business-development",
+  "2026-03-13-credit-union-of-texas-vp-title-operations",
+  "2026-03-20-everwise-credit-union-vp-wealth-management",
+  "2026-04-20-noble-federal-credit-union-chief-operations-officer",
+  "2026-04-28-noble-federal-credit-union-chief-financial-officer",
+  "2026-05-04-arapahoe-credit-union-president-and-ceo",
+  "2026-05-19-gulf-winds-credit-union-vp-mortgage-lending",
+  "2026-06-09-oswego-county-federal-credit-union-president-and-ceo",
+  "2026-06-15-san-diego-county-credit-union-vp-card-operations-and-services",
+  "2026-06-18-san-francisco-federal-credit-union-svp-corporate-and-commercial-banking",
+  "2026-07-01-heritage-financial-federal-credit-union-vp-risk-management",
+  "2026-07-08-gulf-winds-credit-union-vp-commercial",
+  "2026-07-17-two-harbors-federal-credit-union-president-and-ceo",
+  "2026-07-21-andrews-federal-credit-union-vp-credit-card-portfolio",
+  "2026-07-23-landmark-credit-union-svp-commercial-banking-team-lead",
+  "2026-07-24-credit-human-federal-credit-union-vp-mortgage-operations",
+  "2026-08-04-lafayette-federal-credit-union-regional-vp-branch-operations",
+  "2026-08-05-the-golden-1-credit-union-vp-treasurer-and-investment-officer",
+  "2026-08-07-frontwave-credit-union-vp-consumer-lending",
+  "2026-08-07-salal-credit-union-svp-chief-financial-officer",
+  "2026-08-10-mocse-federal-credit-union-vp-it-and-business-transformation",
+  "2026-08-12-ardent-federal-credit-union-president-and-ceo",
+  "2026-08-12-levo-federal-credit-union-svp-member-services",
+  "2026-08-12-municipal-credit-union-vp-it-infrastructure-and-technology",
+  "2026-08-17-patelco-credit-union-vp-home-loans",
+  "2026-08-18-desert-financial-credit-union-vp-member-experience",
+  "2026-08-21-summit-credit-union-vp-deposit-and-payment-operations",
+  "2026-08-26-first-service-credit-union-vp-sales",
+  "2026-08-26-langley-federal-credit-union-vp-accounting-and-corporate-controller",
+  "2026-09-01-lafayette-federal-credit-union-principal-vp-of-consumer-lending",
+  "2026-09-02-credit-union-of-southern-california-vp-consumer-lending",
+  "2026-09-03-chevron-federal-credit-union-vp-accounting",
+  "2026-09-03-town-and-country-credit-union-vp-commercial-lending",
+  "2026-09-07-first-source-federal-credit-union-chief-lending-officer",
+  "2026-09-08-heart-of-louisiana-federal-credit-union-vp-business-lending",
+  "2026-09-08-patelco-credit-union-vp-consumer-lending",
+  "2026-09-08-texoma-educators-federal-credit-union-president-and-ceo",
+  "2026-09-09-first-choice-credit-union-chief-operations-officer",
+  "2026-09-10-tower-federal-credit-union-vp-consumer-lending",
+  "2026-09-11-mission-federal-credit-union-vp-enterprise-risk-management",
+  "2026-09-14-greylock-federal-credit-union-vp-real-estate-lending",
+  "2026-09-16-pioneer-federal-credit-union-ceo",
+  "2026-09-16-premier-america-credit-union-vp-banking-operations",
+  "2026-09-16-zeal-credit-union-vp-lending",
+  "2026-09-17-credit-union-of-colorado-chief-lending-officer",
+  "2026-09-17-redwood-credit-union-vp-consumer-lending",
+  "2026-09-17-skyla-federal-credit-union-vp-finance-and-accounting",
+  "2026-09-17-winnebago-community-credit-union-vp-finance",
+  "2026-09-18-first-community-credit-union-vp-product-management",
+  "2026-09-18-vystar-credit-union-vp-commercial-sales",
+  "2026-09-21-keesler-federal-credit-union-vp-corporate-training",
+  "2026-09-23-advantage-one-credit-union-president-and-ceo",
+  "2026-09-24-the-golden-1-credit-union-evp-chief-lending-officer",
+  "2026-09-29-columbia-community-credit-union-chief-information-officer",
+  "2026-09-29-community-credit-union-of-florida-chief-information-officer",
+  "2026-09-29-everwise-credit-union-chief-risk-officer",
+  "2026-09-29-north-star-community-credit-union-chief-operating-officer",
+  "2026-09-29-san-francisco-fire-credit-union-chief-people-officer",
+  "2026-09-29-seaboard-federal-credit-union-president-and-ceo",
+  "2026-09-30-apple-federal-credit-union-svp-people-development",
+  "2026-09-30-intrepid-credit-union-vp-member-growth-and-retail-services",
+  "2026-09-30-kinetic-federal-credit-union-vp-chief-strategy-and-marketing-officer",
+  "2026-09-30-rockland-federal-credit-union-vp-residential-loan-operations",
+  "2026-10-05-capital-credit-union-vp-facilities",
+  "2026-10-05-credit-union-1-vp-business-services",
+  "2026-10-05-gulf-winds-credit-union-svp-chief-people-officer",
+  "2026-10-06-hawaiiusa-federal-credit-union-vp-consumer-and-real-estate-lending",
+  "2026-10-06-san-francisco-fire-credit-union-vp-operations",
+  "2026-10-06-spectra-federal-credit-union-chief-member-experience-officer",
+  "2026-10-07-primeway-federal-credit-union-vp-operations",
+  "2026-10-09-great-plains-federal-credit-union-chief-financial-officer",
+  "2026-10-13-arkansas-best-federal-credit-union-president-and-ceo",
+  "2026-10-13-hope-federal-credit-union-svp-regional-manager",
+  "2026-10-13-superior-choice-credit-union-vp-commercial-lending",
+  "2026-10-14-metro-credit-union-svp-operations",
+  "2026-10-15-bronco-federal-credit-union-chief-financial-officer",
+  "2026-10-15-public-safety-credit-union-chief-financial-officer",
+  "2026-10-16-nuvision-federal-credit-union-svp-information-technology",
+  "2026-10-19-champions-first-credit-union-vp-retail-operations",
+  "2026-10-19-penair-credit-union-vp-consumer-lending",
+  "2026-10-20-north-jersey-federal-credit-union-chief-financial-officer",
+  "2026-10-20-telhio-credit-union-vp-balance-sheet-strategy",
+  "2026-10-21-apple-federal-credit-union-vp-deposits-and-membership",
+  "2026-10-21-chevron-federal-credit-union-chief-experience-officer",
+  "2026-10-21-credit-union-1-chief-risk-officer",
+  "2026-10-21-landmark-credit-union-vp-it-platforms",
+  "2026-10-22-alliance-credit-union-svp-marketing",
+  "2026-10-22-americu-credit-union-chief-people-officer",
+  "2026-10-23-first-service-credit-union-vp-marketing",
+  "2026-10-24-sunward-federal-credit-union-vp-communications",
+  "2026-10-26-kh-credit-union-inc-president-and-ceo",
+  "2026-10-27-allegacy-financial-federal-credit-union-vp-digital-operations",
+  "2026-10-27-gulf-winds-credit-union-vp-enterprise-technology",
+  "2026-10-27-members-choice-credit-union-vp-mortgage-lending",
+  "2026-10-27-stanford-federal-credit-union-vp-enterprise-applications-and-software-delivery",
+  "2026-10-28-peopleschoice-credit-union-chief-financial-officer",
+  "2026-10-29-metro-medical-credit-union-president",
+  "2026-10-30-midcoast-federal-credit-union-vp-loan-operations",
+  "2026-11-03-charter-oak-federal-credit-union-vp-loan-sales",
+  "2026-11-03-citadel-federal-credit-union-vp-infrastructure-and-cloud",
+  "2026-11-03-citadel-federal-credit-union-vp-product",
+  "2026-11-03-citadel-federal-credit-union-vp-technology-strategy-and-engineering",
+  "2026-11-03-patelco-credit-union-vp-financial-risk",
+  "2026-11-03-san-francisco-fire-credit-union-vp-sales-and-marketing",
+  "2026-11-04-first-service-credit-union-vp-risk-management",
+  "2026-11-04-redwood-credit-union-vp-financial-assistance-and-loan-servicing",
+  "2026-11-04-telhio-credit-union-svp-member-experience",
+  "2026-11-06-ghs-federal-credit-union-vp-finance",
+  "2026-11-06-westconsin-credit-union-president-and-ceo",
+  "2026-11-07-blackhawk-community-credit-union-chief-financial-officer",
+  "2026-11-10-canvas-credit-union-vp-internal-audit",
+  "2026-11-10-telhio-credit-union-vp-business-development",
+  "2026-11-10-vystar-credit-union-vp-commercial-credit",
+  "2026-11-11-chevron-federal-credit-union-svp-marketing",
+  "2026-11-11-sandia-area-federal-credit-union-chief-information-officer",
+  "2026-11-12-brewery-credit-union-vp-lending",
+  "2026-11-12-tower-federal-credit-union-vp-collections",
+  "2026-11-13-allegacy-financial-federal-credit-union-vp-commercial-banking",
+  "2026-11-13-jsc-federal-credit-union-vp-wealth-management",
+  "2026-11-13-priority-one-credit-union-vp-operations",
+  "2026-11-16-ascentra-credit-union-chief-technology-and-innovation-officer",
+  "2026-11-16-navigant-credit-union-vp-internal-audit",
+  "2026-11-16-pentagon-federal-credit-union-vp-deposit-products",
+  "2026-11-16-pentagon-federal-credit-union-vp-intelligent-banking-platform",
+  "2026-11-17-keesler-federal-credit-union-vp-head-of-digital",
+  "2026-11-17-orange-county-s-federal-credit-union-vp-money-movement-and-payments",
+  "2026-11-17-randolph-brooks-federal-credit-union-vp-project-management-office",
+  "2026-11-18-border-federal-credit-union-president-and-ceo",
+  "2026-11-18-deseret-first-federal-credit-union-chief-retail-officer",
+  "2026-11-19-bellco-credit-union-vp-commercial-underwriting-closing-and-portfolio-servicing",
+  "2026-11-19-chief-financial-federal-credit-union-chief-operating-officer",
+  "2026-11-19-clearwater-federal-credit-union-vp-mortgage-originations",
+  "2026-11-19-elements-financial-federal-credit-union-vp-legal-and-risk-management",
+  "2026-11-19-sunmark-credit-union-vp-controller",
+  "2026-11-20-civic-federal-credit-union-vp-alm-and-treasury-services",
+  "2026-11-20-first-service-credit-union-vp-special-projects",
+  "2026-11-20-jeanne-d-arc-credit-union-chief-lending-officer",
+  "2026-11-20-members-first-credit-union-vp-finance-i",
+  "2026-11-20-pfcu-credit-union-chief-member-experience-officer",
+  "2026-11-20-rev-federal-credit-union-regional-vp",
+  "2026-11-21-the-golden-1-credit-union-vp-credit-risk-and-analytics",
+  "2026-11-23-alero-financial-credit-union-first-vp-administration",
+  "2026-11-23-coasthills-federal-credit-union-vp-bsa-and-fraud",
+  "2026-11-23-dfcu-financial-credit-union-vp-application-development",
+  "2026-11-23-everwise-credit-union-vp-accounting",
+  "2026-11-23-hanscom-federal-credit-union-chief-banking-officer-maryland-market",
+  "2026-11-23-nutmeg-state-financial-credit-union-vp-accounting-and-finance",
+  "2026-11-24-family-trust-federal-credit-union-chief-people-officer",
+  "2026-11-24-maine-savings-federal-credit-union-vp-digital-banking-architect",
+  "2026-11-24-mazuma-credit-union-vp-business-banking",
+  "2026-11-24-raiz-federal-credit-union-chief-financial-officer",
+  "2026-11-24-tct-federal-credit-union-evp-svp-lending-and-finance",
+  "2026-11-24-teachers-federal-credit-union-vp-lending-operations",
+  "2026-11-25-4u-federal-credit-union-vp-operations",
+  "2026-11-25-family-trust-federal-credit-union-vp-business-services",
+  "2026-11-25-nuvision-federal-credit-union-vp-consumer-underwriting",
+  "2026-11-26-pentagon-federal-credit-union-svp-chief-accounting-officer",
+  "2026-11-30-greenstate-credit-union-vp-technology-solutions",
+  "2026-11-30-safe-federal-credit-union-chief-financial-officer",
+  "2026-12-01-feliciana-federal-credit-union-president-and-ceo",
+  "2026-12-01-illinois-educators-credit-union-president-and-ceo",
+  "2026-12-01-magnifi-financial-credit-union-vp-sba-lending",
+  "2026-12-01-people-first-federal-credit-union-vp-information-technology",
+  "2026-12-01-santa-cruz-community-credit-union-president-and-ceo",
+  "2026-12-02-dort-financial-credit-union-vp-information-systems",
+  "2026-12-02-first-service-credit-union-vp-talent-acquisition-and-development",
+  "2026-12-03-1st-community-credit-union-president-and-ceo",
+  "2026-12-03-firefighters-first-federal-credit-union-vp-growth",
+  "2026-12-03-purdue-federal-credit-union-chief-technology-officer",
+  "2026-12-04-chartway-federal-credit-union-vp-real-estate-lending",
+  "2026-12-04-del-norte-credit-union-vp-treasury",
+  "2026-12-07-community-credit-union-of-florida-vp-mortgage-services",
+  "2026-12-07-fedex-employees-credit-association-federal-credit-union-vp-branch-operations",
+  "2026-12-07-great-meadow-federal-credit-union-vp-lending",
+  "2026-12-07-great-meadow-federal-credit-union-vp-retail",
+  "2026-12-07-highway-alliance-credit-union-president-and-ceo",
+  "2026-12-07-vibrant-credit-union-svp-lending-programs-equipment",
+  "2026-12-08-dfcu-financial-credit-union-vp-deposit-operations",
+  "2026-12-08-pacific-service-credit-union-svp-strategic-marketing",
+  "2026-12-09-allegacy-financial-federal-credit-union-svp-enterprise-technology",
+  "2026-12-09-nutmeg-state-financial-credit-union-vp-member-experience-and-digital-delivery",
+  "2026-12-09-vystar-credit-union-regional-vp",
+  "2026-12-10-tinker-federal-credit-union-svp-organizational-change-management-and-internal-c",
+  "2026-12-11-educational-systems-federal-credit-union-chief-information-officer",
+  "2026-12-11-langley-federal-credit-union-chief-legal-and-risk-officer",
+  "2026-12-11-point-west-credit-union-chief-administrative-officer",
+  "2026-12-15-financial-partners-credit-union-vp-investment-and-insurance-services",
+  "2026-12-15-lafayette-federal-credit-union-vp-marketing",
+  "2026-12-15-workers-federal-credit-union-vp-mortgage-lending",
+  "undated-achieva-credit-union-vp-enterprise-project-management",
+  "undated-america-s-christian-credit-union-vp-finance",
+  "undated-americhoice-federal-credit-union-president-and-ceo",
+  "undated-black-hills-federal-credit-union-chief-lending-officer",
+  "undated-coast-central-credit-union-svp-chief-human-resources-officer",
+  "undated-community-first-credit-union-of-florida-svp-enterprise-applications",
+  "undated-credit-union-1-chief-technology-officer",
+  "undated-everwise-credit-union-vp-information-technology-infrastructure-operations",
+  "undated-first-heritage-federal-credit-union-president-and-ceo",
+  "undated-global-federal-credit-union-svp-special-credits",
+  "undated-golden-circle-credit-union-chief-financial-officer",
+  "undated-golden-circle-credit-union-president-and-ceo",
+  "undated-lafcu-vp-lending",
+  "undated-logix-federal-credit-union-vp-commercial-lending",
+  "undated-meridian-trust-federal-credit-union-vp-risk-and-compliance",
+  "undated-mountain-america-federal-credit-union-vp-consumer-lending",
+  "undated-multipli-federal-credit-union-svp-real-estate-lending",
+  "undated-park-federal-credit-union-vp-operations",
+  "undated-park-federal-credit-union-vp-retail-banking",
+  "undated-state-employees-credit-union-of-maryland-inc-vp-corporate-counsel",
+  "undated-together-credit-union-vp-branch-operations",
+  "undated-travis-credit-union-vp-assistant-general-counsel",
+  "undated-truity-federal-credit-union-chief-financial-officer",
+  "undated-united-nations-federal-credit-union-vp-investment-management",
+  "undated-utilities-employees-credit-union-vp-marketing-and-business-development",
+  "undated-we-florida-financial-credit-union-vp-sales-and-service"
+ ]
+}
