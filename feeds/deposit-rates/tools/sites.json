@@ -62,7 +62,7 @@
   "bank-of-america": {
     "method": "webfetch",
     "name": "Bank of America",
-    "note": "Bot check; rates by ZIP; Dec 2, 2026: WebFetch of /deposits/bank-account-interest-rates/ shows no rates until a ZIP is entered; Dec 7, 2026: WebFetch of /deposits/bank-cds/cd-accounts/ (from search) shows only APY ranges (Featured 0.11%-4.00%, as of 11/18/2026) with no ZIP/location and no per-term rates; Dec 11, 2026: WebFetch of /deposits/bank-cds/featured-cd/ (from search) shows no APYs until a ZIP is entered (APY 'accurate as of 11/18/2026'); Dec 13, 2026: WebFetch of /deposits/bank-cds/standard-term-cd/ (from search) shows no APYs until a ZIP is entered (APY 'accurate as of 11/18/2026'); Dec 15, 2026: WebFetch of /cd/ (from search) shows only APY ranges (Featured 0.11%-4.00%, as of 11/18/2026), no location; Dec 16, 2026: WebFetch of /deposits/bank-cds/cd-accounts/ still shows only APY ranges as of 11/18/2026, no location",
+    "note": "Bot check; rates by ZIP; Dec 2, 2026: WebFetch of /deposits/bank-account-interest-rates/ shows no rates until a ZIP is entered; Dec 7, 2026: WebFetch of /deposits/bank-cds/cd-accounts/ (from search) shows only APY ranges (Featured 0.11%-4.00%, as of 11/18/2026) with no ZIP/location and no per-term rates; Dec 11, 2026: WebFetch of /deposits/bank-cds/featured-cd/ (from search) shows no APYs until a ZIP is entered (APY 'accurate as of 11/18/2026'); Dec 13, 2026: WebFetch of /deposits/bank-cds/standard-term-cd/ (from search) shows no APYs until a ZIP is entered (APY 'accurate as of 11/18/2026'); Dec 15, 2026: WebFetch of /cd/ (from search) shows only APY ranges (Featured 0.11%-4.00%, as of 11/18/2026), no location; Dec 16, 2026: WebFetch of /deposits/bank-cds/cd-accounts/ still shows only APY ranges as of 11/18/2026, no location; Dec 17, 2026: WebFetch of /deposits/bank-cds/cd-accounts/ still shows only APY ranges as of 11/18/2026, no location",
     "pages": [
       "https://www.bankofamerica.com/deposits/bank-account-interest-rates/?zip=06385"
     ]
@@ -77,7 +77,7 @@
   "beacon-bank": {
     "method": "webfetch",
     "name": "Beacon Bank & Trust",
-    "note": "Refuses curl; WebFetch works. Only Beacon One relationship rates found; look for a standard rate page; Dec 2, 2026: in-branch savings page (/personal/in-branch-banking/savings/personal-savings-accounts) shows no rates. WebFetch is refused for URLs that only the checker printed; it works for URLs returned by a WebSearch in the same run (Dec 2, 2026).",
+    "note": "Refuses curl; WebFetch works. Only Beacon One relationship rates found; look for a standard rate page; Dec 2, 2026: in-branch savings page (/personal/in-branch-banking/savings/personal-savings-accounts) shows no rates. WebFetch is refused for URLs that only the checker printed; it works for URLs returned by a WebSearch in the same run (Dec 2, 2026).; Dec 17, 2026: WebFetch returned an old saved copy of /personal/beacon-one/savings (rates 'current as of 2/6/2026': savings 3.60%), older than the 11/20/2026 page read Dec 11-14, so not used. Before changing rows, check that the page's printed date is not older than the rows' rates_as_of. /personal/beacon-one/money-market and /certificates-of-deposit (from an 'extended' search) failed in WebFetch (client error)",
     "pages": [
       "https://www.beaconbank.com/personal/beacon-one/savings"
     ]
@@ -118,7 +118,7 @@
   "citizens": {
     "method": "webfetch",
     "name": "Citizens Bank",
-    "note": "Bot check; Dec 2, 2026: WebFetch of /savings-and-cds/cds.aspx shows Rhode Island with unrendered APY placeholders; Dec 7, 2026: WebFetch of /savings-and-cds/cds.aspx (from search) still shows unrendered APY placeholders (Rhode Island); Dec 8, 2026: Bankrate's Citizens CD page (aggregator) lists APYs with no region/ZIP and conflicting dates (not used); Dec 12, 2026: WebFetch of /savings/cds-certificates-of-deposit/overview.aspx (from search) still shows unrendered APY placeholders ('rates are for Rhode Island'); Dec 14, 2026: search found only aggregator pages and the CD pages already tried; Dec 16, 2026: two 'extended' searches found only aggregator pages and other banks named Citizens",
+    "note": "Bot check; Dec 2, 2026: WebFetch of /savings-and-cds/cds.aspx shows Rhode Island with unrendered APY placeholders; Dec 7, 2026: WebFetch of /savings-and-cds/cds.aspx (from search) still shows unrendered APY placeholders (Rhode Island); Dec 8, 2026: Bankrate's Citizens CD page (aggregator) lists APYs with no region/ZIP and conflicting dates (not used); Dec 12, 2026: WebFetch of /savings/cds-certificates-of-deposit/overview.aspx (from search) still shows unrendered APY placeholders ('rates are for Rhode Island'); Dec 14, 2026: search found only aggregator pages and the CD pages already tried; Dec 16, 2026: two 'extended' searches found only aggregator pages and other banks named Citizens; Dec 17, 2026: WebFetch of /savings/cds-certificates-of-deposit/overview.aspx still shows unrendered APY placeholders",
     "pages": [
       "https://www.citizensbank.com/rates/"
     ]
@@ -141,7 +141,7 @@
   "comtrust-fcu": {
     "method": "webfetch",
     "name": "Comtrust Federal Credit Union",
-    "note": "Bot check on curl (403). Dec 15, 2026: an 'extended' WebSearch returned its own pages: /certificates-of-deposit/ (WebFetch) shows undated 0.25%-0.40% certificates while DepositAccounts shows an undated 4.25% for the same terms, so neither was used; /products/savings/savings-accounts/ failed in WebFetch (client error).; Dec 16, 2026: both product pages from search (/products/savings/savings-accounts/ and /products/savings/certificates/) failed in WebFetch (client error); CD Valet (4.25% for 6-24 mo, verified Oct 20, 2026) and BestCashCow (0.25%-0.40%) disagree, so still not used",
+    "note": "Bot check on curl (403). Dec 15, 2026: an 'extended' WebSearch returned its own pages: /certificates-of-deposit/ (WebFetch) shows undated 0.25%-0.40% certificates while DepositAccounts shows an undated 4.25% for the same terms, so neither was used; /products/savings/savings-accounts/ failed in WebFetch (client error).; Dec 16, 2026: both product pages from search (/products/savings/savings-accounts/ and /products/savings/certificates/) failed in WebFetch (client error); CD Valet (4.25% for 6-24 mo, verified Oct 20, 2026) and BestCashCow (0.25%-0.40%) disagree, so still not used; Dec 17, 2026: both product pages from search failed again in WebFetch (client error)",
     "pages": [
       "https://www.comtrustfcu.com/certificates-of-deposit/",
       "https://www.comtrustfcu.com/products/savings/savings-accounts/"
@@ -171,7 +171,7 @@
   "ct-postal-fcu": {
     "method": "webfetch",
     "name": "Connecticut Postal Federal Credit Union",
-    "note": "No website on NCUA's record; may not post rates; Dec 13, 2026: search found no website or rate page (aggregator listings only); Dec 15, 2026: 'standard' and 'extended' searches found no website or rate page",
+    "note": "No website on NCUA's record; may not post rates; Dec 13, 2026: search found no website or rate page (aggregator listings only); Dec 15, 2026: 'standard' and 'extended' searches found no website or rate page; Dec 17, 2026: search found no website or rate page",
     "pages": []
   },
   "ct-state-police-cu": {
@@ -264,7 +264,7 @@
   "keybank": {
     "method": "webfetch",
     "name": "KeyBank",
-    "note": "Read with curl, not WebFetch: GET https://www.key.com/bin/key/rates?subProductCode=<code>&zipCode=06385 (the service key.com's own rate pages call) answers with JSON: feeAndRate.RAPY = standard APY by term and tier, RFAPY = relationship APY (money market only), effectiveDate = date. Codes: TCDM tiered CD 6 mo+ ($2,500-$99,999), KCDM same with checking relationship, TRKD short-term CD (days), PICM jumbo CD 12 mo+ ($100,000+), PJRM same with relationship, PICD jumbo under 12 mo (days), RJMM Key Select Money Market, WALT Key Active Saver (ignore its RFAPY: the page prints only 0.01%). The same tables print at https://www.key.com/rates/tcdm.html (kcdm, picm, rjmm, walt ...) after 'Update ZIP code' (input#zip, hidden until clicked). 12 and 23 mo are labeled Promotional (filed as Special). First load Dec 16, 2026.",
+    "note": "Read with curl, not WebFetch: GET https://www.key.com/bin/key/rates?subProductCode=<code>&zipCode=06385 (the service key.com's own rate pages call) answers with JSON: feeAndRate.RAPY = standard APY by term and tier, RFAPY = relationship APY (money market only), effectiveDate = date. Codes: TCDM tiered CD 6 mo+ ($2,500-$99,999), KCDM same with checking relationship, TRKD short-term CD (days), PICM jumbo CD 12 mo+ ($100,000+), PJRM same with relationship, PICD jumbo under 12 mo (days), RJMM Key Select Money Market, WALT Key Active Saver (ignore its RFAPY: the page prints only 0.01%). The same tables print at https://www.key.com/rates/tcdm.html (kcdm, picm, rjmm, walt ...) after 'Update ZIP code' (input#zip, hidden until clicked). 12 and 23 mo are labeled Promotional (filed as Special). First load Dec 16, 2026.; 6-month money market bonus offers (conditions of the money market special): the same service with &subProductCode=RJMM&marketingCode=VRMA1226 ($5,000+ growth) or VRMB1226 ($25,000+): RCRATE = bonus rate, RCAPY = blended APY; codes and the enrollment end date (2/3/2027) print on https://www.key.com/personal/savings/savings-account-bonus-offers.html (Dec 17, 2026)",
     "pages": [
       "https://www.key.com/rates/tcdm.html",
       "https://www.key.com/rates/kcdm.html",
@@ -275,7 +275,7 @@
   "kief-cu": {
     "method": "webfetch",
     "name": "Kief Protective Mutual Benefit Association Credit Union",
-    "note": "No website on NCUA's record; may not post rates; Dec 13, 2026: search found no website or rate page (directory listings only); Dec 15, 2026: search found no website or rate page",
+    "note": "No website on NCUA's record; may not post rates; Dec 13, 2026: search found no website or rate page (directory listings only); Dec 15, 2026: search found no website or rate page; Dec 17, 2026: search found no website or rate page (directory listings only)",
     "pages": []
   },
   "l-m-hospital-employees-fcu": {
@@ -334,7 +334,7 @@
   "nbt-bank": {
     "method": "webfetch",
     "name": "NBT Bank",
-    "note": "Bot check; Dec 2, 2026: search found no rate page on nbtbank.com; Dec 5, 2026: DepositAccounts' NBT page shows savings/MM but no dates and no CDs (not used); Dec 7, 2026: search again found no own rate page; Dec 9, 2026: search again found no own rate page (aggregators only); Dec 11, 2026: search again found no own rate page; Dec 13, 2026: two searches again found no own rate page (aggregators only); Dec 15, 2026: 'standard' and 'extended' searches found no own rate page; DepositAccounts' NBT page is undated with no CDs (not used); nbt.bank is NBT Financial Bank, a different bank; Dec 16, 2026: 'extended' search found no own rate page (CD Valet lists no NBT CDs)",
+    "note": "Bot check; Dec 2, 2026: search found no rate page on nbtbank.com; Dec 5, 2026: DepositAccounts' NBT page shows savings/MM but no dates and no CDs (not used); Dec 7, 2026: search again found no own rate page; Dec 9, 2026: search again found no own rate page (aggregators only); Dec 11, 2026: search again found no own rate page; Dec 13, 2026: two searches again found no own rate page (aggregators only); Dec 15, 2026: 'standard' and 'extended' searches found no own rate page; DepositAccounts' NBT page is undated with no CDs (not used); nbt.bank is NBT Financial Bank, a different bank; Dec 16, 2026: 'extended' search found no own rate page (CD Valet lists no NBT CDs); Dec 17, 2026: search again found no own rate page (aggregators only)",
     "pages": [
       "https://www.nbtbank.com/"
     ]
@@ -380,7 +380,7 @@
   "polam-fcu": {
     "method": "webfetch",
     "name": "Polam Federal Credit Union",
-    "note": "Charter 21502 (Redwood City, CA, with a New Britain, CT branch). polam.org is the Los Angeles credit union (charter 19739), a different one. Deposit rates are not on polamfcu.com/rates (loans); /personal/savings and /personal/cds show none when rendered; Dec 15, 2026: two more searches (one 'extended') found no own deposit-rate page; BestCashCow rates undated (not used).",
+    "note": "Charter 21502 (Redwood City, CA, with a New Britain, CT branch). polam.org is the Los Angeles credit union (charter 19739), a different one. Deposit rates are not on polamfcu.com/rates (loans); /personal/savings and /personal/cds show none when rendered; Dec 15, 2026: two more searches (one 'extended') found no own deposit-rate page; BestCashCow rates undated (not used).; Dec 17, 2026: search again found no own deposit-rate page (aggregators only)",
     "pages": [
       "https://polamfcu.com/rates/"
     ]
@@ -424,7 +424,7 @@
   "self-help-fcu": {
     "method": "webfetch",
     "name": "Self-Help Federal Credit Union",
-    "note": "Bot check on curl. WebFetch is refused for URLs that only the checker printed; it works for URLs returned by a WebSearch in the same run (Dec 2, 2026). Rates page dated 'Rates Effective: 3/1/2025' (Dec 2, 2026); Dec 5, 2026: WebFetch of self-helpfcu.org/rates and www.self-helpfcu.org/rates (from search) both print 'Rates effective as of May 1, 2026'; Dec 11, 2026: self-helpfcu.org/rates now redirects to self-help.org/rates, which WebFetch opened but which shows no rate figures (links only to Account Rates); self-help.org returns 403 to curl; rows kept unchanged; Dec 12, 2026: rates now on www.self-help.org/rates/account-rates (found by WebSearch; 'Effective Date: December 1, 2026'; one table for Self-Help FCU and Self-Help CU); WebFetch it after a WebSearch returns it; Dec 15, 2026: WebSearch returned self-help.org/rates but not /rates/account-rates, and WebFetch of /rates/account-rates needed approval; not read, rows kept; Dec 16, 2026: WebSearch again returned only self-help.org/rates; WebFetch of /rates/account-rates (linked from it) needed approval; not read, rows kept",
+    "note": "Bot check on curl. WebFetch is refused for URLs that only the checker printed; it works for URLs returned by a WebSearch in the same run (Dec 2, 2026). Rates page dated 'Rates Effective: 3/1/2025' (Dec 2, 2026); Dec 5, 2026: WebFetch of self-helpfcu.org/rates and www.self-helpfcu.org/rates (from search) both print 'Rates effective as of May 1, 2026'; Dec 11, 2026: self-helpfcu.org/rates now redirects to self-help.org/rates, which WebFetch opened but which shows no rate figures (links only to Account Rates); self-help.org returns 403 to curl; rows kept unchanged; Dec 12, 2026: rates now on www.self-help.org/rates/account-rates (found by WebSearch; 'Effective Date: December 1, 2026'; one table for Self-Help FCU and Self-Help CU); WebFetch it after a WebSearch returns it; Dec 15, 2026: WebSearch returned self-help.org/rates but not /rates/account-rates, and WebFetch of /rates/account-rates needed approval; not read, rows kept; Dec 16, 2026: WebSearch again returned only self-help.org/rates; WebFetch of /rates/account-rates (linked from it) needed approval; not read, rows kept; Dec 17, 2026: an 'extended' WebSearch returned /rates/account-rates and WebFetch read it (still 'December 1, 2026', rates unchanged)",
     "pages": [
       "https://www.self-help.org/rates/account-rates"
     ]
@@ -483,7 +483,7 @@
   "ubi-fcu": {
     "method": "curl",
     "name": "UBI Financial Credit Union",
-    "note": "Formerly United Business & Industry FCU (federal charter 7244); Connecticut state charter 68750 in NCUA's Sep 30, 2026 file. Own site found Dec 15, 2026 and readable with curl. /rates carries certificates, money market and savings; the savings-accounts page carries Kasasa Saver (no date printed).",
+    "note": "Formerly United Business & Industry FCU (federal charter 7244); Connecticut state charter 68750 in NCUA's Sep 30, 2026 file. Own site found Dec 15, 2026 and readable with curl. /rates carries certificates, money market and savings; the savings-accounts page carries Kasasa Saver (no date printed).; /rates still prints 01/13/26 for deposits although the 6- and 12-month certificates changed by Dec 17, 2026",
     "pages": [
       "https://www.ubifcu.com/rates",
       "https://www.ubifcu.com/grow-your-money/savings-accounts"
