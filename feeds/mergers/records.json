@@ -1,6 +1,123 @@
 {
   "records": [
     {
+      "id": "undated-cornerstone-community-federal-credit-union-alliance-niagara-federal-credit-union",
+      "fields": {
+        "announced": "2026-12-15",
+        "acquirer": "Cornerstone Community Federal Credit Union",
+        "partner": "Alliance Niagara Federal Credit Union",
+        "deal_type": "CU merger",
+        "status": "Approved",
+        "expected_close": "Q2 2027",
+        "member_vote": "2027-01-28",
+        "completed": null,
+        "new_name": null,
+        "ceo": "Eric Hepkins",
+        "acquirer_ceo": "Eric Hepkins",
+        "partner_ceo": "Nancy Sweeney",
+        "acquirer_city": "Lockport",
+        "partner_city": "Sanborn",
+        "acquirer_assets": 732.2,
+        "acquirer_members": 44642,
+        "acquirer_locations": 7,
+        "partner_assets": 23.5,
+        "partner_members": 1112,
+        "partner_locations": 1,
+        "combined_assets": 755.7,
+        "combined_members": 45754,
+        "combined_locations": 8,
+        "footprint": "NY",
+        "announced_figures": null,
+        "next_steps": "Alliance Niagara FCU member vote (Jan 28, 2027) and completion of all remaining merger requirements",
+        "size_as_of": "Q3 2026",
+        "state": "NY",
+        "partner_state": "NY",
+        "notes": "Announced in a joint release on Dec 15, 2026. Cornerstone's merger page says NCUA has approved the merger to go to a member vote. Only Alliance Niagara members vote, at a special meeting on Jan 28, 2027. Completion is anticipated in June 2027. The Cornerstone name continues; Alliance Niagara's branch on the SUNY Niagara campus in Sanborn stays open and its employees join Cornerstone. On NCUA's proposed-merger list (docket NCUA-2026-2411), which names the merging credit union Alliance Niagara Credit Union. Both are in Niagara County, NY."
+      },
+      "sources": [
+        {
+          "label": "NCUA proposed-merger list (updated Dec 2, 2026)",
+          "url": "https://ncua.gov/support-services/credit-union-merger-acquisition/comments-proposed-credit-union-mergers",
+          "type": "regulator"
+        },
+        {
+          "label": "NCUA record, Cornerstone Community FCU (Sep 30, 2026 call report)",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/11723",
+          "type": "regulator"
+        },
+        {
+          "label": "NCUA record, Alliance Niagara FCU (Sep 30, 2026 call report)",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/18409",
+          "type": "regulator"
+        },
+        {
+          "label": "Cornerstone Community FCU release (Dec 15, 2026)",
+          "url": "https://www.ccfcu.org/cornerstone-community-federal-credit-union-and-alliance-niagara-federal-credit-union-announce-intent-to-merge/",
+          "type": "primary"
+        },
+        {
+          "label": "Cornerstone Community FCU merger page",
+          "url": "https://www.ccfcu.org/merger/",
+          "type": "primary"
+        }
+      ],
+      "field_sources": {
+        "announced": 3,
+        "status": 4,
+        "expected_close": 3,
+        "next_steps": 4,
+        "notes": 4
+      },
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "Added"
+        },
+        {
+          "date": "2026-12-17",
+          "note": "Publicly announced Dec 15; NCUA approved it to go to a member vote; completion anticipated June 2027",
+          "changes": [
+            {
+              "field": "announced",
+              "old": null,
+              "new": "2026-12-15"
+            },
+            {
+              "field": "status",
+              "old": "Announced",
+              "new": "Approved"
+            },
+            {
+              "field": "expected_close",
+              "old": "Not Disclosed",
+              "new": "Q2 2027"
+            },
+            {
+              "field": "next_steps",
+              "old": "Alliance Niagara FCU member vote (Jan 28, 2027)",
+              "new": "Alliance Niagara FCU member vote (Jan 28, 2027) and completion of all remaining merger requirements"
+            },
+            {
+              "field": "notes",
+              "old": "On NCUA's proposed-merger list (member vote Jan 28, 2027; docket NCUA-2026-2411), added to the list by its Dec 2, 2026 update; the list names the merging credit union Alliance Niagara Credit Union. No public announcement found yet. Both are in Niagara County, NY.",
+              "new": "Announced in a joint release on Dec 15, 2026. Cornerstone's merger page says NCUA has approved the merger to go to a member vote. Only Alliance Niagara members vote, at a special meeting on Jan 28, 2027. Completion is anticipated in June 2027. The Cornerstone name continues; Alliance Niagara's branch on the SUNY Niagara campus in Sanborn stays open and its employees join Cornerstone. On NCUA's proposed-merger list (docket NCUA-2026-2411), which names the merging credit union Alliance Niagara Credit Union. Both are in Niagara County, NY."
+            }
+          ],
+          "sources": [
+            "https://www.ccfcu.org/cornerstone-community-federal-credit-union-and-alliance-niagara-federal-credit-union-announce-intent-to-merge/",
+            "https://www.ccfcu.org/merger/"
+          ]
+        }
+      ],
+      "added": "2026-12-03",
+      "updated": "2026-12-17",
+      "last_checked": "2026-12-17",
+      "org_slugs": {
+        "acquirer": "cornerstone-community-fcu",
+        "partner": "alliance-niagara-fcu"
+      }
+    },
+    {
       "id": "2026-12-09-sound-credit-union-solarity-credit-union",
       "fields": {
         "announced": "2026-12-09",
@@ -440,7 +557,7 @@
         "partner": "Trumbull Credit Union",
         "deal_type": "CU merger",
         "status": "Announced",
-        "expected_close": "Not Disclosed",
+        "expected_close": "Q1 2027",
         "member_vote": null,
         "completed": null,
         "new_name": null,
@@ -464,7 +581,7 @@
         "size_as_of": "Q3 2026",
         "state": "CT",
         "partner_state": "CT",
-        "notes": "Added 2026-12-15 (missed at announcement). Trumbull CU and Science Park FCU applied to the Connecticut Department of Banking on Dec 3, 2026 to merge, with Science Park as the continuing credit union (Credit Union Daily, Dec 14, 2026, citing Hartford Business Journal reporting). No closing date, member vote date or release from either credit union has been found, and the merger is not yet on NCUA's proposed-merger list or the department's mergers page. Trumbull CU earlier agreed to a department consent order, without admitting or denying the findings, over governance, recordkeeping and compliance problems cited for Dec 31, 2022 to about Sep 30, 2025 (Credit Union Daily)."
+        "notes": "Added 2026-12-15 (missed at announcement). Trumbull CU and Science Park FCU applied to the Connecticut Department of Banking on Dec 3, 2026, under Sec. 36a-468a, to merge Trumbull CU with and into Science Park FCU, with a target date of Mar 31, 2027 (Bulletin 3276, Dec 4, 2026). No member vote date or release from either credit union has been found, and the merger is not yet on NCUA's proposed-merger list or the department's mergers page. Trumbull CU earlier agreed to a department consent order, without admitting or denying the findings, over governance, recordkeeping and compliance problems cited for Dec 31, 2022 to about Sep 30, 2025 (Credit Union Daily)."
       },
       "sources": [
         {
@@ -486,6 +603,11 @@
           "label": "Credit Union Daily (Trumbull CU consent order)",
           "url": "https://thecudaily.com/new-details-revealed-around-why-one-small-cu-entered-into-consent-order/",
           "type": "trade_press"
+        },
+        {
+          "label": "CT Department of Banking, Bulletin 3276 (Dec 4, 2026)",
+          "url": "https://portal.ct.gov/dob/bulletin/2026/bulletin-3276-december-4-2026",
+          "type": "regulator"
         }
       ],
       "field_sources": {
@@ -512,19 +634,38 @@
         "partner": 0,
         "deal_type": 0,
         "status": 0,
-        "expected_close": 0,
+        "expected_close": 4,
         "next_steps": 0,
-        "notes": 0
+        "notes": 4
       },
       "history": [
         {
           "date": "2026-12-15",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-17",
+          "note": "State bulletin gives a target date of Mar 31, 2027",
+          "changes": [
+            {
+              "field": "expected_close",
+              "old": "Not Disclosed",
+              "new": "Q1 2027"
+            },
+            {
+              "field": "notes",
+              "old": "Added 2026-12-15 (missed at announcement). Trumbull CU and Science Park FCU applied to the Connecticut Department of Banking on Dec 3, 2026 to merge, with Science Park as the continuing credit union (Credit Union Daily, Dec 14, 2026, citing Hartford Business Journal reporting). No closing date, member vote date or release from either credit union has been found, and the merger is not yet on NCUA's proposed-merger list or the department's mergers page. Trumbull CU earlier agreed to a department consent order, without admitting or denying the findings, over governance, recordkeeping and compliance problems cited for Dec 31, 2022 to about Sep 30, 2025 (Credit Union Daily).",
+              "new": "Added 2026-12-15 (missed at announcement). Trumbull CU and Science Park FCU applied to the Connecticut Department of Banking on Dec 3, 2026, under Sec. 36a-468a, to merge Trumbull CU with and into Science Park FCU, with a target date of Mar 31, 2027 (Bulletin 3276, Dec 4, 2026). No member vote date or release from either credit union has been found, and the merger is not yet on NCUA's proposed-merger list or the department's mergers page. Trumbull CU earlier agreed to a department consent order, without admitting or denying the findings, over governance, recordkeeping and compliance problems cited for Dec 31, 2022 to about Sep 30, 2025 (Credit Union Daily)."
+            }
+          ],
+          "sources": [
+            "https://portal.ct.gov/dob/bulletin/2026/bulletin-3276-december-4-2026"
+          ]
         }
       ],
       "added": "2026-12-15",
-      "updated": "2026-12-15",
-      "last_checked": "2026-12-15",
+      "updated": "2026-12-17",
+      "last_checked": "2026-12-17",
       "org_slugs": {
         "acquirer": "science-park-fcu",
         "partner": "trumbull-cu"
@@ -2964,7 +3105,7 @@
       ],
       "added": "2026-11-26",
       "updated": "2026-11-26",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-17",
       "org_slugs": {
         "acquirer": "unity-financial-cu",
         "partner": "gha-fcu"
@@ -3959,7 +4100,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-23",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-17",
       "org_slugs": {
         "acquirer": "f-and-a-fcu",
         "partner": "ontario-public-employees-fcu"
@@ -4193,7 +4334,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-17",
       "org_slugs": {
         "acquirer": "streator-onized-cu",
         "partner": "anco-community-cu"
@@ -5224,7 +5365,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-05",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-17",
       "org_slugs": {
         "acquirer": "bp-fcu",
         "partner": "southern-star-cu"
@@ -10501,72 +10642,6 @@
       }
     },
     {
-      "id": "undated-cornerstone-community-federal-credit-union-alliance-niagara-federal-credit-union",
-      "fields": {
-        "announced": null,
-        "acquirer": "Cornerstone Community Federal Credit Union",
-        "partner": "Alliance Niagara Federal Credit Union",
-        "deal_type": "CU merger",
-        "status": "Announced",
-        "expected_close": "Not Disclosed",
-        "member_vote": "2027-01-28",
-        "completed": null,
-        "new_name": null,
-        "ceo": "Eric Hepkins",
-        "acquirer_ceo": "Eric Hepkins",
-        "partner_ceo": "Nancy Sweeney",
-        "acquirer_city": "Lockport",
-        "partner_city": "Sanborn",
-        "acquirer_assets": 732.2,
-        "acquirer_members": 44642,
-        "acquirer_locations": 7,
-        "partner_assets": 23.5,
-        "partner_members": 1112,
-        "partner_locations": 1,
-        "combined_assets": 755.7,
-        "combined_members": 45754,
-        "combined_locations": 8,
-        "footprint": "NY",
-        "announced_figures": null,
-        "next_steps": "Alliance Niagara FCU member vote (Jan 28, 2027)",
-        "size_as_of": "Q3 2026",
-        "state": "NY",
-        "partner_state": "NY",
-        "notes": "On NCUA's proposed-merger list (member vote Jan 28, 2027; docket NCUA-2026-2411), added to the list by its Dec 2, 2026 update; the list names the merging credit union Alliance Niagara Credit Union. No public announcement found yet. Both are in Niagara County, NY."
-      },
-      "sources": [
-        {
-          "label": "NCUA proposed-merger list (updated Dec 2, 2026)",
-          "url": "https://ncua.gov/support-services/credit-union-merger-acquisition/comments-proposed-credit-union-mergers",
-          "type": "regulator"
-        },
-        {
-          "label": "NCUA record, Cornerstone Community FCU (Sep 30, 2026 call report)",
-          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/11723",
-          "type": "regulator"
-        },
-        {
-          "label": "NCUA record, Alliance Niagara FCU (Sep 30, 2026 call report)",
-          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/18409",
-          "type": "regulator"
-        }
-      ],
-      "field_sources": {},
-      "history": [
-        {
-          "date": "2026-12-03",
-          "note": "Added"
-        }
-      ],
-      "added": "2026-12-03",
-      "updated": "2026-12-03",
-      "last_checked": "2026-12-16",
-      "org_slugs": {
-        "acquirer": "cornerstone-community-fcu",
-        "partner": "alliance-niagara-fcu"
-      }
-    },
-    {
       "id": "undated-credit-union-1-on-the-grid-financial-federal-credit-union",
       "fields": {
         "announced": null,
@@ -12296,7 +12371,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-17",
       "org_slugs": {
         "acquirer": "allegent",
         "partner": "penn-hills-municipal-fcu"
@@ -12448,7 +12523,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-17",
       "org_slugs": {
         "acquirer": "sterling-fcu",
         "partner": "fort-morgan-schools-fcu"
@@ -12461,8 +12536,8 @@
         "acquirer": "Nuvision Federal Credit Union",
         "partner": "Dow Great Western Credit Union",
         "deal_type": "CU merger",
-        "status": "Announced",
-        "expected_close": "Not Disclosed",
+        "status": "Approved",
+        "expected_close": "Q1 2027",
         "member_vote": "2027-01-12",
         "completed": null,
         "new_name": null,
@@ -12477,14 +12552,15 @@
         "size_as_of": "Q3 2026",
         "state": "CA",
         "partner_state": "CA",
-        "notes": "On NCUA's proposed-merger list. No public announcement found yet.",
+        "notes": "Dow Great Western's vote page says both boards and the regulators have approved the merger and the final decision is the members' vote, which closes at a special meeting on Jan 12, 2027 in Antioch. If members approve, the credit unions legally merge on Feb 1, 2027, with systems combined later (estimated early 2027). Nuvision CEO Roger Ballard stays CEO, and the Antioch branch stays open. On NCUA's proposed-merger list (docket NCUA-2026-2311). No dated announcement found yet.",
         "acquirer_city": "Huntington Beach",
         "partner_city": "Antioch",
         "acquirer_ceo": "Roger Ballard",
         "partner_ceo": "Harinder Dhindsa",
         "combined_members": 208702,
         "combined_locations": 38,
-        "footprint": "CA, AK, WY, AZ, WA"
+        "footprint": "CA, AK, WY, AZ, WA",
+        "next_steps": "Dow Great Western member vote (closes at a special meeting on Jan 12, 2027)"
       },
       "sources": [
         {
@@ -12506,11 +12582,21 @@
           "label": "NCUA call report data (branch file), Jun 30, 2026",
           "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
           "type": "regulator"
+        },
+        {
+          "label": "Dow Great Western CU merger vote page",
+          "url": "https://dowcu.org/merger-partnership-vote/",
+          "type": "primary"
+        },
+        {
+          "label": "Nuvision FCU: Dow merger page",
+          "url": "https://nuvisionfederal.com/dowmerger",
+          "type": "primary"
         }
       ],
       "field_sources": {
-        "status": 0,
-        "expected_close": 0,
+        "status": 4,
+        "expected_close": 4,
         "acquirer": 0,
         "partner": 0,
         "deal_type": 0,
@@ -12532,7 +12618,9 @@
         "combined_members": 1,
         "combined_locations": 1,
         "footprint": 3,
-        "ceo": 1
+        "ceo": 1,
+        "next_steps": 4,
+        "notes": 4
       },
       "history": [
         {
@@ -12623,11 +12711,41 @@
           "sources": [
             "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/566"
           ]
+        },
+        {
+          "date": "2026-12-17",
+          "note": "Regulators have approved; members vote through Jan 12, and if they approve the legal merger is Feb 1, 2027",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Announced",
+              "new": "Approved"
+            },
+            {
+              "field": "expected_close",
+              "old": "Not Disclosed",
+              "new": "Q1 2027"
+            },
+            {
+              "field": "next_steps",
+              "old": null,
+              "new": "Dow Great Western member vote (closes at a special meeting on Jan 12, 2027)"
+            },
+            {
+              "field": "notes",
+              "old": "On NCUA's proposed-merger list. No public announcement found yet.",
+              "new": "Dow Great Western's vote page says both boards and the regulators have approved the merger and the final decision is the members' vote, which closes at a special meeting on Jan 12, 2027 in Antioch. If members approve, the credit unions legally merge on Feb 1, 2027, with systems combined later (estimated early 2027). Nuvision CEO Roger Ballard stays CEO, and the Antioch branch stays open. On NCUA's proposed-merger list (docket NCUA-2026-2311). No dated announcement found yet."
+            }
+          ],
+          "sources": [
+            "https://dowcu.org/merger-partnership-vote/",
+            "https://nuvisionfederal.com/dowmerger"
+          ]
         }
       ],
       "added": "2026-11-21",
-      "updated": "2026-11-21",
-      "last_checked": "2026-12-14",
+      "updated": "2026-12-17",
+      "last_checked": "2026-12-17",
       "org_slugs": {
         "acquirer": "nuvision",
         "partner": "dow-great-western-cu"
@@ -12781,7 +12899,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-17",
       "org_slugs": {
         "acquirer": "sharefax",
         "partner": "members-trust-fcu"
@@ -12935,7 +13053,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-17",
       "org_slugs": {
         "acquirer": "agriculture-fcu",
         "partner": "nrcs-fcu"
@@ -13089,7 +13207,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-17",
       "org_slugs": {
         "acquirer": "healthcare-systems-fcu",
         "partner": "summit-hampton-roads-fcu"
@@ -14383,7 +14501,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-14",
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-17",
       "org_slugs": {
         "acquirer": "sjp-fcu",
         "partner": "dunlop-employees-fcu"
@@ -14844,10 +14962,10 @@
         "acquirer": "Robins Financial Credit Union",
         "partner": "Harris Employees Credit Union",
         "deal_type": "CU merger",
-        "status": "Announced",
-        "expected_close": "Not Disclosed",
+        "status": "Completed",
+        "expected_close": "Completed",
         "member_vote": "2026-10-06",
-        "completed": null,
+        "completed": "Q4 2026",
         "new_name": null,
         "ceo": "Christina O'Brien",
         "acquirer_assets": 4968.3,
@@ -14860,7 +14978,7 @@
         "size_as_of": "Q3 2026",
         "state": "GA",
         "partner_state": "GA",
-        "notes": "On NCUA's proposed-merger list. Member vote was set for Oct 6, 2026; result not yet published. Federal Reserve NIC data (via BankRegReports) lists Harris Employees CU as merged into Robins Financial effective Nov 1, 2026, but NCUA still lists Harris as active and no release or news confirms completion yet.",
+        "notes": "On NCUA's proposed-merger list, with the member vote set for Oct 6, 2026; no result was published. NCUA now lists Harris Employees CU as inactive (seen Dec 17, 2026) after a last call report of Sep 30, 2026, so the legal merger took place in Q4 2026. Federal Reserve NIC data (via BankRegReports) gives Nov 1, 2026, but no release or news confirms the exact day. Sizes are frozen at Sep 30, 2026.",
         "acquirer_city": "Warner Robins",
         "partner_city": "Cordele",
         "acquirer_ceo": "Christina O'Brien",
@@ -14897,8 +15015,8 @@
         }
       ],
       "field_sources": {
-        "status": 0,
-        "expected_close": 0,
+        "status": 2,
+        "expected_close": 2,
         "acquirer": 0,
         "partner": 0,
         "deal_type": 0,
@@ -14921,7 +15039,8 @@
         "combined_locations": 3,
         "footprint": 3,
         "ceo": 1,
-        "notes": 4
+        "notes": 2,
+        "completed": 2
       },
       "history": [
         {
@@ -15006,11 +15125,41 @@
           "sources": [
             "https://www.bankregreports.com/events/mergers/credit-unions/"
           ]
+        },
+        {
+          "date": "2026-12-17",
+          "note": "NCUA now lists Harris Employees as inactive: merger completed in Q4 2026",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Announced",
+              "new": "Completed"
+            },
+            {
+              "field": "completed",
+              "old": null,
+              "new": "Q4 2026"
+            },
+            {
+              "field": "expected_close",
+              "old": "Not Disclosed",
+              "new": "Completed"
+            },
+            {
+              "field": "notes",
+              "old": "On NCUA's proposed-merger list. Member vote was set for Oct 6, 2026; result not yet published. Federal Reserve NIC data (via BankRegReports) lists Harris Employees CU as merged into Robins Financial effective Nov 1, 2026, but NCUA still lists Harris as active and no release or news confirms completion yet.",
+              "new": "On NCUA's proposed-merger list, with the member vote set for Oct 6, 2026; no result was published. NCUA now lists Harris Employees CU as inactive (seen Dec 17, 2026) after a last call report of Sep 30, 2026, so the legal merger took place in Q4 2026. Federal Reserve NIC data (via BankRegReports) gives Nov 1, 2026, but no release or news confirms the exact day. Sizes are frozen at Sep 30, 2026."
+            }
+          ],
+          "sources": [
+            "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/67563",
+            "https://www.bankregreports.com/events/mergers/credit-unions/"
+          ]
         }
       ],
       "added": "2026-11-21",
-      "updated": "2026-12-07",
-      "last_checked": "2026-12-16",
+      "updated": "2026-12-17",
+      "last_checked": "2026-12-17",
       "org_slugs": {
         "acquirer": "robins-financial",
         "partner": "harris-employees-cu"

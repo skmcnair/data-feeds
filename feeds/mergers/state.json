@@ -1,27 +1,103 @@
 {
-  "last_review": "2026-12-16T03:50:45-05:00",
-  "last_review_file": "2026-12-16-0350.json",
+  "last_review": "2026-12-17T03:56:42-05:00",
+  "last_review_file": "2026-12-17-0356.json",
   "last_review_result": "partial",
   "last_review_errors": [
     "Repo: the add_repo tool was not offered in this session; the repo was already in this session's GitHub scope, so it was cloned and pushed directly.",
-    "Inbox: 14 articles. BrightBridge CU's branch closings follow its merger with Arrha CU, which was finalized in December 2025, before this feed's start, so it is out of scope. The other 12 company-news items are unrelated and were judged from headline and summary.",
-    "Not resolved: The Business Journals' Dec 15 headline 'Buffalo's largest credit union announces merger plans' could not be opened (the Google News link is too long for the fetch tool and repeated searches did not return the article). It most likely means Cornerstone Community FCU, which Business First has called Western New York's largest credit union and whose merger with Alliance Niagara FCU is already tracked. The article was not read, so no announcement date or figures were added.",
-    "Sweep: no new in-scope deal confirmed in the last 3 days. NCUA's proposed-merger list still shows its Dec 2 update; only the first part of the table was readable. CT DOB's mergers page lists nothing proposed. Still not added, because only Fed NIC data lists them and NCUA shows them active: Bothwell Hospital Employees CU into R-G FCU, Salina Municipal CU into Great Plains FCU, Cogic CU into Essential CU.",
-    "Re-checks: all 25 checked by search and against the NCUA or FDIC record of the merging institution. Martin County Co-Op is the only merging credit union in an open deal that NCUA now lists as inactive. No published vote result found for Members Plus (Dec 14), HACU (Dec 4) or P&S (Nov 16). Texas Trust/My CU's exact legal date is still not confirmed by a primary source.",
-    "Unreachable: a Hartford Business Journal article on the Unity Financial/GHA merger and an East Aurora Advertiser article would not load. The Mass. Division of Banks' November 2026 activity report still lists Alden/Hanscom, Members Plus/Metro and Lynn Firemen's/First Responders as pending.",
-    "Logos: added Baker Hughes FCU (its BHFCU mark, cropped from the merger graphic on Cy-Fair FCU's Dec 9 post; its own site blocks automated checks). Tried HEMA FCU (its address now shows Bienestar FCU) and Lynn Firemen's FCU (nothing usable) again. The other 22 missing logos were not searched again today.",
-    "Web use: about 92 searches and page fetches, plus scripted NCUA and FDIC record lookups."
+    "NOT ADDED, likely missing Connecticut deal: Hartford Business Journal headlines say an East Hartford credit union sought its 10th merger (Nov 25, 2026) and won state approval for it (Dec 16, 2026). Both articles refuse our fetch tool, so the merging partner could not be read. The credit union is most likely America's First Network CU (charter 68680, East Hartford): a news search on its name returns both headlines. CT Department of Banking Bulletins 3271 to 3273, 3275 and 3276 don't carry the application; Bulletins 3274 (Nov 20) and 3277 (Dec 11) could not be opened. The article stays on the waiting list for the next run.",
+    "Possible scope gap: Waterbury Postal Employees FCU (charter 3337), which applied in March 2026 to merge into America's First Network CU, is inactive at NCUA after a last call report of Jun 30, 2026, so it merged in Q3 2026. Whether that was on or after the feed's Aug 23, 2026 start is not established, so it was not added.",
+    "Inbox: 24 articles, 23 reviewed and 1 kept (above). The Buffalo News and CU Times items are the Cornerstone/Alliance Niagara deal. The Truliant/Piedmont and MPECU/Proctor items are already tracked and were judged from their headlines. The rest are unrelated company, bank or foreign news, also judged from headline and summary.",
+    "Sweep: no other new in-scope deal found in the last 3 days. Every NCUA proposed-merger row with a vote from Sep 2026 on is tracked (page last updated Dec 2, 2026). The sweep used fewer queries than the feed's full search list, mostly dated Google News searches, because the Connecticut lookup used much of the run's web limit.",
+    "Re-checks: 10 of the 25 listed deals re-checked and 2 more updated. The other 13 had only a grouped news search and an NCUA or FDIC status check, with nothing new, so they are left off the re-checked list and stay first in line for the next run. No published vote result found for ANCO (Dec 9), Summit Hampton Roads (Dec 9), Ontario Public Employees (Nov 24) or Natural Resource Conservation Service (Dec 16).",
+    "Logos: 24 organizations still have no logo; none were searched again today.",
+    "Web use: about 97 searches and page fetches against a limit of 100, plus scripted NCUA and FDIC record lookups."
   ],
   "last_review_report": {
     "added": [],
     "updated": [
       {
-        "id": "undated-hoosier-hills-credit-union-martin-county-co-op-credit-union",
-        "note": "NCUA now lists Martin County Co-Op as inactive: legal merger completed in Q4 2026; member integration is still set for Mar 1, 2027",
+        "id": "undated-cornerstone-community-federal-credit-union-alliance-niagara-federal-credit-union",
+        "note": "Publicly announced Dec 15; NCUA approved it to go to a member vote; completion anticipated June 2027",
+        "changes": [
+          {
+            "field": "announced",
+            "old": null,
+            "new": "2026-12-15"
+          },
+          {
+            "field": "status",
+            "old": "Announced",
+            "new": "Approved"
+          },
+          {
+            "field": "expected_close",
+            "old": "Not Disclosed",
+            "new": "Q2 2027"
+          },
+          {
+            "field": "next_steps",
+            "old": "Alliance Niagara FCU member vote (Jan 28, 2027)",
+            "new": "Alliance Niagara FCU member vote (Jan 28, 2027) and completion of all remaining merger requirements"
+          },
+          {
+            "field": "notes",
+            "old": "On NCUA's proposed-merger list (member vote Jan 28, 2027; docket NCUA-2026-2411), added to the list by its Dec 2, 2026 update; the list names the merging credit union Alliance Niagara Credit Union. No public announcement found yet. Both are in Niagara County, NY.",
+            "new": "Announced in a joint release on Dec 15, 2026. Cornerstone's merger page says NCUA has approved the merger to go to a member vote. Only Alliance Niagara members vote, at a special meeting on Jan 28, 2027. Completion is anticipated in June 2027. The Cornerstone name continues; Alliance Niagara's branch on the SUNY Niagara campus in Sanborn stays open and its employees join Cornerstone. On NCUA's proposed-merger list (docket NCUA-2026-2411), which names the merging credit union Alliance Niagara Credit Union. Both are in Niagara County, NY."
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-12-03-science-park-federal-credit-union-trumbull-credit-union",
+        "note": "State bulletin gives a target date of Mar 31, 2027",
+        "changes": [
+          {
+            "field": "expected_close",
+            "old": "Not Disclosed",
+            "new": "Q1 2027"
+          },
+          {
+            "field": "notes",
+            "old": "Added 2026-12-15 (missed at announcement). Trumbull CU and Science Park FCU applied to the Connecticut Department of Banking on Dec 3, 2026 to merge, with Science Park as the continuing credit union (Credit Union Daily, Dec 14, 2026, citing Hartford Business Journal reporting). No closing date, member vote date or release from either credit union has been found, and the merger is not yet on NCUA's proposed-merger list or the department's mergers page. Trumbull CU earlier agreed to a department consent order, without admitting or denying the findings, over governance, recordkeeping and compliance problems cited for Dec 31, 2022 to about Sep 30, 2025 (Credit Union Daily).",
+            "new": "Added 2026-12-15 (missed at announcement). Trumbull CU and Science Park FCU applied to the Connecticut Department of Banking on Dec 3, 2026, under Sec. 36a-468a, to merge Trumbull CU with and into Science Park FCU, with a target date of Mar 31, 2027 (Bulletin 3276, Dec 4, 2026). No member vote date or release from either credit union has been found, and the merger is not yet on NCUA's proposed-merger list or the department's mergers page. Trumbull CU earlier agreed to a department consent order, without admitting or denying the findings, over governance, recordkeeping and compliance problems cited for Dec 31, 2022 to about Sep 30, 2025 (Credit Union Daily)."
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "undated-nuvision-federal-credit-union-dow-great-western-credit-union",
+        "note": "Regulators have approved; members vote through Jan 12, and if they approve the legal merger is Feb 1, 2027",
         "changes": [
           {
             "field": "status",
-            "old": "Members approved",
+            "old": "Announced",
+            "new": "Approved"
+          },
+          {
+            "field": "expected_close",
+            "old": "Not Disclosed",
+            "new": "Q1 2027"
+          },
+          {
+            "field": "next_steps",
+            "old": null,
+            "new": "Dow Great Western member vote (closes at a special meeting on Jan 12, 2027)"
+          },
+          {
+            "field": "notes",
+            "old": "On NCUA's proposed-merger list. No public announcement found yet.",
+            "new": "Dow Great Western's vote page says both boards and the regulators have approved the merger and the final decision is the members' vote, which closes at a special meeting on Jan 12, 2027 in Antioch. If members approve, the credit unions legally merge on Feb 1, 2027, with systems combined later (estimated early 2027). Nuvision CEO Roger Ballard stays CEO, and the Antioch branch stays open. On NCUA's proposed-merger list (docket NCUA-2026-2311). No dated announcement found yet."
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "undated-robins-financial-credit-union-harris-employees-credit-union",
+        "note": "NCUA now lists Harris Employees as inactive: merger completed in Q4 2026",
+        "changes": [
+          {
+            "field": "status",
+            "old": "Announced",
             "new": "Completed"
           },
           {
@@ -31,82 +107,31 @@
           },
           {
             "field": "expected_close",
-            "old": "Q1 2027",
+            "old": "Not Disclosed",
             "new": "Completed"
           },
           {
-            "field": "next_steps",
-            "old": "Merger takes effect Mar 1, 2027, when the Loogootee office becomes a Hoosier Hills service center",
-            "new": null
-          },
-          {
             "field": "notes",
-            "old": "Martin County Co-Op members approved the merger (reported Oct 7, 2026). Hoosier Hills' Oct 6, 2026 release and WBIW say the merger officially takes effect Mar 1, 2027, when the Loogootee office becomes a permanent Hoosier Hills service center. Federal Reserve NIC data (via BankRegReports) instead lists a merger date of Nov 1, 2026; NCUA still lists Martin County as active. Indiana DFI's Jul 9, 2026 meeting agenda listed Hoosier Hills' merger application.",
-            "new": "Martin County Co-Op members approved the merger on Aug 24, 2026. NCUA now lists Martin County Co-Op as inactive (seen Dec 16, 2026) after a last call report of Sep 30, 2026, so the legal merger took place in Q4 2026. The exact day is not settled: Federal Reserve NIC data (via BankRegReports) gives Nov 1, 2026, while WBIW (Oct 7, 2026) reported that the merger would officially take effect Mar 1, 2027. Hoosier Hills' release gives Mar 1, 2027 as the date members gain its products and service centers and the Loogootee office becomes a permanent Hoosier Hills service center. Indiana DFI's Jul 9, 2026 meeting agenda listed Hoosier Hills' merger application. Sizes are frozen at Sep 30, 2026."
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "undated-cy-fair-federal-credit-union-baker-hughes-federal-credit-union",
-        "note": "Baker Hughes members approved the merger Dec 8; it takes effect Dec 31, 2026, with systems moving Apr 1, 2027",
-        "changes": [
-          {
-            "field": "status",
-            "old": "Announced",
-            "new": "Members approved"
-          },
-          {
-            "field": "expected_close",
-            "old": "Not Disclosed",
-            "new": "Q4 2026"
-          },
-          {
-            "field": "next_steps",
-            "old": null,
-            "new": "Legal merger on Dec 31, 2026"
-          },
-          {
-            "field": "notes",
-            "old": "On NCUA's proposed-merger list. No public announcement found yet.",
-            "new": "Baker Hughes FCU members voted on Dec 8, 2026 to approve the merger, \"overwhelmingly\" according to Cy-Fair FCU's Dec 9 post (no tally published). The merger takes effect Dec 31, 2026, and Baker Hughes accounts and systems move to Cy-Fair's on Apr 1, 2027. Baker Hughes will operate as \"Baker Hughes Federal Credit Union, a division of Cy-Fair FCU\". On NCUA's proposed-merger list; no announcement earlier than the Dec 9 post has been found."
+            "old": "On NCUA's proposed-merger list. Member vote was set for Oct 6, 2026; result not yet published. Federal Reserve NIC data (via BankRegReports) lists Harris Employees CU as merged into Robins Financial effective Nov 1, 2026, but NCUA still lists Harris as active and no release or news confirms completion yet.",
+            "new": "On NCUA's proposed-merger list, with the member vote set for Oct 6, 2026; no result was published. NCUA now lists Harris Employees CU as inactive (seen Dec 17, 2026) after a last call report of Sep 30, 2026, so the legal merger took place in Q4 2026. Federal Reserve NIC data (via BankRegReports) gives Nov 1, 2026, but no release or news confirms the exact day. Sizes are frozen at Sep 30, 2026."
           }
         ],
         "kept": []
       }
     ],
     "rechecked": [
-      "2026-07-21-gesa-credit-union-willamette-valley-bank",
-      "undated-gfa-federal-credit-union-ngm-employees-federal-credit-union",
-      "undated-cornerstone-community-federal-credit-union-alliance-niagara-federal-credit-union",
-      "undated-credit-union-1-on-the-grid-financial-federal-credit-union",
-      "undated-united-community-credit-union-quincy-postal-employees-credit-union",
-      "undated-arkansas-federal-credit-union-north-little-rock-educators-federal-credit-union",
-      "undated-tech-credit-union-great-horizons-federal-credit-union",
-      "undated-robins-financial-credit-union-harris-employees-credit-union",
-      "2026-12-09-sound-credit-union-solarity-credit-union",
-      "2026-12-09-minnesota-power-employees-credit-union-the-first-national-bank-of-proctor",
-      "2026-12-07-university-of-illinois-community-credit-union-heritage-bank-of-schaumburg",
-      "2026-12-02-tapco-credit-union-canopy-credit-union",
-      "2026-11-27-peak-credit-union-southwest-heritage-bank",
-      "2026-11-24-family-savings-credit-union-liberty-bank",
-      "2026-11-17-dade-county-federal-credit-union-evermore-bank",
-      "2026-11-10-sunmark-credit-union-directors-choice-credit-union",
-      "2026-11-10-max-credit-union-first-financial-bank",
-      "2026-10-28-selco-community-credit-union-numerica-credit-union",
-      "2026-10-27-financial-plus-credit-union-monroe-community-credit-union",
-      "2026-10-21-texas-associations-of-professionals-federal-credit-union-alamo-city-credit-unio",
-      "2026-05-15-loc-credit-union-advantage-one-credit-union",
-      "2026-05-05-team-one-credit-union-case-credit-union",
-      "undated-ascend-federal-credit-union-lge-community-credit-union",
-      "2025-11-21-saint-lawrence-federal-credit-union-the-citizens-national-bank-of-hammond",
-      "2026-04-02-metro-credit-union-members-plus-credit-union",
-      "undated-firefighters-credit-union-p-and-s-credit-union",
-      "undated-baxter-credit-union-healthcare-associates-credit-union",
-      "2025-11-18-boeing-employees-credit-union-safe-credit-union",
-      "2026-06-15-nutmeg-state-financial-credit-union-new-haven-teachers-federal-credit-union"
+      "undated-allegent-community-federal-credit-union-penn-hills-municipal-federal-credit-union",
+      "undated-sterling-federal-credit-union-fort-morgan-schools-federal-credit-union",
+      "undated-sharefax-credit-union-members-trust-federal-credit-union",
+      "undated-agriculture-federal-credit-union-natural-resource-conservation-service-federal-cre",
+      "undated-healthcare-systems-federal-credit-union-summit-hampton-roads-federal-credit-union",
+      "undated-sjp-federal-credit-union-dunlop-employees-federal-credit-union",
+      "2026-10-05-unity-financial-credit-union-gha-federal-credit-union",
+      "undated-f-and-a-federal-credit-union-ontario-public-employees-federal-credit-union",
+      "undated-streator-onized-credit-union-anco-community-credit-union",
+      "undated-bp-federal-credit-union-southern-star-credit-union"
     ],
-    "reviewed": 14,
+    "reviewed": 23,
     "rejected": []
   },
   "last_collect": "2026-12-17T02:18:49-05:00",
