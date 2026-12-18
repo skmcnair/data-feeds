@@ -1,0 +1,125 @@
+{
+  "feed": "mergers",
+  "run": {
+    "started": "2026-12-18T03:33:00-05:00",
+    "finished": "2026-12-18T03:48:00-05:00",
+    "searches": 80,
+    "errors": [
+      "Repo: the add_repo tool was not offered in this session; the repo was already in this session's GitHub scope, so it was cloned and pushed directly.",
+      "Connecticut: Credit Union Daily (Dec 17, 2026) names Waterbury Postal Employees FCU as America's First Network CU's 10th merger (applied Mar 6, approved Apr 29, effective Sep 1, 2026), and it is added today as a completed deal inside the feed's window. The Hartford Business Journal headlines about the East Hartford credit union's 10th merger (dated Nov 25 and Dec 16 by Google News) still refuse our fetch tool, so it is not confirmed that they describe the same deal; CT Department of Banking Bulletins 3274 and 3277 are not yet on the department's bulletin list. If a newer America's First Network merger exists, it is not yet tracked.",
+      "Inbox: 14 articles, all reviewed. The four Cornerstone/Alliance Niagara items are the tracked deal (updated yesterday); the two Radio Kerry items are an Irish merger (out of scope); the rest are unrelated company news, judged from headline and summary.",
+      "Sweep: no other new in-scope deal found in the last 3 days. NCUA's proposed-merger list is unchanged since Dec 2, 2026.",
+      "Re-checks: NCUA or FDIC status checked for every open deal; Dunlop Employees FCU and Great Neck School Employees FCU are now inactive, so both deals are set Completed (Q4 2026). 14 of the 25 listed deals also had their own search or merger page checked, with nothing new. The other 9 had only the status check and stay first in line for the next run.",
+      "Logos: added America's First Network and Waterbury Postal FCU (both verified current). Lynn Firemen's FCU's site refuses our requests (403) and no other copy of its logo was found. The other missing logos are for merged credit unions whose sites now show the acquirer, and the Internet Archive was not reachable, so they stay missing."
+    ]
+  },
+  "reviewed": ["54c780c79473", "860a9ab9ef17", "bf26905a9ded", "e2fd89eb6273", "d3e8d054f588", "785b87287520", "25fb09901291", "f4d53e614cbe", "ac4c63998b5d", "6741ef1d0286", "29036bf55668", "4935fb78730a", "eaeeb59a0ba3", "24f1a55bd8c3"],
+  "adds": [
+    {
+      "fields": {
+        "announced": "2026-03-06",
+        "acquirer": "America's First Network Credit Union",
+        "partner": "Waterbury Postal Employees Federal Credit Union",
+        "deal_type": "CU merger",
+        "status": "Completed",
+        "expected_close": "Completed",
+        "member_vote": "Jun 2026",
+        "completed": "2026-09-01",
+        "ceo": "Nicholas Moalli",
+        "acquirer_ceo": "Nicholas Moalli",
+        "partner_ceo": "John Brown",
+        "acquirer_city": "East Hartford",
+        "partner_city": "Waterbury",
+        "acquirer_assets": 105.5,
+        "acquirer_members": 9501,
+        "acquirer_locations": 11,
+        "partner_assets": 10.6,
+        "partner_members": 870,
+        "partner_locations": 1,
+        "combined_assets": 116.1,
+        "combined_members": 10371,
+        "combined_locations": 12,
+        "footprint": "CT, AR",
+        "size_as_of": "Q2 2026",
+        "state": "CT",
+        "partner_state": "CT",
+        "notes": "Added 2026-12-18 (missed at announcement). America's First Network CU applied to the Connecticut Department of Banking on Mar 6, 2026 to merge Waterbury Postal Employees FCU into it, targeting Q2 2026 (Bulletin 3238); the department approved it on Apr 29, 2026 (Bulletin 3245). Credit Union Daily (Dec 17, 2026) reports that Waterbury Postal's members voted for the merger in June and that it took effect Sep 1, 2026, when Waterbury Postal became America's First Network's Waterbury Postal Division. It is America's First Network's 10th merger with a Connecticut credit union since 2017. NCUA lists Waterbury Postal as inactive after a last call report of Jun 30, 2026. Sizes are frozen at Jun 30, 2026. No release from either credit union was found."
+      },
+      "sources": [
+        {"label": "Credit Union Daily (Dec 17, 2026)", "url": "https://thecudaily.com/latest-merger-by-americas-network-cu-is-10th-with-a-connecticut-cu-has-unique-business-model/", "type": "trade_press"},
+        {"label": "CT Department of Banking, Bulletin 3238 (Mar 13, 2026)", "url": "https://portal.ct.gov/dob/bulletin/2026/bulletin-3238-march-13-2026", "type": "regulator"},
+        {"label": "CT Department of Banking, Bulletin 3245 (May 1, 2026)", "url": "https://portal.ct.gov/dob/bulletin/2026/bulletin-3245-may-1-2026", "type": "regulator"},
+        {"label": "NCUA record, Waterbury Postal Employees FCU (inactive; last call report Jun 30, 2026)", "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/3337", "type": "regulator"},
+        {"label": "NCUA call report data, Jun 30, 2026", "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip", "type": "regulator"},
+        {"label": "NCUA record, America's First Network CU", "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68680", "type": "regulator"}
+      ],
+      "field_sources": {
+        "announced": 1,
+        "status": 0,
+        "member_vote": 0,
+        "completed": 0,
+        "notes": 0,
+        "ceo": 5,
+        "acquirer_ceo": 5,
+        "partner_ceo": 3,
+        "acquirer_city": 5,
+        "partner_city": 3,
+        "acquirer_assets": 4,
+        "acquirer_members": 4,
+        "acquirer_locations": 4,
+        "partner_assets": 4,
+        "partner_members": 4,
+        "partner_locations": 4,
+        "combined_assets": 4,
+        "combined_members": 4,
+        "combined_locations": 4,
+        "footprint": 4,
+        "size_as_of": 4
+      }
+    }
+  ],
+  "updates": [
+    {
+      "id": "undated-sjp-federal-credit-union-dunlop-employees-federal-credit-union",
+      "set": {
+        "status": "Completed",
+        "completed": "Q4 2026",
+        "expected_close": "Completed",
+        "notes": "On NCUA's proposed-merger list, with the member vote set for Oct 28, 2026; no result was published. NCUA now lists Dunlop Employees FCU as inactive (seen Dec 18, 2026) after a last call report of Sep 30, 2026, so the legal merger took place in Q4 2026. Federal Reserve NIC data (via BankRegReports, checked Dec 14, 2026) gives Nov 12, 2026, but no release or news confirms the exact day. Sizes are frozen at Sep 30, 2026."
+      },
+      "note": "NCUA now lists Dunlop Employees as inactive: merger completed in Q4 2026",
+      "sources": [
+        {"label": "NCUA record, Dunlop Employees FCU (inactive; last call report Sep 30, 2026)", "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/7118", "type": "regulator"}
+      ]
+    },
+    {
+      "id": "undated-port-washington-federal-credit-union-great-neck-school-employees-federal-credit-un",
+      "set": {
+        "status": "Completed",
+        "completed": "Q4 2026",
+        "expected_close": "Completed",
+        "notes": "On NCUA's proposed-merger list, with the member vote set for Oct 6, 2026; no result was published. NCUA now lists Great Neck School Employees FCU as inactive (seen Dec 18, 2026) after a last call report of Sep 30, 2026, so the legal merger took place in Q4 2026. No release or news gives the exact day. Sizes are frozen at Sep 30, 2026."
+      },
+      "note": "NCUA now lists Great Neck School Employees as inactive: merger completed in Q4 2026",
+      "sources": [
+        {"label": "NCUA record, Great Neck School Employees FCU (inactive; last call report Sep 30, 2026)", "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/5163", "type": "regulator"}
+      ]
+    }
+  ],
+  "rechecked": [
+    "2026-12-08-vystar-credit-union-sharonview-federal-credit-union",
+    "2026-10-21-penair-credit-union-fort-mcclellan-credit-union",
+    "2026-10-13-michigan-state-university-federal-credit-union-university-federal-credit-union",
+    "2026-10-08-first-responders-credit-union-lynn-firemen-s-federal-credit-union",
+    "2026-10-05-on-tap-credit-union-sky-federal-credit-union",
+    "2026-10-01-consumers-credit-union-scott-credit-union",
+    "2026-09-25-gulf-winds-credit-union-peoples-exchange-bank",
+    "2026-09-03-sierra-central-credit-union-first-u-s-community-credit-union",
+    "2026-08-25-gulf-winds-credit-union-madison-county-community-bank",
+    "2026-02-05-hanscom-federal-credit-union-alden-credit-union",
+    "2026-01-08-zeal-credit-union-the-miners-state-bank",
+    "undated-credit-union-1-gulf-coast-federal-credit-union",
+    "undated-credit-union-1-first-class-community-credit-union",
+    "undated-daniels-sheridan-federal-credit-union-fort-peck-community-federal-credit-union"
+  ]
+}
