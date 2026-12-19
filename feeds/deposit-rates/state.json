@@ -1,377 +1,224 @@
 {
-  "last_review": "2026-12-18T05:01:57-05:00",
-  "last_review_file": "2026-12-18-0501.json",
+  "last_review": "2026-12-19T05:00:22-05:00",
+  "last_review_file": "2026-12-19-0500.json",
   "last_review_result": "partial",
   "last_review_errors": [
-    "Rate changes: Charter Oak replaced its 8-month certificate special (3.75%) with a 7-month special at 4.25%, and 18 months moved from a 0.50% standard certificate to a 3.75% special (rates effective Dec 17, 2026).",
-    "Date only: Ascend, BankNewport, Chase, Dime Bank (CDs), Ion, MDC Employees, Navy Federal, Peoples CU, PeoplesBank, PSFCU (savings and money market), Rhode Island CU (new weekly CD period Dec 17-23, same rates), Selfreliance, TD Bank (CDs), Torrington, Webster, Westerly Community, Windsor Federal.",
-    "Could not read today: Beacon Bank & Trust (WebFetch again returned an old saved copy dated Feb 6, 2026; its money market page failed) and Coastal1 (its deposit-rates page now shows rates only with JavaScript). Their rows were kept unchanged and not marked rechecked.",
-    "7 institutions still have no rows, all tried today: Bank of America (APY ranges only, no location), Citizens (aggregator pages only), Comtrust (undated saved copy, 0.25%-0.40%), NBT, Polam, CT Postal and Kief (no own rate page found).",
-    "No logo found for Dime Bank, Dutch Point, Enfield Community and Manchester Municipal: their sites refuse plain requests (403) and no press-release logo was found. SJP FCU and Port Washington FCU logo checks found no change (kept)."
+    "Rate changes: Centreville Bank's standard 3-month CD fell from 2.75% to 2.50% (Premium APY 3.00% -> 2.75%); Wells Fargo swapped its 11- and 15-month CD specials (11 mo 3.74% -> 4.24%, relationship 4.50%; 15 mo 4.14% -> 3.74%, relationship 4.00%; ZIP 06385).",
+    "Date only: Ascend, BankNewport, Charter Oak (now 'Rates Effective December 18th'), Ion, MDC Employees, Navy Federal, Peoples CU, PSFCU (savings and money market), Selfreliance, TD Bank (CDs), Torrington, Union Savings (savings and money market), Webster, Wells Fargo (savings), Westerly Community, Windsor Federal.",
+    "Could not read today: Beacon Bank & Trust (WebFetch again returned an old saved copy dated Feb 6, 2026; its CD page failed) and Coastal1 (its deposit-rates page shows rates only with JavaScript). Their rows were kept unchanged and not marked rechecked.",
+    "7 institutions still have no rows, all tried today: Bank of America (APY ranges only, no location), Citizens (APY placeholders only), Comtrust, NBT, Polam, CT Postal and Kief (no own rate page found).",
+    "No logo found for Dime Bank, Dutch Point, Enfield Community and Manchester Municipal: their sites refuse plain requests (403) and no press-release or LinkedIn logo turned up in search."
   ],
   "last_review_report": {
-    "added": [
-      {
-        "id": "2026-12-17-charter-oak-federal-credit-union-cd-special-7-mo",
-        "summary": "Charter Oak Federal Credit Union / CD / Special / 7 mo"
-      },
-      {
-        "id": "2026-12-17-charter-oak-federal-credit-union-cd-special-18-mo",
-        "summary": "Charter Oak Federal Credit Union / CD / Special / 18 mo"
-      }
-    ],
+    "added": [],
     "updated": [
       {
-        "id": "2026-11-22-charter-oak-federal-credit-union-cd-special-8-mo",
-        "note": "Ended: the 8 Month Share Certificate Special (3.75%) is no longer on Charter Oak's certificate page (read Dec 18, 2026; page dated Dec 17); a 7-month special at 4.25% replaced it",
-        "changes": [
-          {
-            "field": "status",
-            "old": "Current",
-            "new": "Ended"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-22-charter-oak-federal-credit-union-cd-standard-18-mo",
-        "note": "Ended: the 18-month term is no longer in Charter Oak's standard certificate tables (read Dec 18, 2026; page dated Dec 17); 18 months is now a 3.75% special",
-        "changes": [
-          {
-            "field": "status",
-            "old": "Current",
-            "new": "Ended"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-22-charter-oak-federal-credit-union-savings-standard-item",
-        "note": "rates_as_of 2026-12-16 -> 2026-12-17; page now prints 'Rates Effective December 17th, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-16",
-            "new": "2026-12-17"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-22-charter-oak-federal-credit-union-money-market-standard-item",
-        "note": "rates_as_of 2026-12-16 -> 2026-12-17; page now prints 'Rates Effective December 17th, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-16",
-            "new": "2026-12-17"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-22-charter-oak-federal-credit-union-money-market-special-item",
-        "note": "rates_as_of 2026-12-16 -> 2026-12-17; page now prints 'Rates Effective December 17th, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-16",
-            "new": "2026-12-17"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-22-charter-oak-federal-credit-union-cd-standard-3-mo",
-        "note": "rates_as_of 2026-12-16 -> 2026-12-17; page now prints 'Rates Effective December 17th, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-16",
-            "new": "2026-12-17"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-22-charter-oak-federal-credit-union-cd-standard-6-mo",
-        "note": "rates_as_of 2026-12-16 -> 2026-12-17; page now prints 'Rates Effective December 17th, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-16",
-            "new": "2026-12-17"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-22-charter-oak-federal-credit-union-cd-standard-12-mo",
-        "note": "rates_as_of 2026-12-16 -> 2026-12-17; page now prints 'Rates Effective December 17th, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-16",
-            "new": "2026-12-17"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-22-charter-oak-federal-credit-union-cd-standard-24-mo",
-        "note": "rates_as_of 2026-12-16 -> 2026-12-17; page now prints 'Rates Effective December 17th, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-16",
-            "new": "2026-12-17"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-22-charter-oak-federal-credit-union-cd-standard-36-mo",
-        "note": "rates_as_of 2026-12-16 -> 2026-12-17; page now prints 'Rates Effective December 17th, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-16",
-            "new": "2026-12-17"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-22-charter-oak-federal-credit-union-cd-standard-48-mo",
-        "note": "rates_as_of 2026-12-16 -> 2026-12-17; page now prints 'Rates Effective December 17th, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-16",
-            "new": "2026-12-17"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-22-charter-oak-federal-credit-union-cd-standard-60-mo",
-        "note": "rates_as_of 2026-12-16 -> 2026-12-17; page now prints 'Rates Effective December 17th, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-16",
-            "new": "2026-12-17"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-22-charter-oak-federal-credit-union-cd-special-30-mo",
-        "note": "rates_as_of 2026-12-16 -> 2026-12-17; page now prints 'Rates Effective December 17th, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-16",
-            "new": "2026-12-17"
-          }
-        ],
-        "kept": []
-      },
-      {
         "id": "2026-11-29-ascend-bank-savings-special-item",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of 12/18/2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of 12/19/2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ascend-bank-savings-standard-item",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of 12/18/2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of 12/19/2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ascend-bank-money-market-standard-item",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of 12/18/2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of 12/19/2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ascend-bank-money-market-special-item",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of 12/18/2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of 12/19/2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ascend-bank-cd-standard-3-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of 12/18/2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of 12/19/2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ascend-bank-cd-standard-6-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of 12/18/2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of 12/19/2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ascend-bank-cd-standard-12-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of 12/18/2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of 12/19/2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ascend-bank-cd-standard-18-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of 12/18/2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of 12/19/2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ascend-bank-cd-standard-24-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of 12/18/2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of 12/19/2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ascend-bank-cd-standard-36-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of 12/18/2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of 12/19/2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ascend-bank-cd-standard-48-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of 12/18/2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of 12/19/2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ascend-bank-cd-standard-60-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of 12/18/2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of 12/19/2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ascend-bank-cd-special-19-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of 12/18/2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of 12/19/2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ascend-bank-cd-special-12-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of 12/18/2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of 12/19/2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ascend-bank-cd-special-17-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of 12/18/2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of 12/19/2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ascend-bank-cd-special-9-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of 12/18/2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of 12/19/2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ascend-bank-cd-special-5-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of 12/18/2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-20-banknewport-savings-standard-item",
+        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'accurate as of: December 18, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
@@ -382,288 +229,301 @@
         "kept": []
       },
       {
-        "id": "2026-11-20-banknewport-savings-standard-item",
-        "note": "rates_as_of 2026-12-16 -> 2026-12-17; page now prints 'accurate as of: December 17, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-16",
-            "new": "2026-12-17"
-          }
-        ],
-        "kept": []
-      },
-      {
         "id": "2026-11-20-banknewport-money-market-standard-item",
-        "note": "rates_as_of 2026-12-16 -> 2026-12-17; page now prints 'accurate as of: December 17, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'accurate as of: December 18, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-16",
-            "new": "2026-12-17"
+            "old": "2026-12-17",
+            "new": "2026-12-18"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-20-banknewport-money-market-special-item",
-        "note": "rates_as_of 2026-12-16 -> 2026-12-17; page now prints 'accurate as of: December 17, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'accurate as of: December 18, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-16",
-            "new": "2026-12-17"
+            "old": "2026-12-17",
+            "new": "2026-12-18"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-20-banknewport-cd-standard-6-mo",
-        "note": "rates_as_of 2026-12-16 -> 2026-12-17; page now prints 'accurate as of: December 17, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'accurate as of: December 18, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-16",
-            "new": "2026-12-17"
+            "old": "2026-12-17",
+            "new": "2026-12-18"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-20-banknewport-cd-standard-18-mo",
-        "note": "rates_as_of 2026-12-16 -> 2026-12-17; page now prints 'accurate as of: December 17, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'accurate as of: December 18, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-16",
-            "new": "2026-12-17"
+            "old": "2026-12-17",
+            "new": "2026-12-18"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-20-banknewport-cd-standard-24-mo",
-        "note": "rates_as_of 2026-12-16 -> 2026-12-17; page now prints 'accurate as of: December 17, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'accurate as of: December 18, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-16",
-            "new": "2026-12-17"
+            "old": "2026-12-17",
+            "new": "2026-12-18"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-20-banknewport-cd-special-12-mo",
-        "note": "rates_as_of 2026-12-16 -> 2026-12-17; page now prints 'accurate as of: December 17, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'accurate as of: December 18, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-16",
-            "new": "2026-12-17"
+            "old": "2026-12-17",
+            "new": "2026-12-18"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-20-banknewport-cd-special-18-mo",
-        "note": "rates_as_of 2026-12-16 -> 2026-12-17; page now prints 'accurate as of: December 17, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'accurate as of: December 18, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-16",
-            "new": "2026-12-17"
+            "old": "2026-12-17",
+            "new": "2026-12-18"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-20-banknewport-cd-special-24-mo",
-        "note": "rates_as_of 2026-12-16 -> 2026-12-17; page now prints 'accurate as of: December 17, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'accurate as of: December 18, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-16",
-            "new": "2026-12-17"
+            "old": "2026-12-17",
+            "new": "2026-12-18"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-20-banknewport-cd-special-7-mo",
-        "note": "rates_as_of 2026-12-16 -> 2026-12-17; page now prints 'accurate as of: December 17, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'accurate as of: December 18, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-16",
-            "new": "2026-12-17"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-12-11-chase-cd-special-7-mo",
-        "note": "rates_as_of 2026-12-11 -> 2026-12-18; page now prints 'RATES IN EFFECT AS OF: Friday, December 18, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-11",
+            "old": "2026-12-17",
             "new": "2026-12-18"
           }
         ],
         "kept": []
       },
       {
-        "id": "2026-12-11-chase-cd-special-11-mo",
-        "note": "rates_as_of 2026-12-11 -> 2026-12-18; page now prints 'RATES IN EFFECT AS OF: Friday, December 18, 2026'; rates unchanged",
+        "id": "2026-11-25-centreville-bank-cd-standard-3-mo",
+        "note": "apy_1k/10k/25k/100k 2.75% -> 2.50%; Premium APY 3.00% -> 2.75% (read Dec 19, 2026; page prints no date)",
+        "changes": [
+          {
+            "field": "apy_1k",
+            "old": "2.75%",
+            "new": "2.50%"
+          },
+          {
+            "field": "apy_10k",
+            "old": "2.75%",
+            "new": "2.50%"
+          },
+          {
+            "field": "apy_25k",
+            "old": "2.75%",
+            "new": "2.50%"
+          },
+          {
+            "field": "apy_100k",
+            "old": "2.75%",
+            "new": "2.50%"
+          },
+          {
+            "field": "conditions",
+            "old": "$1,000 minimum balance to earn APY; Premium APY 3.00% with Personal Premium Checking or Premium Money Market",
+            "new": "$1,000 minimum balance to earn APY; Premium APY 2.75% with Personal Premium Checking or Premium Money Market"
+          },
+          {
+            "field": "rates_as_of",
+            "old": "2026-11-25",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-12-17-charter-oak-federal-credit-union-cd-special-7-mo",
+        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates Effective December 18th, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-11",
+            "old": "2026-12-17",
             "new": "2026-12-18"
           }
         ],
         "kept": []
       },
       {
-        "id": "2026-12-04-chase-savings-standard-item",
-        "note": "rates_as_of 2026-12-11 -> 2026-12-18; page now prints 'RATES IN EFFECT AS OF: Friday, December 18, 2026'; rates unchanged",
+        "id": "2026-12-17-charter-oak-federal-credit-union-cd-special-18-mo",
+        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates Effective December 18th, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-11",
+            "old": "2026-12-17",
             "new": "2026-12-18"
           }
         ],
         "kept": []
       },
       {
-        "id": "2026-12-04-chase-savings-special-item",
-        "note": "rates_as_of 2026-12-11 -> 2026-12-18; page now prints 'RATES IN EFFECT AS OF: Friday, December 18, 2026'; rates unchanged",
+        "id": "2026-11-22-charter-oak-federal-credit-union-savings-standard-item",
+        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates Effective December 18th, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-11",
+            "old": "2026-12-17",
             "new": "2026-12-18"
           }
         ],
         "kept": []
       },
       {
-        "id": "2026-12-04-chase-cd-standard-3-mo",
-        "note": "rates_as_of 2026-12-11 -> 2026-12-18; page now prints 'RATES IN EFFECT AS OF: Friday, December 18, 2026'; rates unchanged",
+        "id": "2026-11-22-charter-oak-federal-credit-union-money-market-standard-item",
+        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates Effective December 18th, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-11",
+            "old": "2026-12-17",
             "new": "2026-12-18"
           }
         ],
         "kept": []
       },
       {
-        "id": "2026-12-04-chase-cd-standard-6-mo",
-        "note": "rates_as_of 2026-12-11 -> 2026-12-18; page now prints 'RATES IN EFFECT AS OF: Friday, December 18, 2026'; rates unchanged",
+        "id": "2026-11-22-charter-oak-federal-credit-union-money-market-special-item",
+        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates Effective December 18th, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-11",
+            "old": "2026-12-17",
             "new": "2026-12-18"
           }
         ],
         "kept": []
       },
       {
-        "id": "2026-12-04-chase-cd-standard-12-mo",
-        "note": "rates_as_of 2026-12-11 -> 2026-12-18; page now prints 'RATES IN EFFECT AS OF: Friday, December 18, 2026'; rates unchanged",
+        "id": "2026-11-22-charter-oak-federal-credit-union-cd-standard-3-mo",
+        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates Effective December 18th, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-11",
+            "old": "2026-12-17",
             "new": "2026-12-18"
           }
         ],
         "kept": []
       },
       {
-        "id": "2026-12-04-chase-cd-standard-18-mo",
-        "note": "rates_as_of 2026-12-11 -> 2026-12-18; page now prints 'RATES IN EFFECT AS OF: Friday, December 18, 2026'; rates unchanged",
+        "id": "2026-11-22-charter-oak-federal-credit-union-cd-standard-6-mo",
+        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates Effective December 18th, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-11",
+            "old": "2026-12-17",
             "new": "2026-12-18"
           }
         ],
         "kept": []
       },
       {
-        "id": "2026-12-04-chase-cd-standard-24-mo",
-        "note": "rates_as_of 2026-12-11 -> 2026-12-18; page now prints 'RATES IN EFFECT AS OF: Friday, December 18, 2026'; rates unchanged",
+        "id": "2026-11-22-charter-oak-federal-credit-union-cd-standard-12-mo",
+        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates Effective December 18th, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-11",
+            "old": "2026-12-17",
             "new": "2026-12-18"
           }
         ],
         "kept": []
       },
       {
-        "id": "2026-12-04-chase-cd-standard-36-mo",
-        "note": "rates_as_of 2026-12-11 -> 2026-12-18; page now prints 'RATES IN EFFECT AS OF: Friday, December 18, 2026'; rates unchanged",
+        "id": "2026-11-22-charter-oak-federal-credit-union-cd-standard-24-mo",
+        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates Effective December 18th, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-11",
+            "old": "2026-12-17",
             "new": "2026-12-18"
           }
         ],
         "kept": []
       },
       {
-        "id": "2026-12-04-chase-cd-standard-48-mo",
-        "note": "rates_as_of 2026-12-11 -> 2026-12-18; page now prints 'RATES IN EFFECT AS OF: Friday, December 18, 2026'; rates unchanged",
+        "id": "2026-11-22-charter-oak-federal-credit-union-cd-standard-36-mo",
+        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates Effective December 18th, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-11",
+            "old": "2026-12-17",
             "new": "2026-12-18"
           }
         ],
         "kept": []
       },
       {
-        "id": "2026-12-04-chase-cd-standard-60-mo",
-        "note": "rates_as_of 2026-12-11 -> 2026-12-18; page now prints 'RATES IN EFFECT AS OF: Friday, December 18, 2026'; rates unchanged",
+        "id": "2026-11-22-charter-oak-federal-credit-union-cd-standard-48-mo",
+        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates Effective December 18th, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-11",
+            "old": "2026-12-17",
             "new": "2026-12-18"
           }
         ],
         "kept": []
       },
       {
-        "id": "2026-12-04-chase-cd-special-8-mo",
-        "note": "rates_as_of 2026-12-11 -> 2026-12-18; page now prints 'RATES IN EFFECT AS OF: Friday, December 18, 2026'; rates unchanged",
+        "id": "2026-11-22-charter-oak-federal-credit-union-cd-standard-60-mo",
+        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates Effective December 18th, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-11",
+            "old": "2026-12-17",
             "new": "2026-12-18"
           }
         ],
         "kept": []
       },
       {
-        "id": "2026-12-04-chase-cd-special-13-mo",
-        "note": "rates_as_of 2026-12-11 -> 2026-12-18; page now prints 'RATES IN EFFECT AS OF: Friday, December 18, 2026'; rates unchanged",
+        "id": "2026-11-22-charter-oak-federal-credit-union-cd-special-30-mo",
+        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates Effective December 18th, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-11",
+            "old": "2026-12-17",
             "new": "2026-12-18"
           }
         ],
@@ -671,1991 +531,1662 @@
       },
       {
         "id": "2026-11-23-ion-bank-savings-standard-item",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of Friday, December 18, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of Saturday, December 19, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ion-bank-savings-special-item",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of Friday, December 18, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of Saturday, December 19, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ion-bank-money-market-standard-item",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of Friday, December 18, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of Saturday, December 19, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ion-bank-cd-standard-3-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of Friday, December 18, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of Saturday, December 19, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ion-bank-cd-standard-6-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of Friday, December 18, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of Saturday, December 19, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ion-bank-cd-standard-12-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of Friday, December 18, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of Saturday, December 19, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ion-bank-cd-standard-18-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of Friday, December 18, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of Saturday, December 19, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ion-bank-cd-standard-24-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of Friday, December 18, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of Saturday, December 19, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ion-bank-cd-standard-36-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of Friday, December 18, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of Saturday, December 19, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ion-bank-cd-standard-48-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of Friday, December 18, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of Saturday, December 19, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ion-bank-cd-standard-60-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of Friday, December 18, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of Saturday, December 19, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ion-bank-cd-special-10-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of Friday, December 18, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of Saturday, December 19, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-ion-bank-cd-special-25-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of Friday, December 18, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of Saturday, December 19, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-12-15-metropolitan-district-employees-credit-union-cd-standard-3-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective Date: Friday, December 18th, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective Date: Saturday, December 19th, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-12-15-metropolitan-district-employees-credit-union-cd-standard-6-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective Date: Friday, December 18th, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective Date: Saturday, December 19th, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-12-15-metropolitan-district-employees-credit-union-cd-standard-12-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective Date: Friday, December 18th, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective Date: Saturday, December 19th, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-12-15-metropolitan-district-employees-credit-union-cd-standard-18-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective Date: Friday, December 18th, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective Date: Saturday, December 19th, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-12-15-metropolitan-district-employees-credit-union-cd-standard-24-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective Date: Friday, December 18th, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective Date: Saturday, December 19th, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-12-15-metropolitan-district-employees-credit-union-cd-standard-36-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective Date: Friday, December 18th, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective Date: Saturday, December 19th, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-12-15-metropolitan-district-employees-credit-union-cd-standard-48-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective Date: Friday, December 18th, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective Date: Saturday, December 19th, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-12-15-metropolitan-district-employees-credit-union-savings-standard-item",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective Date: Friday, December 18th, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective Date: Saturday, December 19th, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-navy-federal-credit-union-cd-standard-3-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of Dec 18, 2026 ET'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of 12/19/2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-navy-federal-credit-union-cd-standard-12-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of Dec 18, 2026 ET'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of 12/19/2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-navy-federal-credit-union-cd-standard-18-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of Dec 18, 2026 ET'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of 12/19/2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-navy-federal-credit-union-cd-standard-24-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of Dec 18, 2026 ET'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of 12/19/2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-navy-federal-credit-union-cd-standard-36-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of Dec 18, 2026 ET'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of 12/19/2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-navy-federal-credit-union-cd-standard-60-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of Dec 18, 2026 ET'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of 12/19/2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-navy-federal-credit-union-cd-special-12-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of Dec 18, 2026 ET'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of 12/19/2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-navy-federal-credit-union-savings-standard-item",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of Dec 18, 2026 ET'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of 12/19/2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-navy-federal-credit-union-money-market-standard-item",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates as of Dec 18, 2026 ET'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates as of 12/19/2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-24-the-peoples-credit-union-savings-special-item",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Active as of 12.18.2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Active as of 12.19.2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-the-peoples-credit-union-savings-standard-item",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Active as of 12.18.2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Active as of 12.19.2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-the-peoples-credit-union-money-market-standard-item",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Active as of 12.18.2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Active as of 12.19.2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-the-peoples-credit-union-money-market-special-item",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Active as of 12.18.2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Active as of 12.19.2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-the-peoples-credit-union-cd-standard-3-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Active as of 12.18.2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Active as of 12.19.2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-the-peoples-credit-union-cd-standard-6-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Active as of 12.18.2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Active as of 12.19.2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-the-peoples-credit-union-cd-standard-12-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Active as of 12.18.2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Active as of 12.19.2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-the-peoples-credit-union-cd-standard-18-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Active as of 12.18.2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Active as of 12.19.2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-the-peoples-credit-union-cd-standard-24-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Active as of 12.18.2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Active as of 12.19.2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-the-peoples-credit-union-cd-standard-36-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Active as of 12.18.2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Active as of 12.19.2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-the-peoples-credit-union-cd-standard-48-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Active as of 12.18.2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Active as of 12.19.2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-the-peoples-credit-union-cd-standard-60-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Active as of 12.18.2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Active as of 12.19.2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-19-peoplesbank-savings-standard-item",
-        "note": "rates_as_of 2026-12-10 -> 2026-12-17; page now prints 'Rates effective as of December 17, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-10",
-            "new": "2026-12-17"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-19-peoplesbank-money-market-standard-item",
-        "note": "rates_as_of 2026-12-10 -> 2026-12-17; page now prints 'Rates effective as of December 17, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-10",
-            "new": "2026-12-17"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-19-peoplesbank-cd-standard-3-mo",
-        "note": "rates_as_of 2026-12-10 -> 2026-12-17; page now prints 'Rates effective as of December 17, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-10",
-            "new": "2026-12-17"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-19-peoplesbank-cd-standard-6-mo",
-        "note": "rates_as_of 2026-12-10 -> 2026-12-17; page now prints 'Rates effective as of December 17, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-10",
-            "new": "2026-12-17"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-19-peoplesbank-cd-standard-12-mo",
-        "note": "rates_as_of 2026-12-10 -> 2026-12-17; page now prints 'Rates effective as of December 17, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-10",
-            "new": "2026-12-17"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-19-peoplesbank-cd-standard-18-mo",
-        "note": "rates_as_of 2026-12-10 -> 2026-12-17; page now prints 'Rates effective as of December 17, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-10",
-            "new": "2026-12-17"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-19-peoplesbank-cd-standard-24-mo",
-        "note": "rates_as_of 2026-12-10 -> 2026-12-17; page now prints 'Rates effective as of December 17, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-10",
-            "new": "2026-12-17"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-19-peoplesbank-cd-standard-36-mo",
-        "note": "rates_as_of 2026-12-10 -> 2026-12-17; page now prints 'Rates effective as of December 17, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-10",
-            "new": "2026-12-17"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-19-peoplesbank-cd-standard-48-mo",
-        "note": "rates_as_of 2026-12-10 -> 2026-12-17; page now prints 'Rates effective as of December 17, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-10",
-            "new": "2026-12-17"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-19-peoplesbank-cd-standard-60-mo",
-        "note": "rates_as_of 2026-12-10 -> 2026-12-17; page now prints 'Rates effective as of December 17, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-10",
-            "new": "2026-12-17"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-19-peoplesbank-cd-special-10-mo",
-        "note": "rates_as_of 2026-12-10 -> 2026-12-17; page now prints 'Rates effective as of December 17, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-10",
-            "new": "2026-12-17"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-19-peoplesbank-cd-special-20-mo",
-        "note": "rates_as_of 2026-12-10 -> 2026-12-17; page now prints 'Rates effective as of December 17, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-10",
-            "new": "2026-12-17"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-19-peoplesbank-cd-special-30-mo",
-        "note": "rates_as_of 2026-12-10 -> 2026-12-17; page now prints 'Rates effective as of December 17, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-10",
-            "new": "2026-12-17"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-selfreliance-federal-credit-union-savings-standard-item",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates effective as of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-selfreliance-federal-credit-union-money-market-standard-item",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates effective as of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-selfreliance-federal-credit-union-cd-standard-6-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates effective as of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-selfreliance-federal-credit-union-cd-standard-12-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates effective as of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-selfreliance-federal-credit-union-cd-standard-24-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates effective as of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-selfreliance-federal-credit-union-cd-standard-36-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates effective as of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-selfreliance-federal-credit-union-cd-special-5-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates effective as of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-selfreliance-federal-credit-union-cd-special-13-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Rates effective as of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-the-torrington-savings-bank-savings-standard-item",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective Date: December 18, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-the-torrington-savings-bank-money-market-standard-item",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective Date: December 18, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-the-torrington-savings-bank-cd-standard-3-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective Date: December 18, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-the-torrington-savings-bank-cd-standard-6-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective Date: December 18, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-the-torrington-savings-bank-cd-standard-12-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective Date: December 18, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-the-torrington-savings-bank-cd-standard-18-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective Date: December 18, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-the-torrington-savings-bank-cd-standard-24-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective Date: December 18, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-the-torrington-savings-bank-cd-standard-36-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective Date: December 18, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-the-torrington-savings-bank-cd-standard-48-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective Date: December 18, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-the-torrington-savings-bank-cd-standard-60-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective Date: December 18, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-the-torrington-savings-bank-cd-special-7-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective Date: December 18, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-the-torrington-savings-bank-cd-special-11-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective Date: December 18, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-the-torrington-savings-bank-cd-special-15-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective Date: December 18, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-webster-bank-savings-standard-item",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective as of December 18, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-webster-bank-money-market-standard-item",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective as of December 18, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-webster-bank-cd-standard-3-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective as of December 18, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-webster-bank-cd-standard-6-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective as of December 18, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-webster-bank-cd-standard-12-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective as of December 18, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-webster-bank-cd-standard-24-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective as of December 18, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-webster-bank-cd-standard-36-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective as of December 18, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-webster-bank-cd-standard-48-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective as of December 18, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-webster-bank-cd-standard-60-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective as of December 18, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-webster-bank-cd-special-11-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective as of December 18, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-webster-bank-cd-special-18-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective as of December 18, 2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-westerly-community-credit-union-savings-standard-item",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'APY is effective as of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-westerly-community-credit-union-money-market-special-item",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'APY is effective as of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-westerly-community-credit-union-cd-standard-3-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'APY is effective as of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-westerly-community-credit-union-cd-standard-6-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'APY is effective as of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-westerly-community-credit-union-cd-standard-12-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'APY is effective as of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-westerly-community-credit-union-cd-standard-18-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'APY is effective as of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-westerly-community-credit-union-cd-standard-24-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'APY is effective as of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-westerly-community-credit-union-cd-standard-36-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'APY is effective as of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-westerly-community-credit-union-cd-standard-48-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'APY is effective as of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-westerly-community-credit-union-cd-standard-60-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'APY is effective as of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-westerly-community-credit-union-cd-special-3-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'APY is effective as of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-westerly-community-credit-union-cd-special-8-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'APY is effective as of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-westerly-community-credit-union-cd-special-11-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'APY is effective as of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-westerly-community-credit-union-cd-special-14-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'APY is effective as of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-windsor-federal-bank-savings-standard-item",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'As of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-windsor-federal-bank-money-market-standard-item",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'As of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-windsor-federal-bank-money-market-special-item",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'As of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-windsor-federal-bank-cd-standard-3-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'As of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-windsor-federal-bank-cd-standard-6-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'As of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-windsor-federal-bank-cd-standard-12-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'As of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-windsor-federal-bank-cd-standard-18-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'As of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-windsor-federal-bank-cd-standard-24-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'As of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-windsor-federal-bank-cd-standard-36-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'As of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-windsor-federal-bank-cd-standard-48-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'As of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-windsor-federal-bank-cd-standard-60-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'As of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-windsor-federal-bank-cd-special-5-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'As of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-windsor-federal-bank-cd-special-11-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'As of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-23-windsor-federal-bank-cd-special-28-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'As of 12/18/2026'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-polish-and-slavic-federal-credit-union-savings-standard-item",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective Date: Friday, December 18th, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective Date: Saturday, December 19th, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-11-23-polish-and-slavic-federal-credit-union-money-market-standard-item",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'Effective Date: Friday, December 18th, 2026'; rates unchanged",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective Date: Saturday, December 19th, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-selfreliance-federal-credit-union-savings-standard-item",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates effective as of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-selfreliance-federal-credit-union-money-market-standard-item",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates effective as of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-selfreliance-federal-credit-union-cd-standard-6-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates effective as of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-selfreliance-federal-credit-union-cd-standard-12-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates effective as of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-selfreliance-federal-credit-union-cd-standard-24-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates effective as of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-selfreliance-federal-credit-union-cd-standard-36-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates effective as of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-selfreliance-federal-credit-union-cd-special-5-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates effective as of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-selfreliance-federal-credit-union-cd-special-13-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Rates effective as of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-12-16-td-bank-cd-special-3-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'accurate as of 12/18/2026'; rates unchanged (region 10)",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'accurate as of 12/19/2026'; rates unchanged (region 10)",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-12-16-td-bank-cd-standard-3-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'accurate as of 12/18/2026'; rates unchanged (region 10)",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'accurate as of 12/19/2026'; rates unchanged (region 10)",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-12-16-td-bank-cd-special-6-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'accurate as of 12/18/2026'; rates unchanged (region 10)",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'accurate as of 12/19/2026'; rates unchanged (region 10)",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-12-16-td-bank-cd-standard-6-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'accurate as of 12/18/2026'; rates unchanged (region 10)",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'accurate as of 12/19/2026'; rates unchanged (region 10)",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-12-16-td-bank-cd-special-9-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'accurate as of 12/18/2026'; rates unchanged (region 10)",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'accurate as of 12/19/2026'; rates unchanged (region 10)",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-12-16-td-bank-cd-special-10-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'accurate as of 12/18/2026'; rates unchanged (region 10)",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'accurate as of 12/19/2026'; rates unchanged (region 10)",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-12-16-td-bank-cd-special-12-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'accurate as of 12/18/2026'; rates unchanged (region 10)",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'accurate as of 12/19/2026'; rates unchanged (region 10)",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-12-16-td-bank-cd-standard-12-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'accurate as of 12/18/2026'; rates unchanged (region 10)",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'accurate as of 12/19/2026'; rates unchanged (region 10)",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-12-16-td-bank-cd-special-18-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'accurate as of 12/18/2026'; rates unchanged (region 10)",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'accurate as of 12/19/2026'; rates unchanged (region 10)",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-12-16-td-bank-cd-standard-18-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'accurate as of 12/18/2026'; rates unchanged (region 10)",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'accurate as of 12/19/2026'; rates unchanged (region 10)",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-12-16-td-bank-cd-special-24-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'accurate as of 12/18/2026'; rates unchanged (region 10)",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'accurate as of 12/19/2026'; rates unchanged (region 10)",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-12-16-td-bank-cd-standard-24-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'accurate as of 12/18/2026'; rates unchanged (region 10)",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'accurate as of 12/19/2026'; rates unchanged (region 10)",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-12-16-td-bank-cd-special-36-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'accurate as of 12/18/2026'; rates unchanged (region 10)",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'accurate as of 12/19/2026'; rates unchanged (region 10)",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-12-16-td-bank-cd-standard-36-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'accurate as of 12/18/2026'; rates unchanged (region 10)",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'accurate as of 12/19/2026'; rates unchanged (region 10)",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-12-16-td-bank-cd-special-60-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'accurate as of 12/18/2026'; rates unchanged (region 10)",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'accurate as of 12/19/2026'; rates unchanged (region 10)",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
-            "new": "2026-12-18"
+            "old": "2026-12-18",
+            "new": "2026-12-19"
           }
         ],
         "kept": []
       },
       {
         "id": "2026-12-16-td-bank-cd-standard-60-mo",
-        "note": "rates_as_of 2026-12-17 -> 2026-12-18; page now prints 'accurate as of 12/18/2026'; rates unchanged (region 10)",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'accurate as of 12/19/2026'; rates unchanged (region 10)",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-17",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-the-torrington-savings-bank-savings-standard-item",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective Date: December 19, 2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-the-torrington-savings-bank-money-market-standard-item",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective Date: December 19, 2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-the-torrington-savings-bank-cd-standard-3-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective Date: December 19, 2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-the-torrington-savings-bank-cd-standard-6-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective Date: December 19, 2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-the-torrington-savings-bank-cd-standard-12-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective Date: December 19, 2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-the-torrington-savings-bank-cd-standard-18-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective Date: December 19, 2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-the-torrington-savings-bank-cd-standard-24-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective Date: December 19, 2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-the-torrington-savings-bank-cd-standard-36-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective Date: December 19, 2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-the-torrington-savings-bank-cd-standard-48-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective Date: December 19, 2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-the-torrington-savings-bank-cd-standard-60-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective Date: December 19, 2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-the-torrington-savings-bank-cd-special-7-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective Date: December 19, 2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-the-torrington-savings-bank-cd-special-11-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective Date: December 19, 2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-the-torrington-savings-bank-cd-special-15-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective Date: December 19, 2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-webster-bank-savings-standard-item",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective as of December 19, 2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-webster-bank-money-market-standard-item",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective as of December 19, 2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-webster-bank-cd-standard-3-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective as of December 19, 2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-webster-bank-cd-standard-6-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective as of December 19, 2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-webster-bank-cd-standard-12-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective as of December 19, 2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-webster-bank-cd-standard-24-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective as of December 19, 2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-webster-bank-cd-standard-36-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective as of December 19, 2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-webster-bank-cd-standard-48-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective as of December 19, 2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-webster-bank-cd-standard-60-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective as of December 19, 2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-webster-bank-cd-special-11-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective as of December 19, 2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-webster-bank-cd-special-18-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'Effective as of December 19, 2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-wells-fargo-savings-standard-item",
+        "note": "rates_as_of 2026-12-12 -> 2026-12-19 (page now prints 'Current Deposit Rates for 12/19/2026 - 12/25/2026'); rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-12",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-wells-fargo-cd-special-11-mo",
+        "note": "apy_10k/25k/100k 3.74% -> 4.24%; relationship APY 4.00% -> 4.50% (read Dec 19, 2026, ZIP 06385)",
+        "changes": [
+          {
+            "field": "apy_10k",
+            "old": "3.74%",
+            "new": "4.24%"
+          },
+          {
+            "field": "apy_25k",
+            "old": "3.74%",
+            "new": "4.24%"
+          },
+          {
+            "field": "apy_100k",
+            "old": "3.74%",
+            "new": "4.24%"
+          },
+          {
+            "field": "conditions",
+            "old": "Relationship APY 4.00% with linked checking; renews to a 6-month CD",
+            "new": "Relationship APY 4.50% with linked checking; renews to a 6-month CD"
+          },
+          {
+            "field": "rates_as_of",
+            "old": "2026-11-23",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-wells-fargo-cd-special-15-mo",
+        "note": "apy_10k/25k/100k 4.14% -> 3.74%; relationship APY 4.40% -> 4.00% (read Dec 19, 2026, ZIP 06385)",
+        "changes": [
+          {
+            "field": "apy_10k",
+            "old": "4.14%",
+            "new": "3.74%"
+          },
+          {
+            "field": "apy_25k",
+            "old": "4.14%",
+            "new": "3.74%"
+          },
+          {
+            "field": "apy_100k",
+            "old": "4.14%",
+            "new": "3.74%"
+          },
+          {
+            "field": "conditions",
+            "old": "Relationship APY 4.40% with linked checking; renews to a 12-month CD",
+            "new": "Relationship APY 4.00% with linked checking; renews to a 12-month CD"
+          },
+          {
+            "field": "rates_as_of",
+            "old": "2026-11-23",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-westerly-community-credit-union-savings-standard-item",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'effective as of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-westerly-community-credit-union-money-market-special-item",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'effective as of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-westerly-community-credit-union-cd-standard-3-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'effective as of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-westerly-community-credit-union-cd-standard-6-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'effective as of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-westerly-community-credit-union-cd-standard-12-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'effective as of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-westerly-community-credit-union-cd-standard-18-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'effective as of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-westerly-community-credit-union-cd-standard-24-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'effective as of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-westerly-community-credit-union-cd-standard-36-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'effective as of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-westerly-community-credit-union-cd-standard-48-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'effective as of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-westerly-community-credit-union-cd-standard-60-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'effective as of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-westerly-community-credit-union-cd-special-3-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'effective as of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-westerly-community-credit-union-cd-special-8-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'effective as of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-westerly-community-credit-union-cd-special-11-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'effective as of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-westerly-community-credit-union-cd-special-14-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'effective as of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-windsor-federal-bank-savings-standard-item",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'As of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-windsor-federal-bank-money-market-standard-item",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'As of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-windsor-federal-bank-money-market-special-item",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'As of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-windsor-federal-bank-cd-standard-3-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'As of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-windsor-federal-bank-cd-standard-6-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'As of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-windsor-federal-bank-cd-standard-12-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'As of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-windsor-federal-bank-cd-standard-18-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'As of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-windsor-federal-bank-cd-standard-24-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'As of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-windsor-federal-bank-cd-standard-36-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'As of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-windsor-federal-bank-cd-standard-48-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'As of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-windsor-federal-bank-cd-standard-60-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'As of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-windsor-federal-bank-cd-special-5-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'As of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-windsor-federal-bank-cd-special-11-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'As of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-23-windsor-federal-bank-cd-special-28-mo",
+        "note": "rates_as_of 2026-12-18 -> 2026-12-19; page now prints 'As of 12/19/2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-18",
+            "new": "2026-12-19"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-11-25-union-savings-bank-savings-standard-item",
+        "note": "rates_as_of 2026-12-15 -> 2026-12-18; page now prints 'Updated December 18, 2026'; rates unchanged",
+        "changes": [
+          {
+            "field": "rates_as_of",
+            "old": "2026-12-15",
             "new": "2026-12-18"
           }
         ],
         "kept": []
       },
       {
-        "id": "2026-11-19-rhode-island-credit-union-cd-standard-3-mo",
-        "note": "rates_as_of 2026-12-10 -> 2026-12-17; page now prints 'Effective Date: 12/17/26 through 12/23/26'; rates unchanged",
+        "id": "2026-11-23-union-savings-bank-money-market-standard-item",
+        "note": "rates_as_of 2026-12-15 -> 2026-12-18; page now prints 'Updated December 18, 2026'; rates unchanged",
         "changes": [
           {
             "field": "rates_as_of",
-            "old": "2026-12-10",
-            "new": "2026-12-17"
-          },
-          {
-            "field": "conditions",
-            "old": "Rates set weekly; posted rates effective Dec 10-16, 2026",
-            "new": "Rates set weekly; posted rates effective Dec 17-23, 2026"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-19-rhode-island-credit-union-cd-standard-6-mo",
-        "note": "rates_as_of 2026-12-10 -> 2026-12-17; page now prints 'Effective Date: 12/17/26 through 12/23/26'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-10",
-            "new": "2026-12-17"
-          },
-          {
-            "field": "conditions",
-            "old": "Rates set weekly; posted rates effective Dec 10-16, 2026",
-            "new": "Rates set weekly; posted rates effective Dec 17-23, 2026"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-19-rhode-island-credit-union-cd-standard-12-mo",
-        "note": "rates_as_of 2026-12-10 -> 2026-12-17; page now prints 'Effective Date: 12/17/26 through 12/23/26'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-10",
-            "new": "2026-12-17"
-          },
-          {
-            "field": "conditions",
-            "old": "Rates set weekly; posted rates effective Dec 10-16, 2026",
-            "new": "Rates set weekly; posted rates effective Dec 17-23, 2026"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-19-rhode-island-credit-union-cd-standard-18-mo",
-        "note": "rates_as_of 2026-12-10 -> 2026-12-17; page now prints 'Effective Date: 12/17/26 through 12/23/26'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-10",
-            "new": "2026-12-17"
-          },
-          {
-            "field": "conditions",
-            "old": "Rates set weekly; posted rates effective Dec 10-16, 2026",
-            "new": "Rates set weekly; posted rates effective Dec 17-23, 2026"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-11-19-rhode-island-credit-union-cd-standard-24-mo",
-        "note": "rates_as_of 2026-12-10 -> 2026-12-17; page now prints 'Effective Date: 12/17/26 through 12/23/26'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-10",
-            "new": "2026-12-17"
-          },
-          {
-            "field": "conditions",
-            "old": "Rates set weekly; posted rates effective Dec 10-16, 2026",
-            "new": "Rates set weekly; posted rates effective Dec 17-23, 2026"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-12-07-dime-bank-cd-standard-3-mo",
-        "note": "rates_as_of 2026-12-07 -> 2026-12-14; page now prints 'Effective Date: 12/14/26'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-07",
-            "new": "2026-12-14"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-12-07-dime-bank-cd-standard-6-mo",
-        "note": "rates_as_of 2026-12-07 -> 2026-12-14; page now prints 'Effective Date: 12/14/26'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-07",
-            "new": "2026-12-14"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-12-07-dime-bank-cd-standard-12-mo",
-        "note": "rates_as_of 2026-12-07 -> 2026-12-14; page now prints 'Effective Date: 12/14/26'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-07",
-            "new": "2026-12-14"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-12-07-dime-bank-cd-standard-18-mo",
-        "note": "rates_as_of 2026-12-07 -> 2026-12-14; page now prints 'Effective Date: 12/14/26'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-07",
-            "new": "2026-12-14"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-12-07-dime-bank-cd-standard-24-mo",
-        "note": "rates_as_of 2026-12-07 -> 2026-12-14; page now prints 'Effective Date: 12/14/26'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-07",
-            "new": "2026-12-14"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-12-07-dime-bank-cd-standard-36-mo",
-        "note": "rates_as_of 2026-12-07 -> 2026-12-14; page now prints 'Effective Date: 12/14/26'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-07",
-            "new": "2026-12-14"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-12-07-dime-bank-cd-standard-48-mo",
-        "note": "rates_as_of 2026-12-07 -> 2026-12-14; page now prints 'Effective Date: 12/14/26'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-07",
-            "new": "2026-12-14"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-12-07-dime-bank-cd-standard-60-mo",
-        "note": "rates_as_of 2026-12-07 -> 2026-12-14; page now prints 'Effective Date: 12/14/26'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-07",
-            "new": "2026-12-14"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-12-07-dime-bank-cd-special-7-mo",
-        "note": "rates_as_of 2026-12-07 -> 2026-12-14; page now prints 'Effective Date: 12/14/26'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-07",
-            "new": "2026-12-14"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-12-07-dime-bank-cd-special-13-mo",
-        "note": "rates_as_of 2026-12-07 -> 2026-12-14; page now prints 'Effective Date: 12/14/26'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-07",
-            "new": "2026-12-14"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-12-07-dime-bank-cd-special-10-mo",
-        "note": "rates_as_of 2026-12-07 -> 2026-12-14; page now prints 'Effective Date: 12/14/26'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-07",
-            "new": "2026-12-14"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-12-07-dime-bank-cd-special-15-mo",
-        "note": "rates_as_of 2026-12-07 -> 2026-12-14; page now prints 'Effective Date: 12/14/26'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-07",
-            "new": "2026-12-14"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-12-07-dime-bank-cd-special-16-mo",
-        "note": "rates_as_of 2026-12-07 -> 2026-12-14; page now prints 'Effective Date: 12/14/26'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-07",
-            "new": "2026-12-14"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-12-07-dime-bank-cd-special-22-mo",
-        "note": "rates_as_of 2026-12-07 -> 2026-12-14; page now prints 'Effective Date: 12/14/26'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-07",
-            "new": "2026-12-14"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-12-07-dime-bank-cd-special-30-mo",
-        "note": "rates_as_of 2026-12-07 -> 2026-12-14; page now prints 'Effective Date: 12/14/26'; rates unchanged",
-        "changes": [
-          {
-            "field": "rates_as_of",
-            "old": "2026-12-07",
-            "new": "2026-12-14"
+            "old": "2026-12-15",
+            "new": "2026-12-18"
           }
         ],
         "kept": []
       }
     ],
     "rechecked": [
-      "2022-12-31-connecticut-firefighters-federal-credit-union-savings-standard-item",
-      "2024-05-15-liberty-bank-savings-standard-item",
-      "2025-03-01-lawrence-memorial-hospital-employees-federal-credit-union-savings-standard-item",
-      "2026-01-05-liberty-bank-money-market-special-item",
-      "2026-01-05-liberty-bank-money-market-standard-item",
-      "2026-05-01-ellafi-federal-credit-union-money-market-standard-item",
-      "2026-05-01-ellafi-federal-credit-union-savings-standard-item",
-      "2026-09-08-dime-bank-money-market-special-item",
-      "2026-09-09-dime-bank-savings-standard-item",
-      "2026-09-30-rhode-island-credit-union-savings-standard-item",
-      "2026-10-01-waypoint-federal-credit-union-savings-special-item",
-      "2026-10-01-waypoint-federal-credit-union-savings-standard-item",
-      "2026-10-05-waypoint-federal-credit-union-cd-standard-12-mo",
-      "2026-10-05-waypoint-federal-credit-union-cd-standard-24-mo",
-      "2026-10-05-waypoint-federal-credit-union-cd-standard-3-mo",
-      "2026-10-05-waypoint-federal-credit-union-cd-standard-36-mo",
-      "2026-10-05-waypoint-federal-credit-union-cd-standard-48-mo",
-      "2026-10-05-waypoint-federal-credit-union-cd-standard-6-mo",
-      "2026-10-05-waypoint-federal-credit-union-cd-standard-60-mo",
-      "2026-10-05-waypoint-federal-credit-union-money-market-standard-item",
-      "2026-10-06-ellafi-federal-credit-union-cd-standard-12-mo",
-      "2026-10-06-ellafi-federal-credit-union-cd-standard-18-mo",
-      "2026-10-06-ellafi-federal-credit-union-cd-standard-24-mo",
-      "2026-10-06-ellafi-federal-credit-union-cd-standard-3-mo",
-      "2026-10-06-ellafi-federal-credit-union-cd-standard-36-mo",
-      "2026-10-06-ellafi-federal-credit-union-cd-standard-48-mo",
-      "2026-10-06-ellafi-federal-credit-union-cd-standard-6-mo",
-      "2026-10-06-ellafi-federal-credit-union-cd-standard-60-mo",
-      "2026-10-06-northwest-community-bank-cd-special-11-mo",
-      "2026-10-06-northwest-community-bank-cd-special-15-mo",
-      "2026-10-06-northwest-community-bank-cd-special-21-mo",
-      "2026-10-06-northwest-community-bank-cd-special-5-mo",
-      "2026-10-06-northwest-community-bank-cd-special-7-mo",
-      "2026-10-06-northwest-community-bank-cd-standard-12-mo",
-      "2026-10-06-northwest-community-bank-cd-standard-18-mo",
-      "2026-10-06-northwest-community-bank-cd-standard-24-mo",
-      "2026-10-06-northwest-community-bank-cd-standard-3-mo",
-      "2026-10-06-northwest-community-bank-cd-standard-36-mo",
-      "2026-10-06-northwest-community-bank-cd-standard-48-mo",
-      "2026-10-06-northwest-community-bank-cd-standard-6-mo",
-      "2026-10-06-northwest-community-bank-cd-standard-60-mo",
-      "2026-10-13-enfield-community-federal-credit-union-cd-standard-12-mo",
-      "2026-10-13-enfield-community-federal-credit-union-cd-standard-18-mo",
-      "2026-10-13-enfield-community-federal-credit-union-cd-standard-24-mo",
-      "2026-10-13-enfield-community-federal-credit-union-cd-standard-36-mo",
-      "2026-10-13-enfield-community-federal-credit-union-cd-standard-48-mo",
-      "2026-10-13-enfield-community-federal-credit-union-cd-standard-6-mo",
-      "2026-10-13-enfield-community-federal-credit-union-cd-standard-60-mo",
-      "2026-10-13-enfield-community-federal-credit-union-money-market-standard-item",
-      "2026-10-13-enfield-community-federal-credit-union-savings-standard-item",
-      "2026-10-14-liberty-bank-cd-special-13-mo",
-      "2026-10-14-liberty-bank-cd-standard-12-mo",
-      "2026-10-14-liberty-bank-cd-standard-24-mo",
-      "2026-10-14-liberty-bank-cd-standard-3-mo",
-      "2026-10-14-liberty-bank-cd-standard-36-mo",
-      "2026-10-14-liberty-bank-cd-standard-48-mo",
-      "2026-10-14-liberty-bank-cd-standard-6-mo",
-      "2026-10-14-liberty-bank-cd-standard-60-mo",
-      "2026-10-14-liberty-bank-savings-special-item",
-      "2026-11-01-achieve-financial-credit-union-cd-standard-12-mo",
-      "2026-11-01-achieve-financial-credit-union-cd-standard-18-mo",
-      "2026-11-01-achieve-financial-credit-union-cd-standard-24-mo",
-      "2026-11-01-achieve-financial-credit-union-cd-standard-36-mo",
-      "2026-11-01-achieve-financial-credit-union-cd-standard-48-mo",
-      "2026-11-01-achieve-financial-credit-union-cd-standard-6-mo",
-      "2026-11-01-achieve-financial-credit-union-cd-standard-60-mo",
-      "2026-11-01-achieve-financial-credit-union-money-market-standard-item",
-      "2026-11-01-achieve-financial-credit-union-savings-standard-item",
-      "2026-11-01-rhode-island-credit-union-money-market-standard-item",
-      "2026-11-23-asa-federal-credit-union-cd-standard-12-mo",
-      "2026-11-23-asa-federal-credit-union-cd-standard-6-mo",
-      "2026-11-23-asa-federal-credit-union-savings-standard-item",
-      "2026-11-23-connecticut-firefighters-federal-credit-union-cd-special-18-mo",
-      "2026-11-23-lawrence-memorial-hospital-employees-federal-credit-union-cd-standard-12-mo",
-      "2026-11-23-lawrence-memorial-hospital-employees-federal-credit-union-cd-standard-18-mo",
-      "2026-11-23-lawrence-memorial-hospital-employees-federal-credit-union-cd-standard-24-mo",
-      "2026-11-23-lawrence-memorial-hospital-employees-federal-credit-union-cd-standard-36-mo",
-      "2026-11-23-lawrence-memorial-hospital-employees-federal-credit-union-cd-standard-48-mo",
-      "2026-11-23-lawrence-memorial-hospital-employees-federal-credit-union-cd-standard-6-mo",
-      "2026-11-23-lawrence-memorial-hospital-employees-federal-credit-union-cd-standard-60-mo",
-      "2026-11-23-northwest-community-bank-money-market-special-item",
-      "2026-11-23-northwest-community-bank-money-market-standard-item",
-      "2026-11-23-northwest-community-bank-savings-standard-item",
-      "2026-11-23-polish-and-slavic-federal-credit-union-cd-standard-12-mo",
+      "2026-11-25-centreville-bank-savings-standard-item",
+      "2026-11-25-centreville-bank-savings-special-item",
+      "2026-11-25-centreville-bank-money-market-standard-item",
+      "2026-11-25-centreville-bank-cd-standard-6-mo",
+      "2026-11-25-centreville-bank-cd-standard-12-mo",
+      "2026-11-25-centreville-bank-cd-standard-18-mo",
+      "2026-11-25-centreville-bank-cd-standard-24-mo",
+      "2026-11-25-centreville-bank-cd-standard-36-mo",
+      "2026-11-25-centreville-bank-cd-standard-48-mo",
+      "2026-11-25-centreville-bank-cd-standard-60-mo",
+      "2026-11-25-centreville-bank-cd-special-7-mo",
+      "2026-11-25-centreville-bank-cd-special-15-mo",
       "2026-11-23-polish-and-slavic-federal-credit-union-cd-standard-18-mo",
-      "2026-11-23-polish-and-slavic-federal-credit-union-cd-standard-24-mo",
       "2026-11-23-polish-and-slavic-federal-credit-union-cd-standard-3-mo",
+      "2026-11-23-polish-and-slavic-federal-credit-union-cd-standard-6-mo",
+      "2026-11-23-polish-and-slavic-federal-credit-union-cd-standard-12-mo",
+      "2026-11-23-polish-and-slavic-federal-credit-union-cd-standard-24-mo",
       "2026-11-23-polish-and-slavic-federal-credit-union-cd-standard-36-mo",
       "2026-11-23-polish-and-slavic-federal-credit-union-cd-standard-48-mo",
-      "2026-11-23-polish-and-slavic-federal-credit-union-cd-standard-6-mo",
       "2026-11-23-polish-and-slavic-federal-credit-union-cd-standard-60-mo",
-      "2026-11-23-trunorth-bank-cd-special-11-mo",
-      "2026-11-23-trunorth-bank-cd-special-15-mo",
-      "2026-11-23-trunorth-bank-cd-special-19-mo",
-      "2026-11-23-trunorth-bank-cd-standard-12-mo",
-      "2026-11-23-trunorth-bank-cd-standard-18-mo",
-      "2026-11-23-trunorth-bank-cd-standard-24-mo",
-      "2026-11-23-trunorth-bank-cd-standard-3-mo",
-      "2026-11-23-trunorth-bank-cd-standard-36-mo",
-      "2026-11-23-trunorth-bank-cd-standard-48-mo",
-      "2026-11-23-trunorth-bank-cd-standard-6-mo",
-      "2026-11-23-trunorth-bank-cd-standard-60-mo",
-      "2026-11-23-trunorth-bank-money-market-standard-item",
-      "2026-11-23-trunorth-bank-savings-standard-item",
-      "2026-11-30-santander-bank-cd-special-11-mo",
-      "2026-11-30-santander-bank-cd-special-18-mo",
-      "2026-12-01-alero-financial-credit-union-cd-special-18-mo",
-      "2026-12-01-alero-financial-credit-union-cd-standard-12-mo",
-      "2026-12-01-alero-financial-credit-union-cd-standard-24-mo",
-      "2026-12-01-alero-financial-credit-union-cd-standard-36-mo",
-      "2026-12-01-alero-financial-credit-union-cd-standard-6-mo",
-      "2026-12-01-alero-financial-credit-union-money-market-standard-item",
-      "2026-12-01-alero-financial-credit-union-savings-standard-item",
-      "2026-12-01-america-s-first-network-credit-union-cd-special-8-mo",
-      "2026-12-01-america-s-first-network-credit-union-cd-standard-12-mo",
-      "2026-12-01-america-s-first-network-credit-union-cd-standard-18-mo",
-      "2026-12-01-america-s-first-network-credit-union-cd-standard-24-mo",
-      "2026-12-01-america-s-first-network-credit-union-cd-standard-3-mo",
-      "2026-12-01-america-s-first-network-credit-union-cd-standard-36-mo",
-      "2026-12-01-america-s-first-network-credit-union-cd-standard-6-mo",
-      "2026-12-01-america-s-first-network-credit-union-money-market-standard-item",
-      "2026-12-01-america-s-first-network-credit-union-savings-standard-item",
+      "2026-12-16-td-bank-savings-standard-item",
       "2026-12-16-td-bank-savings-special-item",
-      "2026-12-16-td-bank-savings-standard-item"
+      "2026-11-10-wells-fargo-savings-special-item",
+      "2026-11-23-wells-fargo-cd-standard-3-mo",
+      "2026-11-23-wells-fargo-cd-standard-6-mo",
+      "2026-11-23-wells-fargo-cd-standard-12-mo",
+      "2026-11-23-wells-fargo-cd-special-4-mo",
+      "2026-11-23-wells-fargo-cd-special-7-mo",
+      "2026-10-01-community-healthcare-credit-union-savings-standard-item",
+      "2026-10-01-community-healthcare-credit-union-cd-standard-6-mo",
+      "2026-10-01-community-healthcare-credit-union-cd-standard-12-mo",
+      "2026-10-01-connecticut-labor-department-federal-credit-union-savings-standard-item",
+      "2026-10-01-connecticut-labor-department-federal-credit-union-cd-standard-6-mo",
+      "2026-10-01-connecticut-labor-department-federal-credit-union-cd-standard-12-mo",
+      "2026-10-01-connecticut-labor-department-federal-credit-union-cd-standard-24-mo",
+      "2026-10-01-connecticut-labor-department-federal-credit-union-cd-standard-36-mo",
+      "2026-10-01-connecticut-labor-department-federal-credit-union-cd-standard-48-mo",
+      "2026-12-16-navigant-credit-union-cd-special-11-mo",
+      "2026-11-23-navigant-credit-union-savings-standard-item",
+      "2026-11-23-navigant-credit-union-money-market-standard-item",
+      "2026-11-23-navigant-credit-union-cd-standard-6-mo",
+      "2026-11-23-navigant-credit-union-cd-standard-12-mo",
+      "2026-11-23-navigant-credit-union-cd-standard-18-mo",
+      "2026-11-23-navigant-credit-union-cd-standard-24-mo",
+      "2026-11-23-navigant-credit-union-cd-standard-36-mo",
+      "2026-11-23-navigant-credit-union-cd-standard-48-mo",
+      "2026-11-23-navigant-credit-union-cd-standard-60-mo",
+      "2026-11-23-navigant-credit-union-cd-special-15-mo",
+      "2026-11-23-navigant-credit-union-cd-special-23-mo",
+      "2026-12-15-westfield-bank-cd-special-15-mo",
+      "2026-10-02-westfield-bank-savings-standard-item",
+      "2026-10-02-westfield-bank-savings-special-item",
+      "2026-10-02-westfield-bank-money-market-standard-item",
+      "2026-10-02-westfield-bank-money-market-special-item",
+      "2026-10-02-westfield-bank-cd-standard-3-mo",
+      "2026-10-02-westfield-bank-cd-standard-6-mo",
+      "2026-10-02-westfield-bank-cd-standard-12-mo",
+      "2026-10-02-westfield-bank-cd-standard-24-mo",
+      "2026-10-02-westfield-bank-cd-standard-36-mo",
+      "2026-10-02-westfield-bank-cd-standard-48-mo",
+      "2026-10-02-westfield-bank-cd-standard-60-mo",
+      "2026-10-02-westfield-bank-cd-special-9-mo",
+      "2026-11-23-union-savings-bank-cd-special-5-mo",
+      "2026-11-23-union-savings-bank-cd-special-8-mo",
+      "2026-11-23-union-savings-bank-cd-special-13-mo",
+      "2026-11-23-union-savings-bank-cd-special-25-mo",
+      "2026-11-23-union-savings-bank-cd-special-54-mo",
+      "2026-11-23-union-savings-bank-cd-standard-3-mo",
+      "2026-11-23-union-savings-bank-cd-standard-6-mo",
+      "2026-11-23-union-savings-bank-cd-standard-12-mo",
+      "2026-11-23-union-savings-bank-cd-standard-18-mo",
+      "2026-11-23-union-savings-bank-cd-standard-24-mo",
+      "2026-11-23-union-savings-bank-cd-standard-36-mo",
+      "2026-11-23-union-savings-bank-cd-standard-48-mo",
+      "2026-11-23-union-savings-bank-cd-standard-60-mo",
+      "2026-11-23-union-savings-bank-cd-special-7-mo",
+      "2026-09-21-connecticut-state-police-credit-union-cd-standard-6-mo",
+      "2026-09-21-connecticut-state-police-credit-union-cd-standard-12-mo",
+      "2026-09-21-connecticut-state-police-credit-union-cd-standard-24-mo",
+      "2026-09-21-connecticut-state-police-credit-union-cd-standard-36-mo",
+      "2026-09-21-connecticut-state-police-credit-union-cd-standard-48-mo",
+      "2026-09-21-connecticut-state-police-credit-union-cd-standard-60-mo",
+      "2026-09-21-connecticut-state-police-credit-union-savings-standard-item",
+      "2026-09-21-connecticut-state-police-credit-union-money-market-standard-item",
+      "2026-12-09-riverbank-federal-credit-union-cd-special-12-mo",
+      "2026-11-05-riverbank-federal-credit-union-savings-standard-item",
+      "2026-11-05-riverbank-federal-credit-union-money-market-standard-item",
+      "2026-11-05-riverbank-federal-credit-union-cd-standard-6-mo",
+      "2026-11-05-riverbank-federal-credit-union-cd-standard-12-mo",
+      "2026-11-05-riverbank-federal-credit-union-cd-standard-18-mo",
+      "2026-11-05-riverbank-federal-credit-union-cd-standard-24-mo",
+      "2026-11-05-riverbank-federal-credit-union-cd-standard-36-mo",
+      "2026-11-05-riverbank-federal-credit-union-cd-standard-48-mo",
+      "2026-11-05-riverbank-federal-credit-union-cd-standard-60-mo",
+      "2026-11-05-riverbank-federal-credit-union-cd-special-9-mo",
+      "2026-01-01-ocean-state-credit-union-savings-standard-item",
+      "2026-01-01-ocean-state-credit-union-money-market-standard-item",
+      "2026-01-01-ocean-state-credit-union-cd-standard-12-mo",
+      "2026-01-01-ocean-state-credit-union-cd-standard-18-mo",
+      "2026-01-01-ocean-state-credit-union-cd-standard-24-mo",
+      "2026-01-01-ocean-state-credit-union-cd-standard-36-mo",
+      "2026-01-01-ocean-state-credit-union-cd-standard-48-mo",
+      "2026-01-01-ocean-state-credit-union-cd-standard-60-mo",
+      "2026-12-01-dutch-point-credit-union-cd-special-30-mo",
+      "2026-12-01-dutch-point-credit-union-savings-standard-item",
+      "2026-12-01-dutch-point-credit-union-money-market-standard-item",
+      "2026-12-01-dutch-point-credit-union-cd-standard-3-mo",
+      "2026-12-01-dutch-point-credit-union-cd-standard-6-mo",
+      "2026-12-01-dutch-point-credit-union-cd-standard-12-mo",
+      "2026-12-01-dutch-point-credit-union-cd-standard-18-mo",
+      "2026-12-01-dutch-point-credit-union-cd-standard-24-mo",
+      "2026-12-01-dutch-point-credit-union-cd-standard-36-mo",
+      "2026-12-01-dutch-point-credit-union-cd-standard-48-mo",
+      "2026-12-01-dutch-point-credit-union-cd-standard-60-mo",
+      "2026-12-15-dutch-point-credit-union-cd-special-11-mo",
+      "2026-12-15-dutch-point-credit-union-cd-special-12-mo"
     ],
     "reviewed": 0,
     "rejected": []
