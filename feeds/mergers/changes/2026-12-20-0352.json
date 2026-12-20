@@ -1,0 +1,80 @@
+{
+  "feed": "mergers",
+  "run": {
+    "started": "2026-12-20T03:33:00-05:00",
+    "finished": "2026-12-20T03:52:00-05:00",
+    "searches": 82,
+    "errors": [
+      "Repo: the add_repo tool was not offered in this session (3 tries, 30 seconds apart); the repo was already in this session's GitHub scope, so it was cloned and pushed directly.",
+      "Inbox: 4 articles, all reviewed. Three (Pulse 2.0, MarketScreener, Morningstar) cover the TruStone/First Federal Bank of Wisconsin deal added yesterday, with nothing newer than the tracked facts; The Andersons/Harvestone is unrelated company news.",
+      "NCUA's proposed-merger list is unchanged since its Dec 18, 2026 update; every row with a vote on or after Dec 1, 2026 is tracked.",
+      "Sweep: no new in-scope deal in the last 3 days. Older finds are outside the feed's window: CommonWealth One FCU into Arlington Community FCU (effective Jul 1, 2026), Catholic United Financial CU into Notre Dame FCU (Apr 1, 2026), Gateway Metro FCU into West Community CU (complete by Apr 7, 2026), and Great Lakes FCU (MI) into CU1 (legal merger May 31, 2026). CU Today pages refuse our fetch tool; the $163M bank buyer it reported is the tracked MPECU/Proctor deal. NY DFS has no bulletin after Dec 11 and the CT Department of Banking's list still ends at Bulletin 3276.",
+      "Re-checks: all 25 listed deals had a search, and every open deal's merging credit union is still active at NCUA (The Citizens National Bank of Hammond is still active at FDIC; St. Lawrence's page still gives Nov 1, 2026 as the closing date). Two updates: Members Plus members approved the Metro merger, and CU1's mergers page now lists On The Grid Financial. No vote result is published yet for Members Trust (Dec 18), NRCS (Dec 16), ANCO (Dec 9), Summit Hampton Roads (Dec 9) or OPEFCU (Nov 24). No exact legal day found yet for the five completed deals with quarter-only dates (Texas Trust/My CU, SJP/Dunlop, Robins/Harris, Port Washington/Great Neck, Hoosier Hills/Martin County).",
+      "Logos: reran the finder for Cincinnati Interagency, Coast Guard Employees, Columbiana County School Employees, Four Points, HEMA and Plains FCU; every live site now shows the acquirer's brand (KEMBA, Navy Federal, ASECU, CommunityAmerica, Bienestar) or no logo, and the Internet Archive is still not reachable, so all 26 missing logos are unchanged. Lynn Firemen's FCU's site refuses our requests (not re-requested); the rest are tiny or merged credit unions with no website."
+    ]
+  },
+  "reviewed": [
+    "33987be6c7de",
+    "27d7eb52c0eb",
+    "21268b7c05a9",
+    "c685580a11fa"
+  ],
+  "adds": [],
+  "updates": [
+    {
+      "id": "2026-04-02-metro-credit-union-members-plus-credit-union",
+      "set": {
+        "status": "Members approved",
+        "next_steps": "Final regulatory approval; the combined credit union operates under the Metro Credit Union name from Jan 1, 2027",
+        "notes": "Regulatory approval to proceed was granted Aug 4, 2026. Members Plus extended its member vote (set for Oct 16, 2026, per NCUA) to a Dec 14, 2026 special meeting after finding that required disclosures were not fully included in the original mailing; members were sent a corrected disclosure. Members Plus's homepage (checked Dec 20, 2026) announces \"The Vote has Passed!\": Metro and Members Plus join as one credit union under the Metro Credit Union name on Jan 1, 2027, pending final regulatory approval. No tally was published. Metro is the continuing CU. Combined: 25 branches."
+      },
+      "note": "Members Plus members approved the merger at the Dec 14, 2026 vote; legal merger Jan 1, 2027, pending final regulatory approval",
+      "sources": [
+        {
+          "label": "Members Plus CU homepage (\"The Vote has Passed!\", checked Dec 20, 2026)",
+          "url": "https://www.memberspluscu.org/",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "undated-credit-union-1-on-the-grid-financial-federal-credit-union",
+      "set": {
+        "notes": "On NCUA's proposed-merger list (member vote Feb 5, 2027; docket NCUA-2026-2413), added to the list by its Dec 2, 2026 update. CU1's mergers page (checked Dec 20, 2026; not listed when checked Dec 3) now names On The Grid Financial among its current mergers, without dates; no dated announcement found yet. Adds a fifth Georgia location for CU1, alongside its pending Gulf Coast FCU and First Class Community CU mergers."
+      },
+      "note": "CU1's mergers page now lists On The Grid Financial as a current merger (no dates given)",
+      "sources": [
+        {
+          "label": "CU1 mergers page (checked Dec 20, 2026)",
+          "url": "https://www.creditunion1.org/about/mergers/",
+          "type": "primary"
+        }
+      ]
+    }
+  ],
+  "rechecked": [
+    "2025-11-21-saint-lawrence-federal-credit-union-the-citizens-national-bank-of-hammond",
+    "2025-11-18-boeing-employees-credit-union-safe-credit-union",
+    "undated-gfa-federal-credit-union-ngm-employees-federal-credit-union",
+    "undated-united-community-credit-union-quincy-postal-employees-credit-union",
+    "undated-arkansas-federal-credit-union-north-little-rock-educators-federal-credit-union",
+    "undated-cy-fair-federal-credit-union-baker-hughes-federal-credit-union",
+    "undated-tech-credit-union-great-horizons-federal-credit-union",
+    "undated-cornerstone-community-federal-credit-union-alliance-niagara-federal-credit-union",
+    "2026-12-03-science-park-federal-credit-union-trumbull-credit-union",
+    "2026-10-05-unity-financial-credit-union-gha-federal-credit-union",
+    "undated-f-and-a-federal-credit-union-ontario-public-employees-federal-credit-union",
+    "undated-streator-onized-credit-union-anco-community-credit-union",
+    "undated-bp-federal-credit-union-southern-star-credit-union",
+    "undated-allegent-community-federal-credit-union-penn-hills-municipal-federal-credit-union",
+    "undated-sterling-federal-credit-union-fort-morgan-schools-federal-credit-union",
+    "undated-nuvision-federal-credit-union-dow-great-western-credit-union",
+    "undated-sharefax-credit-union-members-trust-federal-credit-union",
+    "undated-agriculture-federal-credit-union-natural-resource-conservation-service-federal-cre",
+    "undated-healthcare-systems-federal-credit-union-summit-hampton-roads-federal-credit-union",
+    "2026-12-08-vystar-credit-union-sharonview-federal-credit-union",
+    "2026-10-21-penair-credit-union-fort-mcclellan-credit-union",
+    "2026-10-13-michigan-state-university-federal-credit-union-university-federal-credit-union",
+    "2026-10-05-on-tap-credit-union-sky-federal-credit-union"
+  ]
+}
