@@ -1,0 +1,266 @@
+{
+  "feed": "mergers",
+  "run": {
+    "started": "2026-12-21T03:33:00-05:00",
+    "finished": "2026-12-21T03:53:56-05:00",
+    "searches": 75,
+    "errors": [
+      "Repo: the add_repo tool was not offered in this session (2 ToolSearch attempts); the repo was already in this session's GitHub scope, so it was cloned and pushed directly.",
+      "Inbox: 5 articles. Three PR Newswire 'M&A Class Action Firm' shareholder alerts are unrelated (listed companies, no credit union); they were judged from headline and summary. Two (Investing.com, PR Newswire) cover the tracked TruStone/First Federal Bank of Wisconsin deal, with nothing new.",
+      "Monday sweep (30 days): one new pending deal, P.I.E. CU into Southern FCU (Texas Credit Union Department newsletter, Dec 16), and one completed deal, COGIC CU into Essential CU: it was held back earlier because NCUA still showed COGIC active, and NCUA now shows it inactive. Still not added, because only Fed NIC data lists them and NCUA shows them active: Bothwell Hospital Employees CU into R-G FCU and Salina Municipal CU into Great Plains FCU (both Dec 1). NCUA's proposed-merger list still shows its Dec 18 update; only its first part (votes from Jan 21, 2027) was readable, all tracked.",
+      "Re-checks: all 25 had a search. Every open deal's merging credit union or bank is still active at NCUA or FDIC. Two updates (Daniels-Sheridan/Fort Peck, Zeal/Miners State Bank). Directors Choice's member vote is today (Dec 21). BCU's merger page still shows no result for the Dec 4 HACU vote. The December Texas newsletter does not list Alamo City/TAP FCU as approved. No exact legal day found for the completed deals with quarter-only dates (Texas Trust/My CU, SJP/Dunlop, Robins/Harris, Port Washington/Great Neck, Hoosier Hills/Martin County).",
+      "Unreachable: Hartford Business Journal (two articles on the East Hartford credit union's 10th merger), zealcu.org/msb and iBanknet; NY DFS's bulletin list refused the shell.",
+      "Logos: weekly check of all organizations. Added P.I.E. CU, Southern FCU, Essential CU and COGIC CU from their live sites (Southern's and P.I.E.'s are the sites' own sharing images, because their headers have no readable logo; their image host refused one later direct request, so they were not requested again). True Sky confirmed from its Oct 2026 file. Unresolved: Landmark CU (its logo files wouldn't download, 2 tries) and Agriculture FCU (no logo readable on its site today); both matched on Dec 14. The same 26 logos are still missing; no new search for them today.",
+      "Web lookups: this run used about 115 searches and page reads, over its limit of 100, so follow-up on the two unresolved logos and the missing logos was stopped."
+    ]
+  },
+  "reviewed": [
+    "db063d1b0fdf",
+    "d61ddd2831e0",
+    "c44208f7434d",
+    "53c64451e67c",
+    "17ad372786e5"
+  ],
+  "adds": [
+    {
+      "fields": {
+        "announced": "2026-12-16",
+        "acquirer": "Southern Federal Credit Union",
+        "partner": "P.I.E. Credit Union",
+        "deal_type": "CU merger",
+        "status": "Announced",
+        "expected_close": "Not Disclosed",
+        "ceo": "Shalonda Buckner",
+        "acquirer_ceo": "Shalonda Buckner",
+        "partner_ceo": "Orelia Clay",
+        "acquirer_city": "Houston",
+        "partner_city": "Houston",
+        "acquirer_assets": 74.366523,
+        "acquirer_members": 3606,
+        "acquirer_locations": 1,
+        "partner_assets": 12.094457,
+        "partner_members": 1173,
+        "partner_locations": 1,
+        "combined_assets": 86.46098,
+        "combined_members": 4779,
+        "combined_locations": 2,
+        "footprint": "TX",
+        "next_steps": "Texas Credit Union Department approval of P.I.E. CU's merger application",
+        "size_as_of": "Q3 2026",
+        "state": "TX",
+        "partner_state": "TX",
+        "notes": "First public record is the Texas Credit Union Department's newsletter No. 12-26 (Dec 16, 2026): P.I.E. Credit Union (Houston, state-chartered) applied to merge with Southern Federal Credit Union (Houston), the surviving credit union. The application is to be published in the Dec 25, 2026 Texas Register. No announcement from either credit union was found, and no member vote date is published yet. P.I.E. was chartered in 1971 for employees of Waukesha-Pearce Industries (now Pearce Industries) and their families."
+      },
+      "sources": [
+        {
+          "label": "Texas Credit Union Department newsletter No. 12-26 (Dec 16, 2026)",
+          "url": "https://cud.texas.gov/wp-content/uploads/2026/12/December_-2026.pdf",
+          "type": "regulator"
+        },
+        {
+          "label": "NCUA record, Southern FCU (Sep 30, 2026 call report)",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/9214",
+          "type": "regulator"
+        },
+        {
+          "label": "NCUA record, P.I.E. CU (Sep 30, 2026 call report)",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/66582",
+          "type": "regulator"
+        },
+        {
+          "label": "Southern FCU leadership page",
+          "url": "https://southernfederalcu.org/who-we-are",
+          "type": "primary"
+        },
+        {
+          "label": "P.I.E. CU homepage",
+          "url": "https://www.piecu.org/",
+          "type": "primary"
+        }
+      ],
+      "field_sources": {
+        "announced": 0,
+        "acquirer": 0,
+        "partner": 0,
+        "deal_type": 0,
+        "status": 0,
+        "expected_close": 0,
+        "next_steps": 0,
+        "notes": 0,
+        "acquirer_city": 1,
+        "acquirer_assets": 1,
+        "acquirer_members": 1,
+        "acquirer_locations": 1,
+        "combined_assets": 1,
+        "combined_members": 1,
+        "combined_locations": 1,
+        "footprint": 1,
+        "size_as_of": 1,
+        "state": 1,
+        "partner_ceo": 2,
+        "partner_city": 2,
+        "partner_assets": 2,
+        "partner_members": 2,
+        "partner_locations": 2,
+        "partner_state": 2,
+        "ceo": 3,
+        "acquirer_ceo": 3
+      },
+      "org_slugs": {
+        "acquirer": "southern-fcu",
+        "partner": "p-i-e-cu"
+      }
+    },
+    {
+      "fields": {
+        "acquirer": "Essential Credit Union",
+        "partner": "COGIC Credit Union",
+        "deal_type": "CU merger",
+        "status": "Completed",
+        "expected_close": "Completed",
+        "completed": "Q4 2026",
+        "ceo": "Richard Williams",
+        "acquirer_ceo": "Richard Williams",
+        "partner_ceo": "Paula Duncan",
+        "acquirer_city": "Baton Rouge",
+        "partner_city": "Lafayette",
+        "acquirer_assets": 428.713972,
+        "acquirer_members": 32046,
+        "acquirer_locations": 7,
+        "partner_assets": 0.342949,
+        "partner_members": 182,
+        "partner_locations": 1,
+        "combined_assets": 429.056921,
+        "combined_members": 32228,
+        "combined_locations": 8,
+        "footprint": "LA, TX",
+        "size_as_of": "Q3 2026",
+        "state": "LA",
+        "partner_state": "LA",
+        "notes": "Added 2026-12-21 (missed at announcement). No release or news of this merger was found. Federal Reserve NIC data (via BankRegReports) lists COGIC CU as merged into Essential CU effective Oct 1, 2026, and is the only source found that names Essential. NCUA now lists COGIC as inactive (seen Dec 21, 2026) after a last call report of Sep 30, 2026, so it closed in Q4 2026, and Louisiana's Office of Financial Institutions no longer has it on its active list (updated Dec 18, 2026). The exact day is left out until a release, news or regulator confirms it. Sizes are frozen at Sep 30, 2026. Essential's homepage lists no Lafayette branch."
+      },
+      "sources": [
+        {
+          "label": "BankRegReports: credit union mergers (Federal Reserve NIC data)",
+          "url": "https://www.bankregreports.com/events/mergers/credit-unions/",
+          "type": "aggregator"
+        },
+        {
+          "label": "NCUA record, COGIC CU (inactive; last call report Sep 30, 2026)",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/65780",
+          "type": "regulator"
+        },
+        {
+          "label": "NCUA record, Essential CU (Sep 30, 2026 call report)",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68736",
+          "type": "regulator"
+        },
+        {
+          "label": "Louisiana OFI: active credit unions (updated Dec 18, 2026)",
+          "url": "https://ofi.la.gov/depository/credit-unions/active-credit-unions/",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "acquirer": 0,
+        "partner": 0,
+        "deal_type": 0,
+        "notes": 0,
+        "status": 1,
+        "expected_close": 1,
+        "completed": 1,
+        "partner_ceo": 1,
+        "partner_city": 1,
+        "partner_assets": 1,
+        "partner_members": 1,
+        "partner_locations": 1,
+        "partner_state": 1,
+        "ceo": 2,
+        "acquirer_ceo": 2,
+        "acquirer_city": 2,
+        "acquirer_assets": 2,
+        "acquirer_members": 2,
+        "acquirer_locations": 2,
+        "combined_assets": 2,
+        "combined_members": 2,
+        "combined_locations": 2,
+        "footprint": 2,
+        "size_as_of": 2,
+        "state": 2
+      },
+      "org_slugs": {
+        "acquirer": "essential-cu",
+        "partner": "cogic-cu"
+      }
+    }
+  ],
+  "updates": [
+    {
+      "id": "undated-daniels-sheridan-federal-credit-union-fort-peck-community-federal-credit-union",
+      "set": {
+        "status": "Members approved",
+        "expected_close": "Q4 2026",
+        "next_steps": "Legal merger, anticipated Dec 31, 2026",
+        "notes": "On NCUA's proposed-merger list; NCUA approved the merger to go to a Fort Peck member vote. Fort Peck members approved it with 95% of valid votes in favor (Daniels-Sheridan's merger FAQ, checked Dec 21, 2026; special meeting Dec 4, 2026). The merger is anticipated to take effect Dec 31, 2026, with systems and operational integration starting in the new year and expected to finish around summer 2027. Daniels-Sheridan members didn't vote. Both credit unions' branches stay open."
+      },
+      "note": "Fort Peck members approved the merger (95% of valid votes); effective date now anticipated Dec 31, 2026 (was 2027)",
+      "sources": [
+        {
+          "label": "Daniels-Sheridan FCU merger FAQs (checked Dec 21, 2026)",
+          "url": "https://dsfcu.net/merger-faqs/",
+          "type": "primary"
+        },
+        {
+          "label": "Daniels-Sheridan FCU homepage",
+          "url": "https://dsfcu.net/",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-01-08-zeal-credit-union-the-miners-state-bank",
+      "set": {
+        "next_steps": "Closing, which the bank expects around Jan 1, 2027. Michigan DIFS issued its order Nov 6, 2026; federal approvals and MSB Bankshares stockholder approval aren't publicly confirmed",
+        "notes": "First CU purchase of a bank announced in 2026. Adds five Upper Peninsula branches. Michigan DIFS's credit union activity report (month ending Nov 30, 2026) shows the purchase and assumption application accepted Apr 21, tentatively approved Jun 18 and the Director's Order issued Nov 6, 2026, with no certificate or effective date yet. Zeal's Jan 8 release expected the deal to close by the end of Q4 2026. Miners State Bank now expects the closing around Jan 1, 2027 (Keweenaw Report, Dec 11, 2026). At closing, bank customers become Zeal members automatically and the bank's FDIC insurance is replaced by NCUA coverage. No source yet confirms NCUA or FDIC approval or the MSB Bankshares stockholder vote, so status stays Announced."
+      },
+      "note": "Michigan DIFS issued its Director's Order on Nov 6, 2026; closing still expected around Jan 1, 2027",
+      "sources": [
+        {
+          "label": "Michigan DIFS 2026 Credit Union Activity Report (month ending Nov 30, 2026)",
+          "url": "https://www.michigan.gov/difs/-/media/Project/Websites/difs/OCU/Activity_Report/2026_Credit_Union_Activity_Report.pdf",
+          "type": "regulator"
+        },
+        {
+          "label": "Keweenaw Report (Dec 11, 2026)",
+          "url": "https://keweenawreport.com/2026/12/11/the-miners-state-bank-to-be-assumed-by-zeal-credit-union/",
+          "type": "trade_press"
+        }
+      ]
+    }
+  ],
+  "rechecked": [
+    "2026-10-01-consumers-credit-union-scott-credit-union",
+    "2026-09-25-gulf-winds-credit-union-peoples-exchange-bank",
+    "2026-09-03-sierra-central-credit-union-first-u-s-community-credit-union",
+    "2026-08-25-gulf-winds-credit-union-madison-county-community-bank",
+    "2026-02-05-hanscom-federal-credit-union-alden-credit-union",
+    "undated-credit-union-1-gulf-coast-federal-credit-union",
+    "undated-credit-union-1-first-class-community-credit-union",
+    "2026-12-18-trustone-financial-credit-union-first-federal-bank-of-wisconsin",
+    "2026-12-09-sound-credit-union-solarity-credit-union",
+    "2026-12-09-minnesota-power-employees-credit-union-the-first-national-bank-of-proctor",
+    "2026-12-07-university-of-illinois-community-credit-union-heritage-bank-of-schaumburg",
+    "2026-12-02-tapco-credit-union-canopy-credit-union",
+    "2026-11-27-peak-credit-union-southwest-heritage-bank",
+    "2026-11-24-family-savings-credit-union-liberty-bank",
+    "2026-11-17-dade-county-federal-credit-union-evermore-bank",
+    "2026-11-10-sunmark-credit-union-directors-choice-credit-union",
+    "2026-11-10-max-credit-union-first-financial-bank",
+    "2026-10-28-selco-community-credit-union-numerica-credit-union",
+    "2026-10-27-financial-plus-credit-union-monroe-community-credit-union",
+    "2026-10-21-texas-associations-of-professionals-federal-credit-union-alamo-city-credit-unio",
+    "2026-10-19-dfcu-financial-credit-union-gulfside-bank",
+    "undated-communityamerica-credit-union-westreet-credit-union",
+    "2026-10-08-first-responders-credit-union-lynn-firemen-s-federal-credit-union"
+  ]
+}
