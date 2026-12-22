@@ -155,8 +155,14 @@
   "result": "current"
  },
  "bfsfcu": {
-  "checked": "2026-12-21",
-  "result": "MISSING"
+  "checked": "2026-12-22",
+  "confirmed": {
+   "date": "2026-03-10",
+   "source": "https://www.linkedin.com/company/bank-fund-staff-federal-credit-union"
+  },
+  "file": "bfsfcu-v1.png",
+  "note": "site refused us on 2026-11-25 (403); not asked again for 30 days; matches https://www.linkedin.com/company/bank-fund-staff-federal-credit-union (2026-03-10)",
+  "result": "confirmed"
  },
  "black-hills-fcu": {
   "checked": "2026-12-21",
@@ -410,8 +416,10 @@
   "result": "current"
  },
  "dupaco": {
-  "checked": "2026-12-21",
-  "result": "MISSING"
+  "checked": "2026-12-22",
+  "file": "dupaco-v1.png",
+  "note": "site refused us on 2026-12-19 (403); not asked again for 30 days; source undated",
+  "result": "BLOCKED"
  },
  "educational-systems-fcu": {
   "checked": "2026-12-21",
@@ -830,7 +838,7 @@
   "result": "confirmed"
  },
  "logix-fcu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "file": "logix-fcu-v1.png",
   "note": "site refused us on 2026-11-23 (403); not asked again for 30 days; source undated",
   "result": "BLOCKED"
@@ -992,6 +1000,11 @@
  "nova-ua": {
   "checked": "2026-12-21",
   "file": "nova-ua-v1.png",
+  "result": "current"
+ },
+ "numerica": {
+  "checked": "2026-12-22",
+  "file": "numerica-v2.png",
   "result": "current"
  },
  "nutmeg": {
@@ -1315,6 +1328,20 @@
   "file": "sf-fire-cu-v1.png",
   "result": "current"
  },
+ "sharonview": {
+  "checked": "2026-12-22",
+  "file": "sharonview-v2.png",
+  "live_sig": [
+   [
+    "0c001a40306061b0c318c6184d301a6034c0098013008600cc00580018001800",
+    1.056
+   ]
+  ],
+  "note": "header logo is a data: URI SVG (not a fetchable file); rendered it 2026-12-22 and it is the same Sharonview FCU logo as the saved og:image card",
+  "ok": true,
+  "result": "reviewed",
+  "reviewed": "2026-12-22"
+ },
  "skyla": {
   "checked": "2026-12-21",
   "file": "skyla-v1.png",
@@ -1472,6 +1499,11 @@
  "two-harbors-fcu": {
   "checked": "2026-12-21",
   "file": "two-harbors-fcu-v1.png",
+  "result": "current"
+ },
+ "u-of-i-community-cu": {
+  "checked": "2026-12-22",
+  "file": "u-of-i-community-cu-v2.png",
   "result": "current"
  },
  "uecu": {

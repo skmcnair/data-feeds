@@ -1,0 +1,330 @@
+{
+ "feed": "exec-jobs",
+ "run": {
+  "started": "2026-12-22T02:41:00-05:00",
+  "finished": "2026-12-22T03:22:44-05:00",
+  "searches": 126,
+  "errors": [
+   "Careers sweep run from a temporary corrected copy again (ADP pages 20 jobs at a time; Workday returns its total only on page 1); tools/careers_sweep.py still needs that fix",
+   "iCIMS unreachable for a fourth day (proxy 502, 19 credit union boards), so these rows were not re-checked: Patelco VP, Financial Risk, VP, Consumer Lending and VP, Home Loans; GreenState VP, Technology Solutions; FedEx Employees VP, Branch Operations; Global SVP, Special Credits; UNFCU VP, Investment Management; Logix VP, Commercial Lending. Workday answered today (Wescom 422); NCPD and Freedom Northwest careers pages 404, First New York 403",
+   "First Tech's 7 rows and Civic Central CEO not re-checked: their job-site copies refuse us (401/403) and no dated copy turned up; the 30-day rule closes the First Tech rows from Dec 27",
+   "Not added: Salal VP Controller (Salal's own board says the position is closed); VACU's Joyner Fine Properties VP, ORNL's 7 Mortgage President, Keesler EverSouth, De Novo Bank CFO, Navari COO (out of scope); Apple, California CU, CoVantage, Dupaco, First Community TX, Columbia and Freedom First producer and single-branch roles, as before. Inbox: Financial Partners CU named Matthew Herrick to succeed CEO Nader Moghaddam (no search); the Jackson Area FCU, Fiera and GoWest AVP items are not openings",
+   "Job-site lookups (59 credit unions): no current, dated VP-and-up copy found. Undated leads to watch: SRP FCU VP Lending, Whitefish VP Regional Operations, SFFCU VP ERM & Audit, Monterra SVP & CLO, UK FCU EVP, Suncoast VP Project Management, Bank-Fund Staff VP Treasurer. PenFed SVP Enterprise Risk Office and VP Operations Data & Insights now 404 on PenFed's site. Eastman's SilkRoad board still 404; Greater Nevada's iCIMS board found but not mapped while iCIMS is unreachable",
+   "News sweep (Dec 19-22): no new searches announced and no hires matching an open row. Hires of untracked roles: Valley First Chief Growth Officer (Zealyst), Soarion Chief Lending Officer, American Broadcast Employees VP Lending (DDJ Myers)",
+   "Logos: added Bank-Fund Staff (LinkedIn image, reads 'BankFund Credit Union', a possible rebrand) and Dupaco (Top Workplaces image, about 2019; re-check when dupaco.com stops refusing us after Jan 18). Re-saved with readable image sources: Numerica, Sharonview, U of I Community; Logix pending image kept off (third-party thumbnail). 20 'web address no longer works' flags left: logo drawn in page code (Launch, Fortera, Mission Fed, Superior Choice, Capital WI, Midcoast, Essex Bank); sites refuse us (Suncoast, Gesa, Apple, Frontwave, GreenState, MSUFCU, Directors Choice, Dow Great Western; TAP certificate error); Sunmark SVG encoding breaks the checker; Smart Financial now shows 'powered by TDECU' and Piedmont Advantage 'a division of Truliant'; SouthWest Communities' site now redirects to West-Aircomm FCU; Gold Coast Bank and Ontario Public Employees have no logo of their own. Independence Teachers still has no logo",
+   "add_repo tool not available in this session (the repo was already attached); cloned with git directly. Web searches: about 126 of 200"
+  ]
+ },
+ "reviewed": [
+  "ed9d41a86e20",
+  "1a1be969d6de",
+  "bdb6cc20bd02",
+  "2999e0d88ac6"
+ ],
+ "adds": [
+  {
+   "fields": {
+    "organization": "Navy Federal Credit Union",
+    "status": "Open",
+    "posted": "2026-12-21",
+    "title": "VP, Government Relations & Public Policy",
+    "level": "EVP / SVP / VP",
+    "function": "Other",
+    "work_mode": "Hybrid",
+    "job_location": "Vienna, VA",
+    "job_url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/job/35503",
+    "notes": "Apply by Jan 15, 2027.",
+    "size_band": "$5B+",
+    "city": "Vienna",
+    "state": "VA",
+    "org_assets": 204332.6,
+    "org_members": 15722352,
+    "assets_as_of": "Q3 2026"
+   },
+   "sources": [
+    {
+     "label": "Navy Federal careers (Oracle)",
+     "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/job/35503",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/5536",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   },
+   "org_slugs": {
+    "organization": "navy-federal"
+   }
+  },
+  {
+   "fields": {
+    "organization": "Premier America Credit Union",
+    "status": "Open",
+    "posted": "2026-12-21",
+    "title": "VP, Digital Banking",
+    "level": "EVP / SVP / VP",
+    "function": "Product",
+    "pay_range": "$155K-$185K",
+    "job_location": "Chatsworth, CA",
+    "job_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4749175",
+    "notes": "Owns online and mobile banking and digital account opening.",
+    "size_band": "$1B-$5B",
+    "city": "Chatsworth",
+    "state": "CA",
+    "org_assets": 3347.4,
+    "org_members": 125140,
+    "assets_as_of": "Q3 2026"
+   },
+   "sources": [
+    {
+     "label": "Premier America careers (Paylocity)",
+     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4749175",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68428",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   },
+   "org_slugs": {
+    "organization": "premier-america"
+   }
+  },
+  {
+   "fields": {
+    "organization": "Kirtland Federal Credit Union",
+    "status": "Open",
+    "posted": "2026-12-21",
+    "title": "SVP, Consumer & Mortgage Lending",
+    "level": "EVP / SVP / VP",
+    "function": "Lending",
+    "work_mode": "Hybrid",
+    "job_location": "Albuquerque, NM",
+    "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f2eca9e8-51e2-414a-9ebe-1d906a8effe2&ccId=19000101_000001&jobId=9200922764249_46&lang=en_US",
+    "notes": "Hybrid after an introductory period.",
+    "size_band": "$1B-$5B",
+    "city": "Albuquerque",
+    "state": "NM",
+    "org_assets": 1110.4,
+    "org_members": 49663,
+    "assets_as_of": "Q3 2026"
+   },
+   "sources": [
+    {
+     "label": "Kirtland careers (ADP)",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f2eca9e8-51e2-414a-9ebe-1d906a8effe2&ccId=19000101_000001&jobId=9200922764249_46&lang=en_US",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/12199",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   },
+   "org_slugs": {
+    "organization": "kirtland-fcu"
+   }
+  },
+  {
+   "fields": {
+    "organization": "Triangle Credit Union",
+    "status": "Open",
+    "posted": "2026-12-21",
+    "title": "Chief Lending Officer",
+    "level": "C-suite",
+    "function": "Lending",
+    "work_mode": "Hybrid",
+    "job_location": "Nashua, NH",
+    "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=201ad2e7-321d-48c5-a1b2-1c16d59a7d31&ccId=19000101_000001&jobId=9207869033371_8&lang=en_US",
+    "notes": "Leads consumer, mortgage and commercial lending, collections and loan servicing.",
+    "size_band": "$500M-$1B",
+    "city": "Nashua",
+    "state": "NH",
+    "org_assets": 864.2,
+    "org_members": 53052,
+    "assets_as_of": "Q3 2026"
+   },
+   "sources": [
+    {
+     "label": "Triangle careers (ADP)",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=201ad2e7-321d-48c5-a1b2-1c16d59a7d31&ccId=19000101_000001&jobId=9207869033371_8&lang=en_US",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68210",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   },
+   "org_slugs": {
+    "organization": "triangle-cu"
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "2026-11-17-orange-county-s-federal-credit-union-vp-money-movement-and-payments",
+   "set": {
+    "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0e384b78-7d58-4f1c-939b-a42c67ee25be&ccId=19000101_000001&jobId=9205277310693_104&lang=en_US",
+    "work_mode": "Hybrid",
+    "notes": "Re-posted Dec 21, 2026."
+   },
+   "note": "Re-posted on Orange County's job board Dec 21; the link now goes to the new posting",
+   "sources": [
+    {
+     "label": "Orange County's careers (ADP), Dec 21 posting",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0e384b78-7d58-4f1c-939b-a42c67ee25be&ccId=19000101_000001&jobId=9205277310693_104&lang=en_US",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-state-employees-credit-union-svp-audit-analytics",
+   "set": {
+    "job_url": "https://ncsecu.wd1.myworkdayjobs.com/SECU/job/Raleigh---Salisbury-St/SVP---Audit-Analytics_JR-17178-1",
+    "notes": null
+   },
+   "note": "Confirmed on SECU's own job board; the link now goes there",
+   "sources": [
+    {
+     "label": "SECU careers (Workday)",
+     "url": "https://ncsecu.wd1.myworkdayjobs.com/SECU/job/Raleigh---Salisbury-St/SVP---Audit-Analytics_JR-17178-1",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-09-georgia-s-own-credit-union-svp-senior-credit-officer",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-22"
+   },
+   "note": "Georgia's Own's job board no longer lists it; no hire announced",
+   "sources": [
+    {
+     "label": "Georgia's Own careers (Workday)",
+     "url": "https://georgiasown.wd1.myworkdayjobs.com/GeorgiasOwnCareers",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-27-georgia-s-own-credit-union-vp-accounting",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-22"
+   },
+   "note": "Georgia's Own's job board no longer lists it; no hire announced",
+   "sources": [
+    {
+     "label": "Georgia's Own careers (Workday)",
+     "url": "https://georgiasown.wd1.myworkdayjobs.com/GeorgiasOwnCareers",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-05-capital-credit-union-vp-facilities",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-22"
+   },
+   "note": "Capital's job board no longer lists it; no hire announced",
+   "sources": [
+    {
+     "label": "Capital careers (UKG)",
+     "url": "https://recruiting2.ultipro.com/CAP1016CACU/JobBoard/7752a76f-1ee2-4abe-8094-cc6ebdae9fa0",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-08-18-desert-financial-credit-union-vp-member-experience",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-22"
+   },
+   "note": "Desert Financial's careers site shows the posting as gone; no hire announced",
+   "sources": [
+    {
+     "label": "Desert Financial careers (posting removed)",
+     "url": "https://jobs.desertfinancial.com/us/en/job/DFCDFCUSVICEP008840EXTERNALENUS",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "undated-first-heritage-federal-credit-union-president-and-ceo",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-22"
+   },
+   "note": "Zealyst took the search down; no new CEO announced",
+   "sources": [
+    {
+     "label": "Zealyst posting (removed)",
+     "url": "https://zealyst.app.loxo.co/job/NDU1Nzgtdmh5bjU4dnNrOXAybDE2cA==",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "undated-bank-fund-staff-federal-credit-union-vp-emerging-technologies",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-22"
+   },
+   "note": "The only job-site copy now says the job is no longer available; no hire announced",
+   "sources": [
+    {
+     "label": "Teal job page (no longer available)",
+     "url": "https://www.tealhq.com/job/vice-president-of-emerging-technologies_7ea1a4744f41610caf2fd7781a48c345ac9a2",
+     "type": "aggregator"
+    }
+   ]
+  }
+ ],
+ "rechecked": [
+  "2026-11-30-independence-teachers-credit-union-president-and-ceo",
+  "2026-12-19-valley-financial-credit-union-svp-technology",
+  "2026-12-18-hoosier-hills-credit-union-regional-vp-commercial-lending",
+  "2026-12-18-collins-community-credit-union-vp-it-platform-engineering",
+  "2026-12-18-hometown-federal-credit-union-chief-operations-officer",
+  "2026-12-18-hometown-federal-credit-union-chief-financial-officer",
+  "2026-12-18-waypoint-federal-credit-union-chief-lending-officer"
+ ]
+}
