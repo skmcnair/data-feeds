@@ -1,0 +1,250 @@
+{
+ "feed": "mergers",
+ "run": {
+  "started": "2026-12-23T03:33:00-05:00",
+  "finished": "2026-12-23T03:58:00-05:00",
+  "searches": 64,
+  "errors": [
+   "Repo: the add_repo tool was not offered in this session (ToolSearch tried 2 times, 30 seconds apart, plus a direct select); the repo was already in this session's GitHub scope, so it was cloned and pushed directly.",
+   "Inbox: 14 articles, none new. Credit Union Daily's 'Point, Counterpoint' (Dec 22) is about the tracked TruStone/First Federal Bank of Wisconsin deal, with nothing newer; Tyfone's 'Do credit unions merge to keep pace with digital banking?' (Dec 22) is commentary on tracked deals (BECU/SAFE, Consumers/Scott). TowneBank/Dogwood State Bank is a bank merger; the rest (PR Newswire/GlobeNewswire non-bank deals) are unrelated.",
+   "Sweep: NCUA's proposed-merger list (updated Dec 18; every row with a vote from Aug 2026 on) has no untracked rows. Federal Reserve NIC data (BankRegReports, now through Dec 1, 2026) shows two Dec 1 mergers not tracked and not on NCUA's list: Bothwell Hospital Employees CU into R-G FCU (added as Completed, Q4 2026: NCUA lists Bothwell inactive and bhecu.com redirects to R-G) and Salina Municipal CU into Great Plains FCU (added as Announced: NCUA still lists Salina Municipal as active). Out of scope or out of window: Ent/Wings (completed Jan 1, 2026), Greylock/Franklin First (closed Jun 1, 2026), Rogue/Members 1st (systems converted Jun 2026), Notre Dame/Catholic United (Apr 2026), Frontier/First Citizens Bank (2025), Irish Times story on Irish credit unions.",
+   "Re-checks: all 25 had a search; every open deal's merging credit union and bank is still active at NCUA/FDIC (all 64 checked). One update: SELCO/Numerica (Legal Day 1 ~Jan 2028). No result posted yet for votes at Members Trust (Dec 18), NRCS (Dec 16), Summit Hampton Roads (Dec 9) or the SAFE tally; SAFE still awaits final CA DFPI approval. Cy-Fair/Baker Hughes still set for Dec 31. NIC data still lists New Haven Teachers/Nutmeg and P&S/Firefighters as merged Dec 1 and Great Horizons/Tech Oct 22, but NCUA still shows all three as active.",
+   "Completed deals with quarter-only dates searched again (Texas Trust/My CU, Hoosier Hills/Martin County, Robins/Harris, SJP/Dunlop, Port Washington/Great Neck): no exact day found.",
+   "Unreachable: dowcu.org (connection reset), bhecu.com contact page and kdcu.ks.gov directory entry (client error), CUInsight's 'Two Missouri CUs complete legal merger' (client error; it turned out to be West Community/Gateway Metro, Apr 2026), iBanknet (robots).",
+   "Logos: R-G FCU added from its live header. Bothwell Hospital Employees CU has no logo source (its site now redirects to R-G; the Internet Archive is not reachable from here) and Salina Municipal CU has no website; both join the missing list (28). The other 26 missing logos are unchanged.",
+   "Web lookups: about 64 searches and 40 page reads."
+  ]
+ },
+ "reviewed": [
+  "e66348af5ef5",
+  "88af6ee3d917",
+  "7fc05f082d08",
+  "dd79b4e5664d",
+  "29cdfbad7a56",
+  "ab195db2773d",
+  "b1a8a0e21d70",
+  "8733a3865d19",
+  "62ff8074c2aa",
+  "65733a538f92",
+  "bb65e6e8e324",
+  "1b80181e1c25",
+  "4aa549a2103d",
+  "4d725ef2726d"
+ ],
+ "adds": [
+  {
+   "fields": {
+    "acquirer": "R-G Federal Credit Union",
+    "partner": "Bothwell Hospital Employees Credit Union",
+    "deal_type": "CU merger",
+    "status": "Completed",
+    "expected_close": "Completed",
+    "completed": "Q4 2026",
+    "ceo": "Steve Deere",
+    "acquirer_ceo": "Steve Deere",
+    "partner_ceo": "Cherilyn Long",
+    "acquirer_city": "Raymore",
+    "partner_city": "Sedalia",
+    "acquirer_assets": 159.6,
+    "acquirer_members": 8337,
+    "acquirer_locations": 3,
+    "partner_assets": 1.4,
+    "partner_members": 895,
+    "partner_locations": 1,
+    "combined_assets": 161.0,
+    "combined_members": 9232,
+    "combined_locations": 4,
+    "footprint": "MO",
+    "size_as_of": "Q3 2026",
+    "state": "MO",
+    "partner_state": "MO",
+    "notes": "Added 2026-12-23 (missed at announcement). No announcement, member vote notice or news of this merger was found, and it is not on NCUA's proposed-merger list. Federal Reserve NIC data (via BankRegReports, checked Dec 23, 2026) lists Bothwell Hospital Employees CU as merged into R-G FCU effective Dec 1, 2026. NCUA now lists Bothwell as inactive (seen Dec 23, 2026) after a last call report of Sep 30, 2026, so it closed in Q4 2026; the exact day is left out until a release, news or regulator confirms it. Bothwell's website (bhecu.com) now redirects to R-G's. In January 2026 Bothwell's board told members it was restructuring the credit union to ensure long-term stability. Sizes are frozen at Sep 30, 2026."
+   },
+   "sources": [
+    {
+     "label": "BankRegReports: credit union mergers (Federal Reserve NIC data, checked Dec 23, 2026)",
+     "url": "https://www.bankregreports.com/events/mergers/credit-unions/",
+     "type": "aggregator"
+    },
+    {
+     "label": "NCUA record, Bothwell Hospital Employees CU (inactive; last call report Sep 30, 2026)",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/61268",
+     "type": "regulator"
+    },
+    {
+     "label": "NCUA record, R-G FCU (Sep 30, 2026 call report)",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/11962",
+     "type": "regulator"
+    },
+    {
+     "label": "CUInsight: R-G FCU opens student branch (Oct 1, 2026; CEO Steve Deere)",
+     "url": "https://www.cuinsight.com/?p=216008",
+     "type": "trade_press"
+    },
+    {
+     "label": "Bothwell's website bhecu.com, which now redirects to rgfcu.com (checked Dec 23, 2026)",
+     "url": "http://www.bhecu.com",
+     "type": "primary"
+    },
+    {
+     "label": "Bothwell Regional Health Center newsletter, January 2026 (Bothwell HECU board letter)",
+     "url": "https://www.brhc.org/wp-content/uploads/january-2026-billboard.pdf",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA proposed-merger list (checked Dec 23, 2026; no entry for this merger)",
+     "url": "https://ncua.gov/support-services/credit-union-merger-acquisition/comments-proposed-credit-union-mergers",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "acquirer": 0,
+    "partner": 0,
+    "deal_type": 0,
+    "notes": 0,
+    "status": 1,
+    "expected_close": 1,
+    "completed": 1,
+    "partner_ceo": 1,
+    "partner_city": 1,
+    "partner_assets": 1,
+    "partner_members": 1,
+    "partner_locations": 1,
+    "partner_state": 1,
+    "ceo": 3,
+    "acquirer_ceo": 3,
+    "acquirer_city": 2,
+    "acquirer_assets": 2,
+    "acquirer_members": 2,
+    "acquirer_locations": 2,
+    "combined_assets": 2,
+    "combined_members": 2,
+    "combined_locations": 2,
+    "footprint": 2,
+    "size_as_of": 2,
+    "state": 2
+   }
+  },
+  {
+   "fields": {
+    "acquirer": "Great Plains Federal Credit Union",
+    "partner": "Salina Municipal Credit Union",
+    "deal_type": "CU merger",
+    "status": "Announced",
+    "expected_close": "Q4 2026",
+    "ceo": "James Wileman",
+    "acquirer_ceo": "James Wileman",
+    "partner_ceo": "Kati Miller",
+    "acquirer_city": "Joplin",
+    "partner_city": "Salina",
+    "acquirer_assets": 307.7,
+    "acquirer_members": 26909,
+    "acquirer_locations": 8,
+    "partner_assets": 1.4,
+    "partner_members": 313,
+    "partner_locations": 1,
+    "combined_assets": 309.1,
+    "combined_members": 27222,
+    "combined_locations": 9,
+    "footprint": "KS, MO",
+    "size_as_of": "Q3 2026",
+    "state": "MO",
+    "partner_state": "KS",
+    "next_steps": "Confirmation of the Dec 1, 2026 legal merger, which Fed NIC data already lists (NCUA still lists Salina Municipal as active)",
+    "notes": "Added 2026-12-23 (missed at announcement). No announcement, member vote notice or news of this merger was found, and it is not on NCUA's proposed-merger list. Federal Reserve NIC data (via BankRegReports, checked Dec 23, 2026) lists Salina Municipal Credit Union as merged into Great Plains FCU effective Dec 1, 2026, but NCUA still lists Salina Municipal as active (seen Dec 23, 2026; last call report Sep 30, 2026), so the deal stays open until a release, news or regulator confirms the completion. Salina Municipal is a state-chartered Kansas credit union with 313 members and no website. Great Plains, based in Joplin, MO, already has seven of its eight member-service locations in Kansas."
+   },
+   "sources": [
+    {
+     "label": "BankRegReports: credit union mergers (Federal Reserve NIC data, checked Dec 23, 2026)",
+     "url": "https://www.bankregreports.com/events/mergers/credit-unions/",
+     "type": "aggregator"
+    },
+    {
+     "label": "NCUA record, Great Plains FCU (Sep 30, 2026 call report)",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/6853",
+     "type": "regulator"
+    },
+    {
+     "label": "NCUA record, Salina Municipal CU (active; Sep 30, 2026 call report)",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/67800",
+     "type": "regulator"
+    },
+    {
+     "label": "NCUA proposed-merger list (checked Dec 23, 2026; no entry for this merger)",
+     "url": "https://ncua.gov/support-services/credit-union-merger-acquisition/comments-proposed-credit-union-mergers",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "acquirer": 0,
+    "partner": 0,
+    "deal_type": 0,
+    "status": 0,
+    "expected_close": 0,
+    "next_steps": 0,
+    "notes": 0,
+    "ceo": 1,
+    "acquirer_ceo": 1,
+    "acquirer_city": 1,
+    "acquirer_assets": 1,
+    "acquirer_members": 1,
+    "acquirer_locations": 1,
+    "combined_assets": 1,
+    "combined_members": 1,
+    "combined_locations": 1,
+    "footprint": 1,
+    "size_as_of": 1,
+    "state": 1,
+    "partner_ceo": 2,
+    "partner_city": 2,
+    "partner_assets": 2,
+    "partner_members": 2,
+    "partner_locations": 2,
+    "partner_state": 2
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "2026-10-28-selco-community-credit-union-numerica-credit-union",
+   "set": {
+    "next_steps": "Regulatory approval (NCUA, Oregon Division of Financial Regulation, Washington DFI), then a Numerica member vote",
+    "notes": "Merger of equals: SELCO's Oregon charter continues, under the Numerica name, led by Numerica's CEO Carla Cicero. SELCO CEO Bob Newcomb retires after the legal merger. Numerica's merger page (checked Dec 23, 2026) shows the agreement signed, regulatory approval from NCUA, the Oregon Division of Financial Regulation and the Washington DFI upcoming, the Numerica member vote to follow (date to be set), and Legal Day 1 around January 2028; integration and Operational Day 1 dates are not set."
+   },
+   "note": "Numerica's merger page now puts Legal Day 1 around January 2028 and names the three regulators; member vote date not set",
+   "sources": [
+    {
+     "label": "Numerica merger page (checked Dec 23, 2026)",
+     "url": "https://www.numericacu.com/merger",
+     "type": "primary"
+    }
+   ]
+  }
+ ],
+ "rechecked": [
+  "2025-11-18-boeing-employees-credit-union-safe-credit-union",
+  "undated-gfa-federal-credit-union-ngm-employees-federal-credit-union",
+  "undated-credit-union-1-on-the-grid-financial-federal-credit-union",
+  "undated-united-community-credit-union-quincy-postal-employees-credit-union",
+  "undated-arkansas-federal-credit-union-north-little-rock-educators-federal-credit-union",
+  "undated-allegent-community-federal-credit-union-penn-hills-municipal-federal-credit-union",
+  "undated-sterling-federal-credit-union-fort-morgan-schools-federal-credit-union",
+  "undated-nuvision-federal-credit-union-dow-great-western-credit-union",
+  "undated-sharefax-credit-union-members-trust-federal-credit-union",
+  "undated-agriculture-federal-credit-union-natural-resource-conservation-service-federal-cre",
+  "undated-healthcare-systems-federal-credit-union-summit-hampton-roads-federal-credit-union",
+  "undated-cy-fair-federal-credit-union-baker-hughes-federal-credit-union",
+  "undated-tech-credit-union-great-horizons-federal-credit-union",
+  "2026-12-18-trustone-financial-credit-union-first-federal-bank-of-wisconsin",
+  "2026-12-16-southern-federal-credit-union-p-i-e-credit-union",
+  "2026-12-09-sound-credit-union-solarity-credit-union",
+  "2026-12-09-minnesota-power-employees-credit-union-the-first-national-bank-of-proctor",
+  "2026-12-07-university-of-illinois-community-credit-union-heritage-bank-of-schaumburg",
+  "2026-12-02-tapco-credit-union-canopy-credit-union",
+  "2026-11-27-peak-credit-union-southwest-heritage-bank",
+  "2026-11-24-family-savings-credit-union-liberty-bank",
+  "2026-11-17-dade-county-federal-credit-union-evermore-bank",
+  "2026-11-10-max-credit-union-first-financial-bank",
+  "2026-10-27-financial-plus-credit-union-monroe-community-credit-union"
+ ]
+}
