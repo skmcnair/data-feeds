@@ -1,0 +1,244 @@
+{
+ "feed": "exec-jobs",
+ "run": {
+  "started": "2026-12-23T02:41:00-05:00",
+  "finished": "2026-12-23T03:02:00-05:00",
+  "searches": 92,
+  "errors": [
+   "Careers sweep run from a temporary corrected copy again (ADP pages 20 jobs at a time; Workday returns its total only on page 1); tools/careers_sweep.py still needs that fix",
+   "iCIMS unreachable for a fifth day (proxy 502, 19 credit union boards), so these rows were not re-checked (search copies are undated): Patelco VP, Financial Risk, VP, Consumer Lending and VP, Home Loans; GreenState VP, Technology Solutions; FedEx Employees VP, Branch Operations; Global SVP, Special Credits; UNFCU VP, Investment Management; Logix VP, Commercial Lending. Also failed: Wescom (Workday 422), Rize and Team One (Paycor timeouts), NCPD and Freedom Northwest careers pages 404, First New York 403",
+   "First Tech's 7 rows not re-checked: only undated job-site copies turned up; the 30-day rule closes them from Dec 27",
+   "Not added: Salal VP Controller (Salal's own board still says the position is closed); CES Credit Union COO (job-site copies only, CES's own board doesn't list it); VACU's Joyner Fine Properties VP, ORNL's 7 Mortgage President, Keesler EverSouth, De Novo Bank CFO, Navari COO (out of scope); Apple, California CU, CoVantage, Dupaco, First Community TX, Columbia and Freedom First producer roles, as before. Inbox: Reliant's CEO (already Filled), a Wisconsin bank, Alkami, an embezzlement story and GoWest counsel/paralegal jobs are not new openings",
+   "Job-site lookups (59 credit unions): no current, dated VP-and-up copy found; VyStar's Regional VP is still posted (about Dec 16). Undated leads to watch: Farmers Insurance FCU VP Business Lending (not on its own job list), OnPath VP Marketing, WEOKIE Chief Delivery Officer, Sharonview VP People Strategy, Suncoast VP Project Management, Ent VP Audit, Star One VP Marketing",
+   "News sweep (Dec 20-23): no new searches announced and no hires matching an open row (Qualstar, McCoy, Bienestar and Financial Partners named internal successors)",
+   "Logos: added Kinecta and Extra CU. Independence Teachers still has no logo (its site refuses us; only the school district's logo found)",
+   "add_repo tool not available in this session (the repo was already attached); cloned with git directly. Web searches: about 92 of 200"
+  ]
+ },
+ "reviewed": [
+  "e91d72a9379f",
+  "402b83201691",
+  "6598d61ef9d9",
+  "90fa661cfa73",
+  "190095a3a7c5",
+  "64fce186c6ae"
+ ],
+ "adds": [
+  {
+   "fields": {
+    "organization": "Navy Federal Credit Union",
+    "status": "Open",
+    "posted": "2026-12-22",
+    "title": "VP, Planning & Optimization",
+    "level": "EVP / SVP / VP",
+    "function": "Operations",
+    "work_mode": "Hybrid",
+    "job_location": "Vienna, VA, Pensacola, FL or Winchester, VA",
+    "job_url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/job/35837",
+    "notes": "Posting closes Jan 6, 2027.",
+    "size_band": "$5B+",
+    "city": "Vienna",
+    "state": "VA",
+    "org_assets": 204332.6,
+    "org_members": 15722352,
+    "assets_as_of": "Q3 2026"
+   },
+   "sources": [
+    {
+     "label": "Navy Federal careers (Oracle)",
+     "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/job/35837",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/5536",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   },
+   "org_slugs": {
+    "organization": "navy-federal"
+   }
+  },
+  {
+   "fields": {
+    "organization": "Kinecta Federal Credit Union",
+    "status": "Open",
+    "posted": "2026-12-22",
+    "title": "VP, Enterprise Risk Management",
+    "level": "EVP / SVP / VP",
+    "function": "Risk & Compliance",
+    "pay_range": "$167K-$220K",
+    "job_location": "El Segundo, CA",
+    "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b77a411e-bd26-41ee-9b6b-8e9859de3251&ccId=9200025808828_2&jobId=9208111502317_12&lang=en_US",
+    "notes": "California applicants only; also serves as Privacy Officer.",
+    "size_band": "$5B+",
+    "city": "Manhattan Beach",
+    "state": "CA",
+    "org_assets": 6948.4,
+    "org_members": 223921,
+    "assets_as_of": "Q3 2026"
+   },
+   "sources": [
+    {
+     "label": "Kinecta careers (ADP)",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b77a411e-bd26-41ee-9b6b-8e9859de3251&ccId=9200025808828_2&jobId=9208111502317_12&lang=en_US",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/4142",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   },
+   "org_slugs": {
+    "organization": "kinecta"
+   }
+  },
+  {
+   "fields": {
+    "organization": "Extra Credit Union",
+    "status": "Open",
+    "title": "VP, Lending",
+    "level": "EVP / SVP / VP",
+    "function": "Lending",
+    "search_firm": "JSpire Recruiting",
+    "job_location": "Warren, MI",
+    "job_url": "https://www.theapplicantmanager.com/jobs?pos=js573",
+    "notes": "Reports to the CEO and chairs the Credit Committee.",
+    "size_band": "Under $500M",
+    "city": "Warren",
+    "state": "MI",
+    "org_assets": 343.0,
+    "org_members": 19095,
+    "assets_as_of": "Q3 2026"
+   },
+   "sources": [
+    {
+     "label": "JSpire Recruiting posting",
+     "url": "https://www.theapplicantmanager.com/jobs?pos=js573",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/60428",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   },
+   "org_slugs": {
+    "organization": "extra-cu"
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "2026-12-18-hanscom-federal-credit-union-chief-nonprofit-and-community-banking-officer",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-23"
+   },
+   "note": "Hanscom's job board no longer lists it; no hire announced",
+   "sources": [
+    {
+     "label": "Hanscom careers (UKG)",
+     "url": "https://recruiting.ultipro.com/HAN1015HFCU/JobBoard/fba58347-e29f-4416-8e12-98236b8302e7",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-17-orange-county-s-federal-credit-union-vp-money-movement-and-payments",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-23"
+   },
+   "note": "Orange County's's job board no longer lists it; no hire announced",
+   "sources": [
+    {
+     "label": "Orange County's careers (ADP)",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0e384b78-7d58-4f1c-939b-a42c67ee25be&ccId=19000101_000001&lang=en_US",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-09-03-chevron-federal-credit-union-vp-accounting",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-23"
+   },
+   "note": "Chevron FCU's job board no longer lists it; no hire announced",
+   "sources": [
+    {
+     "label": "Chevron FCU careers (UKG)",
+     "url": "https://recruiting.ultipro.com/CHE1007CHEV/JobBoard/604b85b9-c229-47a8-8319-5b9130e7bd81",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-08-04-lafayette-federal-credit-union-regional-vp-branch-operations",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-23"
+   },
+   "note": "Lafayette's job board no longer lists it; no hire announced",
+   "sources": [
+    {
+     "label": "Lafayette careers (Paylocity)",
+     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/All/d391ff8b-bec2-4176-973d-07f8564dc989/Lafayette-Federal-Credit-Union",
+     "type": "primary"
+    }
+   ]
+  },
+  {
+   "id": "2026-07-08-gulf-winds-credit-union-vp-commercial",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-23"
+   },
+   "note": "Gulf Winds's job board no longer lists it; no hire announced",
+   "sources": [
+    {
+     "label": "Gulf Winds careers (ADP)",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9946cffb-1c96-4eae-be59-9d7b15d53e25&ccId=19000101_000001&lang=en_US",
+     "type": "primary"
+    }
+   ]
+  }
+ ],
+ "rechecked": [
+  "2026-12-18-credit-union-of-richmond-incorporated-president-and-ceo",
+  "2026-12-18-eecu-vp-marketing",
+  "2026-12-18-dupaco-community-credit-union-vp-sales-enablement",
+  "2026-12-18-nutmeg-state-financial-credit-union-vp-enterprise-risk-management",
+  "2026-12-17-wright-patt-credit-union-inc-vp-credit",
+  "2026-12-17-sandia-area-federal-credit-union-vp-it-infrastructure-and-security",
+  "2026-12-17-firefighters-first-federal-credit-union-vp-member-engagement-and-advocacy",
+  "2026-12-16-idb-global-federal-credit-union-chief-financial-officer",
+  "undated-civic-central-credit-union-president-and-ceo"
+ ]
+}
