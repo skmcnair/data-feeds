@@ -1,0 +1,172 @@
+{
+ "feed": "exec-jobs",
+ "run": {
+  "started": "2026-12-24T02:41:00-05:00",
+  "finished": "2026-12-24T03:03:00-05:00",
+  "searches": 89,
+  "errors": [
+   "Careers sweep run from a temporary corrected copy again (ADP pages 20 jobs at a time; Workday returns its total only on page 1); tools/careers_sweep.py still needs that fix",
+   "iCIMS unreachable for a sixth day (proxy 502, 19 credit union boards plus FedEx Employees' iCIMS posting), so these rows were not re-checked: Patelco VP, Financial Risk, VP, Consumer Lending and VP, Home Loans; GreenState VP, Technology Solutions; FedEx Employees VP, Branch Operations; Global SVP, Special Credits; UNFCU VP, Investment Management; Logix VP, Commercial Lending. Also failed: Wescom (Workday 422), ELGA careers page 503, NCPD and Freedom Northwest careers pages 404, First New York 403",
+   "First Tech's 7 rows not re-checked: only stored job-site copies with relative ages (CareerBuilder 'posted 4 days ago', Monster '5 days ago') and First Tech's own Jobvite links now say 'invalid job'; the 30-day rule closes them from Dec 27",
+   "Not added: Fairwinds VP Commercial Loan Officer and the Apple, California CU, CoVantage, Dupaco, First Community TX, Columbia and Freedom First producer roles; VACU's Joyner Fine Properties VP, Keesler EverSouth and ORNL 7 Mortgage (subsidiaries); De Novo Bank CFO (a bank) and Navari COO (a CUSO); Salal VP Controller (Salal's own board still says the position is closed). Shanley 'Just Filled' Park CSCO and UCU CTO are already Filled; CUInsight board copies of Waypoint CLO, CU of Richmond CEO and Great Meadow VP Retail and VP Lending are tracked rows. Inbox: Independent FCU (IN) named its CFO Angela Lambertson CEO (internal successor, no search); an NCUA fraud-case story is not an opening",
+   "Job-site lookups (59 credit unions): no current, dated VP-and-up copy found. Leads with only relative ages from stored copies, to watch: Mission Fed VP, Operations (Branch Support), Wright-Patt VP Internal Audit and Tinker SVP Mortgage Lending (both rows Closed), Christian Financial VP Marketing (pages didn't load); Security Service SVP Enterprise Technology Solutions shows 60+ days old on Dice",
+   "News sweep (Dec 21-24): no new searches announced and no hires matching an open row",
+   "Logos: added National Police FCU. Independence Teachers still has no logo (its site refuses us until mid-January; its school-district page shows only the district's logo)",
+   "add_repo tool not offered in this session (the repo was already in scope); cloned with git directly. CUES read with WebFetch after a search. Web searches: about 89 of 200"
+  ]
+ },
+ "reviewed": [
+  "3d247caaed54",
+  "ae1547fedf49"
+ ],
+ "adds": [
+  {
+   "fields": {
+    "organization": "National Police Federal Credit Union",
+    "status": "Open",
+    "posted": "2026-12-23",
+    "title": "Chief Executive Officer",
+    "level": "CEO",
+    "function": "Executive",
+    "search_firm": "DDJ Myers",
+    "pay_range": "$395K-$440K",
+    "job_location": "Chicago, IL",
+    "job_url": "https://ddjmyers.com/open-positions/chief-executive-officer-5",
+    "notes": "Apply by Jan 31, 2027.",
+    "size_band": "$500M-$1B",
+    "city": "Chicago",
+    "state": "IL",
+    "org_assets": 613.0,
+    "org_members": 42687,
+    "assets_as_of": "Q3 2026"
+   },
+   "sources": [
+    {
+     "label": "DDJ Myers posting",
+     "url": "https://ddjmyers.com/open-positions/chief-executive-officer-5",
+     "type": "primary"
+    },
+    {
+     "label": "CUES job board",
+     "url": "https://www.cues.org/networking/credit-union-job-board/chief-executive-officer-0",
+     "type": "aggregator"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/2876",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 2,
+    "org_members": 2,
+    "assets_as_of": 2,
+    "size_band": 2,
+    "city": 2,
+    "state": 2,
+    "notes": 1
+   },
+   "org_slugs": {
+    "organization": "national-police-fcu"
+   }
+  },
+  {
+   "fields": {
+    "organization": "SAFE Federal Credit Union",
+    "status": "Open",
+    "posted": "2026-12-23",
+    "title": "VP, Marketing",
+    "level": "EVP / SVP / VP",
+    "function": "Marketing",
+    "job_location": "Sumter, SC",
+    "job_url": "https://recruiting.ultipro.com/SAF1007SAFF/JobBoard/e4e10902-0329-452f-96b8-481b9077cc23/OpportunityDetail?opportunityId=d2446228-e416-4574-99b5-5c14f7800275",
+    "size_band": "$1B-$5B",
+    "city": "Sumter",
+    "state": "SC",
+    "org_assets": 1982.7,
+    "org_members": 140126,
+    "assets_as_of": "Q3 2026"
+   },
+   "sources": [
+    {
+     "label": "SAFE careers (UKG)",
+     "url": "https://recruiting.ultipro.com/SAF1007SAFF/JobBoard/e4e10902-0329-452f-96b8-481b9077cc23/OpportunityDetail?opportunityId=d2446228-e416-4574-99b5-5c14f7800275",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/9988",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   },
+   "org_slugs": {
+    "organization": "safe-fcu"
+   }
+  },
+  {
+   "fields": {
+    "organization": "Unitus Community Credit Union",
+    "status": "Open",
+    "posted": "2026-12-23",
+    "title": "VP, Business Lending",
+    "level": "EVP / SVP / VP",
+    "function": "Commercial",
+    "pay_range": "$151K-$209K",
+    "work_mode": "Hybrid",
+    "job_location": "Tigard, OR",
+    "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=af69af08-f2aa-42fc-b413-73de3479903f&ccId=19000101_000001&jobId=9201994114690_5&lang=en_US",
+    "notes": "Leads small business and commercial lending, working with the Chief Lending Officer.",
+    "size_band": "$1B-$5B",
+    "city": "Tigard",
+    "state": "OR",
+    "org_assets": 1816.3,
+    "org_members": 108984,
+    "assets_as_of": "Q3 2026"
+   },
+   "sources": [
+    {
+     "label": "Unitus careers (ADP)",
+     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=af69af08-f2aa-42fc-b413-73de3479903f&ccId=19000101_000001&jobId=9201994114690_5&lang=en_US",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/63440",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   },
+   "org_slugs": {
+    "organization": "unitus"
+   }
+  }
+ ],
+ "updates": [],
+ "rechecked": [
+  "2026-12-16-langley-federal-credit-union-vp-strategy-and-chief-of-staff",
+  "2026-12-15-lake-michigan-credit-union-vp-accounting",
+  "2026-12-15-soarion-federal-credit-union-chief-financial-officer",
+  "2026-12-15-the-bridgeway-federal-credit-union-chief-operations-officer",
+  "2026-12-15-lafayette-federal-credit-union-vp-marketing",
+  "2026-12-15-workers-federal-credit-union-vp-mortgage-lending",
+  "2026-12-15-financial-partners-credit-union-vp-investment-and-insurance-services",
+  "2026-12-11-point-west-credit-union-chief-administrative-officer",
+  "2026-12-11-langley-federal-credit-union-chief-legal-and-risk-officer",
+  "2026-12-11-educational-systems-federal-credit-union-chief-information-officer"
+ ]
+}
