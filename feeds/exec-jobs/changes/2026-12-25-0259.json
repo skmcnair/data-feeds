@@ -1,0 +1,267 @@
+{
+  "feed": "exec-jobs",
+  "run": {
+    "started": "2026-12-25T02:41:00-05:00",
+    "finished": "2026-12-25T02:59:00-05:00",
+    "searches": 97,
+    "errors": [
+      "Careers sweep run from a temporary corrected copy again (ADP returns 20 jobs a page whatever is asked; Workday returns its total only on page 1); tools/careers_sweep.py still needs that fix",
+      "iCIMS unreachable for a seventh day (proxy 502, 19 credit union boards), so these rows were not re-checked: Patelco VP, Financial Risk, VP, Consumer Lending and VP, Home Loans; GreenState VP, Technology Solutions; FedEx Employees VP, Branch Operations; Global SVP, Special Credits; UNFCU VP, Investment Management; Logix VP, Commercial Lending (searches found no current job-site copies). Also failed: Wescom (Workday 422), ELGA careers page timed out, NCPD and Freedom Northwest careers pages 404, First New York 403",
+      "First Tech's 7 rows not re-checked: still only job-site copies with relative ages and Jobvite links that say 'invalid job'; the 30-day rule closes them from Dec 27",
+      "Shanley added WESTconsin's CEO posting at the top of its page, which shifted every listing's link by one: the 10 open Shanley rows' links were updated (all still listed)",
+      "Not added: Fairwinds VP Commercial Loan Officer, Apple Regional VP Commercial Lending and the California CU, CoVantage, Dupaco, First Community TX, Columbia and Freedom First producer roles; VACU's Joyner Fine Properties VP, Keesler EverSouth and ORNL 7 Mortgage (subsidiaries); De Novo Bank CFO (a bank) and Navari COO (a CUSO); Salal VP Controller (Salal's board says the position is closed). Inbox: Canadian CU Association CEO (non-U.S. trade association), a court story about a former Jackson Area FCU CEO, and CU Today's copy of HomeTown's COO posting (already tracked)",
+      "Job-site lookups (59 credit unions): no current, dated VP-and-up copy found. Undated leads to watch: BluPeak SVP, Chief Information Officer (own iCIMS board, unreachable), AltaOne COO and CFO, Brazos Valley Schools VP Risk and Compliance, Campus FCU VP Operational Systems & Support, Houston FCU VP Mortgage & Real Estate, PenFed SVP Enterprise Risk Office, Golden 1 VP Chief Information Security Officer, Suncoast CFO and VP Project Management, Wings VP Treasurer",
+      "News sweep (Dec 22-25): no new searches announced and no hires matching an open row; Cornerstone's United Labor CEO, Superior Choice COO and Civic Central CEO still only on CareerBuilder copies marked '30+ days ago'",
+      "Logos: Independence Teachers still has no logo (its site refuses us until mid-January; its school-district pages show only the district's logo)",
+      "add_repo tool not offered in this session (the repo was already in scope); cloned with git directly. CUES read with WebFetch after a search. Web searches: about 97 of 200"
+    ]
+  },
+  "reviewed": [
+    "0c1bbbff5dc4",
+    "17e09f42a736",
+    "a51dfe450b8a"
+  ],
+  "adds": [
+    {
+      "fields": {
+        "organization": "HawaiiUSA Federal Credit Union",
+        "status": "Open",
+        "posted": "2026-12-24",
+        "title": "VP, Internal Audit",
+        "level": "EVP / SVP / VP",
+        "function": "Risk & Compliance",
+        "pay_range": "$143K-$166K",
+        "job_location": "Honolulu, HI",
+        "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c354fe84-adb5-4f67-91d3-3fe17326841f&ccId=19000101_000001&jobId=9203727872105_71&lang=en_US",
+        "size_band": "$1B-$5B",
+        "city": "Honolulu",
+        "state": "HI",
+        "org_assets": 2626.6,
+        "org_members": 131740,
+        "assets_as_of": "Q3 2026"
+      },
+      "sources": [
+        {
+          "label": "HawaiiUSA careers (ADP)",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c354fe84-adb5-4f67-91d3-3fe17326841f&ccId=19000101_000001&jobId=9203727872105_71&lang=en_US",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/1815",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "size_band": 1,
+        "city": 1,
+        "state": 1
+      },
+      "org_slugs": {
+        "organization": "hawaiiusa"
+      }
+    }
+  ],
+  "updates": [
+    {
+      "id": "2026-11-06-westconsin-credit-union-president-and-ceo",
+      "set": {
+        "search_firm": "Shanley Search Partners",
+        "job_url": "https://shanleysearch.com/available/open-positions/#tab-ChiefExecutiveOfficer-1"
+      },
+      "note": "Shanley Search Partners posted the CEO search on Dec 24, 2026",
+      "sources": [
+        {
+          "label": "Shanley posting",
+          "url": "https://shanleysearch.com/available/open-positions/#tab-ChiefExecutiveOfficer-1",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-26-kh-credit-union-inc-president-and-ceo",
+      "set": {
+        "job_url": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-2"
+      },
+      "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
+      "sources": [
+        {
+          "label": "Shanley posting",
+          "url": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-2",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-09-29-seaboard-federal-credit-union-president-and-ceo",
+      "set": {
+        "job_url": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-3"
+      },
+      "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
+      "sources": [
+        {
+          "label": "Shanley posting",
+          "url": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-3",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-09-16-pioneer-federal-credit-union-ceo",
+      "set": {
+        "job_url": "https://shanleysearch.com/available/open-positions/#tab-ChiefExecutiveOfficer-4"
+      },
+      "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
+      "sources": [
+        {
+          "label": "Shanley posting",
+          "url": "https://shanleysearch.com/available/open-positions/#tab-ChiefExecutiveOfficer-4",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-09-09-first-choice-credit-union-chief-operations-officer",
+      "set": {
+        "job_url": "https://shanleysearch.com/available/open-positions/#tab-ChiefOperationsOfficer-5"
+      },
+      "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
+      "sources": [
+        {
+          "label": "Shanley posting",
+          "url": "https://shanleysearch.com/available/open-positions/#tab-ChiefOperationsOfficer-5",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-09-07-first-source-federal-credit-union-chief-lending-officer",
+      "set": {
+        "job_url": "https://shanleysearch.com/available/open-positions/#tab-ChiefLendingOfficer-6"
+      },
+      "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
+      "sources": [
+        {
+          "label": "Shanley posting",
+          "url": "https://shanleysearch.com/available/open-positions/#tab-ChiefLendingOfficer-6",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-08-12-levo-federal-credit-union-svp-member-services",
+      "set": {
+        "job_url": "https://shanleysearch.com/available/open-positions/#tab-SVPMemberServices-7"
+      },
+      "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
+      "sources": [
+        {
+          "label": "Shanley posting",
+          "url": "https://shanleysearch.com/available/open-positions/#tab-SVPMemberServices-7",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-09-oswego-county-federal-credit-union-president-and-ceo",
+      "set": {
+        "job_url": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-8"
+      },
+      "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
+      "sources": [
+        {
+          "label": "Shanley posting",
+          "url": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-8",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-05-04-arapahoe-credit-union-president-and-ceo",
+      "set": {
+        "job_url": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-11"
+      },
+      "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
+      "sources": [
+        {
+          "label": "Shanley posting",
+          "url": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-11",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-04-28-noble-federal-credit-union-chief-financial-officer",
+      "set": {
+        "job_url": "https://shanleysearch.com/available/open-positions/#tab-ChiefFinancialOfficer-12"
+      },
+      "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
+      "sources": [
+        {
+          "label": "Shanley posting",
+          "url": "https://shanleysearch.com/available/open-positions/#tab-ChiefFinancialOfficer-12",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-04-20-noble-federal-credit-union-chief-operations-officer",
+      "set": {
+        "job_url": "https://shanleysearch.com/available/open-positions/#tab-ChiefOperationsOfficer-13"
+      },
+      "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
+      "sources": [
+        {
+          "label": "Shanley posting",
+          "url": "https://shanleysearch.com/available/open-positions/#tab-ChiefOperationsOfficer-13",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-people-first-federal-credit-union-vp-information-technology",
+      "set": {
+        "status": "Closed",
+        "closed": "2026-12-25"
+      },
+      "note": "Posting came down (Paylocity says the job is no longer active); no hire announced",
+      "sources": [
+        {
+          "label": "People First careers (Paylocity)",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698750",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-08-12-municipal-credit-union-vp-it-infrastructure-and-technology",
+      "set": {
+        "status": "Closed",
+        "closed": "2026-12-25"
+      },
+      "note": "Posting no longer on Municipal's ADP careers board; no hire announced",
+      "sources": [
+        {
+          "label": "Municipal careers (ADP)",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7e42f39d-de20-4d17-962a-020eabf942fe&ccId=19000101_000001&jobId=9201452725917_1&lang=en_US",
+          "type": "primary"
+        }
+      ]
+    }
+  ],
+  "rechecked": [
+    "2026-12-10-tinker-federal-credit-union-svp-organizational-change-management-and-internal-c",
+    "2026-12-09-nutmeg-state-financial-credit-union-vp-member-experience-and-digital-delivery",
+    "2026-12-09-vystar-credit-union-regional-vp",
+    "2026-12-09-schoolsfirst-federal-credit-union-vp-cards-and-atm-services",
+    "2026-12-09-allegacy-financial-federal-credit-union-svp-enterprise-technology",
+    "2026-12-08-dfcu-financial-credit-union-vp-deposit-operations",
+    "2026-12-08-schoolsfirst-federal-credit-union-vp-payment-services",
+    "2026-12-08-pacific-service-credit-union-svp-strategic-marketing",
+    "2026-12-07-vibrant-credit-union-svp-lending-programs-equipment",
+    "2026-12-07-highway-alliance-credit-union-president-and-ceo"
+  ]
+}
