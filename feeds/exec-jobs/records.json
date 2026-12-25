@@ -1,6 +1,63 @@
 {
   "records": [
     {
+      "id": "2026-12-24-hawaiiusa-federal-credit-union-vp-internal-audit",
+      "fields": {
+        "posted": "2026-12-24",
+        "organization": "HawaiiUSA Federal Credit Union",
+        "title": "VP, Internal Audit",
+        "level": "EVP / SVP / VP",
+        "function": "Risk & Compliance",
+        "status": "Open",
+        "closed": null,
+        "filled_by": null,
+        "search_firm": null,
+        "pay_range": "$143K-$166K",
+        "work_mode": null,
+        "job_location": "Honolulu, HI",
+        "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c354fe84-adb5-4f67-91d3-3fe17326841f&ccId=19000101_000001&jobId=9203727872105_71&lang=en_US",
+        "size_band": "$1B-$5B",
+        "city": "Honolulu",
+        "state": "HI",
+        "org_assets": 2626.6,
+        "org_members": 131740,
+        "assets_as_of": "Q3 2026",
+        "notes": null
+      },
+      "sources": [
+        {
+          "label": "HawaiiUSA careers (ADP)",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c354fe84-adb5-4f67-91d3-3fe17326841f&ccId=19000101_000001&jobId=9203727872105_71&lang=en_US",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/1815",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "size_band": 1,
+        "city": 1,
+        "state": 1
+      },
+      "history": [
+        {
+          "date": "2026-12-25",
+          "note": "Added"
+        }
+      ],
+      "added": "2026-12-25",
+      "updated": "2026-12-25",
+      "last_checked": "2026-12-25",
+      "org_slugs": {
+        "organization": "hawaiiusa"
+      }
+    },
+    {
       "id": "2026-12-23-national-police-federal-credit-union-ceo",
       "fields": {
         "posted": "2026-12-23",
@@ -2510,7 +2567,7 @@
       ],
       "added": "2026-12-15",
       "updated": "2026-12-16",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-25",
       "org_slugs": {
         "organization": "tinker-fcu"
       }
@@ -2576,7 +2633,7 @@
       ],
       "added": "2026-12-16",
       "updated": "2026-12-16",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-25",
       "org_slugs": {
         "organization": "nutmeg"
       }
@@ -2642,7 +2699,7 @@
       ],
       "added": "2026-12-15",
       "updated": "2026-12-15",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-25",
       "org_slugs": {
         "organization": "vystar"
       }
@@ -2699,7 +2756,7 @@
       ],
       "added": "2026-12-13",
       "updated": "2026-12-13",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-25",
       "org_slugs": {
         "organization": "schoolsfirst-fcu"
       }
@@ -2756,7 +2813,7 @@
       ],
       "added": "2026-12-12",
       "updated": "2026-12-12",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-25",
       "org_slugs": {
         "organization": "allegacy-fcu"
       }
@@ -2846,7 +2903,7 @@
       ],
       "added": "2026-12-15",
       "updated": "2026-12-16",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-25",
       "org_slugs": {
         "organization": "dfcu-financial"
       }
@@ -2903,7 +2960,7 @@
       ],
       "added": "2026-12-13",
       "updated": "2026-12-13",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-25",
       "org_slugs": {
         "organization": "schoolsfirst-fcu"
       }
@@ -2960,7 +3017,7 @@
       ],
       "added": "2026-12-09",
       "updated": "2026-12-09",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-25",
       "org_slugs": {
         "organization": "pacific-service-cu"
       }
@@ -3027,7 +3084,7 @@
       ],
       "added": "2026-12-16",
       "updated": "2026-12-16",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-25",
       "org_slugs": {
         "organization": "vibrant"
       }
@@ -3154,7 +3211,7 @@
       ],
       "added": "2026-12-08",
       "updated": "2026-12-08",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-25",
       "org_slugs": {
         "organization": "highway-alliance-cu"
       }
@@ -4215,8 +4272,8 @@
         "title": "VP, Information Technology",
         "level": "EVP / SVP / VP",
         "function": "Technology",
-        "status": "Open",
-        "closed": null,
+        "status": "Closed",
+        "closed": "2026-12-25",
         "filled_by": null,
         "search_firm": null,
         "pay_range": null,
@@ -4249,17 +4306,38 @@
         "assets_as_of": 1,
         "size_band": 1,
         "city": 1,
-        "state": 1
+        "state": 1,
+        "status": 0,
+        "closed": 0
       },
       "history": [
         {
           "date": "2026-12-02",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-25",
+          "note": "Posting came down (Paylocity says the job is no longer active); no hire announced",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Closed"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-12-25"
+            }
+          ],
+          "sources": [
+            "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698750"
+          ]
         }
       ],
       "added": "2026-12-02",
-      "updated": "2026-12-02",
-      "last_checked": "2026-12-21",
+      "updated": "2026-12-25",
+      "last_checked": "2026-12-25",
       "org_slugs": {
         "organization": "people-first-fcu"
       }
@@ -10302,10 +10380,10 @@
         "status": "Open",
         "closed": null,
         "filled_by": null,
-        "search_firm": null,
+        "search_firm": "Shanley Search Partners",
         "pay_range": null,
         "work_mode": null,
-        "job_url": "https://www.cuinsight.com/?p=218681",
+        "job_url": "https://shanleysearch.com/available/open-positions/#tab-ChiefExecutiveOfficer-1",
         "size_band": "$1B-$5B",
         "city": "Menomonie",
         "state": "WI",
@@ -10324,6 +10402,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/66742",
           "type": "regulator"
+        },
+        {
+          "label": "Shanley posting",
+          "url": "https://shanleysearch.com/available/open-positions/#tab-ChiefExecutiveOfficer-1",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -10332,7 +10415,7 @@
         "level": 0,
         "function": 0,
         "status": 0,
-        "job_url": 0,
+        "job_url": 2,
         "size_band": 1,
         "city": 1,
         "state": 1,
@@ -10340,17 +10423,37 @@
         "org_members": 1,
         "assets_as_of": 1,
         "posted": 0,
-        "notes": 0
+        "notes": 0,
+        "search_firm": 2
       },
       "history": [
         {
           "date": "2026-11-23",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-25",
+          "note": "Shanley Search Partners posted the CEO search on Dec 24, 2026",
+          "changes": [
+            {
+              "field": "search_firm",
+              "old": null,
+              "new": "Shanley Search Partners"
+            },
+            {
+              "field": "job_url",
+              "old": "https://www.cuinsight.com/?p=218681",
+              "new": "https://shanleysearch.com/available/open-positions/#tab-ChiefExecutiveOfficer-1"
+            }
+          ],
+          "sources": [
+            "https://shanleysearch.com/available/open-positions/#tab-ChiefExecutiveOfficer-1"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-21",
+      "updated": "2026-12-25",
+      "last_checked": "2026-12-25",
       "org_slugs": {
         "organization": "westconsin-cu"
       }
@@ -13058,7 +13161,7 @@
         "search_firm": "Shanley Search Partners",
         "pay_range": null,
         "work_mode": null,
-        "job_url": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-1",
+        "job_url": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-2",
         "size_band": "Under $500M",
         "city": "Dayton",
         "state": "OH",
@@ -13077,6 +13180,11 @@
           "label": "NCUA",
           "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip",
           "type": "regulator"
+        },
+        {
+          "label": "Shanley posting",
+          "url": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-2",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -13085,7 +13193,7 @@
         "level": 0,
         "function": 0,
         "status": 0,
-        "job_url": 0,
+        "job_url": 2,
         "size_band": 1,
         "city": 1,
         "state": 1,
@@ -13100,11 +13208,25 @@
         {
           "date": "2026-11-23",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-25",
+          "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
+          "changes": [
+            {
+              "field": "job_url",
+              "old": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-1",
+              "new": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-2"
+            }
+          ],
+          "sources": [
+            "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-2"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-21",
+      "updated": "2026-12-25",
+      "last_checked": "2026-12-25",
       "org_slugs": {
         "organization": "kh-cu"
       }
@@ -16588,7 +16710,7 @@
         "search_firm": "Shanley Search Partners",
         "pay_range": "$214K-$358K",
         "work_mode": null,
-        "job_url": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-2",
+        "job_url": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-3",
         "size_band": "Under $500M",
         "city": "Bucksport",
         "state": "ME",
@@ -16607,6 +16729,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/4118",
           "type": "regulator"
+        },
+        {
+          "label": "Shanley posting",
+          "url": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-3",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -16615,7 +16742,7 @@
         "level": 0,
         "function": 0,
         "status": 0,
-        "job_url": 0,
+        "job_url": 2,
         "size_band": 1,
         "city": 1,
         "state": 1,
@@ -16630,11 +16757,25 @@
         {
           "date": "2026-11-23",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-25",
+          "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
+          "changes": [
+            {
+              "field": "job_url",
+              "old": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-2",
+              "new": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-3"
+            }
+          ],
+          "sources": [
+            "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-3"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-21",
+      "updated": "2026-12-25",
+      "last_checked": "2026-12-25",
       "org_slugs": {
         "organization": "seaboard-fcu"
       }
@@ -17723,7 +17864,7 @@
         "search_firm": "Shanley Search Partners",
         "pay_range": null,
         "work_mode": null,
-        "job_url": "https://shanleysearch.com/available/open-positions/#tab-ChiefExecutiveOfficer-3",
+        "job_url": "https://shanleysearch.com/available/open-positions/#tab-ChiefExecutiveOfficer-4",
         "size_band": "$500M-$1B",
         "city": "Mountain Home",
         "state": "ID",
@@ -17742,6 +17883,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/9247",
           "type": "regulator"
+        },
+        {
+          "label": "Shanley posting",
+          "url": "https://shanleysearch.com/available/open-positions/#tab-ChiefExecutiveOfficer-4",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -17750,7 +17896,7 @@
         "level": 0,
         "function": 0,
         "status": 0,
-        "job_url": 0,
+        "job_url": 2,
         "size_band": 1,
         "city": 1,
         "state": 1,
@@ -17764,11 +17910,25 @@
         {
           "date": "2026-11-23",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-25",
+          "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
+          "changes": [
+            {
+              "field": "job_url",
+              "old": "https://shanleysearch.com/available/open-positions/#tab-ChiefExecutiveOfficer-3",
+              "new": "https://shanleysearch.com/available/open-positions/#tab-ChiefExecutiveOfficer-4"
+            }
+          ],
+          "sources": [
+            "https://shanleysearch.com/available/open-positions/#tab-ChiefExecutiveOfficer-4"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-21",
+      "updated": "2026-12-25",
+      "last_checked": "2026-12-25",
       "org_slugs": {
         "organization": "pioneer-fcu-id"
       }
@@ -18582,7 +18742,7 @@
         "search_firm": "Shanley Search Partners",
         "pay_range": null,
         "work_mode": null,
-        "job_url": "https://shanleysearch.com/available/open-positions/#tab-ChiefOperationsOfficer-4",
+        "job_url": "https://shanleysearch.com/available/open-positions/#tab-ChiefOperationsOfficer-5",
         "size_band": "Under $500M",
         "city": "West Palm Beach",
         "state": "FL",
@@ -18601,6 +18761,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/67725",
           "type": "regulator"
+        },
+        {
+          "label": "Shanley posting",
+          "url": "https://shanleysearch.com/available/open-positions/#tab-ChiefOperationsOfficer-5",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -18609,7 +18774,7 @@
         "level": 0,
         "function": 0,
         "status": 0,
-        "job_url": 0,
+        "job_url": 2,
         "size_band": 1,
         "city": 1,
         "state": 1,
@@ -18623,11 +18788,25 @@
         {
           "date": "2026-11-23",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-25",
+          "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
+          "changes": [
+            {
+              "field": "job_url",
+              "old": "https://shanleysearch.com/available/open-positions/#tab-ChiefOperationsOfficer-4",
+              "new": "https://shanleysearch.com/available/open-positions/#tab-ChiefOperationsOfficer-5"
+            }
+          ],
+          "sources": [
+            "https://shanleysearch.com/available/open-positions/#tab-ChiefOperationsOfficer-5"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-21",
+      "updated": "2026-12-25",
+      "last_checked": "2026-12-25",
       "org_slugs": {
         "organization": "first-choice-cu-fl"
       }
@@ -19028,7 +19207,7 @@
         "search_firm": "Shanley Search Partners",
         "pay_range": "$190K-$225K",
         "work_mode": null,
-        "job_url": "https://shanleysearch.com/available/open-positions/#tab-ChiefLendingOfficer-5",
+        "job_url": "https://shanleysearch.com/available/open-positions/#tab-ChiefLendingOfficer-6",
         "size_band": "$1B-$5B",
         "city": "New Hartford",
         "state": "NY",
@@ -19047,6 +19226,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/2658",
           "type": "regulator"
+        },
+        {
+          "label": "Shanley posting",
+          "url": "https://shanleysearch.com/available/open-positions/#tab-ChiefLendingOfficer-6",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -19055,7 +19239,7 @@
         "level": 0,
         "function": 0,
         "status": 0,
-        "job_url": 0,
+        "job_url": 2,
         "size_band": 1,
         "city": 1,
         "state": 1,
@@ -19070,11 +19254,25 @@
         {
           "date": "2026-11-23",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-25",
+          "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
+          "changes": [
+            {
+              "field": "job_url",
+              "old": "https://shanleysearch.com/available/open-positions/#tab-ChiefLendingOfficer-5",
+              "new": "https://shanleysearch.com/available/open-positions/#tab-ChiefLendingOfficer-6"
+            }
+          ],
+          "sources": [
+            "https://shanleysearch.com/available/open-positions/#tab-ChiefLendingOfficer-6"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-21",
+      "updated": "2026-12-25",
+      "last_checked": "2026-12-25",
       "org_slugs": {
         "organization": "first-source-fcu"
       }
@@ -20242,8 +20440,8 @@
         "title": "VP, IT Infrastructure & Technology",
         "level": "EVP / SVP / VP",
         "function": "Technology",
-        "status": "Open",
-        "closed": null,
+        "status": "Closed",
+        "closed": "2026-12-25",
         "filled_by": null,
         "search_firm": null,
         "pay_range": "$158K-$251K",
@@ -20284,17 +20482,37 @@
         "org_assets": 1,
         "org_members": 1,
         "assets_as_of": 1,
-        "pay_range": 0
+        "pay_range": 0,
+        "closed": 0
       },
       "history": [
         {
           "date": "2026-12-15",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-25",
+          "note": "Posting no longer on Municipal's ADP careers board; no hire announced",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Closed"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-12-25"
+            }
+          ],
+          "sources": [
+            "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7e42f39d-de20-4d17-962a-020eabf942fe&ccId=19000101_000001&jobId=9201452725917_1&lang=en_US"
+          ]
         }
       ],
       "added": "2026-12-15",
-      "updated": "2026-12-15",
-      "last_checked": "2026-12-21",
+      "updated": "2026-12-25",
+      "last_checked": "2026-12-25",
       "org_slugs": {
         "organization": "mcu"
       }
@@ -20464,7 +20682,7 @@
         "search_firm": "Shanley Search Partners",
         "pay_range": null,
         "work_mode": null,
-        "job_url": "https://shanleysearch.com/available/open-positions/#tab-SVPMemberServices-6",
+        "job_url": "https://shanleysearch.com/available/open-positions/#tab-SVPMemberServices-7",
         "size_band": "$500M-$1B",
         "city": "Sioux Falls",
         "state": "SD",
@@ -20483,6 +20701,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/60",
           "type": "regulator"
+        },
+        {
+          "label": "Shanley posting",
+          "url": "https://shanleysearch.com/available/open-positions/#tab-SVPMemberServices-7",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -20491,7 +20714,7 @@
         "level": 0,
         "function": 0,
         "status": 0,
-        "job_url": 0,
+        "job_url": 2,
         "size_band": 1,
         "city": 1,
         "state": 1,
@@ -20505,11 +20728,25 @@
         {
           "date": "2026-11-23",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-25",
+          "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
+          "changes": [
+            {
+              "field": "job_url",
+              "old": "https://shanleysearch.com/available/open-positions/#tab-SVPMemberServices-6",
+              "new": "https://shanleysearch.com/available/open-positions/#tab-SVPMemberServices-7"
+            }
+          ],
+          "sources": [
+            "https://shanleysearch.com/available/open-positions/#tab-SVPMemberServices-7"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-21",
+      "updated": "2026-12-25",
+      "last_checked": "2026-12-25",
       "org_slugs": {
         "organization": "levo-cu"
       }
@@ -22562,7 +22799,7 @@
         "search_firm": "Shanley Search Partners",
         "pay_range": "$190K-$275K",
         "work_mode": null,
-        "job_url": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-7",
+        "job_url": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-8",
         "size_band": "Under $500M",
         "city": "Oswego",
         "state": "NY",
@@ -22581,6 +22818,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/21927",
           "type": "regulator"
+        },
+        {
+          "label": "Shanley posting",
+          "url": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-8",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -22589,7 +22831,7 @@
         "level": 0,
         "function": 0,
         "status": 0,
-        "job_url": 0,
+        "job_url": 2,
         "size_band": 1,
         "city": 1,
         "state": 1,
@@ -22604,11 +22846,25 @@
         {
           "date": "2026-11-23",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-25",
+          "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
+          "changes": [
+            {
+              "field": "job_url",
+              "old": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-7",
+              "new": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-8"
+            }
+          ],
+          "sources": [
+            "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-8"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-21",
+      "updated": "2026-12-25",
+      "last_checked": "2026-12-25",
       "org_slugs": {
         "organization": "oswego-county-fcu"
       }
@@ -23044,7 +23300,7 @@
         "search_firm": "Shanley Search Partners",
         "pay_range": "$190K-$300K",
         "work_mode": null,
-        "job_url": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-10",
+        "job_url": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-11",
         "size_band": "Under $500M",
         "city": "Littleton",
         "state": "CO",
@@ -23063,6 +23319,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/64110",
           "type": "regulator"
+        },
+        {
+          "label": "Shanley posting",
+          "url": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-11",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -23071,7 +23332,7 @@
         "level": 0,
         "function": 0,
         "status": 0,
-        "job_url": 0,
+        "job_url": 2,
         "size_band": 1,
         "city": 1,
         "state": 1,
@@ -23086,11 +23347,25 @@
         {
           "date": "2026-11-23",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-25",
+          "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
+          "changes": [
+            {
+              "field": "job_url",
+              "old": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-10",
+              "new": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-11"
+            }
+          ],
+          "sources": [
+            "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-11"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-21",
+      "updated": "2026-12-25",
+      "last_checked": "2026-12-25",
       "org_slugs": {
         "organization": "arapahoe-cu"
       }
@@ -23109,7 +23384,7 @@
         "search_firm": "Shanley Search Partners",
         "pay_range": "$246K-$323K",
         "work_mode": null,
-        "job_url": "https://shanleysearch.com/available/open-positions/#tab-ChiefFinancialOfficer-11",
+        "job_url": "https://shanleysearch.com/available/open-positions/#tab-ChiefFinancialOfficer-12",
         "size_band": "$1B-$5B",
         "city": "Fresno",
         "state": "CA",
@@ -23128,6 +23403,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24552",
           "type": "regulator"
+        },
+        {
+          "label": "Shanley posting",
+          "url": "https://shanleysearch.com/available/open-positions/#tab-ChiefFinancialOfficer-12",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -23136,7 +23416,7 @@
         "level": 0,
         "function": 0,
         "status": 0,
-        "job_url": 0,
+        "job_url": 2,
         "size_band": 1,
         "city": 1,
         "state": 1,
@@ -23151,11 +23431,25 @@
         {
           "date": "2026-11-23",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-25",
+          "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
+          "changes": [
+            {
+              "field": "job_url",
+              "old": "https://shanleysearch.com/available/open-positions/#tab-ChiefFinancialOfficer-11",
+              "new": "https://shanleysearch.com/available/open-positions/#tab-ChiefFinancialOfficer-12"
+            }
+          ],
+          "sources": [
+            "https://shanleysearch.com/available/open-positions/#tab-ChiefFinancialOfficer-12"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-21",
+      "updated": "2026-12-25",
+      "last_checked": "2026-12-25",
       "org_slugs": {
         "organization": "noble-cu"
       }
@@ -23174,7 +23468,7 @@
         "search_firm": "Shanley Search Partners",
         "pay_range": "$246K-$323K",
         "work_mode": null,
-        "job_url": "https://shanleysearch.com/available/open-positions/#tab-ChiefOperationsOfficer-12",
+        "job_url": "https://shanleysearch.com/available/open-positions/#tab-ChiefOperationsOfficer-13",
         "size_band": "$1B-$5B",
         "city": "Fresno",
         "state": "CA",
@@ -23193,6 +23487,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24552",
           "type": "regulator"
+        },
+        {
+          "label": "Shanley posting",
+          "url": "https://shanleysearch.com/available/open-positions/#tab-ChiefOperationsOfficer-13",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -23201,7 +23500,7 @@
         "level": 0,
         "function": 0,
         "status": 0,
-        "job_url": 0,
+        "job_url": 2,
         "size_band": 1,
         "city": 1,
         "state": 1,
@@ -23216,11 +23515,25 @@
         {
           "date": "2026-11-23",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-25",
+          "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
+          "changes": [
+            {
+              "field": "job_url",
+              "old": "https://shanleysearch.com/available/open-positions/#tab-ChiefOperationsOfficer-12",
+              "new": "https://shanleysearch.com/available/open-positions/#tab-ChiefOperationsOfficer-13"
+            }
+          ],
+          "sources": [
+            "https://shanleysearch.com/available/open-positions/#tab-ChiefOperationsOfficer-13"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-12-21",
+      "updated": "2026-12-25",
+      "last_checked": "2026-12-25",
       "org_slugs": {
         "organization": "noble-cu"
       }
