@@ -1,211 +1,69 @@
 {
-  "last_review": "2026-12-25T02:59:00-05:00",
-  "last_review_file": "2026-12-25-0259.json",
+  "last_review": "2026-12-26T03:04:00-05:00",
+  "last_review_file": "2026-12-26-0304.json",
   "last_review_result": "partial",
   "last_review_errors": [
     "Careers sweep run from a temporary corrected copy again (ADP returns 20 jobs a page whatever is asked; Workday returns its total only on page 1); tools/careers_sweep.py still needs that fix",
-    "iCIMS unreachable for a seventh day (proxy 502, 19 credit union boards), so these rows were not re-checked: Patelco VP, Financial Risk, VP, Consumer Lending and VP, Home Loans; GreenState VP, Technology Solutions; FedEx Employees VP, Branch Operations; Global SVP, Special Credits; UNFCU VP, Investment Management; Logix VP, Commercial Lending (searches found no current job-site copies). Also failed: Wescom (Workday 422), ELGA careers page timed out, NCPD and Freedom Northwest careers pages 404, First New York 403",
-    "First Tech's 7 rows not re-checked: still only job-site copies with relative ages and Jobvite links that say 'invalid job'; the 30-day rule closes them from Dec 27",
-    "Shanley added WESTconsin's CEO posting at the top of its page, which shifted every listing's link by one: the 10 open Shanley rows' links were updated (all still listed)",
-    "Not added: Fairwinds VP Commercial Loan Officer, Apple Regional VP Commercial Lending and the California CU, CoVantage, Dupaco, First Community TX, Columbia and Freedom First producer roles; VACU's Joyner Fine Properties VP, Keesler EverSouth and ORNL 7 Mortgage (subsidiaries); De Novo Bank CFO (a bank) and Navari COO (a CUSO); Salal VP Controller (Salal's board says the position is closed). Inbox: Canadian CU Association CEO (non-U.S. trade association), a court story about a former Jackson Area FCU CEO, and CU Today's copy of HomeTown's COO posting (already tracked)",
-    "Job-site lookups (59 credit unions): no current, dated VP-and-up copy found. Undated leads to watch: BluPeak SVP, Chief Information Officer (own iCIMS board, unreachable), AltaOne COO and CFO, Brazos Valley Schools VP Risk and Compliance, Campus FCU VP Operational Systems & Support, Houston FCU VP Mortgage & Real Estate, PenFed SVP Enterprise Risk Office, Golden 1 VP Chief Information Security Officer, Suncoast CFO and VP Project Management, Wings VP Treasurer",
-    "News sweep (Dec 22-25): no new searches announced and no hires matching an open row; Cornerstone's United Labor CEO, Superior Choice COO and Civic Central CEO still only on CareerBuilder copies marked '30+ days ago'",
-    "Logos: Independence Teachers still has no logo (its site refuses us until mid-January; its school-district pages show only the district's logo)",
-    "add_repo tool not offered in this session (the repo was already in scope); cloned with git directly. CUES read with WebFetch after a search. Web searches: about 97 of 200"
+    "Workday refused us today (HTTP 403: SECU NC, BECU, Broadview, CEFCU, Virginia CU, Service CU, Truliant, WSECU, TDECU, Georgia's Own, Connexus, GTE, JSC, LGE; HTTP 500: RBFCU, Redstone, APGFCU; Wescom 422), and UKG Ready refused all 21 of its boards (HTTP 403: Robins, iThink, Lighthouse, Texas Trust, Bay, Quorum, Wright Patman, Sidney, LAFCU, TopLine, Midwest America, Community Choice, InTouch, Verity, UMassFive, Central Willamette, Embold, Openland, Simplicity, Westerly, Security First), again on a retry four minutes later. freehire.me's public copies were searched for new VP-and-up jobs there instead (that found VyStar's SVP, Marketing Strategy and Member Engagement)",
+    "iCIMS unreachable for an eighth day (proxy 502, 19 credit union boards), so these rows were not re-checked: Patelco VP, Financial Risk, VP, Consumer Lending and VP, Home Loans; GreenState VP, Technology Solutions; FedEx Employees VP, Branch Operations; Global SVP, Special Credits; UNFCU VP, Investment Management; Logix VP, Commercial Lending. freehire still lists them, but its copies were last refreshed Dec 13-14. Also failed: ELGA careers page and Three Rivers (Paycor) timed out, NCPD and Freedom Northwest careers pages 404, Greater Texas, APCI and First New York 403",
+    "First Tech's 7 rows not re-checked: no job-site copy dated on or after Nov 26 (only undated copies or relative ages); the 30-day rule closes them from Dec 27",
+    "Dayforce boards read in a browser for DFCU, Tinker and Landmark, and Chartway's csod posting: DFCU's two VP rows, Tinker's SVP and Landmark's VP, IT Platforms are live; Landmark posted a second SVP, Commercial Banking Team Lead (Madison). Fort Bragg FCU's Paycor board mapped (its careers page now hands off there)",
+    "Not added: board producer and subsidiary roles as before (Apple Regional VP Commercial Lending, California CU, Fairwinds, CoVantage, Dupaco, First Community TX, Columbia and Freedom First lenders; Keesler EverSouth, ORNL 7 Mortgage), De Novo Bank CFO (a bank), Navari COO (a CUSO); Salal VP Controller (its posting says closed); an East Lansing, MI VP of Lending on Paycor (the credit union isn't named); Beem and Community Savings (Canada) and GMCU (Australia) roles; an ADP SVP, Credit Risk & Policy at an employer that isn't a credit union",
+    "Job-site lookups (59 credit unions): no current, dated VP-and-up copy found. Undated leads: Bank-Fund Staff VP, Emerging Technologies and VP, Treasurer; Mission Fed Branch Support VP, Operations; Tinker Chief Experience Officer and DFCU VP, Associate General Counsel and Market President (none on their own boards today); Landmark VP, Analytics & AI; Central One CIO; Heritage Family CHRO; Texell CRO and CFO; Star One VP Marketing; Wright-Patt VP, Internal Audit; Golden 1 VP, CISO; Suncoast CFO and VP Project Management; Wings VP Treasurer",
+    "News sweep (Dec 23-26): no new searches announced and no hires matching an open row. CUES pages 1-2 (stored copy from Dec 25): everything at VP and above already tracked",
+    "Logos: added CapEd, Fort Bragg FCU (white) and Universal 1; Independence Teachers still has no logo (its site refuses us until mid-January)",
+    "add_repo tool not offered in this session (the repo was already in scope); cloned with git directly. CUES read with WebFetch after a search. Web searches: about 81 of 200 (59 of them job-site lookups)"
   ],
   "last_review_report": {
     "added": [
       {
-        "id": "2026-12-24-hawaiiusa-federal-credit-union-vp-internal-audit",
-        "summary": "HawaiiUSA Federal Credit Union / VP, Internal Audit"
+        "id": "2026-12-23-vystar-credit-union-svp-marketing-strategy-and-member-engagement",
+        "summary": "VyStar Credit Union / SVP, Marketing Strategy & Member Engagement"
+      },
+      {
+        "id": "2026-12-23-capital-educators-federal-credit-union-vp-credit-administration",
+        "summary": "Capital Educators Federal Credit Union / VP, Credit Administration"
+      },
+      {
+        "id": "2026-12-23-fort-bragg-federal-credit-union-svp-finance",
+        "summary": "Fort Bragg Federal Credit Union / SVP, Finance"
+      },
+      {
+        "id": "2026-10-29-universal-1-credit-union-chief-human-resources-officer",
+        "summary": "Universal 1 Credit Union / Chief Human Resources Officer"
       }
     ],
     "updated": [
       {
-        "id": "2026-11-06-westconsin-credit-union-president-and-ceo",
-        "note": "Shanley Search Partners posted the CEO search on Dec 24, 2026",
+        "id": "2026-07-23-landmark-credit-union-svp-commercial-banking-team-lead",
+        "note": "Landmark posted a second SVP, Commercial Banking Team Lead opening, based in Madison, on Dec 21, 2026",
         "changes": [
           {
-            "field": "search_firm",
-            "old": null,
-            "new": "Shanley Search Partners"
-          },
-          {
-            "field": "job_url",
-            "old": "https://www.cuinsight.com/?p=218681",
-            "new": "https://shanleysearch.com/available/open-positions/#tab-ChiefExecutiveOfficer-1"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-10-26-kh-credit-union-inc-president-and-ceo",
-        "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
-        "changes": [
-          {
-            "field": "job_url",
-            "old": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-1",
-            "new": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-2"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-09-29-seaboard-federal-credit-union-president-and-ceo",
-        "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
-        "changes": [
-          {
-            "field": "job_url",
-            "old": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-2",
-            "new": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-3"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-09-16-pioneer-federal-credit-union-ceo",
-        "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
-        "changes": [
-          {
-            "field": "job_url",
-            "old": "https://shanleysearch.com/available/open-positions/#tab-ChiefExecutiveOfficer-3",
-            "new": "https://shanleysearch.com/available/open-positions/#tab-ChiefExecutiveOfficer-4"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-09-09-first-choice-credit-union-chief-operations-officer",
-        "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
-        "changes": [
-          {
-            "field": "job_url",
-            "old": "https://shanleysearch.com/available/open-positions/#tab-ChiefOperationsOfficer-4",
-            "new": "https://shanleysearch.com/available/open-positions/#tab-ChiefOperationsOfficer-5"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-09-07-first-source-federal-credit-union-chief-lending-officer",
-        "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
-        "changes": [
-          {
-            "field": "job_url",
-            "old": "https://shanleysearch.com/available/open-positions/#tab-ChiefLendingOfficer-5",
-            "new": "https://shanleysearch.com/available/open-positions/#tab-ChiefLendingOfficer-6"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-08-12-levo-federal-credit-union-svp-member-services",
-        "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
-        "changes": [
-          {
-            "field": "job_url",
-            "old": "https://shanleysearch.com/available/open-positions/#tab-SVPMemberServices-6",
-            "new": "https://shanleysearch.com/available/open-positions/#tab-SVPMemberServices-7"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-06-09-oswego-county-federal-credit-union-president-and-ceo",
-        "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
-        "changes": [
-          {
-            "field": "job_url",
-            "old": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-7",
-            "new": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-8"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-05-04-arapahoe-credit-union-president-and-ceo",
-        "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
-        "changes": [
-          {
-            "field": "job_url",
-            "old": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-10",
-            "new": "https://shanleysearch.com/available/open-positions/#tab-PresidentChiefExecutiveOfficer-11"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-04-28-noble-federal-credit-union-chief-financial-officer",
-        "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
-        "changes": [
-          {
-            "field": "job_url",
-            "old": "https://shanleysearch.com/available/open-positions/#tab-ChiefFinancialOfficer-11",
-            "new": "https://shanleysearch.com/available/open-positions/#tab-ChiefFinancialOfficer-12"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-04-20-noble-federal-credit-union-chief-operations-officer",
-        "note": "Still listed by Shanley; posting link updated after Shanley re-ordered its page",
-        "changes": [
-          {
-            "field": "job_url",
-            "old": "https://shanleysearch.com/available/open-positions/#tab-ChiefOperationsOfficer-12",
-            "new": "https://shanleysearch.com/available/open-positions/#tab-ChiefOperationsOfficer-13"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-12-01-people-first-federal-credit-union-vp-information-technology",
-        "note": "Posting came down (Paylocity says the job is no longer active); no hire announced",
-        "changes": [
-          {
-            "field": "status",
-            "old": "Open",
-            "new": "Closed"
-          },
-          {
-            "field": "closed",
-            "old": null,
-            "new": "2026-12-25"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-08-12-municipal-credit-union-vp-it-infrastructure-and-technology",
-        "note": "Posting no longer on Municipal's ADP careers board; no hire announced",
-        "changes": [
-          {
-            "field": "status",
-            "old": "Open",
-            "new": "Closed"
-          },
-          {
-            "field": "closed",
-            "old": null,
-            "new": "2026-12-25"
+            "field": "notes",
+            "old": "Leads the commercial lenders for Green Bay and northern Wisconsin.",
+            "new": "Two openings: one leading the Green Bay and northern Wisconsin lenders, and a second based in Madison, posted Dec 21, 2026."
           }
         ],
         "kept": []
       }
     ],
     "rechecked": [
-      "2026-12-10-tinker-federal-credit-union-svp-organizational-change-management-and-internal-c",
-      "2026-12-09-nutmeg-state-financial-credit-union-vp-member-experience-and-digital-delivery",
-      "2026-12-09-vystar-credit-union-regional-vp",
-      "2026-12-09-schoolsfirst-federal-credit-union-vp-cards-and-atm-services",
-      "2026-12-09-allegacy-financial-federal-credit-union-svp-enterprise-technology",
+      "2026-12-07-great-meadow-federal-credit-union-vp-lending",
+      "2026-12-07-great-meadow-federal-credit-union-vp-retail",
+      "2026-12-04-chartway-federal-credit-union-vp-real-estate-lending",
+      "2026-12-04-del-norte-credit-union-vp-treasury",
+      "2026-12-03-1st-community-credit-union-president-and-ceo",
+      "2026-12-03-purdue-federal-credit-union-chief-technology-officer",
+      "2026-12-03-firefighters-first-federal-credit-union-vp-growth",
+      "2026-12-02-first-service-credit-union-vp-talent-acquisition-and-development",
+      "2026-12-02-dort-financial-credit-union-vp-information-systems",
+      "2026-12-01-santa-cruz-community-credit-union-president-and-ceo",
       "2026-12-08-dfcu-financial-credit-union-vp-deposit-operations",
-      "2026-12-08-schoolsfirst-federal-credit-union-vp-payment-services",
-      "2026-12-08-pacific-service-credit-union-svp-strategic-marketing",
-      "2026-12-07-vibrant-credit-union-svp-lending-programs-equipment",
-      "2026-12-07-highway-alliance-credit-union-president-and-ceo"
+      "2026-11-23-dfcu-financial-credit-union-vp-application-development",
+      "2026-12-10-tinker-federal-credit-union-svp-organizational-change-management-and-internal-c",
+      "2026-10-21-landmark-credit-union-vp-it-platforms"
     ],
-    "reviewed": 3,
+    "reviewed": 0,
     "rejected": []
   },
   "last_collect": "2026-12-25T20:13:52-05:00",
