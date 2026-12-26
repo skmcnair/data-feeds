@@ -1,0 +1,236 @@
+{
+  "feed": "exec-jobs",
+  "run": {
+    "started": "2026-12-26T02:42:00-05:00",
+    "finished": "2026-12-26T03:04:00-05:00",
+    "searches": 81,
+    "errors": [
+      "Careers sweep run from a temporary corrected copy again (ADP returns 20 jobs a page whatever is asked; Workday returns its total only on page 1); tools/careers_sweep.py still needs that fix",
+      "Workday refused us today (HTTP 403: SECU NC, BECU, Broadview, CEFCU, Virginia CU, Service CU, Truliant, WSECU, TDECU, Georgia's Own, Connexus, GTE, JSC, LGE; HTTP 500: RBFCU, Redstone, APGFCU; Wescom 422), and UKG Ready refused all 21 of its boards (HTTP 403: Robins, iThink, Lighthouse, Texas Trust, Bay, Quorum, Wright Patman, Sidney, LAFCU, TopLine, Midwest America, Community Choice, InTouch, Verity, UMassFive, Central Willamette, Embold, Openland, Simplicity, Westerly, Security First), again on a retry four minutes later. freehire.me's public copies were searched for new VP-and-up jobs there instead (that found VyStar's SVP, Marketing Strategy and Member Engagement)",
+      "iCIMS unreachable for an eighth day (proxy 502, 19 credit union boards), so these rows were not re-checked: Patelco VP, Financial Risk, VP, Consumer Lending and VP, Home Loans; GreenState VP, Technology Solutions; FedEx Employees VP, Branch Operations; Global SVP, Special Credits; UNFCU VP, Investment Management; Logix VP, Commercial Lending. freehire still lists them, but its copies were last refreshed Dec 13-14. Also failed: ELGA careers page and Three Rivers (Paycor) timed out, NCPD and Freedom Northwest careers pages 404, Greater Texas, APCI and First New York 403",
+      "First Tech's 7 rows not re-checked: no job-site copy dated on or after Nov 26 (only undated copies or relative ages); the 30-day rule closes them from Dec 27",
+      "Dayforce boards read in a browser for DFCU, Tinker and Landmark, and Chartway's csod posting: DFCU's two VP rows, Tinker's SVP and Landmark's VP, IT Platforms are live; Landmark posted a second SVP, Commercial Banking Team Lead (Madison). Fort Bragg FCU's Paycor board mapped (its careers page now hands off there)",
+      "Not added: board producer and subsidiary roles as before (Apple Regional VP Commercial Lending, California CU, Fairwinds, CoVantage, Dupaco, First Community TX, Columbia and Freedom First lenders; Keesler EverSouth, ORNL 7 Mortgage), De Novo Bank CFO (a bank), Navari COO (a CUSO); Salal VP Controller (its posting says closed); an East Lansing, MI VP of Lending on Paycor (the credit union isn't named); Beem and Community Savings (Canada) and GMCU (Australia) roles; an ADP SVP, Credit Risk & Policy at an employer that isn't a credit union",
+      "Job-site lookups (59 credit unions): no current, dated VP-and-up copy found. Undated leads: Bank-Fund Staff VP, Emerging Technologies and VP, Treasurer; Mission Fed Branch Support VP, Operations; Tinker Chief Experience Officer and DFCU VP, Associate General Counsel and Market President (none on their own boards today); Landmark VP, Analytics & AI; Central One CIO; Heritage Family CHRO; Texell CRO and CFO; Star One VP Marketing; Wright-Patt VP, Internal Audit; Golden 1 VP, CISO; Suncoast CFO and VP Project Management; Wings VP Treasurer",
+      "News sweep (Dec 23-26): no new searches announced and no hires matching an open row. CUES pages 1-2 (stored copy from Dec 25): everything at VP and above already tracked",
+      "Logos: added CapEd, Fort Bragg FCU (white) and Universal 1; Independence Teachers still has no logo (its site refuses us until mid-January)",
+      "add_repo tool not offered in this session (the repo was already in scope); cloned with git directly. CUES read with WebFetch after a search. Web searches: about 81 of 200 (59 of them job-site lookups)"
+    ]
+  },
+  "reviewed": [],
+  "adds": [
+    {
+      "fields": {
+        "posted": "2026-12-23",
+        "organization": "VyStar Credit Union",
+        "title": "SVP, Marketing Strategy and Member Engagement",
+        "level": "EVP / SVP / VP",
+        "function": "Marketing",
+        "status": "Open",
+        "job_location": "Jacksonville, FL",
+        "job_url": "https://freehire.me/jobs/svp-marketing-strategy-and-member-engagement-vystar-credit-union-4x7bnk7x",
+        "size_band": "$5B+",
+        "city": "Jacksonville",
+        "state": "FL",
+        "org_assets": 14437.0,
+        "org_members": 1033625,
+        "assets_as_of": "Q3 2026",
+        "notes": "Requires relocation to Jacksonville; VyStar's own careers site couldn't be read, seen on a job site."
+      },
+      "sources": [
+        {
+          "label": "freehire copy of VyStar's Workday posting",
+          "url": "https://freehire.me/jobs/svp-marketing-strategy-and-member-engagement-vystar-credit-union-4x7bnk7x",
+          "type": "aggregator"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68490",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "size_band": 1,
+        "city": 1,
+        "state": 1
+      },
+      "org_slugs": {
+        "organization": "vystar"
+      }
+    },
+    {
+      "fields": {
+        "posted": "2026-12-23",
+        "organization": "Capital Educators Federal Credit Union",
+        "title": "VP, Credit Administration",
+        "level": "EVP / SVP / VP",
+        "function": "Lending",
+        "status": "Open",
+        "job_location": "Meridian, ID",
+        "job_url": "https://www.paycomonline.net/v4/ats/web.php/portal/c0a785825e790f6647e657e36f50fda2/jobs/650227",
+        "size_band": "$1B-$5B",
+        "city": "Meridian",
+        "state": "ID",
+        "org_assets": 1305.7,
+        "org_members": 98465,
+        "assets_as_of": "Q3 2026",
+        "notes": "Oversees credit administration, underwriting and commercial loan operations."
+      },
+      "sources": [
+        {
+          "label": "CapEd careers (Paycom)",
+          "url": "https://www.paycomonline.net/v4/ats/web.php/portal/c0a785825e790f6647e657e36f50fda2/jobs/650227",
+          "type": "primary"
+        },
+        {
+          "label": "freehire copy of CapEd's posting",
+          "url": "https://freehire.me/jobs/vp-of-credit-administration-caped-credit-union-doj5cuqr",
+          "type": "aggregator"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/1040",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "org_assets": 2,
+        "org_members": 2,
+        "assets_as_of": 2,
+        "size_band": 2,
+        "city": 2,
+        "state": 2,
+        "posted": 1
+      },
+      "org_slugs": {
+        "organization": "caped"
+      }
+    },
+    {
+      "fields": {
+        "posted": "2026-12-23",
+        "organization": "Fort Bragg Federal Credit Union",
+        "title": "SVP, Finance",
+        "level": "EVP / SVP / VP",
+        "function": "Finance",
+        "status": "Open",
+        "work_mode": "On-site",
+        "job_location": "Fort Bragg, NC",
+        "job_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0177084f3a274f1b&id=8a78859fa2397f4601a29efa6d320d5d",
+        "size_band": "$500M-$1B",
+        "city": "Fort Bragg",
+        "state": "NC",
+        "org_assets": 692.1,
+        "org_members": 34483,
+        "assets_as_of": "Q3 2026",
+        "notes": "Also oversees collections and human resources."
+      },
+      "sources": [
+        {
+          "label": "Fort Bragg FCU careers (Paycor)",
+          "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0177084f3a274f1b&id=8a78859fa2397f4601a29efa6d320d5d",
+          "type": "primary"
+        },
+        {
+          "label": "freehire copy of the posting",
+          "url": "https://freehire.me/jobs/senior-vice-president-finance-fort-liberty-federal-credit-union-xew2ippf",
+          "type": "aggregator"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/13690",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "org_assets": 2,
+        "org_members": 2,
+        "assets_as_of": 2,
+        "size_band": 2,
+        "city": 2,
+        "state": 2,
+        "posted": 1
+      },
+      "org_slugs": {
+        "organization": "fort-bragg-fcu"
+      }
+    },
+    {
+      "fields": {
+        "posted": "2026-10-29",
+        "organization": "Universal 1 Credit Union",
+        "title": "Chief Human Resources Officer",
+        "level": "C-suite",
+        "function": "People",
+        "status": "Open",
+        "work_mode": "On-site",
+        "job_location": "Dayton, OH",
+        "job_url": "https://u1cu.isolvedhire.com/jobs/1894401",
+        "size_band": "Under $500M",
+        "city": "Dayton",
+        "state": "OH",
+        "org_assets": 416.4,
+        "org_members": 37370,
+        "assets_as_of": "Q3 2026"
+      },
+      "sources": [
+        {
+          "label": "Universal 1 careers (isolved)",
+          "url": "https://u1cu.isolvedhire.com/jobs/1894401",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/64970",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "size_band": 1,
+        "city": 1,
+        "state": 1
+      },
+      "org_slugs": {
+        "organization": "universal-1"
+      }
+    }
+  ],
+  "updates": [
+    {
+      "id": "2026-07-23-landmark-credit-union-svp-commercial-banking-team-lead",
+      "set": {
+        "notes": "Two openings: one leading the Green Bay and northern Wisconsin lenders, and a second based in Madison, posted Dec 21, 2026."
+      },
+      "note": "Landmark posted a second SVP, Commercial Banking Team Lead opening, based in Madison, on Dec 21, 2026",
+      "sources": [
+        {
+          "label": "Landmark careers (Dayforce), Madison posting",
+          "url": "https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19517",
+          "type": "primary"
+        }
+      ]
+    }
+  ],
+  "rechecked": [
+    "2026-12-07-great-meadow-federal-credit-union-vp-lending",
+    "2026-12-07-great-meadow-federal-credit-union-vp-retail",
+    "2026-12-04-chartway-federal-credit-union-vp-real-estate-lending",
+    "2026-12-04-del-norte-credit-union-vp-treasury",
+    "2026-12-03-1st-community-credit-union-president-and-ceo",
+    "2026-12-03-purdue-federal-credit-union-chief-technology-officer",
+    "2026-12-03-firefighters-first-federal-credit-union-vp-growth",
+    "2026-12-02-first-service-credit-union-vp-talent-acquisition-and-development",
+    "2026-12-02-dort-financial-credit-union-vp-information-systems",
+    "2026-12-01-santa-cruz-community-credit-union-president-and-ceo",
+    "2026-12-08-dfcu-financial-credit-union-vp-deposit-operations",
+    "2026-11-23-dfcu-financial-credit-union-vp-application-development",
+    "2026-12-10-tinker-federal-credit-union-svp-organizational-change-management-and-internal-c",
+    "2026-10-21-landmark-credit-union-vp-it-platforms"
+  ]
+}
