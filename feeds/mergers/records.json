@@ -299,7 +299,7 @@
       ],
       "added": "2026-12-03",
       "updated": "2026-12-17",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-26",
       "org_slugs": {
         "acquirer": "cornerstone-community-fcu",
         "partner": "alliance-niagara-fcu"
@@ -609,7 +609,7 @@
       ],
       "added": "2026-12-09",
       "updated": "2026-12-11",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-26",
       "org_slugs": {
         "acquirer": "vystar",
         "partner": "sharonview"
@@ -853,7 +853,7 @@
       ],
       "added": "2026-12-15",
       "updated": "2026-12-17",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-26",
       "org_slugs": {
         "acquirer": "science-park-fcu",
         "partner": "trumbull-cu"
@@ -1318,7 +1318,7 @@
       ],
       "added": "2026-12-19",
       "updated": "2026-12-24",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-26",
       "org_slugs": {
         "acquirer": "afn-cu",
         "partner": "kief-cu"
@@ -1521,7 +1521,7 @@
         "acquirer": "Sunmark Credit Union",
         "partner": "Directors Choice Credit Union",
         "deal_type": "CU merger",
-        "status": "Announced",
+        "status": "Approved",
         "expected_close": "Q4 2026",
         "member_vote": "2026-12-21",
         "completed": null,
@@ -1537,7 +1537,7 @@
         "size_as_of": "Q3 2026",
         "state": "NY",
         "partner_state": "NY",
-        "notes": "Directors Choice serves funeral directors. NY DFS received the merger application Nov 4, 2026 (comment period ended Dec 7, 2026). Directors Choice members voted on Dec 21, 2026; no result was posted by Dec 22. Sunmark's page for Directors Choice members (checked Dec 22, 2026) says the Directors Choice location closes Dec 31, 2026; members switch to Sunmark Mastercard debit cards on Jan 4, 2027 (neither card works Dec 31 to Jan 3) and receive Sunmark statements from January 2027. Directors Choice members can use Sunmark's 15 financial centers.",
+        "notes": "Directors Choice serves funeral directors. NY DFS received the merger application Nov 4, 2026 (comment period ended Dec 7, 2026) and approved it on Dec 11, 2026: Directors Choice merges with and into Sunmark, under the Sunmark name (DFS Weekly Banking Bulletin, Dec 18, 2026). Directors Choice members voted on Dec 21, 2026; no result had been posted by Dec 26. Sunmark's page for Directors Choice members (checked Dec 26, 2026) says the Directors Choice location closes Dec 31, 2026; members switch to Sunmark Mastercard debit cards on Jan 4, 2027 (neither card works Dec 31 to Jan 3) and receive Sunmark statements from January 2027. Directors Choice members can use Sunmark's 15 financial centers.",
         "acquirer_city": "Latham",
         "partner_city": "Albany",
         "acquirer_ceo": "Jerilee Beaudoin",
@@ -1545,7 +1545,7 @@
         "combined_members": 90435,
         "combined_locations": 18,
         "footprint": "NY",
-        "next_steps": "Confirmation of the Dec 21, 2026 Directors Choice member vote result and NY DFS approval"
+        "next_steps": "Confirmation of the Dec 21, 2026 Directors Choice member vote result"
       },
       "sources": [
         {
@@ -1582,6 +1582,11 @@
           "label": "Sunmark CU page for Directors Choice members (checked Dec 22, 2026)",
           "url": "https://www.sunmark.org/join/dccu",
           "type": "primary"
+        },
+        {
+          "label": "NY DFS Weekly Banking Bulletin, Dec 18, 2026 (merger approved Dec 11, 2026)",
+          "url": "https://www.dfs.ny.gov/reports_and_publications/weekly-bulletins/wb20261218",
+          "type": "regulator"
         }
       ],
       "field_sources": {
@@ -1589,7 +1594,7 @@
         "acquirer": 0,
         "partner": 0,
         "deal_type": 0,
-        "status": 0,
+        "status": 7,
         "expected_close": 0,
         "partner_members": 3,
         "acquirer_assets": 2,
@@ -1610,8 +1615,8 @@
         "footprint": 4,
         "ceo": 2,
         "member_vote": 1,
-        "next_steps": 6,
-        "notes": 6
+        "next_steps": 7,
+        "notes": 7
       },
       "history": [
         {
@@ -1722,11 +1727,36 @@
           "sources": [
             "https://www.sunmark.org/join/dccu"
           ]
+        },
+        {
+          "date": "2026-12-26",
+          "note": "NY DFS approved the merger on Dec 11, 2026; status now Approved. Directors Choice's Dec 21 vote result not yet posted.",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Announced",
+              "new": "Approved"
+            },
+            {
+              "field": "next_steps",
+              "old": "Confirmation of the Dec 21, 2026 Directors Choice member vote result and NY DFS approval",
+              "new": "Confirmation of the Dec 21, 2026 Directors Choice member vote result"
+            },
+            {
+              "field": "notes",
+              "old": "Directors Choice serves funeral directors. NY DFS received the merger application Nov 4, 2026 (comment period ended Dec 7, 2026). Directors Choice members voted on Dec 21, 2026; no result was posted by Dec 22. Sunmark's page for Directors Choice members (checked Dec 22, 2026) says the Directors Choice location closes Dec 31, 2026; members switch to Sunmark Mastercard debit cards on Jan 4, 2027 (neither card works Dec 31 to Jan 3) and receive Sunmark statements from January 2027. Directors Choice members can use Sunmark's 15 financial centers.",
+              "new": "Directors Choice serves funeral directors. NY DFS received the merger application Nov 4, 2026 (comment period ended Dec 7, 2026) and approved it on Dec 11, 2026: Directors Choice merges with and into Sunmark, under the Sunmark name (DFS Weekly Banking Bulletin, Dec 18, 2026). Directors Choice members voted on Dec 21, 2026; no result had been posted by Dec 26. Sunmark's page for Directors Choice members (checked Dec 26, 2026) says the Directors Choice location closes Dec 31, 2026; members switch to Sunmark Mastercard debit cards on Jan 4, 2027 (neither card works Dec 31 to Jan 3) and receive Sunmark statements from January 2027. Directors Choice members can use Sunmark's 15 financial centers."
+            }
+          ],
+          "sources": [
+            "https://www.dfs.ny.gov/reports_and_publications/weekly-bulletins/wb20261218",
+            "https://www.sunmark.org/join/dccu"
+          ]
         }
       ],
       "added": "2026-11-21",
-      "updated": "2026-12-22",
-      "last_checked": "2026-12-24",
+      "updated": "2026-12-26",
+      "last_checked": "2026-12-26",
       "org_slugs": {
         "acquirer": "sunmark",
         "partner": "directors-choice-cu"
@@ -2391,7 +2421,7 @@
       ],
       "added": "2026-12-02",
       "updated": "2026-12-02",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-26",
       "org_slugs": {
         "acquirer": "tap-fcu",
         "partner": "alamo-city-cu"
@@ -2572,7 +2602,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-26",
       "org_slugs": {
         "acquirer": "penair",
         "partner": "fort-mcclellan-cu"
@@ -2797,7 +2827,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-07",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-26",
       "org_slugs": {
         "acquirer": "dfcu-financial",
         "partner": "gulfside-bank"
@@ -3085,7 +3115,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-15",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-26",
       "org_slugs": {
         "acquirer": "communityamerica",
         "partner": "westreet-cu"
@@ -3224,7 +3254,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-26",
       "org_slugs": {
         "acquirer": "msufcu",
         "partner": "ufcu"
@@ -3423,7 +3453,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-19",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-26",
       "org_slugs": {
         "acquirer": "first-responders-cu",
         "partner": "lynn-firemen-s-fcu"
@@ -9971,7 +10001,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-12",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-26",
       "org_slugs": {
         "acquirer": "becu",
         "partner": "safe-cu"
@@ -10744,7 +10774,7 @@
       ],
       "added": "2026-12-23",
       "updated": "2026-12-23",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-26",
       "org_slugs": {
         "acquirer": "great-plains-fcu-mo",
         "partner": "salina-municipal-cu"
@@ -11674,7 +11704,7 @@
       ],
       "added": "2026-12-03",
       "updated": "2026-12-05",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-26",
       "org_slugs": {
         "acquirer": "gfa-fcu",
         "partner": "ngm-employees-fcu"
@@ -11761,7 +11791,7 @@
       ],
       "added": "2026-12-03",
       "updated": "2026-12-20",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-26",
       "org_slugs": {
         "acquirer": "cu1",
         "partner": "on-the-grid-financial-fcu"
@@ -11827,7 +11857,7 @@
       ],
       "added": "2026-12-03",
       "updated": "2026-12-03",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-26",
       "org_slugs": {
         "acquirer": "united-community-cu",
         "partner": "quincy-postal-employees-cu"
@@ -11917,7 +11947,7 @@
       ],
       "added": "2026-12-02",
       "updated": "2026-12-02",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-26",
       "org_slugs": {
         "acquirer": "arkansas-fcu",
         "partner": "nlr-educators-fcu"
@@ -13431,7 +13461,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-26",
       "org_slugs": {
         "acquirer": "allegent",
         "partner": "penn-hills-municipal-fcu"
@@ -13583,7 +13613,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-26",
       "org_slugs": {
         "acquirer": "sterling-fcu",
         "partner": "fort-morgan-schools-fcu"
@@ -13805,7 +13835,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-17",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-26",
       "org_slugs": {
         "acquirer": "nuvision",
         "partner": "dow-great-western-cu"
@@ -13959,7 +13989,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-26",
       "org_slugs": {
         "acquirer": "sharefax",
         "partner": "members-trust-fcu"
@@ -14113,7 +14143,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-26",
       "org_slugs": {
         "acquirer": "agriculture-fcu",
         "partner": "nrcs-fcu"
@@ -14267,7 +14297,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-26",
       "org_slugs": {
         "acquirer": "healthcare-systems-fcu",
         "partner": "summit-hampton-roads-fcu"
@@ -14464,7 +14494,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-16",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-26",
       "org_slugs": {
         "acquirer": "cy-fair-fcu",
         "partner": "baker-hughes-fcu"
@@ -16074,7 +16104,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-07",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-26",
       "org_slugs": {
         "acquirer": "tech-cu",
         "partner": "great-horizons-fcu"
