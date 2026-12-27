@@ -4250,7 +4250,7 @@
       ],
       "added": "2026-12-02",
       "updated": "2026-12-02",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-27",
       "org_slugs": {
         "organization": "illinois-educators-cu"
       }
@@ -4307,7 +4307,7 @@
       ],
       "added": "2026-12-02",
       "updated": "2026-12-02",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-27",
       "org_slugs": {
         "organization": "feliciana-fcu"
       }
@@ -4442,7 +4442,7 @@
       ],
       "added": "2026-12-02",
       "updated": "2026-12-02",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-27",
       "org_slugs": {
         "organization": "magnifi-financial"
       }
@@ -4586,7 +4586,7 @@
       ],
       "added": "2026-12-21",
       "updated": "2026-12-21",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-27",
       "org_slugs": {
         "organization": "oucu-financial"
       }
@@ -4709,7 +4709,7 @@
       ],
       "added": "2026-12-01",
       "updated": "2026-12-01",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-27",
       "org_slugs": {
         "organization": "safe-fcu"
       }
@@ -4823,7 +4823,7 @@
       ],
       "added": "2026-11-27",
       "updated": "2026-11-27",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-27",
       "org_slugs": {
         "organization": "penfed"
       }
@@ -4889,7 +4889,7 @@
       ],
       "added": "2026-12-16",
       "updated": "2026-12-16",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-27",
       "org_slugs": {
         "organization": "4u-cu"
       }
@@ -4957,7 +4957,7 @@
       ],
       "added": "2026-12-16",
       "updated": "2026-12-16",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-27",
       "org_slugs": {
         "organization": "nuvision"
       }
@@ -4984,7 +4984,7 @@
         "org_assets": 815.6,
         "org_members": 60807,
         "assets_as_of": "Q3 2026",
-        "notes": null
+        "notes": "The posting now titles the role VP of Business Banking."
       },
       "sources": [
         {
@@ -5004,17 +5004,32 @@
         "assets_as_of": 1,
         "size_band": 1,
         "city": 1,
-        "state": 1
+        "state": 1,
+        "notes": 0
       },
       "history": [
         {
           "date": "2026-11-26",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-27",
+          "note": "Family Trust's posting is still live, now titled VP of Business Banking",
+          "changes": [
+            {
+              "field": "notes",
+              "old": null,
+              "new": "The posting now titles the role VP of Business Banking."
+            }
+          ],
+          "sources": [
+            "https://recruiting.ultipro.com/FAM1008FTCU/JobBoard/d21e36c0-b891-4754-ba58-ed71e30bdaad/OpportunityDetail?opportunityId=8442f51c-1879-4131-bdee-fe701ce1c280"
+          ]
         }
       ],
       "added": "2026-11-26",
-      "updated": "2026-11-26",
-      "last_checked": "2026-12-21",
+      "updated": "2026-12-27",
+      "last_checked": "2026-12-27",
       "org_slugs": {
         "organization": "family-trust"
       }
@@ -5080,7 +5095,7 @@
       ],
       "added": "2026-12-16",
       "updated": "2026-12-16",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-27",
       "org_slugs": {
         "organization": "mazuma"
       }
@@ -6582,8 +6597,8 @@
         "title": "VP, Analytics CoE & LoB Enablement",
         "level": "EVP / SVP / VP",
         "function": "Technology",
-        "status": "Open",
-        "closed": null,
+        "status": "Closed",
+        "closed": "2026-12-27",
         "filled_by": null,
         "search_firm": null,
         "pay_range": "$250K-$300K",
@@ -6608,6 +6623,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/23521",
           "type": "regulator"
+        },
+        {
+          "label": "First Tech's former Jobvite board (no longer valid)",
+          "url": "https://jobs.jobvite.com/firsttechfed/jobs",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -6616,17 +6636,39 @@
         "assets_as_of": 1,
         "size_band": 1,
         "city": 1,
-        "state": 1
+        "state": 1,
+        "status": 0,
+        "closed": 0
       },
       "history": [
         {
           "date": "2026-11-25",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-27",
+          "note": "No current job-site copy for 30 days and First Tech's own careers site can't be read; no hire announced",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Closed"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-12-27"
+            }
+          ],
+          "sources": [
+            "https://www.careerbuilder.com/job-details/vp-analytics-coe-lob-enablement-hillsboro-or--c5dc040a-4cf3-4d1f-8d27-b80b15c54a99",
+            "https://jobs.jobvite.com/firsttechfed/jobs"
+          ]
         }
       ],
       "added": "2026-11-25",
-      "updated": "2026-11-25",
-      "last_checked": "2026-12-05",
+      "updated": "2026-12-27",
+      "last_checked": "2026-12-27",
       "org_slugs": {
         "organization": "first-tech-fcu"
       }
@@ -7094,8 +7136,8 @@
         "title": "VP, Consumer Lending (Indirect Auto Lending)",
         "level": "EVP / SVP / VP",
         "function": "Lending",
-        "status": "Open",
-        "closed": null,
+        "status": "Closed",
+        "closed": "2026-12-27",
         "filled_by": null,
         "search_firm": null,
         "pay_range": "$200K-$240K",
@@ -7120,6 +7162,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/23521",
           "type": "regulator"
+        },
+        {
+          "label": "First Tech's former Jobvite board (no longer valid)",
+          "url": "https://jobs.jobvite.com/firsttechfed/jobs",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -7128,17 +7175,39 @@
         "assets_as_of": 1,
         "size_band": 1,
         "city": 1,
-        "state": 1
+        "state": 1,
+        "status": 0,
+        "closed": 0
       },
       "history": [
         {
           "date": "2026-11-25",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-27",
+          "note": "No current job-site copy for 30 days and First Tech's own careers site can't be read; no hire announced",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Closed"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-12-27"
+            }
+          ],
+          "sources": [
+            "https://www.monster.com/job-openings/vp-consumer-lending-indirect-auto-lending-hillsboro-or--4ea08087-7663-4664-862b-3d469a83e2f5",
+            "https://jobs.jobvite.com/firsttechfed/jobs"
+          ]
         }
       ],
       "added": "2026-11-25",
-      "updated": "2026-11-25",
-      "last_checked": "2026-12-01",
+      "updated": "2026-12-27",
+      "last_checked": "2026-12-27",
       "org_slugs": {
         "organization": "first-tech-fcu"
       }
@@ -8911,8 +8980,8 @@
         "title": "VP, Payment Operations",
         "level": "EVP / SVP / VP",
         "function": "Operations",
-        "status": "Open",
-        "closed": null,
+        "status": "Closed",
+        "closed": "2026-12-27",
         "filled_by": null,
         "search_firm": null,
         "pay_range": "$184K-$220K",
@@ -8937,6 +9006,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/23521",
           "type": "regulator"
+        },
+        {
+          "label": "First Tech's former Jobvite board (no longer valid)",
+          "url": "https://jobs.jobvite.com/firsttechfed/jobs",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -8956,17 +9030,38 @@
         "pay_range": 0,
         "job_location": 0,
         "work_mode": 0,
-        "notes": 0
+        "notes": 0,
+        "closed": 0
       },
       "history": [
         {
           "date": "2026-11-23",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-27",
+          "note": "No current job-site copy for 30 days and First Tech's own careers site can't be read; no hire announced",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Closed"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-12-27"
+            }
+          ],
+          "sources": [
+            "https://www.ziprecruiter.com/c/First-Tech-Federal-Credit-Union/Job/VP,-Payment-Operations/-in-Hillsboro,OR?jid=2e668d0b6410749a",
+            "https://jobs.jobvite.com/firsttechfed/jobs"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-11-27",
+      "updated": "2026-12-27",
+      "last_checked": "2026-12-27",
       "org_slugs": {
         "organization": "first-tech-fcu"
       }
@@ -13758,8 +13853,8 @@
         "title": "VP, Data Governance",
         "level": "EVP / SVP / VP",
         "function": "Risk & Compliance",
-        "status": "Open",
-        "closed": null,
+        "status": "Closed",
+        "closed": "2026-12-27",
         "filled_by": null,
         "search_firm": null,
         "pay_range": "$221K-$277K",
@@ -13784,6 +13879,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/23521",
           "type": "regulator"
+        },
+        {
+          "label": "First Tech's former Jobvite board (no longer valid)",
+          "url": "https://jobs.jobvite.com/firsttechfed/jobs",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -13802,17 +13902,38 @@
         "posted": 0,
         "pay_range": 0,
         "job_location": 0,
-        "notes": 0
+        "notes": 0,
+        "closed": 0
       },
       "history": [
         {
           "date": "2026-11-23",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-27",
+          "note": "No current job-site copy for 30 days and First Tech's own careers site can't be read; no hire announced",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Closed"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-12-27"
+            }
+          ],
+          "sources": [
+            "https://www.indeed.com/q-vp-credit-union-$146,200-jobs.html",
+            "https://jobs.jobvite.com/firsttechfed/jobs"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-11-27",
+      "updated": "2026-12-27",
+      "last_checked": "2026-12-27",
       "org_slugs": {
         "organization": "first-tech-fcu"
       }
@@ -27403,8 +27524,8 @@
         "title": "SVP, Market Risk Management",
         "level": "EVP / SVP / VP",
         "function": "Risk & Compliance",
-        "status": "Open",
-        "closed": null,
+        "status": "Closed",
+        "closed": "2026-12-27",
         "filled_by": null,
         "search_firm": null,
         "pay_range": "$285K-$325K",
@@ -27429,6 +27550,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/23521",
           "type": "regulator"
+        },
+        {
+          "label": "First Tech's former Jobvite board (no longer valid)",
+          "url": "https://jobs.jobvite.com/firsttechfed/jobs",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -27446,17 +27572,38 @@
         "assets_as_of": 1,
         "pay_range": 0,
         "job_location": 0,
-        "notes": 0
+        "notes": 0,
+        "closed": 0
       },
       "history": [
         {
           "date": "2026-11-23",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-27",
+          "note": "No current job-site copy for 30 days and First Tech's own careers site can't be read; no hire announced",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Closed"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-12-27"
+            }
+          ],
+          "sources": [
+            "https://www.indeed.com/q-First-Tech-Credit-Union-$45,000-jobs.html",
+            "https://jobs.jobvite.com/firsttechfed/jobs"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-11-29",
+      "updated": "2026-12-27",
+      "last_checked": "2026-12-27",
       "org_slugs": {
         "organization": "first-tech-fcu"
       }
@@ -27469,8 +27616,8 @@
         "title": "VP, Total Rewards",
         "level": "EVP / SVP / VP",
         "function": "People",
-        "status": "Open",
-        "closed": null,
+        "status": "Closed",
+        "closed": "2026-12-27",
         "filled_by": null,
         "search_firm": null,
         "pay_range": "$197K-$247K",
@@ -27495,6 +27642,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/23521",
           "type": "regulator"
+        },
+        {
+          "label": "First Tech's former Jobvite board (no longer valid)",
+          "url": "https://jobs.jobvite.com/firsttechfed/jobs",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -27513,17 +27665,38 @@
         "pay_range": 0,
         "job_location": 0,
         "work_mode": 0,
-        "notes": 0
+        "notes": 0,
+        "closed": 0
       },
       "history": [
         {
           "date": "2026-11-23",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-27",
+          "note": "No current job-site copy for 30 days and First Tech's own careers site can't be read; no hire announced",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Closed"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-12-27"
+            }
+          ],
+          "sources": [
+            "https://www.ziprecruiter.com/c/first-tech-federal-credit-union/Job/VP,-Total-Rewards/-in-Marlborough,MA?jid=b98f4fd0c4c5a24f",
+            "https://jobs.jobvite.com/firsttechfed/jobs"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-11-29",
+      "updated": "2026-12-27",
+      "last_checked": "2026-12-27",
       "org_slugs": {
         "organization": "first-tech-fcu"
       }
@@ -27536,8 +27709,8 @@
         "title": "VP, Information Security",
         "level": "EVP / SVP / VP",
         "function": "Technology",
-        "status": "Open",
-        "closed": null,
+        "status": "Closed",
+        "closed": "2026-12-27",
         "filled_by": null,
         "search_firm": null,
         "pay_range": "$221K-$276K",
@@ -27562,6 +27735,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/23521",
           "type": "regulator"
+        },
+        {
+          "label": "First Tech's former Jobvite board (no longer valid)",
+          "url": "https://jobs.jobvite.com/firsttechfed/jobs",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -27580,17 +27758,38 @@
         "pay_range": 0,
         "job_location": 0,
         "work_mode": 0,
-        "notes": 0
+        "notes": 0,
+        "closed": 0
       },
       "history": [
         {
           "date": "2026-11-23",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-27",
+          "note": "No current job-site copy for 30 days and First Tech's own careers site can't be read; no hire announced",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Closed"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-12-27"
+            }
+          ],
+          "sources": [
+            "https://www.ziprecruiter.com/c/First-Tech-Federal-Credit-Union/Job/Vice-President,-Information-Security/-in-Marlborough,MA?jid=b96e473068b5bd3e",
+            "https://jobs.jobvite.com/firsttechfed/jobs"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-11-23",
-      "last_checked": "2026-11-29",
+      "updated": "2026-12-27",
+      "last_checked": "2026-12-27",
       "org_slugs": {
         "organization": "first-tech-fcu"
       }
