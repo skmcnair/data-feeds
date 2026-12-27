@@ -1,0 +1,191 @@
+{
+  "feed": "exec-jobs",
+  "run": {
+    "started": "2026-12-27T02:41:00-05:00",
+    "finished": "2026-12-27T03:03:00-05:00",
+    "searches": 83,
+    "errors": [
+      "Careers sweep run from a temporary corrected copy again (ADP returns 20 jobs a page whatever is asked; Workday returns its total only on page 1); tools/careers_sweep.py still needs that fix",
+      "Careers sweep read 502 of 587 boards. Workday answered today except Wescom (422). Failed: UKG Ready refused all 21 of its boards again (HTTP 403); ApplicantPro was down for 29 boards (HTTP 503, also Salal's VP Controller posting); iCIMS unreachable for a ninth day (proxy 502, 18 boards); isolved (7) and ApplicantPool (4) 503; Fort Bragg FCU's Paycor board timed out; Greater Texas and First New York careers pages 403, NCPD and Freedom Northwest 404",
+      "Not re-checked (iCIMS unreachable): Patelco VP, Financial Risk, VP, Consumer Lending and VP, Home Loans; GreenState VP, Technology Solutions; FedEx Employees VP, Branch Operations; Global SVP Special Credits; UNFCU VP Investment Management; Logix VP Commercial Lending",
+      "First Tech's 7 open rows closed under the 30-day rule: no job-site copy dated on or after Nov 26 (CareerBuilder and Monster copies show only relative ages from stored copies; tealhq, recruiter.com, diversityjobs and jobright copies expired or gone), and First Tech's Jobvite board now redirects to Jobvite's 'invalid' page",
+      "Paycom (4U, Mazuma) and Dayforce (Nuvision) postings read in a headless browser: all three live. Family Trust's VP, Business Services posting is now titled VP of Business Banking (same posting)",
+      "Not added: board producer and subsidiary roles as before (Apple Regional VP Commercial Lending, California CU, Fairwinds, CoVantage, Dupaco, First Community TX, Columbia and Freedom First lenders; VACU's Joyner Fine Properties VP, Keesler EverSouth, ORNL 7 Mortgage President), De Novo Bank CFO (a bank), Navari COO (a CUSO); Salal VP Controller (Salal's board said closed on Dec 26 and is down today). Shanley 'Just Filled' Park CSCO and UCU CTO are already Filled; CUInsight board copies of Waypoint CLO, CU of Richmond CEO and Great Meadow VP Retail are tracked rows. Cornerstone's United Labor CU CEO and Superior Choice CU COO: CareerBuilder stored copies only ('30+ days ago'), still not confirmed",
+      "Job-site lookups (58 credit unions plus First Tech): no current, dated VP-and-up copy found. Undated or stale leads only: Suncoast VP Project Management and CFO; Teachers FCU VP Mortgage Operations; Wright-Patt VP, Assistant General Counsel; PenFed VP, Consumer Banking Business Control and VP, Consumer Direct Mortgage; Golden 1 VP Member Service Contact Center; Via CU EVP (posted May 11, 2026)",
+      "News sweep (Dec 24-27): no new searches announced and no hires matching an open row. Inbox: CU Today's story on Reliant's new CEO Heather Chapman (row already Filled). CUES pages 1-2: everything at VP and above already tracked",
+      "Logos: Independence Teachers CU still has no logo (its only site, on the Independence school district's domain, refuses us until mid-January)",
+      "add_repo tool not offered in this session (the repo was already in scope); cloned with git directly. CUES read with WebFetch after a search. Web searches: about 83 of 200 (59 of them job-site lookups)"
+    ]
+  },
+  "reviewed": [
+    "6e60a05d674a"
+  ],
+  "adds": [],
+  "updates": [
+    {
+      "id": "2026-11-15-first-technology-federal-credit-union-vp-payment-operations",
+      "set": {
+        "status": "Closed",
+        "closed": "2026-12-27"
+      },
+      "note": "No current job-site copy for 30 days and First Tech's own careers site can't be read; no hire announced",
+      "sources": [
+        {
+          "label": "Job-site copy (no current date)",
+          "url": "https://www.ziprecruiter.com/c/First-Tech-Federal-Credit-Union/Job/VP,-Payment-Operations/-in-Hillsboro,OR?jid=2e668d0b6410749a",
+          "type": "aggregator"
+        },
+        {
+          "label": "First Tech's former Jobvite board (no longer valid)",
+          "url": "https://jobs.jobvite.com/firsttechfed/jobs",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-22-first-technology-federal-credit-union-vp-data-governance",
+      "set": {
+        "status": "Closed",
+        "closed": "2026-12-27"
+      },
+      "note": "No current job-site copy for 30 days and First Tech's own careers site can't be read; no hire announced",
+      "sources": [
+        {
+          "label": "Job-site copy (no current date)",
+          "url": "https://www.indeed.com/q-vp-credit-union-$146,200-jobs.html",
+          "type": "aggregator"
+        },
+        {
+          "label": "First Tech's former Jobvite board (no longer valid)",
+          "url": "https://jobs.jobvite.com/firsttechfed/jobs",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "undated-first-technology-federal-credit-union-svp-market-risk-management",
+      "set": {
+        "status": "Closed",
+        "closed": "2026-12-27"
+      },
+      "note": "No current job-site copy for 30 days and First Tech's own careers site can't be read; no hire announced",
+      "sources": [
+        {
+          "label": "Job-site copy (no current date)",
+          "url": "https://www.indeed.com/q-First-Tech-Credit-Union-$45,000-jobs.html",
+          "type": "aggregator"
+        },
+        {
+          "label": "First Tech's former Jobvite board (no longer valid)",
+          "url": "https://jobs.jobvite.com/firsttechfed/jobs",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "undated-first-technology-federal-credit-union-vp-total-rewards",
+      "set": {
+        "status": "Closed",
+        "closed": "2026-12-27"
+      },
+      "note": "No current job-site copy for 30 days and First Tech's own careers site can't be read; no hire announced",
+      "sources": [
+        {
+          "label": "Job-site copy (no current date)",
+          "url": "https://www.ziprecruiter.com/c/first-tech-federal-credit-union/Job/VP,-Total-Rewards/-in-Marlborough,MA?jid=b98f4fd0c4c5a24f",
+          "type": "aggregator"
+        },
+        {
+          "label": "First Tech's former Jobvite board (no longer valid)",
+          "url": "https://jobs.jobvite.com/firsttechfed/jobs",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "undated-first-technology-federal-credit-union-vp-information-security",
+      "set": {
+        "status": "Closed",
+        "closed": "2026-12-27"
+      },
+      "note": "No current job-site copy for 30 days and First Tech's own careers site can't be read; no hire announced",
+      "sources": [
+        {
+          "label": "Job-site copy (no current date)",
+          "url": "https://www.ziprecruiter.com/c/First-Tech-Federal-Credit-Union/Job/Vice-President,-Information-Security/-in-Marlborough,MA?jid=b96e473068b5bd3e",
+          "type": "aggregator"
+        },
+        {
+          "label": "First Tech's former Jobvite board (no longer valid)",
+          "url": "https://jobs.jobvite.com/firsttechfed/jobs",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-20-first-technology-federal-credit-union-vp-consumer-lending-indirect-auto-lending",
+      "set": {
+        "status": "Closed",
+        "closed": "2026-12-27"
+      },
+      "note": "No current job-site copy for 30 days and First Tech's own careers site can't be read; no hire announced",
+      "sources": [
+        {
+          "label": "Job-site copy (no current date)",
+          "url": "https://www.monster.com/job-openings/vp-consumer-lending-indirect-auto-lending-hillsboro-or--4ea08087-7663-4664-862b-3d469a83e2f5",
+          "type": "aggregator"
+        },
+        {
+          "label": "First Tech's former Jobvite board (no longer valid)",
+          "url": "https://jobs.jobvite.com/firsttechfed/jobs",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-21-first-technology-federal-credit-union-vp-analytics-coe-and-lob-enablement",
+      "set": {
+        "status": "Closed",
+        "closed": "2026-12-27"
+      },
+      "note": "No current job-site copy for 30 days and First Tech's own careers site can't be read; no hire announced",
+      "sources": [
+        {
+          "label": "Job-site copy (no current date)",
+          "url": "https://www.careerbuilder.com/job-details/vp-analytics-coe-lob-enablement-hillsboro-or--c5dc040a-4cf3-4d1f-8d27-b80b15c54a99",
+          "type": "aggregator"
+        },
+        {
+          "label": "First Tech's former Jobvite board (no longer valid)",
+          "url": "https://jobs.jobvite.com/firsttechfed/jobs",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-25-family-trust-federal-credit-union-vp-business-services",
+      "set": {
+        "notes": "The posting now titles the role VP of Business Banking."
+      },
+      "note": "Family Trust's posting is still live, now titled VP of Business Banking",
+      "sources": [
+        {
+          "label": "Family Trust careers (UKG)",
+          "url": "https://recruiting.ultipro.com/FAM1008FTCU/JobBoard/d21e36c0-b891-4754-ba58-ed71e30bdaad/OpportunityDetail?opportunityId=8442f51c-1879-4131-bdee-fe701ce1c280",
+          "type": "primary"
+        }
+      ]
+    }
+  ],
+  "rechecked": [
+    "2026-12-01-illinois-educators-credit-union-president-and-ceo",
+    "2026-12-01-feliciana-federal-credit-union-president-and-ceo",
+    "2026-12-01-magnifi-financial-credit-union-vp-sba-lending",
+    "2026-11-30-oucu-financial-credit-union-inc-chief-experience-officer",
+    "2026-11-30-safe-federal-credit-union-chief-financial-officer",
+    "2026-11-26-pentagon-federal-credit-union-svp-chief-accounting-officer",
+    "2026-11-25-4u-federal-credit-union-vp-operations",
+    "2026-11-25-nuvision-federal-credit-union-vp-consumer-underwriting",
+    "2026-11-24-mazuma-credit-union-vp-business-banking"
+  ]
+}
