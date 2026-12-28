@@ -1,6 +1,6 @@
 {
  "7-17-cu": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-28",
   "file": "7-17-cu-v2.png",
   "live_sig": [
    [
@@ -14,62 +14,62 @@
   "reviewed": "2026-12-07"
  },
  "abe-fcu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "abe-fcu-v1.png",
   "result": "current"
  },
  "afena-fcu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "afena-fcu-v1.png",
   "result": "current"
  },
  "all-one": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "all-one-v1.png",
   "result": "current"
  },
  "altura-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "altura-cu-v1.png",
   "result": "current"
  },
  "american-eagle": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "confirmed": {
    "date": "2026-11-09",
    "source": "https://www.prnewswire.com/news-releases/american-eagle-financial-credit-union-expands-leadership-team-to-enhance-innovation-growth-and-member-experience-initiatives-302933483.html"
   },
   "file": "american-eagle-v1.png",
-  "note": "site refused us on 2026-11-22 (403); not asked again for 30 days; matches https://www.prnewswire.com/news-releases/american-eagle-financial-credit-union-expands-leadership-team-to-enhance-innovation-growth-and-member-experience-initiatives-302933483.html (2026-11-09)",
+  "note": "site 403 (Cloudflare bot check); matches https://www.prnewswire.com/news-releases/american-eagle-financial-credit-union-expands-leadership-team-to-enhance-innovation-growth-and-member-experience-initiatives-302933483.html (2026-11-09)",
   "result": "confirmed"
  },
  "andrews-fcu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "andrews-fcu-v1.png",
   "result": "current"
  },
  "apgfcu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "apgfcu-v1.png",
   "result": "current"
  },
  "arsenal-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "arsenal-cu-v1.png",
   "result": "current"
  },
  "aurora-fcu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "aurora-fcu-v1.png",
   "result": "current"
  },
  "bcu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "bcu-v1.png",
   "result": "current"
  },
  "belco": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "confirmed": {
    "date": "2026-12-02",
    "source": "https://belco.org/"
@@ -78,28 +78,48 @@
   "result": "current"
  },
  "brightstar-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "brightstar-cu-v1.png",
   "note": "site refused us on 2026-12-07 (403); not asked again for 30 days; source undated",
   "result": "BLOCKED"
  },
  "charter-oak-fcu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "charter-oak-fcu-v1.png",
   "result": "current"
  },
  "chartway": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "chartway-v1.png",
   "result": "current"
  },
+ "citadel-fcu": {
+  "file": "citadel-fcu-v1.png",
+  "live_sig": [
+   [
+    "355a595a3b6a2a9a629a2d660d421e322bbad250242b26cb1127e178fcc00f01",
+    0.587
+   ],
+   [
+    "8121c58023a0846493e2765078b171a4604cfb00e3d2a2d263927393b1b0e392",
+    1.6
+   ],
+   [
+    "6680eb40a960ab4687b99526b156ab5ec92cb424b6369a55d3c8d720d1403b40",
+    2.297
+   ]
+  ],
+  "note": "Live header (.l-header__logo in /css/main.css) still uses /images/assets/citadel-logo.svg, the saved logo's source; checked 2026-12-28. Only a white-text version is used in the header",
+  "ok": true,
+  "reviewed": "2026-12-28"
+ },
  "clearwater-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "clearwater-cu-v1.png",
   "result": "current"
  },
  "consumers-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "consumers-cu-v3.png",
   "live_sig": [
    [
@@ -114,53 +134,53 @@
   "result": "current"
  },
  "consumers-cu-mi": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "consumers-cu-mi-v1.png",
   "result": "current"
  },
  "credit-union-one": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "confirmed": {
    "date": "2026-12-14",
    "source": "https://www.cuone.org/"
   },
   "file": "credit-union-one-v1.png",
-  "note": "site 403 (Cloudflare bot check); source undated",
+  "note": "site refused us on 2026-12-21 (403); not asked again for 30 days; matches https://www.cuone.org/ (2026-12-14)",
   "result": "confirmed"
  },
  "elevations-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "elevations-cu-v1.png",
   "note": "site refused us on 2026-12-19 (403); not asked again for 30 days; source undated",
   "result": "BLOCKED"
  },
  "excite-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "excite-cu-v1.png",
   "result": "current"
  },
  "fairwinds": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "fairwinds-v1.png",
   "result": "current"
  },
  "fedchoice-fcu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "fedchoice-fcu-v1.png",
   "result": "current"
  },
  "financial-center": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "confirmed": {
    "date": "2026-11-22",
    "source": "https://healthsavingshub.fcfcu.com/"
   },
   "file": "financial-center-v1.png",
-  "note": "site refused us on 2026-11-22 (403); not asked again for 30 days; matches https://healthsavingshub.fcfcu.com/ (2026-11-22)",
+  "note": "site 403 (Cloudflare bot check); matches https://healthsavingshub.fcfcu.com/ (2026-11-22)",
   "result": "confirmed"
  },
  "financial-partners-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "confirmed": {
    "date": "2026-12-09",
    "source": "https://topworkplaces.com/company/financial-partners-credi/orangecounty/"
@@ -170,19 +190,19 @@
   "result": "confirmed"
  },
  "first-city-cu": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-28",
   "file": "first-city-cu-v1.png",
-  "note": "site 403 (Cloudflare bot check); source undated",
+  "note": "site refused us on 2026-12-22 (403); not asked again for 30 days; source undated",
   "result": "BLOCKED"
  },
  "forum-cu": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-28",
   "file": "forum-cu-v1.png",
-  "note": "site 403; source dated 2021-03-01; confirm against a source from the last 12 months",
+  "note": "site refused us on 2026-12-22 (403); not asked again for 30 days; source dated 2021-03-01; confirm against a source from the last 12 months",
   "result": "STALE-RISK"
  },
  "fox-communities-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "confirmed": {
    "date": "2026-01-19",
    "source": "https://urbanmilwaukee.com/pressrelease/fox-communities-credit-union-expands-with-new-branch-in-brookfield/"
@@ -192,47 +212,47 @@
   "result": "confirmed"
  },
  "fremont-fcu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "fremont-fcu-v1.png",
   "result": "current"
  },
  "georgia-s-own": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "georgia-s-own-v1.png",
   "result": "current"
  },
  "gfa-fcu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "gfa-fcu-v2.png",
   "result": "current"
  },
  "glcu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "glcu-v1.png",
   "result": "current"
  },
  "great-erie-fcu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "great-erie-fcu-v1.png",
   "result": "current"
  },
  "greater-iowa-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "greater-iowa-cu-v1.png",
   "result": "current"
  },
  "gte-financial": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "gte-financial-v1.png",
   "result": "current"
  },
  "homeland": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "homeland-v1.png",
   "result": "current"
  },
  "hvcu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "confirmed": {
    "date": "2026-12-02",
    "source": "https://capitalregionchamber.com/news/hudson-valley-credit-union-announces-promotions-and-new-hire/"
@@ -242,42 +262,42 @@
   "result": "confirmed"
  },
  "independent-fcu": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-28",
   "file": "independent-fcu-v1.png",
   "result": "current"
  },
  "interra": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "interra-v1.png",
   "result": "current"
  },
  "iucu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "iucu-v1.png",
   "result": "current"
  },
  "jeanne-d-arc-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "jeanne-d-arc-cu-v1.png",
   "result": "current"
  },
  "journey-fcu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "journey-fcu-v1.png",
   "result": "current"
  },
  "lafcu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "lafcu-v1.png",
   "result": "current"
  },
  "lake-trust": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "lake-trust-v1.png",
   "result": "current"
  },
  "llcu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "llcu-v1.png",
   "live_sig": [
    [
@@ -295,22 +315,22 @@
   "reviewed": "2026-11-25"
  },
  "marine-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "marine-cu-v1.png",
   "result": "current"
  },
  "mccoy-fcu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "mccoy-fcu-v1.png",
   "result": "current"
  },
  "mid-oregon-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "mid-oregon-cu-v1.png",
   "result": "current"
  },
  "naven-fcu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "naven-fcu-v1.png",
   "live_sig": [
    [
@@ -324,12 +344,12 @@
   "reviewed": "2026-12-04"
  },
  "navy-federal": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "navy-federal-v1.png",
   "result": "current"
  },
  "old-hickory-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "old-hickory-cu-v1.png",
   "result": "current"
  },
@@ -339,47 +359,47 @@
   "result": "current"
  },
  "park-view-fcu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "park-view-fcu-v1.png",
   "result": "current"
  },
  "peach-state-fcu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "peach-state-fcu-v1.png",
   "result": "current"
  },
  "peak-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "peak-cu-v1.png",
   "result": "current"
  },
  "penn-state-fcu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "penn-state-fcu-v1.png",
   "result": "current"
  },
  "plus-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "plus-cu-v1.png",
   "result": "current"
  },
  "point-west-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "point-west-cu-v1.png",
   "result": "current"
  },
  "qualstar-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "qualstar-cu-v1.png",
   "result": "current"
  },
  "rbfcu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "rbfcu-v1.png",
   "result": "current"
  },
  "redwood-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "confirmed": {
    "date": "2026-05-08",
    "source": "https://creditunions.com/wp-content/uploads/sites/2/gravity_forms/3-11bd1081bc8068a407ca2a692c2244d7/2026/05/Small-Business-press-release-FINAL.pdf"
@@ -397,134 +417,134 @@
   "reviewed": "2026-11-22"
  },
  "reliant-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "reliant-cu-v1.png",
   "result": "current"
  },
  "rev-fcu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "rev-fcu-v1.png",
   "result": "current"
  },
  "revity-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "revity-cu-v1.png",
   "result": "current"
  },
  "rize-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "rize-cu-v1.png",
   "result": "current"
  },
  "santa-cruz-community-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "santa-cruz-community-cu-v1.png",
   "result": "current"
  },
  "service-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "service-cu-v1.png",
   "result": "current"
  },
  "soarion": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "soarion-v1.png",
   "result": "current"
  },
  "solarity": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "solarity-v1.png",
   "result": "current"
  },
  "sun-east-fcu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "sun-east-fcu-v1.png",
   "result": "current"
  },
  "tba-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "tba-cu-v1.png",
   "result": "current"
  },
  "tdecu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "tdecu-v1.png",
   "result": "current"
  },
  "tlc": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "tlc-v1.png",
   "result": "current"
  },
  "topline": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "topline-v1.png",
   "result": "current"
  },
  "united-fcu": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-28",
   "file": "united-fcu-v1.png",
-  "note": "site 403 (Cloudflare bot check); source undated",
+  "note": "site refused us on 2026-12-22 (403); not asked again for 30 days; source undated",
   "result": "BLOCKED"
  },
  "united-heritage-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "united-heritage-cu-v1.png",
   "result": "current"
  },
  "unitus": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "unitus-v1.png",
   "result": "current"
  },
  "usalliance": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "usalliance-v1.png",
   "result": "current"
  },
  "usf-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "usf-cu-v1.png",
   "result": "current"
  },
  "valley-first-cu-ca": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "valley-first-cu-ca-v1.png",
   "result": "current"
  },
  "verve": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "verve-v1.png",
   "result": "current"
  },
  "vystar": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "confirmed": {
    "date": "2026-11-22",
    "source": "https://www.vystarcu.org/"
   },
   "file": "vystar-v1.png",
   "note": "no logo found on the live site; matches https://www.vystarcu.org/ (2026-11-22)",
-  "result": "confirmed"
+  "result": "current"
  },
  "westconsin-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "westconsin-cu-v1.png",
   "result": "current"
  },
  "whitefish-cu": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-28",
   "file": "whitefish-cu-v1.png",
-  "note": "site 403 (Cloudflare bot check); source dated 2024-05-01; confirm against a source from the last 12 months",
+  "note": "site refused us on 2026-12-22 (403); not asked again for 30 days; source dated 2024-05-01; confirm against a source from the last 12 months",
   "result": "STALE-RISK"
  },
  "worth-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "worth-cu-v1.png",
   "result": "current"
  },
  "y-12-cu": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "file": "y-12-cu-v1.png",
   "result": "current"
  }
