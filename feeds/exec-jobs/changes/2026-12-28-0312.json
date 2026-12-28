@@ -1,0 +1,154 @@
+{
+ "feed": "exec-jobs",
+ "run": {
+  "started": "2026-12-28T02:41:00-05:00",
+  "finished": "2026-12-28T03:12:00-05:00",
+  "searches": 87,
+  "errors": [
+   "Careers sweep run from a temporary corrected copy again (ADP returns 20 jobs a page whatever is asked; Workday returns its total only on page 1); tools/careers_sweep.py still needs that fix",
+   "Careers sweep read 525 of 587 boards; UKG Ready answered again. Failed: ApplicantPro down for 29 boards (HTTP 503, Salal's board included); iCIMS unreachable for a tenth day (proxy 502, 18 boards); isolved (7) and ApplicantPool (4) 503; Wescom Workday 422; First New York careers page 403, NCPD and Freedom Northwest 404",
+   "Not re-checked (iCIMS unreachable): Patelco VP, Financial Risk, VP, Consumer Lending and VP, Home Loans; GreenState VP, Technology Solutions; FedEx Employees VP, Branch Operations; Global SVP Special Credits; UNFCU VP Investment Management; Logix VP Commercial Lending",
+   "Monday browser pass over the 66 Dayforce and Paycom boards the sweep can't read: new University CU (CA) VP, Accounting/Controller; tracked Golden 1 (3), Landmark (2), DFCU (2), Tinker, Andrews, San Francisco FCU, Capital Educators, Hoosier Hills (2), Ascentra and Raiz rows still live. AltaOne's Paycom board did not load",
+   "First Service VP, Special Projects closed: the posting is gone from First Service's own board (404) and no hire was announced",
+   "Not added: board producer and subsidiary roles as before (Apple Regional VP Commercial Lending, California CU, Fairwinds, CoVantage, Dupaco, First Community TX, Columbia, Freedom First, Royal and Landmark commercial lenders, Hoosier Hills VP of Commercial Lending; VACU's Joyner Fine Properties VP, Keesler EverSouth, ORNL 7 Mortgage President), De Novo Bank CFO (a bank), Navari COO (a CUSO). Shanley 'Just Filled' Park CSCO and UCU CTO are already Filled; CUInsight board copies of Waypoint CLO, CU of Richmond CEO, Great Meadow VP Retail and Salal VP Controller are tracked or already left out",
+   "Job-site lookups (59 credit unions): no current, dated VP-and-up copy. Expired on the credit unions' own boards: DFCU VP, Associate General Counsel and SVP, Director of Mortgage Lending (2025), Empower VP-Treasurer and VP Business Lending (2024), Tinker VP/Manager Real Estate Lending Operations (2025), SAFE CU (CA) VP, Human Resources and SVP, Enterprise Risk Management (Jobvite: no longer open); SECU (MD) VP, BSA & Corporate Compliance is a 2022 posting; MTC FCU Chief Experience & Operations Officer dates from Aug 2025",
+   "Monday boards: CUES (all five pages) and CUInsight's board page 1 hold only tracked openings. New England (CCUA): River Works CU's Chief Financial Officer is new (River Works' own careers page still says no openings). The Wisconsin league page loads no listings; its detail pages found are expired (First Choice CU CEO, Aug 1; Winnebago VP of Operations, 2025). League rotation: PCUA (now CrossState) shows UFCW Community FCU's CFO posting from Aug 10, but the credit union's team page lists a VP/CFO, so not added; NYCUA has no public board. Next week MD|DC and Iowa. Cornerstone's Credit Union Job Network down (HTTP 522)",
+   "News sweep (30-day Monday lookback): no new searches announced. Bienestar FCU, McCoy FCU and Greater Iowa CU named CEO successors without a search",
+   "Logos: River Works CU added from its site header; Members Choice CU (TX) replaced with the full-colour logo now in its site header (the 85th-anniversary mark is gone). Monday logo check: 197 current, 22 confirmed, 16 reviewed (Bridgeway's header shows the white version of its saved logo); VyStar current on a second look. Still flagged with no source from the last 12 months: Dupaco, First Tech, Logix, Point Breeze and Wright-Patt (sites refuse us), GreenState and Oregon State (stale sources), ALERO and SDFCU (no usable site logo). Independence Teachers CU still has no logo (its only site refuses us until mid-January)",
+   "add_repo tool not offered in this session (the repo was already in scope with push access); cloned with git directly. CUES read with WebFetch after a search. Web searches: about 87 of 200 (59 job-site lookups)"
+  ]
+ },
+ "reviewed": [],
+ "adds": [
+  {
+   "fields": {
+    "organization": "University Credit Union",
+    "title": "VP, Accounting/Controller",
+    "level": "EVP / SVP / VP",
+    "function": "Finance",
+    "status": "Open",
+    "pay_range": "$149K-$186K",
+    "work_mode": "Hybrid",
+    "job_location": "Los Angeles, CA",
+    "job_url": "https://www.paycomonline.net/v4/ats/web.php/portal/95BABD7FE297FCC865CB08BBDD9D2206/jobs/491778",
+    "size_band": "$1B-$5B",
+    "city": "Los Angeles",
+    "state": "CA",
+    "org_assets": 1171.3,
+    "org_members": 60914,
+    "assets_as_of": "Q3 2026",
+    "notes": "Also listed as remote within California, with travel to university partners and branches."
+   },
+   "sources": [
+    {
+     "label": "UCU careers (Paycom)",
+     "url": "https://www.paycomonline.net/v4/ats/web.php/portal/95BABD7FE297FCC865CB08BBDD9D2206/jobs/491778",
+     "type": "primary"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/64171",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   },
+   "org_slugs": {
+    "organization": "university-cu-ca"
+   }
+  },
+  {
+   "fields": {
+    "organization": "River Works Credit Union",
+    "title": "Chief Financial Officer",
+    "level": "C-suite",
+    "function": "Finance",
+    "status": "Open",
+    "job_location": "Lynn, MA",
+    "job_url": "https://www.ccua.org/chief-financial-officer-4",
+    "size_band": "Under $500M",
+    "city": "Lynn",
+    "state": "MA",
+    "org_assets": 195.3,
+    "org_members": 5358,
+    "assets_as_of": "Q3 2026"
+   },
+   "sources": [
+    {
+     "label": "CCUA job board (New England)",
+     "url": "https://www.ccua.org/chief-financial-officer-4",
+     "type": "aggregator"
+    },
+    {
+     "label": "NCUA",
+     "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/66346",
+     "type": "regulator"
+    }
+   ],
+   "field_sources": {
+    "org_assets": 1,
+    "org_members": 1,
+    "assets_as_of": 1,
+    "size_band": 1,
+    "city": 1,
+    "state": 1
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "2026-11-20-first-service-credit-union-vp-special-projects",
+   "set": {
+    "status": "Closed",
+    "closed": "2026-12-28"
+   },
+   "note": "Posting removed from First Service's job board; no hire announced",
+   "sources": [
+    {
+     "label": "First Service careers (posting removed)",
+     "url": "https://firstservicecreditunion.gnahiring.com/job/1077336/vp-of-special-projects-onsite-pmp-s-please-apply",
+     "type": "primary"
+    }
+   ]
+  }
+ ],
+ "rechecked": [
+  "2026-11-24-tct-federal-credit-union-evp-svp-lending-and-finance",
+  "2026-11-24-teachers-federal-credit-union-vp-lending-operations",
+  "2026-11-24-first-service-credit-union-svp-commercial-services",
+  "2026-11-24-raiz-federal-credit-union-chief-financial-officer",
+  "2026-11-24-maine-savings-federal-credit-union-vp-digital-banking-architect",
+  "2026-11-23-nova-ua-federal-credit-union-vp-chief-strategy-and-business-development-officer",
+  "2026-11-23-nutmeg-state-financial-credit-union-vp-accounting-and-finance",
+  "2026-11-23-coasthills-federal-credit-union-vp-bsa-and-fraud",
+  "2026-11-23-alero-financial-credit-union-first-vp-administration",
+  "2026-11-23-hanscom-federal-credit-union-chief-banking-officer-maryland-market",
+  "2026-11-20-civic-federal-credit-union-vp-alm-and-treasury-services",
+  "2026-11-20-pfcu-credit-union-chief-member-experience-officer",
+  "2026-11-20-jeanne-d-arc-credit-union-chief-lending-officer",
+  "2026-11-20-rev-federal-credit-union-regional-vp",
+  "2026-11-20-members-first-credit-union-vp-finance-i",
+  "2026-11-19-chief-financial-federal-credit-union-chief-operating-officer",
+  "2026-11-21-the-golden-1-credit-union-vp-credit-risk-and-analytics",
+  "2026-09-24-the-golden-1-credit-union-evp-chief-lending-officer",
+  "2026-08-05-the-golden-1-credit-union-vp-treasurer-and-investment-officer",
+  "2026-10-21-landmark-credit-union-vp-it-platforms",
+  "2026-07-23-landmark-credit-union-svp-commercial-banking-team-lead",
+  "2026-12-10-tinker-federal-credit-union-svp-organizational-change-management-and-internal-c",
+  "2026-12-08-dfcu-financial-credit-union-vp-deposit-operations",
+  "2026-11-23-dfcu-financial-credit-union-vp-application-development",
+  "2026-07-21-andrews-federal-credit-union-vp-credit-card-portfolio",
+  "2026-06-18-san-francisco-federal-credit-union-svp-corporate-and-commercial-banking",
+  "2026-12-23-capital-educators-federal-credit-union-vp-credit-administration",
+  "2026-12-18-hoosier-hills-credit-union-regional-vp-commercial-lending",
+  "2026-11-10-hoosier-hills-credit-union-chief-lending-officer",
+  "2026-11-16-ascentra-credit-union-chief-technology-and-innovation-officer",
+  "2026-12-17-wright-patt-credit-union-inc-vp-credit"
+ ]
+}
