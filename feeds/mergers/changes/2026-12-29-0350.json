@@ -1,0 +1,79 @@
+{
+ "feed": "mergers",
+ "run": {
+  "started": "2026-12-29T03:33:00-05:00",
+  "finished": "2026-12-29T03:50:00-05:00",
+  "searches": 66,
+  "errors": [
+   "Repo: the add_repo tool was not offered in this session (ToolSearch tried 3 times, about 30 seconds apart); the repo was already in this session's GitHub scope, so it was cloned and pushed directly.",
+   "Inbox: 1 article, a PR Newswire HelloNation piece on buying land in Blue Ridge, GA (real estate, not a credit union deal); the page itself could not be opened through the web reader, so it was judged from its headline, summary and a headline search. Out of scope.",
+   "Sweep (Dec 26-29): no new deals found. NCUA's proposed-merger list is unchanged since its Dec 18 update and every row since Sep 2026 is tracked; no CT Banking bulletin since Dec 11; NY DFS's bulletin page refused the request (403, not retried); Banking Dive and Tyfone show nothing after TruStone/First Federal Bank of Wisconsin (Dec 21-23). CU Today's Arlington Community FCU/CommonWealth One FCU story turned out to be a deal that legally completed July 1, 2026, before the feed's Aug 23, 2026 cutoff, so it was not added.",
+   "Re-checks: all 25 had a search or a look at the primary page; no changes found apart from filling in what the Penn Hills Municipal and Fort Morgan Schools deals still need (their NCUA member votes, Jan 22 and Jan 15, 2027). BECU/SAFE: both merger sites still say SAFE awaits the California DFPI's final approval; no close announced for Jan 1, 2027 yet. Still no posted result for the Members Trust (Dec 18), NRCS (Dec 16) or Summit Hampton Roads (Dec 9) votes. Every open deal's merging credit union and bank is still active at NCUA/FDIC (65 checked).",
+   "Completed deals with quarter-only dates searched again (R-G FCU/Bothwell Hospital Employees, Hoosier Hills/Martin County Co-Op, Essential/COGIC, Texas Trust/My CU, Port Washington/Great Neck): no exact day found.",
+   "Unreachable: bhfcu.com (Baker Hughes FCU) answered 403 and dowcu.org failed with a connection error (not retried); hartfordbusiness.com and cutoday.info story pages returned client errors.",
+   "Logos: Landmark CU's retry check now confirmed: its live header draws the logo from an SVG sprite, which matches the saved logo. Agriculture FCU is still unresolved (its site shows no logo the checker can read; saved source undated). The same 28 organizations have no logo; reran the finder for Bothwell Hospital Employees, Cincinnati Interagency and Columbiana County School Employees (their sites now show R-G FCU's, KEMBA's and ASECU's brands) and searched for Trumbull CU and Lynn Firemen's FCU logos (none found). The Internet Archive is still not reachable from here.",
+   "Web lookups: about 66 searches and 28 page reads."
+  ]
+ },
+ "reviewed": [
+  "fcff037981bc"
+ ],
+ "adds": [],
+ "updates": [
+  {
+   "id": "undated-allegent-community-federal-credit-union-penn-hills-municipal-federal-credit-union",
+   "set": {
+    "next_steps": "Penn Hills Municipal FCU member vote (Jan 22, 2027)",
+    "notes": "On NCUA's proposed-merger list (member vote Jan 22, 2027; docket NCUA-2026-2345). No public announcement found yet."
+   },
+   "note": "Filled in what the deal still needs (Penn Hills Municipal member vote, Jan 22, 2027) and the NCUA docket",
+   "sources": [
+    {
+     "label": "NCUA: comments on proposed credit union mergers (list updated Dec 18, 2026; checked Dec 29, 2026)",
+     "url": "https://ncua.gov/support-services/credit-union-merger-acquisition/comments-proposed-credit-union-mergers",
+     "type": "regulator"
+    }
+   ]
+  },
+  {
+   "id": "undated-sterling-federal-credit-union-fort-morgan-schools-federal-credit-union",
+   "set": {
+    "next_steps": "Fort Morgan Schools FCU member vote (Jan 15, 2027)",
+    "notes": "On NCUA's proposed-merger list (member vote Jan 15, 2027; docket NCUA-2026-2344). No public announcement found yet."
+   },
+   "note": "Filled in what the deal still needs (Fort Morgan Schools member vote, Jan 15, 2027) and the NCUA docket",
+   "sources": [
+    {
+     "label": "NCUA: comments on proposed credit union mergers (list updated Dec 18, 2026; checked Dec 29, 2026)",
+     "url": "https://ncua.gov/support-services/credit-union-merger-acquisition/comments-proposed-credit-union-mergers",
+     "type": "regulator"
+    }
+   ]
+  }
+ ],
+ "rechecked": [
+  "2026-10-08-first-responders-credit-union-lynn-firemen-s-federal-credit-union",
+  "2025-11-18-boeing-employees-credit-union-safe-credit-union",
+  "undated-great-plains-federal-credit-union-salina-municipal-credit-union",
+  "undated-gfa-federal-credit-union-ngm-employees-federal-credit-union",
+  "undated-credit-union-1-on-the-grid-financial-federal-credit-union",
+  "undated-united-community-credit-union-quincy-postal-employees-credit-union",
+  "undated-arkansas-federal-credit-union-north-little-rock-educators-federal-credit-union",
+  "undated-nuvision-federal-credit-union-dow-great-western-credit-union",
+  "undated-sharefax-credit-union-members-trust-federal-credit-union",
+  "undated-agriculture-federal-credit-union-natural-resource-conservation-service-federal-cre",
+  "undated-healthcare-systems-federal-credit-union-summit-hampton-roads-federal-credit-union",
+  "undated-cy-fair-federal-credit-union-baker-hughes-federal-credit-union",
+  "undated-tech-credit-union-great-horizons-federal-credit-union",
+  "2026-12-18-trustone-financial-credit-union-first-federal-bank-of-wisconsin",
+  "2026-12-16-southern-federal-credit-union-p-i-e-credit-union",
+  "2026-12-09-sound-credit-union-solarity-credit-union",
+  "2026-12-09-minnesota-power-employees-credit-union-the-first-national-bank-of-proctor",
+  "2026-12-07-university-of-illinois-community-credit-union-heritage-bank-of-schaumburg",
+  "2026-12-02-tapco-credit-union-canopy-credit-union",
+  "2026-11-27-peak-credit-union-southwest-heritage-bank",
+  "2026-11-24-family-savings-credit-union-liberty-bank",
+  "2026-11-17-dade-county-federal-credit-union-evermore-bank",
+  "2026-11-10-max-credit-union-first-financial-bank"
+ ]
+}
