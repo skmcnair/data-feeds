@@ -1,6 +1,120 @@
 {
   "records": [
     {
+      "id": "2026-12-28-idaho-central-credit-union-vp-risk-management",
+      "fields": {
+        "posted": "2026-12-28",
+        "organization": "Idaho Central Credit Union",
+        "title": "VP, Risk Management",
+        "level": "EVP / SVP / VP",
+        "function": "Risk & Compliance",
+        "status": "Open",
+        "closed": null,
+        "filled_by": null,
+        "search_firm": "Zealyst",
+        "pay_range": null,
+        "work_mode": null,
+        "job_location": "Chubbuck, ID or Meridian, ID",
+        "job_url": "https://zealyst.app.loxo.co/job/NDU1NzgtMGpmNWcxaXZjYXF5NHJvcw==",
+        "size_band": "$5B+",
+        "city": "Chubbuck",
+        "state": "ID",
+        "org_assets": 16194.1,
+        "org_members": 845943,
+        "assets_as_of": "Q3 2026",
+        "notes": "Meridian-based hires spend one week a month in Chubbuck."
+      },
+      "sources": [
+        {
+          "label": "Zealyst posting",
+          "url": "https://zealyst.app.loxo.co/job/NDU1NzgtMGpmNWcxaXZjYXF5NHJvcw==",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/63194",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "size_band": 1,
+        "city": 1,
+        "state": 1
+      },
+      "history": [
+        {
+          "date": "2026-12-29",
+          "note": "Added"
+        }
+      ],
+      "added": "2026-12-29",
+      "updated": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "org_slugs": {
+        "organization": "iccu"
+      }
+    },
+    {
+      "id": "2026-12-28-state-employees-credit-union-vp-it-applications-and-development-support-hr-lms-",
+      "fields": {
+        "posted": "2026-12-28",
+        "organization": "State Employees' Credit Union",
+        "title": "VP, IT Applications & Development Support (HR, LMS, IApps)",
+        "level": "EVP / SVP / VP",
+        "function": "Technology",
+        "status": "Open",
+        "closed": null,
+        "filled_by": null,
+        "search_firm": null,
+        "pay_range": null,
+        "work_mode": "Hybrid",
+        "job_location": null,
+        "job_url": "https://ncsecu.wd1.myworkdayjobs.com/SECU/job/Operations---Raleigh---Creedmoor-Rd/VP-IT-Applications---Development-Support--HR-LMS-IApps-_JR-17200",
+        "size_band": "$5B+",
+        "city": "Raleigh",
+        "state": "NC",
+        "org_assets": 60051.0,
+        "org_members": 3019180,
+        "assets_as_of": "Q3 2026",
+        "notes": null
+      },
+      "sources": [
+        {
+          "label": "State Employees' careers (Workday)",
+          "url": "https://ncsecu.wd1.myworkdayjobs.com/SECU/job/Operations---Raleigh---Creedmoor-Rd/VP-IT-Applications---Development-Support--HR-LMS-IApps-_JR-17200",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/66310",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "size_band": 1,
+        "city": 1,
+        "state": 1
+      },
+      "history": [
+        {
+          "date": "2026-12-29",
+          "note": "Added"
+        }
+      ],
+      "added": "2026-12-29",
+      "updated": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "org_slugs": {
+        "organization": "secu-nc"
+      }
+    },
+    {
       "id": "2026-12-24-hawaiiusa-federal-credit-union-vp-internal-audit",
       "fields": {
         "posted": "2026-12-24",
@@ -4533,8 +4647,8 @@
         "title": "Chief Experience Officer",
         "level": "C-suite",
         "function": "Member Experience",
-        "status": "Open",
-        "closed": null,
+        "status": "Closed",
+        "closed": "2026-12-29",
         "filled_by": null,
         "search_firm": null,
         "pay_range": null,
@@ -4559,6 +4673,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/61048",
           "type": "regulator"
+        },
+        {
+          "label": "OUCU careers (Paylocity)",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/All/c8aee0c2-a13b-4c57-91df-56fcc9eb0d6d/OHIO-UNIVERSITY-CREDIT-UNION",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -4569,24 +4688,44 @@
         "city": 1,
         "state": 1,
         "organization": 0,
-        "status": 0,
+        "status": 2,
         "posted": 0,
         "title": 0,
         "level": 0,
         "function": 0,
         "job_location": 0,
         "job_url": 0,
-        "notes": 0
+        "notes": 0,
+        "closed": 2
       },
       "history": [
         {
           "date": "2026-12-21",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-29",
+          "note": "Posting removed from OUCU's Paylocity job board; no hire announced",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Closed"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-12-29"
+            }
+          ],
+          "sources": [
+            "https://recruiting.paylocity.com/Recruiting/Jobs/All/c8aee0c2-a13b-4c57-91df-56fcc9eb0d6d/OHIO-UNIVERSITY-CREDIT-UNION"
+          ]
         }
       ],
       "added": "2026-12-21",
-      "updated": "2026-12-21",
-      "last_checked": "2026-12-27",
+      "updated": "2026-12-29",
+      "last_checked": "2026-12-29",
       "org_slugs": {
         "organization": "oucu-financial"
       }
@@ -7546,7 +7685,7 @@
       ],
       "added": "2026-12-16",
       "updated": "2026-12-16",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-29",
       "org_slugs": {
         "organization": "clearwater-cu"
       }
@@ -7559,8 +7698,8 @@
         "title": "VP, Controller",
         "level": "EVP / SVP / VP",
         "function": "Finance",
-        "status": "Open",
-        "closed": null,
+        "status": "Closed",
+        "closed": "2026-12-29",
         "filled_by": null,
         "search_firm": null,
         "pay_range": "$150K-$170K",
@@ -7590,6 +7729,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68710",
           "type": "regulator"
+        },
+        {
+          "label": "Sunmark careers (UKG)",
+          "url": "https://sunmark.rec.pro.ukg.net/SUN1028SUNU/JobBoard/e3a05a0b-6e50-49e3-84e7-d582465c696b",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -7598,7 +7742,7 @@
         "title": 0,
         "level": 0,
         "function": 0,
-        "status": 0,
+        "status": 3,
         "job_url": 0,
         "size_band": 2,
         "city": 2,
@@ -7608,17 +7752,37 @@
         "assets_as_of": 2,
         "pay_range": 0,
         "work_mode": 0,
-        "job_location": 0
+        "job_location": 0,
+        "closed": 3
       },
       "history": [
         {
           "date": "2026-12-16",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-29",
+          "note": "Posting removed from Sunmark's UKG job board; no hire announced",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Closed"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-12-29"
+            }
+          ],
+          "sources": [
+            "https://sunmark.rec.pro.ukg.net/SUN1028SUNU/JobBoard/e3a05a0b-6e50-49e3-84e7-d582465c696b"
+          ]
         }
       ],
       "added": "2026-12-16",
-      "updated": "2026-12-16",
-      "last_checked": "2026-12-21",
+      "updated": "2026-12-29",
+      "last_checked": "2026-12-29",
       "org_slugs": {
         "organization": "sunmark"
       }
@@ -7758,7 +7922,7 @@
       ],
       "added": "2026-11-24",
       "updated": "2026-11-24",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-29",
       "org_slugs": {
         "organization": "bellco"
       }
@@ -7929,7 +8093,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-29",
       "org_slugs": {
         "organization": "elements-financial-fcu"
       }
@@ -7942,8 +8106,8 @@
         "title": "Chief Retail Officer",
         "level": "C-suite",
         "function": "Retail",
-        "status": "Open",
-        "closed": null,
+        "status": "Closed",
+        "closed": "2026-12-29",
         "filled_by": null,
         "search_firm": null,
         "pay_range": null,
@@ -7973,6 +8137,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24708",
           "type": "regulator"
+        },
+        {
+          "label": "Deseret First careers (Comeet)",
+          "url": "https://www.comeet.com/jobs/dfcu/B9.005",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -7981,7 +8150,7 @@
         "title": 0,
         "level": 0,
         "function": 0,
-        "status": 0,
+        "status": 3,
         "job_url": 0,
         "size_band": 2,
         "city": 2,
@@ -7990,17 +8159,37 @@
         "org_members": 2,
         "assets_as_of": 2,
         "work_mode": 0,
-        "job_location": 0
+        "job_location": 0,
+        "closed": 3
       },
       "history": [
         {
           "date": "2026-12-15",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-29",
+          "note": "Posting removed from Deseret First's Comeet job board; no hire announced",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Closed"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-12-29"
+            }
+          ],
+          "sources": [
+            "https://www.comeet.com/jobs/dfcu/B9.005"
+          ]
         }
       ],
       "added": "2026-12-15",
-      "updated": "2026-12-15",
-      "last_checked": "2026-12-21",
+      "updated": "2026-12-29",
+      "last_checked": "2026-12-29",
       "org_slugs": {
         "organization": "deseret-first"
       }
@@ -8057,7 +8246,7 @@
       ],
       "added": "2026-11-24",
       "updated": "2026-11-24",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-29",
       "org_slugs": {
         "organization": "border-fcu"
       }
@@ -8121,7 +8310,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-29",
       "org_slugs": {
         "organization": "rbfcu"
       }
@@ -8271,7 +8460,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-29",
       "org_slugs": {
         "organization": "keesler-fcu"
       }
@@ -8479,7 +8668,7 @@
       ],
       "added": "2026-11-27",
       "updated": "2026-11-27",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-29",
       "org_slugs": {
         "organization": "penfed"
       }
@@ -8604,7 +8793,7 @@
       ],
       "added": "2026-11-25",
       "updated": "2026-12-15",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-29",
       "org_slugs": {
         "organization": "everwise"
       }
@@ -8750,7 +8939,7 @@
       ],
       "added": "2026-11-24",
       "updated": "2026-11-24",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-29",
       "org_slugs": {
         "organization": "penfed"
       }
@@ -8987,7 +9176,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-12-09",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-29",
       "org_slugs": {
         "organization": "golden-circle-cu"
       }
@@ -9152,7 +9341,7 @@
       ],
       "added": "2026-12-16",
       "updated": "2026-12-16",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-29",
       "org_slugs": {
         "organization": "priority-one"
       }
@@ -9300,7 +9489,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-29",
       "org_slugs": {
         "organization": "secu-nc"
       }
@@ -9390,7 +9579,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-24",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-29",
       "org_slugs": {
         "organization": "wellby-financial"
       }
@@ -9454,7 +9643,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-29",
       "org_slugs": {
         "organization": "allegacy-fcu"
       }
@@ -17264,11 +17453,11 @@
         "status": "Open",
         "closed": null,
         "filled_by": null,
-        "search_firm": null,
-        "pay_range": null,
+        "search_firm": "Zealyst",
+        "pay_range": "$100K",
         "work_mode": null,
         "job_location": "Morrison, IL",
-        "job_url": "https://thecreditunionconnection.com/job/president-chief-executive-officer-4/",
+        "job_url": "https://zealyst.app.loxo.co/job/NDU1NzgtbnVxbG93YnRxZDh3YW15YQ==",
         "size_band": "Under $500M",
         "city": "Morrison",
         "state": "IL",
@@ -17287,6 +17476,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68343",
           "type": "regulator"
+        },
+        {
+          "label": "Zealyst posting",
+          "url": "https://zealyst.app.loxo.co/job/NDU1NzgtbnVxbG93YnRxZDh3YW15YQ==",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -17295,17 +17489,44 @@
         "assets_as_of": 1,
         "size_band": 1,
         "city": 1,
-        "state": 1
+        "state": 1,
+        "search_firm": 2,
+        "job_url": 2,
+        "pay_range": 2
       },
       "history": [
         {
           "date": "2026-11-25",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-29",
+          "note": "Zealyst now runs the search (posted Dec 28); target starting salary $100K",
+          "changes": [
+            {
+              "field": "search_firm",
+              "old": null,
+              "new": "Zealyst"
+            },
+            {
+              "field": "job_url",
+              "old": "https://thecreditunionconnection.com/job/president-chief-executive-officer-4/",
+              "new": "https://zealyst.app.loxo.co/job/NDU1NzgtbnVxbG93YnRxZDh3YW15YQ=="
+            },
+            {
+              "field": "pay_range",
+              "old": null,
+              "new": "$100K"
+            }
+          ],
+          "sources": [
+            "https://zealyst.app.loxo.co/job/NDU1NzgtbnVxbG93YnRxZDh3YW15YQ=="
+          ]
         }
       ],
       "added": "2026-11-25",
-      "updated": "2026-11-25",
-      "last_checked": "2026-12-21",
+      "updated": "2026-12-29",
+      "last_checked": "2026-12-29",
       "org_slugs": {
         "organization": "advantage-one-il"
       }
@@ -24396,8 +24617,8 @@
         "title": "Chief Technology Officer",
         "level": "C-suite",
         "function": "Technology",
-        "status": "Open",
-        "closed": null,
+        "status": "Closed",
+        "closed": "2026-12-29",
         "filled_by": null,
         "search_firm": "D. Hilton Associates",
         "pay_range": null,
@@ -24443,7 +24664,8 @@
         "assets_as_of": 1,
         "search_firm": 0,
         "notes": 0,
-        "posted": 2
+        "posted": 2,
+        "closed": 0
       },
       "history": [
         {
@@ -24463,11 +24685,30 @@
           "sources": [
             "https://thecreditunionconnection.com/job/chief-technology-officer-credit-union-1-hilton/"
           ]
+        },
+        {
+          "date": "2026-12-29",
+          "note": "D. Hilton took the posting down (404); no hire announced",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Open",
+              "new": "Closed"
+            },
+            {
+              "field": "closed",
+              "old": null,
+              "new": "2026-12-29"
+            }
+          ],
+          "sources": [
+            "https://www.dhilton.com/find-a-career/credit-union-1-chief-technology-officer"
+          ]
         }
       ],
       "added": "2026-11-23",
-      "updated": "2026-12-16",
-      "last_checked": "2026-12-21",
+      "updated": "2026-12-29",
+      "last_checked": "2026-12-29",
       "org_slugs": {
         "organization": "cu1"
       }
@@ -24732,6 +24973,63 @@
       "last_checked": "2026-12-21",
       "org_slugs": {
         "organization": "redwood-cu"
+      }
+    },
+    {
+      "id": "undated-deseret-first-federal-credit-union-vp-branches",
+      "fields": {
+        "posted": null,
+        "organization": "Deseret First Federal Credit Union",
+        "title": "VP, Branches",
+        "level": "EVP / SVP / VP",
+        "function": "Retail",
+        "status": "Open",
+        "closed": null,
+        "filled_by": null,
+        "search_firm": null,
+        "pay_range": null,
+        "work_mode": "Hybrid",
+        "job_location": "West Valley City, UT",
+        "job_url": "https://www.comeet.com/jobs/dfcu/B9.005/vp-branches/F6.77E",
+        "size_band": "$1B-$5B",
+        "city": "West Valley City",
+        "state": "UT",
+        "org_assets": 1288.0,
+        "org_members": 89007,
+        "assets_as_of": "Q3 2026",
+        "notes": null
+      },
+      "sources": [
+        {
+          "label": "Deseret First careers (Comeet)",
+          "url": "https://www.comeet.com/jobs/dfcu/B9.005/vp-branches/F6.77E",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24708",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "size_band": 1,
+        "city": 1,
+        "state": 1
+      },
+      "history": [
+        {
+          "date": "2026-12-29",
+          "note": "Added"
+        }
+      ],
+      "added": "2026-12-29",
+      "updated": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "org_slugs": {
+        "organization": "deseret-first"
       }
     },
     {
