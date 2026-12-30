@@ -1,81 +1,120 @@
 {
-  "last_review": "2026-12-29T03:50:00-05:00",
-  "last_review_file": "2026-12-29-0350.json",
+  "last_review": "2026-12-30T04:07:00-05:00",
+  "last_review_file": "2026-12-30-0407.json",
   "last_review_result": "partial",
   "last_review_errors": [
     "Repo: the add_repo tool was not offered in this session (ToolSearch tried 3 times, about 30 seconds apart); the repo was already in this session's GitHub scope, so it was cloned and pushed directly.",
-    "Inbox: 1 article, a PR Newswire HelloNation piece on buying land in Blue Ridge, GA (real estate, not a credit union deal); the page itself could not be opened through the web reader, so it was judged from its headline, summary and a headline search. Out of scope.",
-    "Sweep (Dec 26-29): no new deals found. NCUA's proposed-merger list is unchanged since its Dec 18 update and every row since Sep 2026 is tracked; no CT Banking bulletin since Dec 11; NY DFS's bulletin page refused the request (403, not retried); Banking Dive and Tyfone show nothing after TruStone/First Federal Bank of Wisconsin (Dec 21-23). CU Today's Arlington Community FCU/CommonWealth One FCU story turned out to be a deal that legally completed July 1, 2026, before the feed's Aug 23, 2026 cutoff, so it was not added.",
-    "Re-checks: all 25 had a search or a look at the primary page; no changes found apart from filling in what the Penn Hills Municipal and Fort Morgan Schools deals still need (their NCUA member votes, Jan 22 and Jan 15, 2027). BECU/SAFE: both merger sites still say SAFE awaits the California DFPI's final approval; no close announced for Jan 1, 2027 yet. Still no posted result for the Members Trust (Dec 18), NRCS (Dec 16) or Summit Hampton Roads (Dec 9) votes. Every open deal's merging credit union and bank is still active at NCUA/FDIC (65 checked).",
-    "Completed deals with quarter-only dates searched again (R-G FCU/Bothwell Hospital Employees, Hoosier Hills/Martin County Co-Op, Essential/COGIC, Texas Trust/My CU, Port Washington/Great Neck): no exact day found.",
-    "Unreachable: bhfcu.com (Baker Hughes FCU) answered 403 and dowcu.org failed with a connection error (not retried); hartfordbusiness.com and cutoday.info story pages returned client errors.",
-    "Logos: Landmark CU's retry check now confirmed: its live header draws the logo from an SVG sprite, which matches the saved logo. Agriculture FCU is still unresolved (its site shows no logo the checker can read; saved source undated). The same 28 organizations have no logo; reran the finder for Bothwell Hospital Employees, Cincinnati Interagency and Columbiana County School Employees (their sites now show R-G FCU's, KEMBA's and ASECU's brands) and searched for Trumbull CU and Lynn Firemen's FCU logos (none found). The Internet Archive is still not reachable from here.",
-    "Web lookups: about 66 searches and 28 page reads."
+    "Inbox: 3 articles. Two PR Newswire items (a motorcoach maker's sale to Meridian Luxury Group; Wand AI buying Quantillium) are not credit union deals. The third, Credit Union Daily's Dec 29 story that SAFE says 73% of voters favored the BECU merger, is an update to the BECU/SAFE deal.",
+    "Sweep (Dec 27-30): no new deals found. NCUA's proposed-merger list is unchanged since its Dec 18 update and every row since Sep 2026 is tracked; no CT Banking bulletin since Dec 11; NY DFS's bulletin page was not requested again after last run's 403. Search hits for Notre Dame FCU/Catholic United Financial (merged Apr 1, 2026), Rogue/Members 1st, Summit/Great Wisconsin and AmeriCU/Mountain Valley were all older deals outside the feed's window.",
+    "Re-checks: all 25 had a search or a look at the primary page. Changes: Directors Choice's website now says its merger into Sunmark won't be completed until early 2027 (still no posted result for the Dec 21 vote). No change for the year-end closings (Credit Union 1/Gulf Coast and First Class, Daniels-Sheridan/Fort Peck: legal date Dec 31; Zeal/Miners State Bank: around Jan 1, 2027). No posted vote results yet for ANCO (Dec 9) or P&S (Nov 16); P&S is still active at NCUA.",
+    "NCUA/FDIC status of all 65 open deals' merging organizations checked: Salina Municipal CU is now inactive at NCUA, so Great Plains FCU/Salina Municipal is set to Completed (Q4 2026; Fed NIC data gives Dec 1, 2026 but no release or news confirms the day). Kansas's credit union directory (undated page) still lists Salina Municipal. All others are still active.",
+    "Completed deals with quarter-only dates searched again (SJP/Dunlop Employees, Robins Financial/Harris Employees, Texas Trust/My CU, Hoosier Hills/Martin County Co-Op, Great Plains/Salina Municipal): no exact day found.",
+    "Unreachable: the BankRegReports merger list, P&S's homepage, Firefighters CU's merger FAQ, Sunmark's Directors Choice page and Directors Choice's merger FAQ PDF could not be opened through the web reader this run; directorschoicecu.com also failed from the shell (HTTP/2 stream error).",
+    "Logos: the same 28 organizations still have no logo. Searched again for The Citizens National Bank of Hammond and New Haven Teachers FCU: neither has a website or a public logo (directory listings only). The Internet Archive is still not reachable from here.",
+    "Web lookups: about 66 searches and 22 page reads."
   ],
   "last_review_report": {
     "added": [],
     "updated": [
       {
-        "id": "undated-allegent-community-federal-credit-union-penn-hills-municipal-federal-credit-union",
-        "note": "Filled in what the deal still needs (Penn Hills Municipal member vote, Jan 22, 2027) and the NCUA docket",
+        "id": "2025-11-18-boeing-employees-credit-union-safe-credit-union",
+        "note": "SAFE says 73% of those who voted favored the merger (turnout not disclosed); still awaiting CA DFPI final approval, no closing date set",
         "changes": [
           {
             "field": "next_steps",
-            "old": null,
-            "new": "Penn Hills Municipal FCU member vote (Jan 22, 2027)"
+            "old": "Final approval from the California DFPI; the combination is expected to close Jan 1, 2027",
+            "new": "Final approval from the California DFPI; no closing date set (the combination had been expected to close Jan 1, 2027)"
           },
           {
             "field": "notes",
-            "old": "On NCUA's proposed-merger list. No public announcement found yet.",
-            "new": "On NCUA's proposed-merger list (member vote Jan 22, 2027; docket NCUA-2026-2345). No public announcement found yet."
+            "old": "NCUA, CA DFPI and WA DFI approved Aug 4, 2026. The member vote closed at an Oct 27 special meeting; SAFE says a majority of voting members favored the merger but has not released a tally. In November a group of SAFE members petitioned the CA DFPI to pause and review the merger, alleging inadequate disclosure and self-dealing (Credit Union Daily, Nov 16 and 18). Credit Union Daily (Dec 3, 2026): SAFE will not release further vote results until the regulatory review concludes, and has said it is seeking approval under California Financial Code Section 15201(b), under which a credit union's board may also apply. SAFE's combination page (checked Dec 4, 2026) still says SAFE is awaiting final approval from the CA DFPI and gives no closing date; the combination had been expected to close Jan 1, 2027. Credit Union Daily (Dec 11, 2026): a SAFE member who opposes the merger has written to the California Business and Consumer Services Agency asking it to order SAFE's board to release the vote tally now; the final regulatory review is still under way and no closing date has been given.",
+            "new": "NCUA, CA DFPI and WA DFI approved Aug 4, 2026. The member vote closed at an Oct 27 special meeting. In November a group of SAFE members petitioned the CA DFPI to pause and review the merger, alleging inadequate disclosure and self-dealing (Credit Union Daily, Nov 16 and 18). Credit Union Daily (Dec 3, 2026): SAFE would not release vote results until the regulatory review concluded, and is seeking approval under California Financial Code Section 15201(b), under which a credit union's board may also apply. Credit Union Daily (Dec 11, 2026): a SAFE member who opposes the merger wrote to the California Business and Consumer Services Agency asking it to order SAFE's board to release the vote tally. Credit Union Daily (Dec 29, 2026): in a late-December holiday message to members, SAFE CEO Faye Nabhani said 73% of those who voted supported the combination; SAFE has not said how many members voted. The merger remains subject to final regulatory approval with no timetable, and SAFE and BECU will keep operating independently until it is complete. The combination had been expected to close Jan 1, 2027; SAFE's vote and combination pages (checked Dec 30, 2026) still say SAFE awaits the CA DFPI's final approval and give no closing date."
           }
         ],
         "kept": []
       },
       {
-        "id": "undated-sterling-federal-credit-union-fort-morgan-schools-federal-credit-union",
-        "note": "Filled in what the deal still needs (Fort Morgan Schools member vote, Jan 15, 2027) and the NCUA docket",
+        "id": "2026-11-10-sunmark-credit-union-directors-choice-credit-union",
+        "note": "Directors Choice now says the merger won't be completed until early 2027 (close moved from Q4 2026 to H1 2027); Dec 21 vote result still not posted",
         "changes": [
           {
+            "field": "expected_close",
+            "old": "Q4 2026",
+            "new": "H1 2027"
+          },
+          {
             "field": "next_steps",
-            "old": null,
-            "new": "Fort Morgan Schools FCU member vote (Jan 15, 2027)"
+            "old": "Confirmation of the Dec 21, 2026 Directors Choice member vote result",
+            "new": "Confirmation of the Dec 21, 2026 Directors Choice member vote result; completion, which Directors Choice now expects in early 2027"
           },
           {
             "field": "notes",
-            "old": "On NCUA's proposed-merger list. No public announcement found yet.",
-            "new": "On NCUA's proposed-merger list (member vote Jan 15, 2027; docket NCUA-2026-2344). No public announcement found yet."
+            "old": "Directors Choice serves funeral directors. NY DFS received the merger application Nov 4, 2026 (comment period ended Dec 7, 2026) and approved it on Dec 11, 2026: Directors Choice merges with and into Sunmark, under the Sunmark name (DFS Weekly Banking Bulletin, Dec 18, 2026). Directors Choice members voted on Dec 21, 2026; no result had been posted by Dec 26. Sunmark's page for Directors Choice members (checked Dec 26, 2026) says the Directors Choice location closes Dec 31, 2026; members switch to Sunmark Mastercard debit cards on Jan 4, 2027 (neither card works Dec 31 to Jan 3) and receive Sunmark statements from January 2027. Directors Choice members can use Sunmark's 15 financial centers.",
+            "new": "Directors Choice serves funeral directors. NY DFS received the merger application Nov 4, 2026 (comment period ended Dec 7, 2026) and approved it on Dec 11, 2026: Directors Choice merges with and into Sunmark, under the Sunmark name (DFS Weekly Banking Bulletin, Dec 18, 2026). Directors Choice members voted on Dec 21, 2026; no result had been posted by Dec 30. Sunmark's page for Directors Choice members (checked Dec 26, 2026) says the Directors Choice location closes Dec 31, 2026; members switch to Sunmark Mastercard debit cards on Jan 4, 2027 (neither card works Dec 31 to Jan 3) and receive Sunmark statements from January 2027. Directors Choice members can use Sunmark's 15 financial centers. Directors Choice's own website (checked Dec 30, 2026) says the merger will now not be completed until early 2027, without a new date."
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "undated-great-plains-federal-credit-union-salina-municipal-credit-union",
+        "note": "NCUA now lists Salina Municipal as inactive: merger completed in Q4 2026",
+        "changes": [
+          {
+            "field": "status",
+            "old": "Announced",
+            "new": "Completed"
+          },
+          {
+            "field": "completed",
+            "old": null,
+            "new": "Q4 2026"
+          },
+          {
+            "field": "expected_close",
+            "old": "Q4 2026",
+            "new": "Completed"
+          },
+          {
+            "field": "next_steps",
+            "old": "Confirmation of the Dec 1, 2026 legal merger, which Fed NIC data already lists (NCUA still lists Salina Municipal as active)",
+            "new": null
+          },
+          {
+            "field": "notes",
+            "old": "Added 2026-12-23 (missed at announcement). No announcement, member vote notice or news of this merger was found, and it is not on NCUA's proposed-merger list. Federal Reserve NIC data (via BankRegReports, checked Dec 23, 2026) lists Salina Municipal Credit Union as merged into Great Plains FCU effective Dec 1, 2026, but NCUA still lists Salina Municipal as active (seen Dec 23, 2026; last call report Sep 30, 2026), so the deal stays open until a release, news or regulator confirms the completion. Salina Municipal is a state-chartered Kansas credit union with 313 members and no website. Great Plains, based in Joplin, MO, already has seven of its eight member-service locations in Kansas.",
+            "new": "Added 2026-12-23 (missed at announcement). No announcement, member vote notice or news of this merger was found, and it is not on NCUA's proposed-merger list. Federal Reserve NIC data (via BankRegReports, checked Dec 23, 2026) lists Salina Municipal Credit Union as merged into Great Plains FCU effective Dec 1, 2026. NCUA now lists Salina Municipal as inactive (seen Dec 30, 2026) after a last call report of Sep 30, 2026, so it closed in Q4 2026; the exact day is left out until a release, news or regulator confirms it. Salina Municipal was a state-chartered Kansas credit union with 313 members and no website. Great Plains, based in Joplin, MO, already had seven of its eight member-service locations in Kansas. Sizes are frozen at Sep 30, 2026."
           }
         ],
         "kept": []
       }
     ],
     "rechecked": [
-      "2026-10-08-first-responders-credit-union-lynn-firemen-s-federal-credit-union",
-      "2025-11-18-boeing-employees-credit-union-safe-credit-union",
-      "undated-great-plains-federal-credit-union-salina-municipal-credit-union",
-      "undated-gfa-federal-credit-union-ngm-employees-federal-credit-union",
-      "undated-credit-union-1-on-the-grid-financial-federal-credit-union",
-      "undated-united-community-credit-union-quincy-postal-employees-credit-union",
-      "undated-arkansas-federal-credit-union-north-little-rock-educators-federal-credit-union",
-      "undated-nuvision-federal-credit-union-dow-great-western-credit-union",
-      "undated-sharefax-credit-union-members-trust-federal-credit-union",
-      "undated-agriculture-federal-credit-union-natural-resource-conservation-service-federal-cre",
-      "undated-healthcare-systems-federal-credit-union-summit-hampton-roads-federal-credit-union",
-      "undated-cy-fair-federal-credit-union-baker-hughes-federal-credit-union",
-      "undated-tech-credit-union-great-horizons-federal-credit-union",
-      "2026-12-18-trustone-financial-credit-union-first-federal-bank-of-wisconsin",
-      "2026-12-16-southern-federal-credit-union-p-i-e-credit-union",
-      "2026-12-09-sound-credit-union-solarity-credit-union",
-      "2026-12-09-minnesota-power-employees-credit-union-the-first-national-bank-of-proctor",
-      "2026-12-07-university-of-illinois-community-credit-union-heritage-bank-of-schaumburg",
-      "2026-12-02-tapco-credit-union-canopy-credit-union",
-      "2026-11-27-peak-credit-union-southwest-heritage-bank",
-      "2026-11-24-family-savings-credit-union-liberty-bank",
-      "2026-11-17-dade-county-federal-credit-union-evermore-bank",
-      "2026-11-10-max-credit-union-first-financial-bank"
+      "2026-10-05-unity-financial-credit-union-gha-federal-credit-union",
+      "2026-10-05-on-tap-credit-union-sky-federal-credit-union",
+      "2026-10-01-consumers-credit-union-scott-credit-union",
+      "undated-firefighters-credit-union-p-and-s-credit-union",
+      "undated-f-and-a-federal-credit-union-ontario-public-employees-federal-credit-union",
+      "undated-streator-onized-credit-union-anco-community-credit-union",
+      "2026-09-25-gulf-winds-credit-union-peoples-exchange-bank",
+      "2026-09-03-sierra-central-credit-union-first-u-s-community-credit-union",
+      "2026-08-25-gulf-winds-credit-union-madison-county-community-bank",
+      "undated-bp-federal-credit-union-southern-star-credit-union",
+      "2026-02-05-hanscom-federal-credit-union-alden-credit-union",
+      "2026-01-08-zeal-credit-union-the-miners-state-bank",
+      "undated-credit-union-1-gulf-coast-federal-credit-union",
+      "undated-credit-union-1-first-class-community-credit-union",
+      "undated-daniels-sheridan-federal-credit-union-fort-peck-community-federal-credit-union",
+      "undated-cornerstone-community-federal-credit-union-alliance-niagara-federal-credit-union",
+      "2026-12-08-vystar-credit-union-sharonview-federal-credit-union",
+      "2026-12-03-science-park-federal-credit-union-trumbull-credit-union",
+      "undated-america-s-first-network-credit-union-kief-protective-mutual-benefit-association-cr",
+      "2026-10-28-selco-community-credit-union-numerica-credit-union",
+      "2026-10-27-financial-plus-credit-union-monroe-community-credit-union",
+      "2026-10-21-texas-associations-of-professionals-federal-credit-union-alamo-city-credit-unio",
+      "2026-10-21-penair-credit-union-fort-mcclellan-credit-union",
+      "2026-10-19-dfcu-financial-credit-union-gulfside-bank"
     ],
-    "reviewed": 1,
+    "reviewed": 3,
     "rejected": []
   },
   "last_collect": "2026-12-30T01:35:57-05:00",

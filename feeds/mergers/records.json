@@ -299,7 +299,7 @@
       ],
       "added": "2026-12-03",
       "updated": "2026-12-17",
-      "last_checked": "2026-12-28",
+      "last_checked": "2026-12-30",
       "org_slugs": {
         "acquirer": "cornerstone-community-fcu",
         "partner": "alliance-niagara-fcu"
@@ -609,7 +609,7 @@
       ],
       "added": "2026-12-09",
       "updated": "2026-12-11",
-      "last_checked": "2026-12-28",
+      "last_checked": "2026-12-30",
       "org_slugs": {
         "acquirer": "vystar",
         "partner": "sharonview"
@@ -853,7 +853,7 @@
       ],
       "added": "2026-12-15",
       "updated": "2026-12-17",
-      "last_checked": "2026-12-28",
+      "last_checked": "2026-12-30",
       "org_slugs": {
         "acquirer": "science-park-fcu",
         "partner": "trumbull-cu"
@@ -1318,7 +1318,7 @@
       ],
       "added": "2026-12-19",
       "updated": "2026-12-24",
-      "last_checked": "2026-12-28",
+      "last_checked": "2026-12-30",
       "org_slugs": {
         "acquirer": "afn-cu",
         "partner": "kief-cu"
@@ -1522,7 +1522,7 @@
         "partner": "Directors Choice Credit Union",
         "deal_type": "CU merger",
         "status": "Approved",
-        "expected_close": "Q4 2026",
+        "expected_close": "H1 2027",
         "member_vote": "2026-12-21",
         "completed": null,
         "new_name": null,
@@ -1537,7 +1537,7 @@
         "size_as_of": "Q3 2026",
         "state": "NY",
         "partner_state": "NY",
-        "notes": "Directors Choice serves funeral directors. NY DFS received the merger application Nov 4, 2026 (comment period ended Dec 7, 2026) and approved it on Dec 11, 2026: Directors Choice merges with and into Sunmark, under the Sunmark name (DFS Weekly Banking Bulletin, Dec 18, 2026). Directors Choice members voted on Dec 21, 2026; no result had been posted by Dec 26. Sunmark's page for Directors Choice members (checked Dec 26, 2026) says the Directors Choice location closes Dec 31, 2026; members switch to Sunmark Mastercard debit cards on Jan 4, 2027 (neither card works Dec 31 to Jan 3) and receive Sunmark statements from January 2027. Directors Choice members can use Sunmark's 15 financial centers.",
+        "notes": "Directors Choice serves funeral directors. NY DFS received the merger application Nov 4, 2026 (comment period ended Dec 7, 2026) and approved it on Dec 11, 2026: Directors Choice merges with and into Sunmark, under the Sunmark name (DFS Weekly Banking Bulletin, Dec 18, 2026). Directors Choice members voted on Dec 21, 2026; no result had been posted by Dec 30. Sunmark's page for Directors Choice members (checked Dec 26, 2026) says the Directors Choice location closes Dec 31, 2026; members switch to Sunmark Mastercard debit cards on Jan 4, 2027 (neither card works Dec 31 to Jan 3) and receive Sunmark statements from January 2027. Directors Choice members can use Sunmark's 15 financial centers. Directors Choice's own website (checked Dec 30, 2026) says the merger will now not be completed until early 2027, without a new date.",
         "acquirer_city": "Latham",
         "partner_city": "Albany",
         "acquirer_ceo": "Jerilee Beaudoin",
@@ -1545,7 +1545,7 @@
         "combined_members": 90435,
         "combined_locations": 18,
         "footprint": "NY",
-        "next_steps": "Confirmation of the Dec 21, 2026 Directors Choice member vote result"
+        "next_steps": "Confirmation of the Dec 21, 2026 Directors Choice member vote result; completion, which Directors Choice now expects in early 2027"
       },
       "sources": [
         {
@@ -1587,6 +1587,11 @@
           "label": "NY DFS Weekly Banking Bulletin, Dec 18, 2026 (merger approved Dec 11, 2026)",
           "url": "https://www.dfs.ny.gov/reports_and_publications/weekly-bulletins/wb20261218",
           "type": "regulator"
+        },
+        {
+          "label": "Directors Choice CU: About (merger notice, checked Dec 30, 2026)",
+          "url": "https://www.directorschoicecu.com/dccu/about",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -1595,7 +1600,7 @@
         "partner": 0,
         "deal_type": 0,
         "status": 7,
-        "expected_close": 0,
+        "expected_close": 8,
         "partner_members": 3,
         "acquirer_assets": 2,
         "acquirer_members": 2,
@@ -1615,8 +1620,8 @@
         "footprint": 4,
         "ceo": 2,
         "member_vote": 1,
-        "next_steps": 7,
-        "notes": 7
+        "next_steps": 8,
+        "notes": 8
       },
       "history": [
         {
@@ -1752,11 +1757,35 @@
             "https://www.dfs.ny.gov/reports_and_publications/weekly-bulletins/wb20261218",
             "https://www.sunmark.org/join/dccu"
           ]
+        },
+        {
+          "date": "2026-12-30",
+          "note": "Directors Choice now says the merger won't be completed until early 2027 (close moved from Q4 2026 to H1 2027); Dec 21 vote result still not posted",
+          "changes": [
+            {
+              "field": "expected_close",
+              "old": "Q4 2026",
+              "new": "H1 2027"
+            },
+            {
+              "field": "next_steps",
+              "old": "Confirmation of the Dec 21, 2026 Directors Choice member vote result",
+              "new": "Confirmation of the Dec 21, 2026 Directors Choice member vote result; completion, which Directors Choice now expects in early 2027"
+            },
+            {
+              "field": "notes",
+              "old": "Directors Choice serves funeral directors. NY DFS received the merger application Nov 4, 2026 (comment period ended Dec 7, 2026) and approved it on Dec 11, 2026: Directors Choice merges with and into Sunmark, under the Sunmark name (DFS Weekly Banking Bulletin, Dec 18, 2026). Directors Choice members voted on Dec 21, 2026; no result had been posted by Dec 26. Sunmark's page for Directors Choice members (checked Dec 26, 2026) says the Directors Choice location closes Dec 31, 2026; members switch to Sunmark Mastercard debit cards on Jan 4, 2027 (neither card works Dec 31 to Jan 3) and receive Sunmark statements from January 2027. Directors Choice members can use Sunmark's 15 financial centers.",
+              "new": "Directors Choice serves funeral directors. NY DFS received the merger application Nov 4, 2026 (comment period ended Dec 7, 2026) and approved it on Dec 11, 2026: Directors Choice merges with and into Sunmark, under the Sunmark name (DFS Weekly Banking Bulletin, Dec 18, 2026). Directors Choice members voted on Dec 21, 2026; no result had been posted by Dec 30. Sunmark's page for Directors Choice members (checked Dec 26, 2026) says the Directors Choice location closes Dec 31, 2026; members switch to Sunmark Mastercard debit cards on Jan 4, 2027 (neither card works Dec 31 to Jan 3) and receive Sunmark statements from January 2027. Directors Choice members can use Sunmark's 15 financial centers. Directors Choice's own website (checked Dec 30, 2026) says the merger will now not be completed until early 2027, without a new date."
+            }
+          ],
+          "sources": [
+            "https://www.directorschoicecu.com/dccu/about"
+          ]
         }
       ],
       "added": "2026-11-21",
-      "updated": "2026-12-26",
-      "last_checked": "2026-12-28",
+      "updated": "2026-12-30",
+      "last_checked": "2026-12-30",
       "org_slugs": {
         "acquirer": "sunmark",
         "partner": "directors-choice-cu"
@@ -2189,7 +2218,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-23",
-      "last_checked": "2026-12-28",
+      "last_checked": "2026-12-30",
       "org_slugs": {
         "acquirer": "selco",
         "partner": "numerica"
@@ -2331,7 +2360,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-28",
+      "last_checked": "2026-12-30",
       "org_slugs": {
         "acquirer": "financial-plus",
         "partner": "monroe-community-cu"
@@ -2421,7 +2450,7 @@
       ],
       "added": "2026-12-02",
       "updated": "2026-12-02",
-      "last_checked": "2026-12-28",
+      "last_checked": "2026-12-30",
       "org_slugs": {
         "acquirer": "tap-fcu",
         "partner": "alamo-city-cu"
@@ -2602,7 +2631,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-21",
-      "last_checked": "2026-12-28",
+      "last_checked": "2026-12-30",
       "org_slugs": {
         "acquirer": "penair",
         "partner": "fort-mcclellan-cu"
@@ -2827,7 +2856,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-07",
-      "last_checked": "2026-12-28",
+      "last_checked": "2026-12-30",
       "org_slugs": {
         "acquirer": "dfcu-financial",
         "partner": "gulfside-bank"
@@ -3538,7 +3567,7 @@
       ],
       "added": "2026-11-26",
       "updated": "2026-11-26",
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-30",
       "org_slugs": {
         "acquirer": "unity-financial-cu",
         "partner": "gha-fcu"
@@ -3907,7 +3936,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-04",
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-30",
       "org_slugs": {
         "acquirer": "on-tap",
         "partner": "sky-fcu"
@@ -4077,7 +4106,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-30",
       "org_slugs": {
         "partner": "scott-cu",
         "acquirer": "consumers-cu"
@@ -4334,7 +4363,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-14",
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-30",
       "org_slugs": {
         "acquirer": "firefighters-cu",
         "partner": "p-and-s-cu"
@@ -4568,7 +4597,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-22",
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-30",
       "org_slugs": {
         "acquirer": "f-and-a-fcu",
         "partner": "ontario-public-employees-fcu"
@@ -4802,7 +4831,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-30",
       "org_slugs": {
         "acquirer": "streator-onized-cu",
         "partner": "anco-community-cu"
@@ -5039,7 +5068,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-11",
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-30",
       "org_slugs": {
         "acquirer": "gulf-winds",
         "partner": "peoples-exchange-bank"
@@ -5182,7 +5211,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-07",
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-30",
       "org_slugs": {
         "acquirer": "sierra-central",
         "partner": "first-u-s"
@@ -5498,7 +5527,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-11",
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-30",
       "org_slugs": {
         "acquirer": "gulf-winds",
         "partner": "madison-county-community-bank"
@@ -5833,7 +5862,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-05",
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-30",
       "org_slugs": {
         "acquirer": "bp-fcu",
         "partner": "southern-star-cu"
@@ -9103,7 +9132,7 @@
       ],
       "added": "2026-11-24",
       "updated": "2026-12-07",
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-30",
       "org_slugs": {
         "acquirer": "hanscom-fcu",
         "partner": "alden-cu"
@@ -9580,7 +9609,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-21",
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-30",
       "org_slugs": {
         "acquirer": "zeal",
         "partner": "miners-state-bank"
@@ -9730,7 +9759,7 @@
         "size_as_of": "Q3 2026",
         "state": "WA",
         "partner_state": "CA",
-        "notes": "NCUA, CA DFPI and WA DFI approved Aug 4, 2026. The member vote closed at an Oct 27 special meeting; SAFE says a majority of voting members favored the merger but has not released a tally. In November a group of SAFE members petitioned the CA DFPI to pause and review the merger, alleging inadequate disclosure and self-dealing (Credit Union Daily, Nov 16 and 18). Credit Union Daily (Dec 3, 2026): SAFE will not release further vote results until the regulatory review concludes, and has said it is seeking approval under California Financial Code Section 15201(b), under which a credit union's board may also apply. SAFE's combination page (checked Dec 4, 2026) still says SAFE is awaiting final approval from the CA DFPI and gives no closing date; the combination had been expected to close Jan 1, 2027. Credit Union Daily (Dec 11, 2026): a SAFE member who opposes the merger has written to the California Business and Consumer Services Agency asking it to order SAFE's board to release the vote tally now; the final regulatory review is still under way and no closing date has been given.",
+        "notes": "NCUA, CA DFPI and WA DFI approved Aug 4, 2026. The member vote closed at an Oct 27 special meeting. In November a group of SAFE members petitioned the CA DFPI to pause and review the merger, alleging inadequate disclosure and self-dealing (Credit Union Daily, Nov 16 and 18). Credit Union Daily (Dec 3, 2026): SAFE would not release vote results until the regulatory review concluded, and is seeking approval under California Financial Code Section 15201(b), under which a credit union's board may also apply. Credit Union Daily (Dec 11, 2026): a SAFE member who opposes the merger wrote to the California Business and Consumer Services Agency asking it to order SAFE's board to release the vote tally. Credit Union Daily (Dec 29, 2026): in a late-December holiday message to members, SAFE CEO Faye Nabhani said 73% of those who voted supported the combination; SAFE has not said how many members voted. The merger remains subject to final regulatory approval with no timetable, and SAFE and BECU will keep operating independently until it is complete. The combination had been expected to close Jan 1, 2027; SAFE's vote and combination pages (checked Dec 30, 2026) still say SAFE awaits the CA DFPI's final approval and give no closing date.",
         "acquirer_city": "Tukwila",
         "partner_city": "Folsom",
         "acquirer_ceo": "Beverly Anderson",
@@ -9739,7 +9768,7 @@
         "combined_locations": 89,
         "footprint": "WA, CA, SC",
         "announced_figures": "$33B+ in assets, 1.8M members, 80+ locations",
-        "next_steps": "Final approval from the California DFPI; the combination is expected to close Jan 1, 2027"
+        "next_steps": "Final approval from the California DFPI; no closing date set (the combination had been expected to close Jan 1, 2027)"
       },
       "sources": [
         {
@@ -9811,6 +9840,11 @@
           "label": "Credit Union Daily (Dec 11, 2026)",
           "url": "https://thecudaily.com/safe-cu-member-calls-on-regulator-to-require-credit-union-to-release-results-of-vote-on-merger/",
           "type": "trade_press"
+        },
+        {
+          "label": "Credit Union Daily: Two Months After Vote Closed, SAFE CU Says 73% of Voters Were in Favor of BECU Merger (Dec 29, 2026)",
+          "url": "https://thecudaily.com/two-months-after-vote-closed-safe-cu-says-73-of-voters-were-in-favor-of-becu-merger/",
+          "type": "trade_press"
         }
       ],
       "field_sources": {
@@ -9840,8 +9874,8 @@
         "combined_locations": 3,
         "footprint": 5,
         "announced_figures": 7,
-        "next_steps": 8,
-        "notes": 13
+        "next_steps": 0,
+        "notes": 14
       },
       "history": [
         {
@@ -9997,11 +10031,31 @@
           "sources": [
             "https://thecudaily.com/safe-cu-member-calls-on-regulator-to-require-credit-union-to-release-results-of-vote-on-merger/"
           ]
+        },
+        {
+          "date": "2026-12-30",
+          "note": "SAFE says 73% of those who voted favored the merger (turnout not disclosed); still awaiting CA DFPI final approval, no closing date set",
+          "changes": [
+            {
+              "field": "next_steps",
+              "old": "Final approval from the California DFPI; the combination is expected to close Jan 1, 2027",
+              "new": "Final approval from the California DFPI; no closing date set (the combination had been expected to close Jan 1, 2027)"
+            },
+            {
+              "field": "notes",
+              "old": "NCUA, CA DFPI and WA DFI approved Aug 4, 2026. The member vote closed at an Oct 27 special meeting; SAFE says a majority of voting members favored the merger but has not released a tally. In November a group of SAFE members petitioned the CA DFPI to pause and review the merger, alleging inadequate disclosure and self-dealing (Credit Union Daily, Nov 16 and 18). Credit Union Daily (Dec 3, 2026): SAFE will not release further vote results until the regulatory review concludes, and has said it is seeking approval under California Financial Code Section 15201(b), under which a credit union's board may also apply. SAFE's combination page (checked Dec 4, 2026) still says SAFE is awaiting final approval from the CA DFPI and gives no closing date; the combination had been expected to close Jan 1, 2027. Credit Union Daily (Dec 11, 2026): a SAFE member who opposes the merger has written to the California Business and Consumer Services Agency asking it to order SAFE's board to release the vote tally now; the final regulatory review is still under way and no closing date has been given.",
+              "new": "NCUA, CA DFPI and WA DFI approved Aug 4, 2026. The member vote closed at an Oct 27 special meeting. In November a group of SAFE members petitioned the CA DFPI to pause and review the merger, alleging inadequate disclosure and self-dealing (Credit Union Daily, Nov 16 and 18). Credit Union Daily (Dec 3, 2026): SAFE would not release vote results until the regulatory review concluded, and is seeking approval under California Financial Code Section 15201(b), under which a credit union's board may also apply. Credit Union Daily (Dec 11, 2026): a SAFE member who opposes the merger wrote to the California Business and Consumer Services Agency asking it to order SAFE's board to release the vote tally. Credit Union Daily (Dec 29, 2026): in a late-December holiday message to members, SAFE CEO Faye Nabhani said 73% of those who voted supported the combination; SAFE has not said how many members voted. The merger remains subject to final regulatory approval with no timetable, and SAFE and BECU will keep operating independently until it is complete. The combination had been expected to close Jan 1, 2027; SAFE's vote and combination pages (checked Dec 30, 2026) still say SAFE awaits the CA DFPI's final approval and give no closing date."
+            }
+          ],
+          "sources": [
+            "https://thecudaily.com/two-months-after-vote-closed-safe-cu-says-73-of-voters-were-in-favor-of-becu-merger/",
+            "https://www.safecu.org/vote"
+          ]
         }
       ],
       "added": "2026-11-21",
-      "updated": "2026-12-12",
-      "last_checked": "2026-12-29",
+      "updated": "2026-12-30",
+      "last_checked": "2026-12-30",
       "org_slugs": {
         "acquirer": "becu",
         "partner": "safe-cu"
@@ -10690,10 +10744,10 @@
         "acquirer": "Great Plains Federal Credit Union",
         "partner": "Salina Municipal Credit Union",
         "deal_type": "CU merger",
-        "status": "Announced",
-        "expected_close": "Q4 2026",
+        "status": "Completed",
+        "expected_close": "Completed",
         "member_vote": null,
-        "completed": null,
+        "completed": "Q4 2026",
         "new_name": null,
         "ceo": "James Wileman",
         "acquirer_ceo": "James Wileman",
@@ -10711,11 +10765,11 @@
         "combined_locations": 9,
         "footprint": "KS, MO",
         "announced_figures": null,
-        "next_steps": "Confirmation of the Dec 1, 2026 legal merger, which Fed NIC data already lists (NCUA still lists Salina Municipal as active)",
+        "next_steps": null,
         "size_as_of": "Q3 2026",
         "state": "MO",
         "partner_state": "KS",
-        "notes": "Added 2026-12-23 (missed at announcement). No announcement, member vote notice or news of this merger was found, and it is not on NCUA's proposed-merger list. Federal Reserve NIC data (via BankRegReports, checked Dec 23, 2026) lists Salina Municipal Credit Union as merged into Great Plains FCU effective Dec 1, 2026, but NCUA still lists Salina Municipal as active (seen Dec 23, 2026; last call report Sep 30, 2026), so the deal stays open until a release, news or regulator confirms the completion. Salina Municipal is a state-chartered Kansas credit union with 313 members and no website. Great Plains, based in Joplin, MO, already has seven of its eight member-service locations in Kansas."
+        "notes": "Added 2026-12-23 (missed at announcement). No announcement, member vote notice or news of this merger was found, and it is not on NCUA's proposed-merger list. Federal Reserve NIC data (via BankRegReports, checked Dec 23, 2026) lists Salina Municipal Credit Union as merged into Great Plains FCU effective Dec 1, 2026. NCUA now lists Salina Municipal as inactive (seen Dec 30, 2026) after a last call report of Sep 30, 2026, so it closed in Q4 2026; the exact day is left out until a release, news or regulator confirms it. Salina Municipal was a state-chartered Kansas credit union with 313 members and no website. Great Plains, based in Joplin, MO, already had seven of its eight member-service locations in Kansas. Sizes are frozen at Sep 30, 2026."
       },
       "sources": [
         {
@@ -10743,10 +10797,10 @@
         "acquirer": 0,
         "partner": 0,
         "deal_type": 0,
-        "status": 0,
-        "expected_close": 0,
-        "next_steps": 0,
-        "notes": 0,
+        "status": 2,
+        "expected_close": 2,
+        "next_steps": 2,
+        "notes": 2,
         "ceo": 1,
         "acquirer_ceo": 1,
         "acquirer_city": 1,
@@ -10764,17 +10818,52 @@
         "partner_assets": 2,
         "partner_members": 2,
         "partner_locations": 2,
-        "partner_state": 2
+        "partner_state": 2,
+        "completed": 2
       },
       "history": [
         {
           "date": "2026-12-23",
           "note": "Added"
+        },
+        {
+          "date": "2026-12-30",
+          "note": "NCUA now lists Salina Municipal as inactive: merger completed in Q4 2026",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Announced",
+              "new": "Completed"
+            },
+            {
+              "field": "completed",
+              "old": null,
+              "new": "Q4 2026"
+            },
+            {
+              "field": "expected_close",
+              "old": "Q4 2026",
+              "new": "Completed"
+            },
+            {
+              "field": "next_steps",
+              "old": "Confirmation of the Dec 1, 2026 legal merger, which Fed NIC data already lists (NCUA still lists Salina Municipal as active)",
+              "new": null
+            },
+            {
+              "field": "notes",
+              "old": "Added 2026-12-23 (missed at announcement). No announcement, member vote notice or news of this merger was found, and it is not on NCUA's proposed-merger list. Federal Reserve NIC data (via BankRegReports, checked Dec 23, 2026) lists Salina Municipal Credit Union as merged into Great Plains FCU effective Dec 1, 2026, but NCUA still lists Salina Municipal as active (seen Dec 23, 2026; last call report Sep 30, 2026), so the deal stays open until a release, news or regulator confirms the completion. Salina Municipal is a state-chartered Kansas credit union with 313 members and no website. Great Plains, based in Joplin, MO, already has seven of its eight member-service locations in Kansas.",
+              "new": "Added 2026-12-23 (missed at announcement). No announcement, member vote notice or news of this merger was found, and it is not on NCUA's proposed-merger list. Federal Reserve NIC data (via BankRegReports, checked Dec 23, 2026) lists Salina Municipal Credit Union as merged into Great Plains FCU effective Dec 1, 2026. NCUA now lists Salina Municipal as inactive (seen Dec 30, 2026) after a last call report of Sep 30, 2026, so it closed in Q4 2026; the exact day is left out until a release, news or regulator confirms it. Salina Municipal was a state-chartered Kansas credit union with 313 members and no website. Great Plains, based in Joplin, MO, already had seven of its eight member-service locations in Kansas. Sizes are frozen at Sep 30, 2026."
+            }
+          ],
+          "sources": [
+            "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/67800"
+          ]
         }
       ],
       "added": "2026-12-23",
-      "updated": "2026-12-23",
-      "last_checked": "2026-12-29",
+      "updated": "2026-12-30",
+      "last_checked": "2026-12-30",
       "org_slugs": {
         "acquirer": "great-plains-fcu-mo",
         "partner": "salina-municipal-cu"
@@ -12858,7 +12947,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-11-23",
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-30",
       "org_slugs": {
         "acquirer": "cu1",
         "partner": "gulf-coast-fcu"
@@ -13108,7 +13197,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-11",
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-30",
       "org_slugs": {
         "acquirer": "cu1",
         "partner": "first-class-community-cu"
@@ -15017,7 +15106,7 @@
       ],
       "added": "2026-11-21",
       "updated": "2026-12-21",
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-30",
       "org_slugs": {
         "acquirer": "daniels-sheridan-fcu",
         "partner": "fort-peck-community-fcu"
