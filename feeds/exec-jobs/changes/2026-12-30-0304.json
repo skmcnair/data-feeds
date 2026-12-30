@@ -1,0 +1,219 @@
+{
+  "feed": "exec-jobs",
+  "run": {
+    "started": "2026-12-30T02:41:00-05:00",
+    "finished": "2026-12-30T03:04:00-05:00",
+    "searches": 87,
+    "errors": [
+      "Careers sweep run from a temporary corrected copy again (ADP returns 20 jobs a page whatever is asked; Workday returns its total only on page 1); tools/careers_sweep.py still needs that fix",
+      "Careers sweep read 525 of 587 boards. Failed: ApplicantPro down for 29 boards (HTTP 503, Navigant and Salal included); iCIMS unreachable for a twelfth day (proxy 502, 18 boards); isolved (7) and ApplicantPool (4) 503; Wescom Workday 422; First New York careers page 403, NCPD and Freedom Northwest 404",
+      "Not re-checked: Patelco VP, Financial Risk, VP, Consumer Lending and VP, Home Loans (careers.patelco.org resets the connection); GreenState VP, Technology Solutions, FedEx Employees VP, Branch Operations, Global SVP Special Credits, UNFCU VP Investment Management and Logix VP Commercial Lending (iCIMS unreachable); Navigant VP, Internal Audit (ApplicantPro 503). Searches found no newer copy or hire for them. VyStar VP, Commercial Credit rests on a Built In page that is still up but marked valid through Dec 10",
+      "Closed with no hire announced: Alliance CU (TX) SVP, Marketing (gone from its ADP board), First Community CU (TX) VP Product Management (gone from its UKG board) and SF Fire VP, Sales & Marketing (its posting now says hiring is on hold). MSUFCU VP, Finance & Capital Markets (closed Dec 15) is now Filled: Kevin Cap, announced Dec 29",
+      "Not added: board producer and subsidiary roles as before (Apple Regional VP Commercial Lending, California CU, Fairwinds, CoVantage, Dupaco, First Community TX, Columbia and Freedom First lenders; VACU's Joyner Fine Properties VP, Keesler EverSouth, ORNL 7 Mortgage President), De Novo Bank CFO (a bank), Navari COO (a CUSO). Shanley 'Just Filled' Park CSCO and UCU CTO are already Filled; CUInsight board copies of Waypoint CLO, CU of Richmond CEO, Great Meadow VP Retail and Salal VP Controller are tracked or already left out; Fort Bragg's SVP Finance lead is the tracked row",
+      "Job-site lookups (59 credit unions): no current, dated VP-and-up copy. Undated or stale leads only, among them PenFed VP, Deposit Products (own site, undated), First Tech VP, Analytics CoE & LoB Enablement and SVP Enterprise Data & Analytics COE (copies of unknown date), Security Service SVP, Enterprise Technology Solutions (Dice copy of unknown date), Landmark VP, IT Platforms (reposted about late Nov), DATCU VP Risk Management (expired copy) and IU CU VP, Business Lending (30+ days)",
+      "CUES pages 1-2: everything at VP and above already tracked (page 2 a stored copy from Dec 29). News sweep (Dec 27-30): no new searches announced; Richland FCU (MT) named Tyson Taylor CEO (no tracked CEO opening); Holy Rosary and NEVADA Plus CU stories were settled earlier",
+      "Logos: Cal Coast CU added (white 2026 header logo; the site has no color version). Independence Teachers CU still has no logo: its site refuses us until mid-January and the district page only carries the school district's logo",
+      "add_repo tool not offered in this session (the repo was already in scope with push access); cloned with git directly. CUES read with WebFetch after a search. Web searches: about 87 of 200 (59 job-site lookups)"
+    ]
+  },
+  "reviewed": [],
+  "adds": [
+    {
+      "fields": {
+        "posted": "2026-12-29",
+        "organization": "Mountain America Federal Credit Union",
+        "title": "VP, Business Lending",
+        "level": "EVP / SVP / VP",
+        "function": "Commercial",
+        "status": "Open",
+        "work_mode": "On-site",
+        "job_location": "Sandy, UT",
+        "job_url": "https://careers.macu.com/jobs/r21185/vp-of-business-lending/",
+        "size_band": "$5B+",
+        "city": "Sandy",
+        "state": "UT",
+        "org_assets": 22773.0,
+        "org_members": 1477182,
+        "assets_as_of": "Q3 2026",
+        "notes": "Leads a business loan portfolio of more than $2.7B."
+      },
+      "sources": [
+        {
+          "label": "Mountain America careers",
+          "url": "https://careers.macu.com/jobs/r21185/vp-of-business-lending/",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24692",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "size_band": 1,
+        "city": 1,
+        "state": 1
+      }
+    },
+    {
+      "fields": {
+        "posted": "2026-12-29",
+        "organization": "Keesler Federal Credit Union",
+        "title": "VP, Member Experience",
+        "level": "EVP / SVP / VP",
+        "function": "Member Experience",
+        "status": "Open",
+        "job_location": "Gulfport, MS",
+        "job_url": "https://recruiting2.ultipro.com/KEE1000KFCU/JobBoard/30091111-70d0-4a3f-9e5f-153e09cc9faa/OpportunityDetail?opportunityId=b73db6c4-2c22-43b1-bcef-8633c343abca",
+        "size_band": "$5B+",
+        "city": "Biloxi",
+        "state": "MS",
+        "org_assets": 5267.6,
+        "org_members": 404047,
+        "assets_as_of": "Q3 2026"
+      },
+      "sources": [
+        {
+          "label": "Keesler careers (UKG)",
+          "url": "https://recruiting2.ultipro.com/KEE1000KFCU/JobBoard/30091111-70d0-4a3f-9e5f-153e09cc9faa/OpportunityDetail?opportunityId=b73db6c4-2c22-43b1-bcef-8633c343abca",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/5561",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "size_band": 1,
+        "city": 1,
+        "state": 1
+      }
+    },
+    {
+      "fields": {
+        "posted": "2026-12-29",
+        "organization": "California Coast Credit Union",
+        "title": "VP, Branch Network",
+        "level": "EVP / SVP / VP",
+        "function": "Retail",
+        "status": "Open",
+        "pay_range": "$176K-$235K",
+        "job_location": "San Diego, CA",
+        "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=73cf368b-04c2-4dcf-a039-8dc3482f9b69&ccId=19000101_000001&jobId=9201031770150_36&lang=en_US",
+        "size_band": "$1B-$5B",
+        "city": "San Diego",
+        "state": "CA",
+        "org_assets": 3422.5,
+        "org_members": 212213,
+        "assets_as_of": "Q3 2026"
+      },
+      "sources": [
+        {
+          "label": "Cal Coast careers (ADP)",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=73cf368b-04c2-4dcf-a039-8dc3482f9b69&ccId=19000101_000001&jobId=9201031770150_36&lang=en_US",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/66584",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1,
+        "size_band": 1,
+        "city": 1,
+        "state": 1
+      }
+    }
+  ],
+  "updates": [
+    {
+      "id": "undated-michigan-state-university-federal-credit-union-vp-finance-and-capital-markets",
+      "set": {
+        "status": "Filled",
+        "closed": "2026-12-29",
+        "filled_by": "Kevin Cap"
+      },
+      "note": "Hire announced Dec 29: Kevin Cap is MSUFCU's new VP of Finance and Capital Markets",
+      "sources": [
+        {
+          "label": "Credit Union Daily",
+          "url": "https://thecudaily.com/msufcu-announces-numerous-promotions-2/",
+          "type": "trade_press"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-22-alliance-credit-union-svp-marketing",
+      "set": {
+        "status": "Closed",
+        "closed": "2026-12-30"
+      },
+      "note": "Posting removed from Alliance's ADP job board; no hire announced",
+      "sources": [
+        {
+          "label": "Alliance careers (ADP)",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8ca4a6f3-cb33-4ad8-8cfb-da381ed612f4&ccId=9200452960920_2&lang=en_US",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-09-18-first-community-credit-union-vp-product-management",
+      "set": {
+        "status": "Closed",
+        "closed": "2026-12-30"
+      },
+      "note": "Posting removed from First Community's UKG job board; no hire announced",
+      "sources": [
+        {
+          "label": "First Community careers (UKG)",
+          "url": "https://recruiting.ultipro.com/FIR1030FCCU/JobBoard/85400acd-0000-4949-8a8d-b257b414d923/",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-03-san-francisco-fire-credit-union-vp-sales-and-marketing",
+      "set": {
+        "status": "Closed",
+        "closed": "2026-12-30"
+      },
+      "note": "SF Fire put hiring for this position on hold and took the posting down",
+      "sources": [
+        {
+          "label": "SF Fire careers (posting on hold)",
+          "url": "https://sffirecu.applytojob.com/apply/OBhVZuLamo/Vice-President-Sales-Marketing",
+          "type": "primary"
+        }
+      ]
+    }
+  ],
+  "rechecked": [
+    "2026-11-12-brewery-credit-union-vp-lending",
+    "2026-11-12-tower-federal-credit-union-vp-collections",
+    "2026-11-11-chevron-federal-credit-union-svp-marketing",
+    "2026-11-10-canvas-credit-union-vp-internal-audit",
+    "2026-11-10-telhio-credit-union-vp-business-development",
+    "2026-11-10-vystar-credit-union-vp-commercial-credit",
+    "2026-11-07-blackhawk-community-credit-union-chief-financial-officer",
+    "2026-11-06-ghs-federal-credit-union-vp-finance",
+    "2026-11-04-first-service-credit-union-vp-risk-management",
+    "2026-11-04-telhio-credit-union-svp-member-experience",
+    "2026-11-04-redwood-credit-union-vp-financial-assistance-and-loan-servicing",
+    "2026-11-04-state-employees-credit-union-associate-evp-cyber-defense",
+    "2026-11-04-georgia-s-own-credit-union-vp-digital",
+    "undated-truity-federal-credit-union-chief-financial-officer",
+    "2026-11-03-citadel-federal-credit-union-vp-product"
+  ]
+}
