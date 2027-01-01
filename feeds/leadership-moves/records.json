@@ -68,7 +68,7 @@
       ],
       "added": "2026-12-31",
       "updated": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "two-harbors-fcu"
       }
@@ -143,7 +143,7 @@
       ],
       "added": "2026-12-31",
       "updated": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "two-harbors-fcu"
       }
@@ -295,7 +295,7 @@
         "title": "CEO",
         "level": "CEO",
         "function": "Executive",
-        "status": "Announced",
+        "status": "In effect",
         "effective": "2027-01-01",
         "previous_title": "Chief Financial Officer",
         "previous_org": null,
@@ -318,6 +318,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24171",
           "type": "regulator"
+        },
+        {
+          "label": "Independent FCU release (CUInsight)",
+          "url": "https://www.cuinsight.com/press-release/independent-federal-credit-union-announces-ceo-succession-as-connie-lodde-prepares-to-retire/",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -327,7 +332,7 @@
         "title": 0,
         "level": 0,
         "function": 0,
-        "status": 0,
+        "status": 2,
         "effective": 0,
         "previous_title": 0,
         "succeeds": 0,
@@ -343,11 +348,25 @@
         {
           "date": "2026-12-23",
           "note": "Added"
+        },
+        {
+          "date": "2027-01-01",
+          "note": "Now in effect: became CEO on Jan 1, 2027, the start date in Independent FCU's release",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Announced",
+              "new": "In effect"
+            }
+          ],
+          "sources": [
+            "https://www.cuinsight.com/press-release/independent-federal-credit-union-announces-ceo-succession-as-connie-lodde-prepares-to-retire/"
+          ]
         }
       ],
       "added": "2026-12-23",
-      "updated": "2026-12-23",
-      "last_checked": "2026-12-31",
+      "updated": "2027-01-01",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "independent-fcu"
       }
@@ -432,7 +451,7 @@
       ],
       "added": "2026-12-23",
       "updated": "2026-12-24",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "independent-fcu"
       }
@@ -447,7 +466,7 @@
         "title": "VP, Government Affairs & Strategic Partnerships",
         "level": "VP",
         "function": "Other",
-        "status": "Announced",
+        "status": "In effect",
         "effective": "Dec 2026",
         "previous_title": null,
         "previous_org": null,
@@ -498,11 +517,25 @@
         {
           "date": "2026-12-19",
           "note": "Added"
+        },
+        {
+          "date": "2027-01-01",
+          "note": "Now in effect: December 2026 retirement date has passed",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Announced",
+              "new": "In effect"
+            }
+          ],
+          "sources": [
+            "https://bizwest.com/2026/12/18/paul-set-to-retire-after-28-years-at-elevations/"
+          ]
         }
       ],
       "added": "2026-12-19",
-      "updated": "2026-12-19",
-      "last_checked": "2026-12-31",
+      "updated": "2027-01-01",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "elevations-cu"
       }
@@ -940,7 +973,7 @@
         "title": "President & CEO",
         "level": "CEO",
         "function": "Executive",
-        "status": "Announced",
+        "status": "In effect",
         "effective": "2027-01-01",
         "previous_title": "Chief Operating Officer",
         "previous_org": null,
@@ -1003,11 +1036,25 @@
         {
           "date": "2026-12-15",
           "note": "Added"
+        },
+        {
+          "date": "2027-01-01",
+          "note": "Now in effect: became President & CEO on Jan 1, 2027, the start date in Reliant's release",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Announced",
+              "new": "In effect"
+            }
+          ],
+          "sources": [
+            "https://www.cuinsight.com/press-release/reliant-credit-union-announces-heather-chapman-as-new-president-and-ceo-effective-january-2027/"
+          ]
         }
       ],
       "added": "2026-12-15",
-      "updated": "2026-12-15",
-      "last_checked": "2026-12-31",
+      "updated": "2027-01-01",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "reliant-cu"
       }
@@ -1078,7 +1125,7 @@
       ],
       "added": "2026-12-15",
       "updated": "2026-12-15",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "paho-who-fcu"
       }
@@ -1149,7 +1196,7 @@
       ],
       "added": "2026-12-15",
       "updated": "2026-12-15",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "paho-who-fcu"
       }
@@ -1527,7 +1574,7 @@
       ],
       "added": "2026-12-12",
       "updated": "2026-12-12",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "solarity"
       }
@@ -1542,7 +1589,7 @@
         "title": "President & CEO",
         "level": "CEO",
         "function": "Executive",
-        "status": "Announced",
+        "status": "In effect",
         "effective": "2026-12-31",
         "previous_title": null,
         "previous_org": null,
@@ -1565,6 +1612,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/67982",
           "type": "regulator"
+        },
+        {
+          "label": "Credit Union Daily",
+          "url": "https://thecudaily.com/after-51-years-in-cus-bonnette-dawson-retiring-as-ceo-of-old-hickory-successory-named/",
+          "type": "trade_press"
         }
       ],
       "field_sources": {
@@ -1575,7 +1627,7 @@
         "title": 0,
         "level": 0,
         "function": 0,
-        "status": 0,
+        "status": 2,
         "effective": 0,
         "successor": 0,
         "notes": 0,
@@ -1589,11 +1641,25 @@
         {
           "date": "2026-12-11",
           "note": "Added"
+        },
+        {
+          "date": "2027-01-01",
+          "note": "Now in effect: retirement date of Dec 31, 2026 has passed",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Announced",
+              "new": "In effect"
+            }
+          ],
+          "sources": [
+            "https://thecudaily.com/after-51-years-in-cus-bonnette-dawson-retiring-as-ceo-of-old-hickory-successory-named/"
+          ]
         }
       ],
       "added": "2026-12-11",
-      "updated": "2026-12-11",
-      "last_checked": "2026-12-31",
+      "updated": "2027-01-01",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "old-hickory-cu"
       }
@@ -1658,7 +1724,7 @@
       ],
       "added": "2026-12-11",
       "updated": "2026-12-11",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "old-hickory-cu"
       }
@@ -1800,7 +1866,7 @@
       ],
       "added": "2026-12-09",
       "updated": "2026-12-09",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "financial-partners-cu"
       }
@@ -1872,7 +1938,7 @@
       ],
       "added": "2026-12-09",
       "updated": "2026-12-09",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "financial-partners-cu"
       }
@@ -1950,7 +2016,7 @@
         "title": "CEO",
         "level": "CEO",
         "function": "Executive",
-        "status": "Announced",
+        "status": "In effect",
         "effective": "2027-01-01",
         "previous_title": "EVP",
         "previous_org": null,
@@ -1973,6 +2039,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68223",
           "type": "regulator"
+        },
+        {
+          "label": "Qualstar CU release (CUInsight)",
+          "url": "https://www.cuinsight.com/press-release/qualstar-credit-union-ceo-mike-elfstrom-to-retire-after-34-years-michael-bishop-named-successor/",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -1983,7 +2054,7 @@
         "title": 0,
         "level": 0,
         "function": 0,
-        "status": 0,
+        "status": 2,
         "effective": 0,
         "previous_title": 0,
         "succeeds": 0,
@@ -1998,11 +2069,25 @@
         {
           "date": "2026-12-10",
           "note": "Added"
+        },
+        {
+          "date": "2027-01-01",
+          "note": "Now in effect: became CEO on Jan 1, 2027, the start date in Qualstar's own release",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Announced",
+              "new": "In effect"
+            }
+          ],
+          "sources": [
+            "https://www.cuinsight.com/press-release/qualstar-credit-union-ceo-mike-elfstrom-to-retire-after-34-years-michael-bishop-named-successor/"
+          ]
         }
       ],
       "added": "2026-12-10",
-      "updated": "2026-12-10",
-      "last_checked": "2026-12-31",
+      "updated": "2027-01-01",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "qualstar-cu"
       }
@@ -2017,7 +2102,7 @@
         "title": "President & CEO",
         "level": "CEO",
         "function": "Executive",
-        "status": "Announced",
+        "status": "In effect",
         "effective": "Dec 2026",
         "previous_title": null,
         "previous_org": null,
@@ -2055,6 +2140,11 @@
           "label": "Credit Union Daily",
           "url": "https://thecudaily.com/qualstars-mike-elfstrom-financial-partners-nader-moghaddam-set-retirement-dates-successor-ceos-named/",
           "type": "trade_press"
+        },
+        {
+          "label": "Qualstar CU release (CUInsight)",
+          "url": "https://www.cuinsight.com/press-release/qualstar-credit-union-ceo-mike-elfstrom-to-retire-after-34-years-michael-bishop-named-successor/",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -2065,7 +2155,7 @@
         "title": 2,
         "level": 0,
         "function": 0,
-        "status": 1,
+        "status": 5,
         "effective": 1,
         "notes": 2,
         "city": 3,
@@ -2098,11 +2188,25 @@
           "sources": [
             "https://thecudaily.com/qualstars-mike-elfstrom-financial-partners-nader-moghaddam-set-retirement-dates-successor-ceos-named/"
           ]
+        },
+        {
+          "date": "2027-01-01",
+          "note": "Now in effect: retired at the end of 2026, as Qualstar's release set out",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Announced",
+              "new": "In effect"
+            }
+          ],
+          "sources": [
+            "https://www.cuinsight.com/press-release/qualstar-credit-union-ceo-mike-elfstrom-to-retire-after-34-years-michael-bishop-named-successor/"
+          ]
         }
       ],
       "added": "2026-12-09",
-      "updated": "2026-12-10",
-      "last_checked": "2026-12-31",
+      "updated": "2027-01-01",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "qualstar-cu"
       }
@@ -2471,7 +2575,7 @@
       ],
       "added": "2026-12-03",
       "updated": "2026-12-03",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "santa-cruz-community-cu"
       }
@@ -2813,7 +2917,7 @@
         "title": "President & CEO",
         "level": "CEO",
         "function": "Executive",
-        "status": "Announced",
+        "status": "In effect",
         "effective": "Dec 2026",
         "previous_title": null,
         "previous_org": null,
@@ -2841,6 +2945,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/68417",
           "type": "regulator"
+        },
+        {
+          "label": "Orlando Business Journal",
+          "url": "https://www.bizjournals.com/orlando/news/2026/12/03/fairwinds-credit-union-ceo-retires-new-leader.html",
+          "type": "trade_press"
         }
       ],
       "field_sources": {
@@ -2851,7 +2960,7 @@
         "title": 0,
         "level": 0,
         "function": 0,
-        "status": 0,
+        "status": 3,
         "effective": 0,
         "successor": 0,
         "city": 2,
@@ -2865,11 +2974,25 @@
         {
           "date": "2026-12-03",
           "note": "Added"
+        },
+        {
+          "date": "2027-01-01",
+          "note": "Now in effect: retired at the end of 2026 as announced",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Announced",
+              "new": "In effect"
+            }
+          ],
+          "sources": [
+            "https://www.bizjournals.com/orlando/news/2026/12/03/fairwinds-credit-union-ceo-retires-new-leader.html"
+          ]
         }
       ],
       "added": "2026-12-03",
-      "updated": "2026-12-03",
-      "last_checked": "2026-12-31",
+      "updated": "2027-01-01",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "fairwinds"
       }
@@ -3044,7 +3167,7 @@
       ],
       "added": "2026-12-02",
       "updated": "2026-12-03",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "fairwinds"
       }
@@ -4161,7 +4284,7 @@
         "title": "CEO",
         "level": "CEO",
         "function": "Executive",
-        "status": "Announced",
+        "status": "In effect",
         "effective": "2027-01-01",
         "previous_title": "President & Chief Operating Officer",
         "previous_org": null,
@@ -4228,11 +4351,25 @@
           "sources": [
             "https://www.cuinsight.com/press-release/credit-union-one-announces-tina-tracy-as-chief-executive-officer/"
           ]
+        },
+        {
+          "date": "2027-01-01",
+          "note": "Now in effect: became CEO on Jan 1, 2027, the start date in the release",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Announced",
+              "new": "In effect"
+            }
+          ],
+          "sources": [
+            "https://www.cuinsight.com/press-release/credit-union-one-announces-tina-tracy-as-chief-executive-officer/"
+          ]
         }
       ],
       "added": "2026-11-22",
-      "updated": "2026-11-22",
-      "last_checked": "2026-12-31",
+      "updated": "2027-01-01",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "credit-union-one"
       }
@@ -4856,7 +4993,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-30",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "tba-cu"
       }
@@ -4935,7 +5072,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-30",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "tba-cu"
       }
@@ -5419,7 +5556,7 @@
         "title": "Co-CEO",
         "level": "CEO",
         "function": "Executive",
-        "status": "Announced",
+        "status": "In effect",
         "effective": "2027-01-01",
         "previous_title": "Chief Innovation Officer",
         "previous_org": null,
@@ -5442,6 +5579,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/63971",
           "type": "regulator"
+        },
+        {
+          "label": "Point West CU release (CUInsight)",
+          "url": "https://www.cuinsight.com/press-release/point-west-credit-union-announces-next-chapter-in-leadership/",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -5457,7 +5599,7 @@
         "notes": 0,
         "state": 1,
         "function": 0,
-        "status": 0,
+        "status": 2,
         "city": 1,
         "org_assets": 1,
         "org_members": 1,
@@ -5481,11 +5623,25 @@
           "sources": [
             "https://www.cuinsight.com/?p=219090"
           ]
+        },
+        {
+          "date": "2027-01-01",
+          "note": "Now in effect: became Co-CEO on Jan 1, 2027, the start date in the release",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Announced",
+              "new": "In effect"
+            }
+          ],
+          "sources": [
+            "https://www.cuinsight.com/press-release/point-west-credit-union-announces-next-chapter-in-leadership/"
+          ]
         }
       ],
       "added": "2026-11-22",
-      "updated": "2026-11-22",
-      "last_checked": "2026-12-31",
+      "updated": "2027-01-01",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "point-west-cu"
       }
@@ -5565,7 +5721,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "point-west-cu"
       }
@@ -5714,7 +5870,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-30",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "iucu"
       }
@@ -5729,7 +5885,7 @@
         "title": "President & CEO",
         "level": "CEO",
         "function": "Executive",
-        "status": "Announced",
+        "status": "In effect",
         "effective": "2027-01-01",
         "previous_title": "Chief Operating Officer",
         "previous_org": null,
@@ -5796,11 +5952,25 @@
           "sources": [
             "https://www.idsnews.com/article/2026/11/iu-credit-union-111026"
           ]
+        },
+        {
+          "date": "2027-01-01",
+          "note": "Now in effect: became President & CEO on Jan 1, 2027, the start date in the release",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Announced",
+              "new": "In effect"
+            }
+          ],
+          "sources": [
+            "https://www.idsnews.com/article/2026/11/iu-credit-union-111026"
+          ]
         }
       ],
       "added": "2026-11-22",
-      "updated": "2026-11-22",
-      "last_checked": "2026-12-30",
+      "updated": "2027-01-01",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "iucu"
       }
@@ -6804,7 +6974,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-30",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "westconsin-cu"
       }
@@ -7034,7 +7204,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-30",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "tlc"
       }
@@ -7118,7 +7288,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-30",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "tlc"
       }
@@ -7902,7 +8072,7 @@
         "title": "President & CEO",
         "level": "CEO",
         "function": "Executive",
-        "status": "Announced",
+        "status": "In effect",
         "effective": "2027-01-01",
         "previous_title": "SVP, Chief Member Experience Officer",
         "previous_org": "St. Mary's Credit Union",
@@ -7970,11 +8140,25 @@
           "sources": [
             "https://all-onecu.com/all-one-credit-union-announces-new-president-ceo/"
           ]
+        },
+        {
+          "date": "2027-01-01",
+          "note": "Now in effect: became President & CEO on Jan 1, 2027, the start date All One CU announced",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Announced",
+              "new": "In effect"
+            }
+          ],
+          "sources": [
+            "https://all-onecu.com/all-one-credit-union-announces-new-president-ceo/"
+          ]
         }
       ],
       "added": "2026-11-22",
-      "updated": "2026-11-22",
-      "last_checked": "2026-12-30",
+      "updated": "2027-01-01",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "all-one"
       }
@@ -9755,7 +9939,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "greater-iowa-cu"
       }
@@ -9840,7 +10024,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "greater-iowa-cu"
       }
@@ -9993,7 +10177,7 @@
         "title": "President & CEO",
         "level": "CEO",
         "function": "Executive",
-        "status": "Announced",
+        "status": "In effect",
         "effective": "Dec 2026",
         "previous_title": null,
         "previous_org": null,
@@ -10039,7 +10223,7 @@
         "notes": 0,
         "state": 2,
         "function": 0,
-        "status": 0,
+        "status": 1,
         "city": 2,
         "org_assets": 3,
         "org_members": 3,
@@ -10087,11 +10271,25 @@
           "sources": [
             "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip"
           ]
+        },
+        {
+          "date": "2027-01-01",
+          "note": "Now in effect: retired at the end of 2026 as announced; no successor named yet",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Announced",
+              "new": "In effect"
+            }
+          ],
+          "sources": [
+            "https://thecudaily.com/plus-cu-ceo-carol-schumacher-to-retire-search-on-for-successor/"
+          ]
         }
       ],
       "added": "2026-11-22",
-      "updated": "2026-12-12",
-      "last_checked": "2026-12-31",
+      "updated": "2027-01-01",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "plus-cu"
       }
@@ -10457,7 +10655,7 @@
         "title": "President",
         "level": "CEO",
         "function": "Executive",
-        "status": "Announced",
+        "status": "In effect",
         "effective": "2026-12-31",
         "previous_title": null,
         "previous_org": null,
@@ -10485,6 +10683,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/6160",
           "type": "regulator"
+        },
+        {
+          "label": "Sun East FCU release (CUInsight)",
+          "url": "https://www.cuinsight.com/press-release/sun-east-federal-credit-union-names-jeff-gehris-as-new-ceo",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -10499,7 +10702,7 @@
         "state": 2,
         "successor": 0,
         "function": 0,
-        "status": 0,
+        "status": 3,
         "city": 2,
         "org_assets": 2,
         "org_members": 2,
@@ -10523,11 +10726,25 @@
           "sources": [
             "https://www.cuinsight.com/press-release/sun-east-federal-credit-union-names-jeff-gehris-as-new-ceo/"
           ]
+        },
+        {
+          "date": "2027-01-01",
+          "note": "Now in effect: retirement date of Dec 31, 2026 has passed",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Announced",
+              "new": "In effect"
+            }
+          ],
+          "sources": [
+            "https://www.cuinsight.com/press-release/sun-east-federal-credit-union-names-jeff-gehris-as-new-ceo"
+          ]
         }
       ],
       "added": "2026-11-22",
-      "updated": "2026-11-22",
-      "last_checked": "2026-12-31",
+      "updated": "2027-01-01",
+      "last_checked": "2027-01-01",
       "org_slugs": {
         "organization": "sun-east-fcu"
       }
