@@ -1,56 +1,25 @@
 {
-  "last_review": "2026-12-31T03:05:00-05:00",
-  "last_review_file": "2026-12-31-0305.json",
+  "last_review": "2027-01-01T03:06:00-05:00",
+  "last_review_file": "2027-01-01-0306.json",
   "last_review_result": "partial",
   "last_review_errors": [
-    "Careers sweep run from a temporary corrected copy again (ADP returns 20 jobs a page whatever is asked, so paging now follows meta.totalNumber; Workday returns its total only on page 1); tools/careers_sweep.py still needs that fix",
-    "Careers sweep read 525 of 587 boards (Rize's Paycor board timed out once, read fine on retry). Failed: ApplicantPro down for 29 boards (HTTP 503, Navigant and Salal included); iCIMS unreachable for a thirteenth day (proxy 502, 18 boards); isolved (7) and ApplicantPool (4) 503; Wescom Workday 422; First New York careers page 403, NCPD and Freedom Northwest 404",
-    "Not re-checked: Patelco VP, Financial Risk, VP, Consumer Lending and VP, Home Loans (careers.patelco.org resets the connection); GreenState VP, Technology Solutions, FedEx Employees VP, Branch Operations, Global SVP Special Credits, UNFCU VP Investment Management and Logix VP Commercial Lending (iCIMS unreachable); Navigant VP, Internal Audit (ApplicantPro 503). Searches found no newer copy or hire for them",
-    "Closed with no hire announced: Intrepid CU VP, Member Growth & Retail Services (DDJ Myers took the posting down, 404), Premier America VP, Banking Operations (gone from its Paylocity board) and AmeriCU Chief People Officer (Jobvite says the listing no longer exists; its Dec 22 deadline has passed). Two Harbors FCU President & CEO is now Filled: Greg Ruberg, announced Dec 30 after a Cornerstone Resources search",
-    "Not added: board producer and subsidiary roles as before (Apple Regional VP Commercial Lending, California CU VP Mortgage Loan Officer, Fairwinds, CoVantage, Dupaco, First Community TX, Columbia and Freedom First lenders; VACU's Joyner Fine Properties VP, Keesler EverSouth, ORNL 7 Mortgage President), De Novo Bank CFO (a bank), Navari COO (a CUSO). Shanley 'Just Filled' Park CSCO and UCU CTO are already Filled; CUInsight board copies of Waypoint CLO, CU of Richmond CEO, Great Meadow VP Retail and Salal VP Controller are tracked or already left out; Fort Bragg's SVP Finance lead is the tracked row",
-    "Job-site lookups (59 credit unions): no current, dated VP-and-up copy. Undated or stale leads only, among them East Texas Professional CU President and CEO (an undated Vaia copy; its Paycom board can't be read), Ent VP of Audit and VP, Cybersecurity (Ent's SmartRecruiters board lists no jobs), First Tech VP of Digital Product and SVP, Chief Information & Security Officer (First Tech's Jobvite board no longer exists), PenFed SVP, Chief Marketing Officer (404 on PenFed's own site), Golden 1, Landmark and CapEd leads not on their boards at Monday's check, Wright-Patt VP, Internal Audit and VP, Treasury & ALM (closed on its SilkRoad board, which lists only the tracked VP, Credit)",
-    "CUES pages 1-2 (stored copies from Dec 30): everything at VP and above already tracked. News sweep (Dec 28-31): no new searches announced. Inbox: the former Hudson Valley CU CEO extortion story is not an opening; CU Daily's year-end story on CEO retirements adds nothing new; Two Harbors is the update above",
-    "Logos: Independence Teachers CU still has no logo: its site refuses us until mid-January and the district page only carries the school district's logo",
-    "add_repo tool not offered in this session (the repo was already in scope with push access); cloned with git directly. CUES read with WebFetch after a search. Web searches: about 107 of 200 (59 job-site lookups)"
+    "add_repo tool not offered in this session after 3 tries (the repo was already in scope with push access); cloned with git directly",
+    "Careers sweep run from a temporary corrected copy again (ADP returns 20 jobs a page whatever is asked, so paging follows meta.totalNumber; Workday returns its total only on page 1); tools/careers_sweep.py still needs that fix",
+    "Careers sweep read 525 of 587 boards (Superior Choice's ADP board dropped the connection once, read fine on retry). Failed: ApplicantPro down for 29 boards (HTTP 503, Navigant and Salal included); iCIMS unreachable for a fourteenth day (proxy 502, 18 boards); isolved (7) and ApplicantPool (4) 503; Wescom Workday 422; First New York careers page 403, NCPD and Freedom Northwest 404. Nuvision's mapped careers_page URL points to a checking-account page, not its Dayforce board",
+    "Closed with no hire announced (searches found none): Langley VP, Strategy & Chief of Staff (gone from its UKG board), Gulf Winds VP, Enterprise Technology, SVP, Chief People Officer and VP, Mortgage Lending (its ADP board now lists no VP roles) and HawaiiUSA VP, Consumer & Real Estate Lending (gone from its ADP board)",
+    "Not re-checked directly: Patelco VP, Financial Risk, VP, Consumer Lending and VP, Home Loans (careers.patelco.org unreachable); GreenState VP, Technology Solutions, FedEx Employees VP, Branch Operations, Global SVP Special Credits, UNFCU VP Investment Management and Logix VP Commercial Lending (iCIMS unreachable); Navigant VP, Internal Audit (ApplicantPro 503). Searches found no hire or withdrawal for any of them",
+    "Not added: board producer and subsidiary roles as before (Apple Regional VP Commercial Lending, California CU VP Mortgage Loan Officer, Fairwinds, CoVantage, Dupaco, First Community TX, Columbia and Freedom First lenders; VACU's Joyner Fine Properties VP, Keesler EverSouth, ORNL 7 Mortgage President), De Novo Bank CFO (a bank), Navari COO (a CUSO). Shanley 'Just Filled' Park CSCO and UCU CTO are already Filled; CUInsight board copies of Waypoint CLO, CU of Richmond CEO and Salal VP Controller are tracked or already left out (Salal's board is still down); Fort Bragg's SVP Finance lead is the tracked row",
+    "Job-site lookups (59 credit unions): no current, dated VP-and-up copy. Tinker FCU VP/Manager, Records Management & Support (Teal says the job is no longer available); Peach State FCU CEO (an undated CFA Institute copy; Peach State already named Walt Martin CEO); undated copies only for First Tech, Golden 1, Suncoast, Star One, Gesa, Worth, BFSFCU and Vantage roles; stored 'N days ago' copies of already-closed First Tech, Golden 1, Security Service, Tinker and Wright-Patt rows were not treated as re-posts. PenFed's own careers list still shows exactly its 3 open tracked jobs",
+    "CUES pages 1-2 (page 2 a stored copy from Dec 31): everything at VP and above already tracked. Review and news searches (Dec 29-Jan 1): no new searches announced; CES CU COO (stored CareerBuilder copy; not on CES's own board), RadiFi VP IT (30+ days old), On Tap VP (filled Mar 2026), UCU's CEO-transition page (a March 2025 release) and a D. Hilton CLO search that doesn't name the credit union were not added. Inbox: a Buffalo Business First story on Cornerstone Community FCU's proposed merger and the Hudson Valley ex-CEO lawsuit are not openings; the two Two Harbors stories are the Filled update made Dec 31",
+    "Logos: Independence Teachers CU still has no logo: its site refuses us until mid-January and its page on sites.isdschools.org carries only the school district's logo",
+    "Web searches: about 174 of 200 (59 job-site lookups, 25 re-checks with follow-ups)"
   ],
   "last_review_report": {
-    "added": [
-      {
-        "id": "2026-12-30-washington-state-employees-credit-union-vp-business-services",
-        "summary": "Washington State Employees Credit Union / VP, Business Services"
-      }
-    ],
+    "added": [],
     "updated": [
       {
-        "id": "2026-07-17-two-harbors-federal-credit-union-president-and-ceo",
-        "note": "Hire announced Dec 30: Greg Ruberg becomes President & CEO on Jan 25, 2027 after a Cornerstone Resources search",
-        "changes": [
-          {
-            "field": "status",
-            "old": "Open",
-            "new": "Filled"
-          },
-          {
-            "field": "closed",
-            "old": null,
-            "new": "2026-12-30"
-          },
-          {
-            "field": "filled_by",
-            "old": null,
-            "new": "Greg Ruberg"
-          },
-          {
-            "field": "search_firm",
-            "old": null,
-            "new": "Cornerstone Resources"
-          }
-        ],
-        "kept": []
-      },
-      {
-        "id": "2026-09-30-intrepid-credit-union-vp-member-growth-and-retail-services",
-        "note": "DDJ Myers took the posting down (404); no hire announced",
+        "id": "2026-12-16-langley-federal-credit-union-vp-strategy-and-chief-of-staff",
+        "note": "Posting removed from Langley's UKG job board; no hire announced",
         "changes": [
           {
             "field": "status",
@@ -60,14 +29,14 @@
           {
             "field": "closed",
             "old": null,
-            "new": "2026-12-31"
+            "new": "2027-01-01"
           }
         ],
         "kept": []
       },
       {
-        "id": "2026-09-16-premier-america-credit-union-vp-banking-operations",
-        "note": "Posting removed from Premier America's Paylocity job board; no hire announced",
+        "id": "2026-10-27-gulf-winds-credit-union-vp-enterprise-technology",
+        "note": "Posting removed from Gulf Winds' ADP job board (no VP roles listed now); no hire announced",
         "changes": [
           {
             "field": "status",
@@ -77,14 +46,14 @@
           {
             "field": "closed",
             "old": null,
-            "new": "2026-12-31"
+            "new": "2027-01-01"
           }
         ],
         "kept": []
       },
       {
-        "id": "2026-10-22-americu-credit-union-chief-people-officer",
-        "note": "Posting removed (the listing no longer exists) after its Dec 22 deadline; no hire announced",
+        "id": "2026-10-05-gulf-winds-credit-union-svp-chief-people-officer",
+        "note": "Posting removed from Gulf Winds' ADP job board (no VP roles listed now); no hire announced",
         "changes": [
           {
             "field": "status",
@@ -94,30 +63,122 @@
           {
             "field": "closed",
             "old": null,
-            "new": "2026-12-31"
+            "new": "2027-01-01"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-05-19-gulf-winds-credit-union-vp-mortgage-lending",
+        "note": "Posting removed from Gulf Winds' ADP job board (no VP roles listed now); no hire announced",
+        "changes": [
+          {
+            "field": "status",
+            "old": "Open",
+            "new": "Closed"
+          },
+          {
+            "field": "closed",
+            "old": null,
+            "new": "2027-01-01"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-10-06-hawaiiusa-federal-credit-union-vp-consumer-and-real-estate-lending",
+        "note": "Posting removed from HawaiiUSA's ADP job board; no hire announced",
+        "changes": [
+          {
+            "field": "status",
+            "old": "Open",
+            "new": "Closed"
+          },
+          {
+            "field": "closed",
+            "old": null,
+            "new": "2027-01-01"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "2026-10-21-chevron-federal-credit-union-chief-experience-officer",
+        "note": "Pay range ($311K-$438K, plus a 30% target incentive) and remote (U.S.) work added from Chevron's posting, which is still open",
+        "changes": [
+          {
+            "field": "pay_range",
+            "old": null,
+            "new": "$311K-$438K"
+          },
+          {
+            "field": "work_mode",
+            "old": null,
+            "new": "Remote"
+          },
+          {
+            "field": "job_location",
+            "old": null,
+            "new": "Remote"
+          },
+          {
+            "field": "notes",
+            "old": null,
+            "new": "Includes a 30% target annual incentive."
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "undated-logix-federal-credit-union-vp-commercial-lending",
+        "note": "Pay range ($174,302-$278,884) added from Logix's posting",
+        "changes": [
+          {
+            "field": "pay_range",
+            "old": null,
+            "new": "$174K-$279K"
+          }
+        ],
+        "kept": []
+      },
+      {
+        "id": "undated-united-nations-federal-credit-union-vp-investment-management",
+        "note": "NYC pay range ($275K-$295K) added from a Built In NYC copy of the posting; UNFCU's iCIMS board still can't be reached",
+        "changes": [
+          {
+            "field": "pay_range",
+            "old": null,
+            "new": "$275K-$295K"
           }
         ],
         "kept": []
       }
     ],
     "rechecked": [
-      "2026-11-03-citadel-federal-credit-union-vp-infrastructure-and-cloud",
-      "2026-11-03-citadel-federal-credit-union-vp-technology-strategy-and-engineering",
-      "2026-11-03-charter-oak-federal-credit-union-vp-loan-sales",
-      "undated-utilities-employees-credit-union-vp-marketing-and-business-development",
-      "2026-10-30-midcoast-federal-credit-union-vp-loan-operations",
-      "2026-10-29-metro-medical-credit-union-president",
-      "2026-10-28-peopleschoice-credit-union-chief-financial-officer",
-      "2026-10-27-stanford-federal-credit-union-vp-enterprise-applications-and-software-delivery",
-      "2026-10-27-allegacy-financial-federal-credit-union-vp-digital-operations",
-      "2026-10-27-gulf-winds-credit-union-vp-enterprise-technology",
-      "2026-10-27-members-choice-credit-union-vp-mortgage-lending",
-      "2026-10-24-sunward-federal-credit-union-vp-communications",
-      "2026-10-23-first-service-credit-union-vp-marketing",
-      "2026-10-21-credit-union-1-chief-risk-officer",
-      "2026-10-21-apple-federal-credit-union-vp-deposits-and-membership"
+      "2026-12-07-fedex-employees-credit-association-federal-credit-union-vp-branch-operations",
+      "2026-11-30-greenstate-credit-union-vp-technology-solutions",
+      "2026-11-03-patelco-credit-union-vp-financial-risk",
+      "2026-09-08-patelco-credit-union-vp-consumer-lending",
+      "2026-08-17-patelco-credit-union-vp-home-loans",
+      "undated-global-federal-credit-union-svp-special-credits",
+      "2026-11-16-navigant-credit-union-vp-internal-audit",
+      "undated-state-employees-credit-union-svp-identity-and-access-management",
+      "2026-10-20-north-jersey-federal-credit-union-chief-financial-officer",
+      "2026-10-20-telhio-credit-union-vp-balance-sheet-strategy",
+      "undated-golden-circle-credit-union-president-and-ceo",
+      "2026-10-19-champions-first-credit-union-vp-retail-operations",
+      "2026-10-19-penair-credit-union-vp-consumer-lending",
+      "undated-schoolsfirst-federal-credit-union-vp-consumer-loan-operations",
+      "undated-schoolsfirst-federal-credit-union-vp-consumer-loan-originations",
+      "2026-10-16-nuvision-federal-credit-union-svp-information-technology",
+      "undated-multipli-federal-credit-union-svp-real-estate-lending",
+      "2026-10-15-public-safety-credit-union-chief-financial-officer",
+      "2026-10-15-bronco-federal-credit-union-chief-financial-officer",
+      "2026-10-14-metro-credit-union-svp-operations",
+      "2026-10-13-arkansas-best-federal-credit-union-president-and-ceo",
+      "2026-10-13-hope-federal-credit-union-svp-regional-manager"
     ],
-    "reviewed": 3,
+    "reviewed": 4,
     "rejected": []
   },
   "last_collect": "2027-01-01T02:00:11-05:00",
