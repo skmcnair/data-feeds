@@ -1,0 +1,115 @@
+{
+  "feed": "mergers",
+  "run": {
+    "started": "2027-01-02T03:33:00-05:00",
+    "finished": "2027-01-02T03:46:00-05:00",
+    "searches": 45,
+    "errors": [
+      "Repo: the add_repo tool was not offered in this session (ToolSearch found no match); the repo was already in this session's GitHub scope, so it was cloned and pushed directly.",
+      "Inbox: 2 articles, both out of scope (TowneBank's bank-to-bank merger with Dogwood State Bank, and an Indiana township merger review).",
+      "Sweep (Dec 30 - Jan 2): no new deals found. NCUA's proposed-merger list is unchanged since its Dec 18 update (read from the shell today; every row since Aug 23, 2026 is tracked). Banking Dive has no credit union deal news after Dec 23. Older hits checked and skipped: Credit Union 1/U.S. Employees CU (IL, completed May 2026) and 717 CU/Geauga CU (OH, completed Apr 2026), both before the feed's window.",
+      "Re-checks: all 25 had a search or a look at the primary page, plus 10 other open deals with year-end dates. Changes: WeStreet's merger page now says its members officially became CommunityAmerica members on Jan 1, 2027, so CommunityAmerica/WeStreet is set to Completed (and WeStreet's CEO is written as he uses his name, Greg Gallant); Zeal's page for Miners State Bank customers now says Zeal has received regulatory approval and is working toward Legal Day One on Jan 1, 2027, so Zeal/Miners State Bank moves to Approved. The bank's own website now redirects to a Zeal-branded site saying it officially becomes part of Zeal on Jan 1, 2027, but no release or news has confirmed the closing yet, so it isn't set to Completed.",
+      "Year-end closings still unconfirmed: Metro/Members Plus (Metro's hub still says Members Plus \"will become part of\" Metro on Jan 1; Mass. Division of Banks' November report lists it pending; Members Plus's merger page refused us with a 403, not re-requested), Norstar/Healthcare Plus, Hope/NRS, Cy-Fair/Baker Hughes, Credit Union 1's Gulf Coast FCU and First Class Community, Daniels-Sheridan/Fort Peck, Firefighters/P&S, Nutmeg/New Haven Teachers and St. Lawrence/Citizens National Bank of Hammond. Their pages (read live today) still give the Dec 1, Dec 31 or Jan 1 dates in future or present tense without saying the merger happened. Team One's and CASE's \"Bolder Together\" merger pages now return 404 and neither homepage mentions the merger; no news of a delay or completion, so the deal is unchanged. Mass. Division of Banks' November 2026 activity report still lists Alden/Hanscom as pending.",
+      "NCUA/FDIC status of all 62 open deals' merging organizations checked today: all still active.",
+      "Completed deals with quarter-only dates searched again (R-G FCU/Bothwell Hospital Employees, Essential/COGIC, Port Washington/Great Neck School Employees): no exact day found beyond the Fed NIC dates already noted.",
+      "Logos: the same 28 organizations still have no logo (20 have no website; the rest now show the acquirer's brand or no logo, per earlier finder runs); web.archive.org is still unreachable from here. Requested a logo recheck for CommunityAmerica after its completed merger.",
+      "Web lookups: about 45 searches and 40 page reads."
+    ]
+  },
+  "reviewed": [
+    "1487351208c7",
+    "19b135ef6e9a"
+  ],
+  "adds": [],
+  "updates": [
+    {
+      "id": "undated-communityamerica-credit-union-westreet-credit-union",
+      "set": {
+        "status": "Completed",
+        "completed": "2027-01-01",
+        "expected_close": "Completed",
+        "ceo": "Lisa Ginter",
+        "next_steps": null,
+        "partner_ceo": "Greg Gallant",
+        "notes": "NCUA approved (joint release Oct 14, 2026). WeStreet members approved the merger at the Nov 20, 2026 special meeting; CommunityAmerica confirmed the result in a Dec 10, 2026 release, with no vote tally. WeStreet's merger page (checked Jan 2, 2027) says \"WeStreet Credit Union is now CommunityAmerica Credit Union\" and that its members officially became CommunityAmerica members on January 1, 2027. The combined CU operates as CommunityAmerica under CEO Lisa Ginter; WeStreet CEO Greg Gallant becomes market president for Oklahoma and Arkansas. WeStreet's branches and staff stay in place, with no closures. Sizes are frozen at Sep 30, 2026."
+      },
+      "note": "WeStreet's merger page says its members officially became CommunityAmerica members on Jan 1, 2027: completed; WeStreet CEO written as Greg Gallant",
+      "sources": [
+        {
+          "label": "WeStreet CU: Brighter Future Together merger page (checked Jan 2, 2027)",
+          "url": "https://westreet.org/brightertogether/",
+          "type": "primary"
+        },
+        {
+          "label": "CommunityAmerica/WeStreet release on NCUA approval (Oct 14, 2026)",
+          "url": "https://www.communityamerica.com/news/westreet-credit-union-merger",
+          "type": "primary"
+        }
+      ],
+      "field_sources": {
+        "partner_ceo": 1
+      }
+    },
+    {
+      "id": "2026-01-08-zeal-credit-union-the-miners-state-bank",
+      "set": {
+        "status": "Approved",
+        "next_steps": "Confirmation of the closing (Legal Day One), which Zeal set for Jan 1, 2027",
+        "notes": "First CU purchase of a bank announced in 2026. Adds five Upper Peninsula branches. Michigan DIFS's credit union activity report (month ending Nov 30, 2026) shows the purchase and assumption application accepted Apr 21, tentatively approved Jun 18 and the Director's Order issued Nov 6, 2026. Zeal's page for Miners State Bank customers (checked Jan 2, 2027) says that, after receiving regulatory approval, Zeal is working toward Legal Day One on Jan 1, 2027, when bank customers automatically become Zeal members; the bank's FDIC insurance is replaced by NCUA coverage. The bank's own website now redirects to a Zeal-branded site that says The Miners State Bank officially becomes part of Zeal Credit Union on Jan 1, 2027. No release or news has confirmed the closing yet, and FDIC still lists the bank as active (checked Jan 2, 2027)."
+      },
+      "note": "Zeal's page for Miners State Bank customers says regulatory approval has been received, with Legal Day One on Jan 1, 2027; the bank's site now redirects to a Zeal-branded site",
+      "sources": [
+        {
+          "label": "Zeal CU: Welcome to Zeal Credit Union, Miners State Bank (checked Jan 2, 2027)",
+          "url": "https://www.zealcu.org/msb/",
+          "type": "primary"
+        },
+        {
+          "label": "Miners State Bank website, now Zeal-branded (checked Jan 2, 2027)",
+          "url": "https://zealmsb.org/",
+          "type": "primary"
+        },
+        {
+          "label": "FDIC BankFind: The Miners State Bank (cert 10928)",
+          "url": "https://api.fdic.gov/banks/institutions?filters=CERT:10928",
+          "type": "regulator"
+        }
+      ]
+    }
+  ],
+  "rechecked": [
+    "2026-10-01-consumers-credit-union-scott-credit-union",
+    "undated-firefighters-credit-union-p-and-s-credit-union",
+    "undated-f-and-a-federal-credit-union-ontario-public-employees-federal-credit-union",
+    "undated-streator-onized-credit-union-anco-community-credit-union",
+    "2026-09-25-gulf-winds-credit-union-peoples-exchange-bank",
+    "2026-09-03-sierra-central-credit-union-first-u-s-community-credit-union",
+    "2026-08-25-gulf-winds-credit-union-madison-county-community-bank",
+    "undated-bp-federal-credit-union-southern-star-credit-union",
+    "2026-02-05-hanscom-federal-credit-union-alden-credit-union",
+    "2025-11-18-boeing-employees-credit-union-safe-credit-union",
+    "undated-daniels-sheridan-federal-credit-union-fort-peck-community-federal-credit-union",
+    "2026-12-18-trustone-financial-credit-union-first-federal-bank-of-wisconsin",
+    "2026-12-16-southern-federal-credit-union-p-i-e-credit-union",
+    "2026-12-09-sound-credit-union-solarity-credit-union",
+    "2026-12-09-minnesota-power-employees-credit-union-the-first-national-bank-of-proctor",
+    "2026-12-07-university-of-illinois-community-credit-union-heritage-bank-of-schaumburg",
+    "2026-12-02-tapco-credit-union-canopy-credit-union",
+    "2026-11-27-peak-credit-union-southwest-heritage-bank",
+    "2026-11-24-family-savings-credit-union-liberty-bank",
+    "2026-11-17-dade-county-federal-credit-union-evermore-bank",
+    "2026-11-10-max-credit-union-first-financial-bank",
+    "2026-10-13-michigan-state-university-federal-credit-union-university-federal-credit-union",
+    "2026-07-21-gesa-credit-union-willamette-valley-bank",
+    "2026-06-15-nutmeg-state-financial-credit-union-new-haven-teachers-federal-credit-union",
+    "2026-04-02-metro-credit-union-members-plus-credit-union",
+    "undated-norstar-federal-credit-union-healthcare-plus-federal-credit-union",
+    "undated-hope-federal-credit-union-nrs-community-development-federal-credit-union",
+    "2026-05-05-team-one-credit-union-case-credit-union",
+    "undated-cy-fair-federal-credit-union-baker-hughes-federal-credit-union",
+    "undated-credit-union-1-gulf-coast-federal-credit-union",
+    "undated-credit-union-1-first-class-community-credit-union",
+    "2025-11-21-saint-lawrence-federal-credit-union-the-citizens-national-bank-of-hammond",
+    "undated-cornerstone-community-federal-credit-union-alliance-niagara-federal-credit-union"
+  ]
+}
