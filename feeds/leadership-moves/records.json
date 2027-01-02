@@ -68,7 +68,7 @@
       ],
       "added": "2026-12-31",
       "updated": "2026-12-31",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "org_slugs": {
         "organization": "two-harbors-fcu"
       }
@@ -143,7 +143,7 @@
       ],
       "added": "2026-12-31",
       "updated": "2026-12-31",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "org_slugs": {
         "organization": "two-harbors-fcu"
       }
@@ -451,7 +451,7 @@
       ],
       "added": "2026-12-23",
       "updated": "2026-12-24",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "org_slugs": {
         "organization": "independent-fcu"
       }
@@ -1125,7 +1125,7 @@
       ],
       "added": "2026-12-15",
       "updated": "2026-12-15",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "org_slugs": {
         "organization": "paho-who-fcu"
       }
@@ -1196,7 +1196,7 @@
       ],
       "added": "2026-12-15",
       "updated": "2026-12-15",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "org_slugs": {
         "organization": "paho-who-fcu"
       }
@@ -1574,7 +1574,7 @@
       ],
       "added": "2026-12-12",
       "updated": "2026-12-12",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "org_slugs": {
         "organization": "solarity"
       }
@@ -1674,7 +1674,7 @@
         "title": "President & CEO",
         "level": "CEO",
         "function": "Executive",
-        "status": "Announced",
+        "status": "In effect",
         "effective": null,
         "previous_title": "Chief Financial Officer",
         "previous_org": null,
@@ -1697,6 +1697,11 @@
           "label": "NCUA",
           "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/67982",
           "type": "regulator"
+        },
+        {
+          "label": "Old Hickory CU release (CUInsight)",
+          "url": "https://www.cuinsight.com/press-release/bonnette-dawson-announces-retirement-after-51-years-of-service-to-old-hickory-credit-union/",
+          "type": "primary"
         }
       ],
       "field_sources": {
@@ -1707,7 +1712,7 @@
         "title": 0,
         "level": 0,
         "function": 0,
-        "status": 0,
+        "status": 2,
         "previous_title": 0,
         "succeeds": 0,
         "city": 1,
@@ -1720,11 +1725,25 @@
         {
           "date": "2026-12-11",
           "note": "Added"
+        },
+        {
+          "date": "2027-01-02",
+          "note": "Now in effect: Bonnette Dawson retired Dec 31, 2026, and the release said Harris would step in as President and CEO following that retirement",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Announced",
+              "new": "In effect"
+            }
+          ],
+          "sources": [
+            "https://www.cuinsight.com/press-release/bonnette-dawson-announces-retirement-after-51-years-of-service-to-old-hickory-credit-union/"
+          ]
         }
       ],
       "added": "2026-12-11",
-      "updated": "2026-12-11",
-      "last_checked": "2027-01-01",
+      "updated": "2027-01-02",
+      "last_checked": "2027-01-02",
       "org_slugs": {
         "organization": "old-hickory-cu"
       }
@@ -1866,7 +1885,7 @@
       ],
       "added": "2026-12-09",
       "updated": "2026-12-09",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "org_slugs": {
         "organization": "financial-partners-cu"
       }
@@ -1938,7 +1957,7 @@
       ],
       "added": "2026-12-09",
       "updated": "2026-12-09",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "org_slugs": {
         "organization": "financial-partners-cu"
       }
@@ -2575,7 +2594,7 @@
       ],
       "added": "2026-12-03",
       "updated": "2026-12-03",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "org_slugs": {
         "organization": "santa-cruz-community-cu"
       }
@@ -3081,7 +3100,7 @@
         "title": "President & CEO",
         "level": "CEO",
         "function": "Executive",
-        "status": "Announced",
+        "status": "In effect",
         "effective": "Jan 2027",
         "previous_title": "Senior EVP, Chief Operating Officer",
         "previous_org": null,
@@ -3114,6 +3133,16 @@
           "label": "Credit Union Daily",
           "url": "https://thecudaily.com/after-beginning-as-teller-fairwinds-cu-ceo-larry-tobin-sets-retirement-date-successor-named/",
           "type": "trade_press"
+        },
+        {
+          "label": "FAIRWINDS release (Seminole County Chamber)",
+          "url": "https://business.seminolebusiness.org/news/details/fairwinds-credit-union-announces-ceo-succession-plan",
+          "type": "primary"
+        },
+        {
+          "label": "Orlando Business Journal",
+          "url": "https://www.bizjournals.com/orlando/news/2026/12/03/fairwinds-credit-union-ceo-retires-new-leader.html",
+          "type": "trade_press"
         }
       ],
       "field_sources": {
@@ -3124,7 +3153,7 @@
         "title": 3,
         "level": 0,
         "function": 0,
-        "status": 0,
+        "status": 4,
         "succeeds": 0,
         "notes": 3,
         "previous_title": 1,
@@ -3163,11 +3192,26 @@
           "sources": [
             "https://thecudaily.com/after-beginning-as-teller-fairwinds-cu-ceo-larry-tobin-sets-retirement-date-successor-named/"
           ]
+        },
+        {
+          "date": "2027-01-02",
+          "note": "Now in effect: the appointment took effect in January 2027, after Larry Tobin retired at the end of 2026",
+          "changes": [
+            {
+              "field": "status",
+              "old": "Announced",
+              "new": "In effect"
+            }
+          ],
+          "sources": [
+            "https://business.seminolebusiness.org/news/details/fairwinds-credit-union-announces-ceo-succession-plan",
+            "https://www.bizjournals.com/orlando/news/2026/12/03/fairwinds-credit-union-ceo-retires-new-leader.html"
+          ]
         }
       ],
       "added": "2026-12-02",
-      "updated": "2026-12-03",
-      "last_checked": "2027-01-01",
+      "updated": "2027-01-02",
+      "last_checked": "2027-01-02",
       "org_slugs": {
         "organization": "fairwinds"
       }
@@ -4993,7 +5037,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "org_slugs": {
         "organization": "tba-cu"
       }
@@ -5072,7 +5116,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "org_slugs": {
         "organization": "tba-cu"
       }
@@ -5721,7 +5765,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "org_slugs": {
         "organization": "point-west-cu"
       }
@@ -5870,7 +5914,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "org_slugs": {
         "organization": "iucu"
       }
@@ -6974,9 +7018,74 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "org_slugs": {
         "organization": "westconsin-cu"
+      }
+    },
+    {
+      "id": "2026-11-05-vanessa-fritz-notre-dame-federal-credit-union-promoted",
+      "fields": {
+        "announced": "2026-11-05",
+        "name": "Vanessa Fritz",
+        "organization": "Notre Dame Federal Credit Union",
+        "move": "Promoted",
+        "title": "AVP & Branch Manager, Downtown South Bend",
+        "level": "AVP",
+        "function": "Retail",
+        "status": "In effect",
+        "effective": null,
+        "previous_title": "Member Service Representative",
+        "previous_org": null,
+        "succeeds": null,
+        "successor": null,
+        "city": "Notre Dame",
+        "state": "IN",
+        "org_assets": 1434.2,
+        "org_members": 69839,
+        "assets_as_of": "Q3 2026",
+        "notes": "Served members for nearly three years at the credit union's Lake County Branch."
+      },
+      "sources": [
+        {
+          "label": "Notre Dame FCU release",
+          "url": "https://notredamefcu.com/appointsvenessafritzavp/",
+          "type": "primary"
+        },
+        {
+          "label": "NCUA",
+          "url": "https://mapping.ncua.gov/api/CreditUnionDetails/GetCreditUnionDetails/24034",
+          "type": "regulator"
+        }
+      ],
+      "field_sources": {
+        "announced": 0,
+        "name": 0,
+        "organization": 0,
+        "move": 0,
+        "title": 0,
+        "level": 0,
+        "function": 0,
+        "status": 0,
+        "previous_title": 0,
+        "notes": 0,
+        "city": 1,
+        "state": 1,
+        "org_assets": 1,
+        "org_members": 1,
+        "assets_as_of": 1
+      },
+      "history": [
+        {
+          "date": "2027-01-02",
+          "note": "Added"
+        }
+      ],
+      "added": "2027-01-02",
+      "updated": "2027-01-02",
+      "last_checked": "2027-01-02",
+      "org_slugs": {
+        "organization": "notre-dame-fcu"
       }
     },
     {
@@ -7204,7 +7313,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "org_slugs": {
         "organization": "tlc"
       }
@@ -7288,7 +7397,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "org_slugs": {
         "organization": "tlc"
       }
@@ -9788,7 +9897,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-02",
       "org_slugs": {
         "organization": "peach-state-fcu"
       }
@@ -9939,7 +10048,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "org_slugs": {
         "organization": "greater-iowa-cu"
       }
@@ -10024,7 +10133,7 @@
       ],
       "added": "2026-11-22",
       "updated": "2026-11-22",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "org_slugs": {
         "organization": "greater-iowa-cu"
       }
@@ -10420,7 +10529,7 @@
       ],
       "added": "2026-11-23",
       "updated": "2026-11-23",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-02",
       "org_slugs": {
         "organization": "great-erie-fcu"
       }
